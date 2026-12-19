@@ -101,7 +101,7 @@
     float2 _vd1, _vd2; \
     CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 148.0 - 11.2, (_wpy - 0.50 * _orb.y) / 148.0 + 5.7, 0.165 * (_QT) + 1.7, _vd1); \
     CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 76.0  + 4.9,  (_wpy - 0.50 * _orb.y) / 76.0  - 8.3, 0.245 * (_QT) + 5.1, _vd2); \
-    ev_D = (_vd1 * 3.20 + _vd2 * 0.35) * _wwtap + (0.42 * _otap) * _orb; \
+    ev_D = (_vd1 * 1.90 + _vd2 * 0.20) * _wwtap + (0.22 * _otap) * _orb; \
     float _wzstr = clamp((_QZREL), 0.0, 30.0); \
     float _wwstr = (1.0 - smoothstep(1.5, 7.0, _wdw)) * (1.0 - smoothstep(24.0, 34.0, (_QZREL))) * (_QISSER); \
     float _wsdx  = ((_wzstr - 11.0) * 0.55 + 2.4 * sin(_wzstr * 0.22 + _wpy * 0.028)) * _wwstr; \
@@ -345,7 +345,7 @@ float role_branch = (float)(role + (is_butt ? 2 : 0)) + clamp(is_tall_0, 0.002, 
 OutPos = OwnerPos + float3(p_xy.x, p_xy.y, FloorZ + z_rel_sp);
 OutPrevPos = OutPos;
 OutVel = float3(ev_vg.x, ev_vg.y, uz_apron);
-OutSpawnUV = ev_uv;
+OutSpawnUV = clamp((p_xy + float2(Hx, Hy)) / float2(2.0 * Hx, 2.0 * Hy), float2(0.015, 0.015), float2(0.985, 0.985));
 OutLifetime = valid_spawn ? life_spatial : 0.015;
 OutPhaseLife = h_phase;
 OutVeilData = valid_spawn ? float4(die_start, h_sz, role_branch, 0.0) : float4(0.01, 0.0, 0.0, 999.0);

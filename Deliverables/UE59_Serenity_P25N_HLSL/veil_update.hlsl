@@ -101,7 +101,7 @@
     float2 _vd1, _vd2; \
     CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 148.0 - 11.2, (_wpy - 0.50 * _orb.y) / 148.0 + 5.7, 0.165 * (_QT) + 1.7, _vd1); \
     CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 76.0  + 4.9,  (_wpy - 0.50 * _orb.y) / 76.0  - 8.3, 0.245 * (_QT) + 5.1, _vd2); \
-    ev_D = (_vd1 * 3.20 + _vd2 * 0.35) * _wwtap + (0.42 * _otap) * _orb; \
+    ev_D = (_vd1 * 1.90 + _vd2 * 0.20) * _wwtap + (0.22 * _otap) * _orb; \
     float _wzstr = clamp((_QZREL), 0.0, 30.0); \
     float _wwstr = (1.0 - smoothstep(1.5, 7.0, _wdw)) * (1.0 - smoothstep(24.0, 34.0, (_QZREL))) * (_QISSER); \
     float _wsdx  = ((_wzstr - 11.0) * 0.55 + 2.4 * sin(_wzstr * 0.22 + _wpy * 0.028)) * _wwstr; \
