@@ -1,0 +1,153 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"analysis_id\": \"analysis-E2879B99407B1C8A218A4DA030C5375F\",\r\n\t\"status\": \"draft\",\r\n\t\"domain\": \"niagara\",\r\n\t\"request_summary\": \"Đưa hệ thống P25N qua Stage 1 bằng cách giảm seam và cavitation mà vẫn giữ chuyển động curl divergence-free.\",\r\n\t\"observations\": [\r\n\t\t\"Runtime contracts pass with LiveSwap reset 0 and pure-black max RGB 0.\",\r\n\t\t\"Current SimCache seam P90 is about 14.25 DeltaE2000, above the 4.0 gate.\",\r\n\t\t\"Current occupancy is about 44.1% empty with 88 cavitation holes, above the gate.\",\r\n\t\t\"The current 8.5 cm root-sync collar is better than the tested 12 cm collar.\",\r\n\t\t\"The Knowledge Base prescribes divergence-free curl transport, tight root sync, asymmetric E1 mound support and a volumetric E2 under-buttress.\"\r\n\t],\r\n\t\"knowledge_refs\": [\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md\",\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md\",\r\n\t\t\"knowledge://E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json\"\r\n\t],\r\n\t\"visual_structure\":\r\n\t{\r\n\t\t\"silhouette\": \"Two or three broad sweeping S-fold ridges with a clean arched hero crest.\",\r\n\t\t\"topology\": \"Continuous layered granular volume with E1 ground pedestal and E2 mantle plus under-buttress.\",\r\n\t\t\"spatial_organization\": \"Two broad non-crossing ridge bands with a denser leeward support volume beneath the curling mantle.\",\r\n\t\t\"motion_model\": \"Divergence-free orbital/curl advection with Lagrangian color transport and a subducting crest dissolve.\",\r\n\t\t\"value_structure\": \"Colored mineral body with readable creases and no enclosed black railway tunnels.\",\r\n\t\t\"color_structure\": \"World-normalized mineral palette shared across E1 and E2 with exact black preservation.\",\r\n\t\t\"layer_decomposition\": [\r\n\t\t\t\"E1 FLIP/PBD granular bed\",\r\n\t\t\t\"E2 outer curling mantle\",\r\n\t\t\t\"E2 leeward volumetric under-buttress\",\r\n\t\t\t\"shared color warp and pigment layer\"\r\n\t\t],\r\n\t\t\"representation_constraints\": [\r\n\t\t\t\"GPU Niagara runtime only\",\r\n\t\t\t\"No uniform wind vector in closed E1\",\r\n\t\t\t\"No giant boba grains\",\r\n\t\t\t\"No suspended shrinking polka-dot particles\"\r\n\t\t],\r\n\t\t\"performance_constraints\": [\r\n\t\t\t\"Runtime 1920x1080 target\",\r\n\t\t\t\"Mean FPS at least 60 in Stage 2\",\r\n\t\t\t\"No hitches above 50 ms\",\r\n\t\t\t\"Keep 1.75M-1.92M live particles\"\r\n\t\t]\r\n\t},\r\n\t\"rejection_criteria\": [\r\n\t\t\"SimCache seam remains above 4.0 after the structural change\",\r\n\t\t\"Empty occupancy or cavitation holes increase\",\r\n\t\t\"Runtime contracts lose LiveSwap continuity or pure-black zero-lift\",\r\n\t\t\"Any compile error or physics lint warning appears\"\r\n\t],\r\n\t\"hypotheses\": [\r\n\t\t{\r\n\t\t\t\"id\": \"H1_STRUCTURAL_BUTTRESS\",\r\n\t\t\t\"representation\": \"GPU Niagara E1/E2 volumetric continuum\",\r\n\t\t\t\"rationale\": \"Current cavitation indicates a coverage/volume mismatch. The Knowledge Base explicitly recommends asymmetric E1 pedestal support and a continuous E2 under-buttress.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Increase support only beneath active leeward curl roots\",\r\n\t\t\t\t\"Keep mantle crest and root-sync constants unchanged\",\r\n\t\t\t\t\"Probe SimCache occupancy, holes and seam\",\r\n\t\t\t\t\"Revert if seam or holes worsen\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Fewer enclosed dark voids\",\r\n\t\t\t\t\"Better side-view volume continuity\",\r\n\t\t\t\t\"Preserves divergence-free horizontal transport\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"May increase overlap or seam if support is not color-aligned\",\r\n\t\t\t\t\"Could reduce silhouette clarity\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"H2_SHARED_COLOR_DOMAIN\",\r\n\t\t\t\"representation\": \"Shared world-normalized color coordinate\",\r\n\t\t\t\"rationale\": \"The seam may be caused by E1/E2 color-domain mismatch. A common UV field could reduce DeltaE if the physical overlap remains unchanged.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Use the same world-normalized UV basis for E1 and E2\",\r\n\t\t\t\t\"Keep geometry and motion unchanged\",\r\n\t\t\t\t\"Probe seam and pure-black contract\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Potentially lower root seam\",\r\n\t\t\t\t\"No particle count change\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"Earlier UV variants regressed seam\",\r\n\t\t\t\t\"Could reduce Lagrangian color motion\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"H3_SIDE_BOUNCE_PRESENTATION\",\r\n\t\t\t\"representation\": \"UE5.9 lighting and side-camera correction\",\r\n\t\t\t\"rationale\": \"Lighting can reduce perceived black voids in the rendered side view, but it cannot fix SimCache cavitation or root seam.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Add non-shadowing horizontal side bounce\",\r\n\t\t\t\t\"Set CineCamera_SideView to the documented safe framing\",\r\n\t\t\t\t\"Run isolated side capture\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Cleaner side-view readability\",\r\n\t\t\t\t\"Zero top-edge clipping\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"Cannot satisfy SimCache occupancy gate\",\r\n\t\t\t\t\"May lift floor/background values\"\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"constraints\": [\r\n\t\t\"No uniform linear wind in closed-box E1.\",\r\n\t\t\"Preserve all exposed User parameters and exact pure-black behavior.\",\r\n\t\t\"Keep GrainSize/PBD sizing limits and 3:4 bounds.\",\r\n\t\t\"Do not proceed to Cold QC or Stage 2 until Stage 1 passes.\",\r\n\t\t\"Use one causal structural change per iteration with SimCache evidence.\"\r\n\t],\r\n\t\"organization_audit\":\r\n\t{\r\n\t\t\"mode\": \"warn\",\r\n\t\t\"status\": \"warn\",\r\n\t\t\"blocking\": false,\r\n\t\t\"read_only\": true,\r\n\t\t\"issues\": [\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PROFILE_MISSING_OR_INVALID\",\r\n\t\t\t\t\"message\": \"Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PLAN_MISSING\",\r\n\t\t\t\t\"message\": \"Add organization_plan to the existing visual analysis.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"profile_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json\"\r\n\t}\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"analysis_id": "analysis-E2879B99407B1C8A218A4DA030C5375F",
+			"status": "draft",
+			"domain": "niagara",
+			"request_summary": "Đưa hệ thống P25N qua Stage 1 bằng cách giảm seam và cavitation mà vẫn giữ chuyển động curl divergence-free.",
+			"observations": [
+				"Runtime contracts pass with LiveSwap reset 0 and pure-black max RGB 0.",
+				"Current SimCache seam P90 is about 14.25 DeltaE2000, above the 4.0 gate.",
+				"Current occupancy is about 44.1% empty with 88 cavitation holes, above the gate.",
+				"The current 8.5 cm root-sync collar is better than the tested 12 cm collar.",
+				"The Knowledge Base prescribes divergence-free curl transport, tight root sync, asymmetric E1 mound support and a volumetric E2 under-buttress."
+			],
+			"knowledge_refs": [
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md",
+				"knowledge://E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json"
+			],
+			"visual_structure":
+			{
+				"silhouette": "Two or three broad sweeping S-fold ridges with a clean arched hero crest.",
+				"topology": "Continuous layered granular volume with E1 ground pedestal and E2 mantle plus under-buttress.",
+				"spatial_organization": "Two broad non-crossing ridge bands with a denser leeward support volume beneath the curling mantle.",
+				"motion_model": "Divergence-free orbital/curl advection with Lagrangian color transport and a subducting crest dissolve.",
+				"value_structure": "Colored mineral body with readable creases and no enclosed black railway tunnels.",
+				"color_structure": "World-normalized mineral palette shared across E1 and E2 with exact black preservation.",
+				"layer_decomposition": [
+					"E1 FLIP/PBD granular bed",
+					"E2 outer curling mantle",
+					"E2 leeward volumetric under-buttress",
+					"shared color warp and pigment layer"
+				],
+				"representation_constraints": [
+					"GPU Niagara runtime only",
+					"No uniform wind vector in closed E1",
+					"No giant boba grains",
+					"No suspended shrinking polka-dot particles"
+				],
+				"performance_constraints": [
+					"Runtime 1920x1080 target",
+					"Mean FPS at least 60 in Stage 2",
+					"No hitches above 50 ms",
+					"Keep 1.75M-1.92M live particles"
+				]
+			},
+			"rejection_criteria": [
+				"SimCache seam remains above 4.0 after the structural change",
+				"Empty occupancy or cavitation holes increase",
+				"Runtime contracts lose LiveSwap continuity or pure-black zero-lift",
+				"Any compile error or physics lint warning appears"
+			],
+			"hypotheses": [
+				{
+					"id": "H1_STRUCTURAL_BUTTRESS",
+					"representation": "GPU Niagara E1/E2 volumetric continuum",
+					"rationale": "Current cavitation indicates a coverage/volume mismatch. The Knowledge Base explicitly recommends asymmetric E1 pedestal support and a continuous E2 under-buttress.",
+					"implementation_steps": [
+						"Increase support only beneath active leeward curl roots",
+						"Keep mantle crest and root-sync constants unchanged",
+						"Probe SimCache occupancy, holes and seam",
+						"Revert if seam or holes worsen"
+					],
+					"expected_strengths": [
+						"Fewer enclosed dark voids",
+						"Better side-view volume continuity",
+						"Preserves divergence-free horizontal transport"
+					],
+					"failure_risks": [
+						"May increase overlap or seam if support is not color-aligned",
+						"Could reduce silhouette clarity"
+					]
+				},
+				{
+					"id": "H2_SHARED_COLOR_DOMAIN",
+					"representation": "Shared world-normalized color coordinate",
+					"rationale": "The seam may be caused by E1/E2 color-domain mismatch. A common UV field could reduce DeltaE if the physical overlap remains unchanged.",
+					"implementation_steps": [
+						"Use the same world-normalized UV basis for E1 and E2",
+						"Keep geometry and motion unchanged",
+						"Probe seam and pure-black contract"
+					],
+					"expected_strengths": [
+						"Potentially lower root seam",
+						"No particle count change"
+					],
+					"failure_risks": [
+						"Earlier UV variants regressed seam",
+						"Could reduce Lagrangian color motion"
+					]
+				},
+				{
+					"id": "H3_SIDE_BOUNCE_PRESENTATION",
+					"representation": "UE5.9 lighting and side-camera correction",
+					"rationale": "Lighting can reduce perceived black voids in the rendered side view, but it cannot fix SimCache cavitation or root seam.",
+					"implementation_steps": [
+						"Add non-shadowing horizontal side bounce",
+						"Set CineCamera_SideView to the documented safe framing",
+						"Run isolated side capture"
+					],
+					"expected_strengths": [
+						"Cleaner side-view readability",
+						"Zero top-edge clipping"
+					],
+					"failure_risks": [
+						"Cannot satisfy SimCache occupancy gate",
+						"May lift floor/background values"
+					]
+				}
+			],
+			"constraints": [
+				"No uniform linear wind in closed-box E1.",
+				"Preserve all exposed User parameters and exact pure-black behavior.",
+				"Keep GrainSize/PBD sizing limits and 3:4 bounds.",
+				"Do not proceed to Cold QC or Stage 2 until Stage 1 passes.",
+				"Use one causal structural change per iteration with SimCache evidence."
+			],
+			"organization_audit":
+			{
+				"mode": "warn",
+				"status": "warn",
+				"blocking": false,
+				"read_only": true,
+				"issues": [
+					{
+						"status": "warn",
+						"code": "PROFILE_MISSING_OR_INVALID",
+						"message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+						"path": ""
+					},
+					{
+						"status": "warn",
+						"code": "PLAN_MISSING",
+						"message": "Add organization_plan to the existing visual analysis.",
+						"path": ""
+					}
+				],
+				"profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+			}
+		},
+		"isError": false
+	}
+}
