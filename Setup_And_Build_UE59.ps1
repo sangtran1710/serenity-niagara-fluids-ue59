@@ -6,21 +6,19 @@ param(
 
 $ErrorActionPreference = "Stop"
 $HandoffRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
-$UProject = Join-Path $HandoffRoot "SerenityNiagaraFluids\SerenityNiagaraFluids.uproject"
-$PluginFile = Join-Path $HandoffRoot "SerenityNiagaraFluids\Plugins\VFXForge\VFXForge.uplugin"
+$UProject = Join-Path $HandoffRoot "SerenityFlowUE59\SerenityFlowUE59.uproject"
+$PluginFile = Join-Path $HandoffRoot "SerenityFlowUE59\Plugins\VFXForge\VFXForge.uplugin"
 
 function Find-UE59Root {
     param([string]$Hint)
     $candidates = @()
     if ($Hint) { $candidates += $Hint }
     $candidates += @(
-        "C:\Program Files\Epic Games\UE_5.9",
-        "D:\Program Files\Epic Games\UE_5.9",
-        "D:\08_UnrealEngine\UE_5.9",
-        "E:\Epic Games\UE_5.9"
+        (Join-Path ${env:ProgramFiles} "Epic Games\UE_5.9"),
+        (Join-Path ${env:USERPROFILE} "Epic Games\UE_5.9")
     )
     # Check Epic Games LauncherInstalled.dat
-    $dat = "C:\ProgramData\Epic\UnrealEngineLauncher\LauncherInstalled.dat"
+    $dat = Join-Path ${env:ProgramData} "Epic\UnrealEngineLauncher\LauncherInstalled.dat"
     if (Test-Path $dat) {
         try {
             $json = Get-Content $dat -Raw | ConvertFrom-Json
@@ -55,14 +53,14 @@ $RunUAT = Join-Path $ResolvedUE "Engine\Build\BatchFiles\RunUAT.bat"
 Write-Host "[1/3] Found Unreal Engine 5.9 at: $ResolvedUE" -ForegroundColor Cyan
 
 # Ensure VFXForge binary exists for UE 5.9 (or build it cleanly via RunUAT BuildPlugin / UBT)
-$PluginDll = Join-Path $HandoffRoot "SerenityNiagaraFluids\Plugins\VFXForge\Binaries\Win64\UnrealEditor-VFXForge.dll"
+$PluginDll = Join-Path $HandoffRoot "SerenityFlowUE59\Plugins\VFXForge\Binaries\Win64\UnrealEditor-VFXForge.dll"
 if ((-not $SkipPluginBuild) -and (Test-Path $PluginFile) -and (-not (Test-Path $PluginDll))) {
     Write-Host "[2/3] Compiling VFXForge Editor MCP Plugin for UE 5.9..." -ForegroundColor Yellow
     $TmpPkg = Join-Path $HandoffRoot "_tmp_vfxforge_ue59_build"
     if (Test-Path $TmpPkg) { Remove-Item -Recurse -Force $TmpPkg }
     & $RunUAT BuildPlugin -Plugin="$PluginFile" -Package="$TmpPkg" -TargetPlatforms=Win64 -Rocket
     if ($LASTEXITCODE -eq 0 -and (Test-Path (Join-Path $TmpPkg "Binaries\Win64"))) {
-        $DestBin = Join-Path $HandoffRoot "SerenityNiagaraFluids\Plugins\VFXForge\Binaries"
+        $DestBin = Join-Path $HandoffRoot "SerenityFlowUE59\Plugins\VFXForge\Binaries"
         if (Test-Path $DestBin) { Remove-Item -Recurse -Force $DestBin }
         Copy-Item -Recurse -Force (Join-Path $TmpPkg "Binaries") $DestBin
         Remove-Item -Recurse -Force $TmpPkg -ErrorAction SilentlyContinue
@@ -93,3 +91,4 @@ if (-not $NoLaunchEditor) {
     )
     Write-Host "Done! Wait ~20-30s for UE 5.9 Editor (& MCP port 19090 if VFXForge enabled) to come online." -ForegroundColor Green
 }
+

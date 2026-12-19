@@ -1,0 +1,27 @@
+{
+  "candidate": "P25N",
+  "engine": "UE 5.9",
+  "source_script": "Codex_UE59_Harness/Baseline_P25M_HLSL_and_Scripts/p25n_hlsl.py",
+  "hlsl_lint": {
+    "files": 7,
+    "errors": 0,
+    "warnings": 0
+  },
+  "baseline_observations": {
+    "technical_baseline": "P25M report records mean FPS 65.86/63.50 and zero >50ms hitches",
+    "optical_flow_px_per_025s": 6.16,
+    "optical_flow_target_px_per_025s": [8.5, 16.5],
+    "pure_black_exterior_3q_pass": false,
+    "pure_black_exterior_so_pass": false
+  },
+  "ue59_setup": {
+    "engine_root_discovered": "C:/Users/sang.tran/Epic Games/UE_5.9",
+    "vfxforge_build": "failed after 193/280 compile actions",
+    "fallback": "PythonScriptPlugin enabled, VFXForge disabled",
+    "editor_launched": true,
+    "mcp_port_19090": false
+  },
+  "stage1": "pending",
+  "stage2": "pending",
+  "commercial_packaging": "pending"
+}

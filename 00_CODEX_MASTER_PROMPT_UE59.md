@@ -28,7 +28,7 @@ Your workspace is the root of this self-contained handoff folder (`serenity-niag
 
 ## 1. PROJECT OBJECTIVE & CLIENT BRIEF (SERENITY GRANULAR CONTINUUM — *DANCE OF SERENITY* IN UE 5.9)
 
-We are building an organic, museum-grade real-time 3D granular fluid continuum in **Unreal Engine 5.9** (`SerenityNiagaraFluids/SerenityNiagaraFluids.uproject`, stock `Niagara` + `NiagaraFluids` plugins only — zero paid/third-party runtime plugins; `VFXForge` is an Editor-only MCP automation plugin) inspired by:
+We are building an organic, museum-grade real-time 3D granular fluid continuum in **Unreal Engine 5.9** (`SerenityFlowUE59/SerenityFlowUE59.uproject`, stock `Niagara` + `NiagaraFluids` plugins only — zero paid/third-party runtime plugins; `VFXForge` is an Editor-only MCP automation plugin) inspired by:
 1. **Primary Motion & Macro Silhouette Reference:** Yuma Yanagisawa's *Dance of Serenity* (`References/ScreenRecording_11-08-2026 19-10-11_1.mov` and `References/IMG_4662.mov`).
 2. **Primary Grain Spacing, Unified Continuum & 3D Depth Reference (Sent by client Art Director on Dec 19):** `@bacthomsen` 4K granular cloth (`References/ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg`), plus Art Direction's direct comparison clips and annotated callouts (`References/ArtDirection_Notes_Dec19_0921AM/ArtDirection_Notes_Dec19_0921AM.md`, `Deneme.mp4`, `ScreenRecording_12-19-2026_05-05-46_1.mov`, `IMG_5783.png`, `IMG_5784.png`, `IMG_5785.png`, `IMG_5787.webp`, and `References/ArtDirection_Notes_Dec19/ArtDirection_Notes_Dec19_0234AM.md`).
 
@@ -65,7 +65,7 @@ Read and visually inspect these files first:
 3. `Baseline_P25M_Outputs_For_Comparison/` (`P25m_vs_Ref_Board.png`, `P25m_Stage1_VisualProof.png`, `P25m_GateMetrics_Report.json`, `Compare_DanceOfSerenity_Ref_vs_UE58_1080p60.mp4`, `P25m_04_SideView_1080p60_15s.mp4`, `P25m_03_TipCloseup_2x_1080p60_11s.mp4`) and `Codex_UE59_Harness/Baseline_P25M_HLSL_and_Scripts/p25m_hlsl.py`.
 4. `Codex_UE59_Harness/ue59_portable_common.py` and `Codex_UE59_Harness/Tools/niagara_hlsl_physics_lint.py`.
 
-If Unreal Editor 5.9 is not open yet, run `.\Setup_And_Build_UE59.ps1` (or launch UE 5.9 on `SerenityNiagaraFluids/SerenityNiagaraFluids.uproject` opening `/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25` and connect to `VFXForge` MCP at `http://127.0.0.1:19090/mcp`; if Visual Studio C++ build tools are unavailable on the machine, you can still drive 100% of UE 5.9 headless/editor automation via UE 5.9's built-in `PythonScriptPlugin` `-ExecCmds="py ..."`).
+If Unreal Editor 5.9 is not open yet, run `.\Setup_And_Build_UE59.ps1` (or launch UE 5.9 on `SerenityFlowUE59/SerenityFlowUE59.uproject` opening `/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25` and connect to `VFXForge` MCP at `http://127.0.0.1:19090/mcp`; if Visual Studio C++ build tools are unavailable on the machine, you can still drive 100% of UE 5.9 headless/editor automation via UE 5.9's built-in `PythonScriptPlugin` `-ExecCmds="py ..."`).
 
 ### Writable Target Assets (Keep Historical Assets Untouched as Clean Backups!):
 - Work on `/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster` (or clone it to `NS_Research_UE59_SerenityMaster`) and `/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25`.
@@ -135,3 +135,4 @@ If Unreal Editor 5.9 is not open yet, run `.\Setup_And_Build_UE59.ps1` (or launc
 
 ### Gumroad Commercial Release Clean-Path Step (Run Inside UE 5.9 Editor Before Final Export):
 When finalizing the commercial Gumroad `.uasset` pack inside UE 5.9 Editor, duplicate/migrate the final master Niagara System, Level, Materials, and Palette from `/Game/VFX/SonatFlow/...` into clean commercial package paths **`/Game/VFX/SerenityFlow/NS_SerenityGranularContinuum`**, **`/Game/VFX/SerenityFlow/L_SerenityGalleryStudio`**, and **`/Game/VFX/SerenityFlow/T_SerenityMasterPalette`** via `unreal.EditorAssetLibrary.duplicate_asset(...)` (so all internal `FSoftObjectPath` references inside the Gumroad product are 100% branded `SerenityFlow` with zero legacy sandbox folder names).
+

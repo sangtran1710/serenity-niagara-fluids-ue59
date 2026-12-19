@@ -32,3 +32,4 @@ Always resolve paths relative to this repository root (`Path(__file__).resolve()
 
 ### Gumroad Commercial Release Clean-Path Step (Run Inside UE 5.9 Editor Before Final Export):
 When finalizing the commercial Gumroad `.uasset` pack inside UE 5.9 Editor, duplicate/migrate the final master Niagara System, Level, Materials, and Palette from `/Game/VFX/SonatFlow/...` into clean commercial package paths **`/Game/VFX/SerenityFlow/NS_SerenityGranularContinuum`**, **`/Game/VFX/SerenityFlow/L_SerenityGalleryStudio`**, and **`/Game/VFX/SerenityFlow/T_SerenityMasterPalette`** via `unreal.EditorAssetLibrary.duplicate_asset(...)` (so all internal `FSoftObjectPath` references inside the Gumroad product are 100% branded `SerenityFlow` with zero legacy sandbox folder names).
+

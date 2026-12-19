@@ -8,7 +8,7 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent
 SB = OUT.parent
 ROOT = SB.parents[3]
-PROJECT = ROOT / "SerenityNiagaraFluids"
+PROJECT = ROOT / "SerenityFlowUE59"
 A_DIR = SB / "Phase15_CohesiveLaminarMaster"
 B_DIR = SB / "Phase17_C5_PorousFoliatedSilk_UE58_576k"
 P21_DIR = SB / "Phase21_SerenityCallaMaster_2xPBD"
@@ -146,3 +146,4 @@ def aid(m: SafeP25Client, pid: int) -> str:
 
 def ue(m: SafeP25Client, pid: int, code: str) -> dict:
     return m.call("Python", "execute_python", {"analysis_id": aid(m, pid), "script": code})
+

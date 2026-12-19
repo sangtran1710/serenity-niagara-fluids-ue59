@@ -2,7 +2,7 @@
 
 ## 1. UE 5.9 Niagara System & Level Topology
 
-### Primary Writable Assets (`SerenityNiagaraFluids/Content/VFX/SonatFlow/Research/`)
+### Primary Writable Assets (`SerenityFlowUE59/Content/VFX/SonatFlow/Research/`)
 1. **Niagara System:** `/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster`
    - **Emitter 1 (`Grid3D_FLIP_FluidControl_Emitter` — Ground 3D Sand Continuum):**
      - `460,800` persistent live GPU particles inside a `240 × 240 cm` horizontal box (`User.BoxHalfExtentX = 120.0`, `User.BoxHalfExtentY = 120.0`, `User.FloorZ = 0.0`).
@@ -65,3 +65,4 @@
    - Adding uniform `+v_wind` to `E1` drains all `E1` particles off the upwind glass wall! Keep `E1` lateral velocity strictly divergence-free (`CURL2_SIMPLEX` streamfunction tapering smoothly at walls) while letting the *wave ridge potential* `Phi` and *marble phase* sweep across the box via orbital/vortex meandering + narrow `root_sync` (`sigma ~ 5.2 cm`, open-ground `k_relax ~ 0.055/s`).
 6. **NEVER Inflate Buried E1 `bedCover > 1.16` (`Phase 25M Pass 17` Boba-Marble Failure) or Shrink Dying E2 Beads Stationary Over Black Holes (`IMG_5783` Failure):**
    - Cap `bedCover <= 1.16` strictly, fill `Side View` wave interiors with elevated E1 ridge pedestals (`H_target` up to `35 cm`) + volumetric leeward E2 under-buttress (`30–35%` of E2), and curl/subduct dying crest lips downward onto the colored sand slope before tapering bead size to zero!
+

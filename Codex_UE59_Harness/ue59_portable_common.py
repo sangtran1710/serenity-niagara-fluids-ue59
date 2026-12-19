@@ -21,8 +21,8 @@ import numpy as np
 
 HARNESS_DIR = Path(__file__).resolve().parent
 HANDOFF_ROOT = HARNESS_DIR.parent
-PROJECT_DIR = HANDOFF_ROOT / "SerenityNiagaraFluids"
-UPROJECT = PROJECT_DIR / "SerenityNiagaraFluids.uproject"
+PROJECT_DIR = HANDOFF_ROOT / "SerenityFlowUE59"
+UPROJECT = PROJECT_DIR / "SerenityFlowUE59.uproject"
 REFERENCES_DIR = HANDOFF_ROOT / "References"
 REF_MOV = REFERENCES_DIR / "ScreenRecording_11-08-2026 19-10-11_1.mov"
 REF_BACTHOMSEN = REFERENCES_DIR / "ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg"
@@ -43,14 +43,12 @@ def find_ue59_exe() -> Path:
     if os.environ.get("UE59_ROOT"):
         candidates.append(Path(os.environ["UE59_ROOT"]) / "Engine/Binaries/Win64/UnrealEditor.exe")
     for base in (
-        r"C:\Program Files\Epic Games\UE_5.9",
-        r"D:\Program Files\Epic Games\UE_5.9",
-        r"D:\08_UnrealEngine\UE_5.9",
-        r"E:\Epic Games\UE_5.9",
+        Path(os.environ.get("ProgramFiles", "")) / "Epic Games/UE_5.9",
+        Path(os.environ.get("USERPROFILE", "")) / "Epic Games/UE_5.9",
     ):
         candidates.append(Path(base) / "Engine/Binaries/Win64/UnrealEditor.exe")
 
-    dat = Path(r"C:\ProgramData\Epic\UnrealEngineLauncher\LauncherInstalled.dat")
+    dat = Path(os.environ.get("ProgramData", "")) / "Epic/UnrealEngineLauncher/LauncherInstalled.dat"
     if dat.exists():
         try:
             data = json.loads(dat.read_text(encoding="utf-8"))
@@ -232,3 +230,4 @@ def audit_all_900_4edge_clipping(mp4_path: Path, luma_thresh: int = 18) -> dict[
         "total_4edge_clipped_frames": tc + bc + lc + rc,
         "max_edge_luma": {"top": mt, "bot": mb, "left": ml, "right": mr},
     }
+

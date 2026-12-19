@@ -1,0 +1,140 @@
+{
+  "schema": "serenity_organic_granular_fluid_continuum/ue59_parameter_manifest/v1",
+  "engine": "Unreal Engine 5.9",
+  "runtime_plugins": [
+    "Niagara",
+    "NiagaraFluids"
+  ],
+  "editor_only_plugin": "VFXForge",
+  "source_system": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster",
+  "source_level": "/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25",
+  "commercial_paths": {
+    "system": "/Game/VFX/SerenityFlow/NS_SerenityGranularContinuum",
+    "level": "/Game/VFX/SerenityFlow/L_SerenityGalleryStudio",
+    "palette": "/Game/VFX/SerenityFlow/T_SerenityMasterPalette"
+  },
+  "user_parameters": {
+    "ColorTexture": {
+      "type": "Texture2D",
+      "default": "/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V16b",
+      "live_swap": true
+    },
+    "ColorMode": {
+      "type": "float",
+      "default": 2.0
+    },
+    "BoxHalfExtentX": {
+      "type": "float",
+      "default": 120.0,
+      "aspect_test": [
+        90.0,
+        120.0
+      ]
+    },
+    "BoxHalfExtentY": {
+      "type": "float",
+      "default": 120.0,
+      "aspect_test": [
+        90.0,
+        120.0
+      ]
+    },
+    "HeroFormationScale": {
+      "type": "float",
+      "default": 1.0
+    },
+    "FadeOutDurationScale": {
+      "type": "float",
+      "default": 1.0,
+      "target_seconds": [
+        1.85,
+        2.25
+      ]
+    },
+    "GroundDepthWave": {
+      "type": "float",
+      "default": 1.0
+    },
+    "GrainSize": {
+      "type": "float",
+      "default": 1.08
+    },
+    "PBDCollisionRadius": {
+      "type": "float",
+      "default": 0.55
+    },
+    "MineralGrainContrast": {
+      "type": "float",
+      "default": 0.36
+    },
+    "CurtainThinness": {
+      "type": "float",
+      "default": 1.0
+    }
+  },
+  "physics_contracts": {
+    "color_warp_scales_cm": [
+      148.0,
+      76.0
+    ],
+    "geometric_warp_scales_cm": [
+      132.0,
+      68.0
+    ],
+    "ridge_scales_cm": [
+      148.0,
+      230.0
+    ],
+    "root_sync_sigma_cm": 5.4,
+    "open_ground_k_relax_per_s": 0.055,
+    "e1_bed_cover_max": 1.15,
+    "e2_outer_mantle_fraction": 0.68,
+    "e2_under_buttress_fraction": 0.32,
+    "fade_hold_fraction": 0.62,
+    "pure_black_gate": "smoothstep(0.0005, 0.0045, raw_luma)",
+    "uniform_linear_wind": false
+  },
+  "playbook_receipts": [
+    "VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json",
+    "VFXForge-Suite/skills/vfx-reference-art-qc/knowledge/verified-techniques.json",
+    "verified_techniques: TECH_NIAGARA_HLSL_0012",
+    "verified_techniques: TECH_NIAGARA_SIMCACHE_0013",
+    "verified_techniques: TECH_NIAGARA_UE59_0014"
+  ],
+  "validation_status": {
+    "baseline_hlsl_lint": "0 errors / 0 warnings",
+    "candidate_hlsl_lint": "0 errors / 0 warnings",
+    "ue59_plugin_build": "failed after 193/280 actions, fallback PythonScriptPlugin enabled",
+    "editor_launch": "started"
+  },
+  "files": {
+    "ground_init.hlsl": {
+      "sha256": "5c32959588467692c5a37214930b7045b5ede65cf5ce1a5b2b0a2dd46f001f87",
+      "bytes": 13681
+    },
+    "ground_dynamics.hlsl": {
+      "sha256": "498ff99531ef2f885520cf0d3e43475603dc20d21320f7d0bc7c05606bf7bb00",
+      "bytes": 16315
+    },
+    "ground_thin.hlsl": {
+      "sha256": "8175a5db462cde8d5369fbe648e6db81f0f846e9f886ed7447e8f80dc5e47ee6",
+      "bytes": 1538
+    },
+    "ground_pigment.hlsl": {
+      "sha256": "0ff537b2fa12c5b2077d0a1a387358fcade6664349b9d71b99d75cd47c183509",
+      "bytes": 15378
+    },
+    "applycolor.hlsl": {
+      "sha256": "e56428864f9905e5deacb77790da0847440b2dec7e48dddcd6314c0237c1cbc5",
+      "bytes": 4081
+    },
+    "veil_spawn.hlsl": {
+      "sha256": "884a4ec4686c848e6816725ed3d180827db2c179ec3e6f28db88456706f4e96d",
+      "bytes": 18416
+    },
+    "veil_update.hlsl": {
+      "sha256": "8bd3afb28d979bf53fc7586a5c72c729008e86452f073fcfa20254ecf19947be",
+      "bytes": 22548
+    }
+  }
+}
