@@ -608,7 +608,7 @@ if (EnableBrightnessNorm >= 0.5 || mgc > 0.001)
 }
 
 float4 c_serenity = float4(c_lit, SampledColor.a);
-OutColor = lerp(c_gs, c_serenity, a_tex);
+OutColor = (raw_luma <= 0.0005) ? float4(0.0, 0.0, 0.0, SampledColor.a) : lerp(c_gs, c_serenity, a_tex);
 """
 
 
