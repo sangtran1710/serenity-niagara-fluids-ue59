@@ -1,0 +1,308 @@
+{
+  "tag": "P25M_Final",
+  "asset": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster",
+  "map": "/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25",
+  "palette": "/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V16b",
+  "spawn_rate": 498000.0,
+  "grain_size": 1.08,
+  "pbd_radius": 0.55,
+  "mgc": 0.36,
+  "sha256": "88691ba69a41f8674adb58b87b4952e038db9edd3e56268a0b63ca8ff78a016a",
+  "stage1_fuse_pass_flags": {
+    "total_live_in_1_75m_1_92m": true,
+    "fade_duration_in_1_75_2_35": true,
+    "ground_z_std_ge_5_5": true,
+    "ground_vz_p75_ge_1_8": true,
+    "ground_grain_to_pbd_in_0_92_1_08": true,
+    "curl_interior_seethrough_le_4_5": true,
+    "high_canopy_gap_le_1_2": true,
+    "hero_vs_companion_ratio_ge_1_35": true,
+    "zp99_in_94_109": true,
+    "high_bulb_return_le_1_0": true,
+    "low_vortex_recirc_in_15_35": true,
+    "seam_dE_le_4_0": true,
+    "iso_e1_bald_le_0_16": true,
+    "zero_4edge_clip": true,
+    "empty_4cm_bins_le_4": true,
+    "aspect_3x4_verified": true,
+    "locks_34_of_34": true
+  },
+  "simcache_metrics": {
+    "E1_particles_mean": 460800,
+    "E2_valid_particles_mean": 1397486,
+    "Total_live_particles_mean": 1858286,
+    "zp99_cm": 103.62,
+    "zp99_median_cm": 101.52,
+    "hero_vs_companion_height_ratio": 1.754,
+    "ground_grain_to_pbd_diameter_ratio": 0.985,
+    "e2_body_grain_median_cm": 1.327,
+    "ground_z_std_cm": 5.76,
+    "ground_vz_p75_cm_s": 8.87,
+    "true_sheet_thickness_iqr_cm": 1.095,
+    "high_bulb_return_pct": 0.0,
+    "low_vortex_recirc_pct": 21.22,
+    "low_vortex_actively_descending_pct": 10.51,
+    "fade_duration_s": 1.87,
+    "fade_duration_all_s": 1.812,
+    "G_F_root_seam_dE2000_median": 2.57,
+    "G_G_empty_4cm_bins_max": 0,
+    "G_H_e2_max_xy_cm": 108.44,
+    "G_D1_sim_e1_vxy_p50_cm_s": 10.92,
+    "G_D3_autocorr": {
+      "lag_10s": 0.0643,
+      "lag_20s": -0.003,
+      "lag_30s": 0.0
+    },
+    "G_D3_max_abs_autocorr": 0.0643
+  },
+  "stage1_visual_1080p_metrics": {
+    "visual_proof_path": "D:\\01_Work_Projects\\Commercial\\Jobs\\Projects\\01_Projects\\05_sonat-niagara-fluids\\VFX_ArtQC\\Tasks\\SonatFlow\\ResearchSandbox\\Phase25_IntegratedHeroContinuum\\P25m_Stage1_VisualProof.png",
+    "frames_checked_so": 3,
+    "e2_topdown_coverage_pct": 75.0,
+    "curl_interior_seethrough_pct": 2.39,
+    "G_C2_seethrough_pct": 2.39,
+    "high_canopy_gap_pct": 1.19,
+    "iso_e1_bald_t10": {
+      "bald_pct": 0.0419,
+      "max_hole_area_px": 47,
+      "max_hole_diam_px": 15,
+      "holes_gt_3px": 14,
+      "t08_bald_pct": 0.0528,
+      "max_bald_pct": 0.0528
+    },
+    "aspect_3x4_measured_ratio": 0.751,
+    "four_edge_clip_frames": 0,
+    "edge_max_luma": {
+      "top": 3,
+      "bot": 3,
+      "left": 3,
+      "right": 2
+    }
+  },
+  "stage_and_cameras": {
+    "sky": {
+      "label": "SkyLight_GalleryBounce",
+      "val": 2.65
+    },
+    "raking_key": {
+      "label": "DirLight_RakingKey",
+      "val": 15.2
+    },
+    "front_fill": {
+      "label": "DirLight_FrontBellyFill",
+      "val": 2.85
+    },
+    "side_camera": {
+      "label": "CineCamera_SideView",
+      "loc": [
+        -395.0,
+        0.0,
+        56.0
+      ],
+      "rot": [
+        -3.0,
+        0.0,
+        0.0
+      ],
+      "focal_length": 50.0
+    },
+    "hero_actor": "NS_SonatFlow_SerenityFinalMaster_Hero"
+  },
+  "runtime_contracts": {
+    "pre_stage2_contracts": null,
+    "post_relaunch_contracts": {
+      "ages": [
+        7.933,
+        8.183,
+        8.433,
+        8.683
+      ],
+      "e2_counts": [
+        1418205,
+        1440473,
+        1466282,
+        1482839
+      ],
+      "zero_sim_reset": true,
+      "solid_black_max_rgb_e1": 0.0,
+      "solid_black_max_rgb_e2": 0.0,
+      "v16b_max_rgb_e1": 0.9262,
+      "v16b_max_rgb_e2": 0.8868,
+      "pure_black_zero_lift_pass": true
+    },
+    "pure_black_exterior_so": {
+      "mean": 2.765,
+      "std": 0.431,
+      "pass": false
+    },
+    "pure_black_exterior_3q": {
+      "mean": 2.2387,
+      "std": 0.4263,
+      "pass": false
+    },
+    "locks_34_of_34": true,
+    "live_editor_pid": 60144
+  },
+  "render_gates": {
+    "edge_clipping_900f_4edge_audit": {
+      "frames_checked": 900,
+      "top_edge_clipped_frames": 0,
+      "bot_edge_clipped_frames": 0,
+      "left_edge_clipped_frames": 0,
+      "right_edge_clipped_frames": 0,
+      "total_4edge_clipped_frames": 0,
+      "max_top_luma_y_le_2": 3,
+      "max_bot_luma_y_ge_1077": 4,
+      "max_left_luma_x_le_2": 2,
+      "max_right_luma_x_ge_1917": 2,
+      "ext_right_std_max_15s": 1.97,
+      "ext_right_std_median_15s": 0.51
+    },
+    "motion_025s_block_match_ref_vs_p25m": {
+      "ref_video": {
+        "block_match_025s_px_mean": 13.3,
+        "block_match_025s_px_p50": 12.34,
+        "block_match_025s_px_p75": 18.86,
+        "block_match_samples": 2897,
+        "farneback_flow": {
+          "pairs": 101,
+          "dt": 0.0986,
+          "speed_p10_box_s": 0.0577,
+          "speed_p25_box_s": 0.0712,
+          "speed_p50_box_s": 0.0857,
+          "speed_p90_box_s": 0.125,
+          "frac_slow_lt_0.04_pct": 2.4,
+          "frac_static_lt_0.02_pct": 0.3,
+          "hp_energy": 9.99
+        }
+      },
+      "p25m_straight_on": {
+        "block_match_025s_px_mean": 6.16,
+        "block_match_025s_px_p50": 4.12,
+        "block_match_025s_px_p75": 7.21,
+        "block_match_samples": 3789,
+        "farneback_flow": {
+          "pairs": 99,
+          "dt": 0.1,
+          "speed_p10_box_s": 0.0188,
+          "speed_p25_box_s": 0.0234,
+          "speed_p50_box_s": 0.0301,
+          "speed_p90_box_s": 0.0453,
+          "frac_slow_lt_0.04_pct": 82.5,
+          "frac_static_lt_0.02_pct": 13.9,
+          "hp_energy": 6.3
+        }
+      }
+    },
+    "standalone_60s_bench": {
+      "meta": {
+        "loaded_asset": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster",
+        "shadow": true,
+        "aa_cvar": 2,
+        "csm_cvar": 2048,
+        "soft_kernel_cvar": 24,
+        "screen_pct": 100.0,
+        "active_3q_start": true,
+        "viewport_3q": [
+          1920,
+          1080
+        ],
+        "active_3q_end": true,
+        "active_so_start": true,
+        "viewport_so": [
+          1920,
+          1080
+        ],
+        "active_so_end": true
+      },
+      "3q": {
+        "frames": 3951,
+        "frame_time_mean_ms": 15.184,
+        "frame_time_mean_fps": 65.86,
+        "frame_time_p95_ms": 16.886,
+        "frame_time_p95_fps": 59.22,
+        "frame_time_p99_ms": 17.476,
+        "frame_time_p99_fps": 57.22,
+        "frame_time_max_ms": 29.512,
+        "hitches_gt_50ms": 0,
+        "raw_csv_gpu_column": "GPUTime",
+        "raw_csv_gputime_mean_ms": 14.886,
+        "raw_csv_gputime_p95_ms": 16.551,
+        "raw_csv_gputime_p95_fps": 60.42,
+        "raw_csv_gputime_p99_ms": 16.924,
+        "render_thread_mean_ms": 15.173,
+        "game_thread_mean_ms": 1.68
+      },
+      "so": {
+        "frames": 3810,
+        "frame_time_mean_ms": 15.748,
+        "frame_time_mean_fps": 63.5,
+        "frame_time_p95_ms": 17.584,
+        "frame_time_p95_fps": 56.87,
+        "frame_time_p99_ms": 18.123,
+        "frame_time_p99_fps": 55.18,
+        "frame_time_max_ms": 30.977,
+        "hitches_gt_50ms": 0,
+        "raw_csv_gpu_column": "GPUTime",
+        "raw_csv_gputime_mean_ms": 15.45,
+        "raw_csv_gputime_p95_ms": 17.284,
+        "raw_csv_gputime_p95_fps": 57.86,
+        "raw_csv_gputime_p99_ms": 17.62,
+        "render_thread_mean_ms": 15.736,
+        "game_thread_mean_ms": 1.685
+      },
+      "passed_mean_60fps_both": true,
+      "zero_hitches_gt_50ms": true
+    }
+  },
+  "final_summary": {
+    "total_live_mean": 1858286,
+    "e1_live_mean": 460800,
+    "e2_live_mean": 1397486,
+    "zp99_cm": 103.62,
+    "hero_vs_companion_height_ratio": 1.754,
+    "ground_grain_to_pbd_diameter_ratio": 0.985,
+    "e2_body_grain_median_cm": 1.327,
+    "ground_z_std_cm": 5.76,
+    "ground_vz_p75_cm_s": 8.87,
+    "fade_duration_s": 1.87,
+    "high_bulb_return_pct": 0.0,
+    "low_vortex_recirc_pct": 21.22,
+    "seam_dE2000": 2.57,
+    "G_D3_max_abs_autocorr": 0.0643,
+    "curl_interior_seethrough_pct": 2.39,
+    "high_canopy_gap_pct": 1.19,
+    "iso_e1_bald_pct": 0.0419,
+    "aspect_3x4_measured_ratio": 0.751,
+    "four_edge_clip_900f": 0,
+    "fps_3q_mean_p95": [
+      65.86,
+      59.22
+    ],
+    "fps_so_mean_p95": [
+      63.5,
+      56.87
+    ],
+    "zero_hitches_gt_50ms": true,
+    "liveswap_zero_reset": true,
+    "pure_black_zero_lift_pass": true,
+    "pure_black_exterior_3q": [
+      2.2387,
+      0.4263
+    ],
+    "block_match_025s_ref_vs_p25m": [
+      13.3,
+      6.16
+    ]
+  },
+  "outputs_mb": {
+    "P25m_01_StraightOn_1080p60_15s.mp4": 35.15,
+    "P25m_02_3Quarter_1080p60_15s.mp4": 46.04,
+    "P25m_04_SideView_1080p60_15s.mp4": 60.8,
+    "P25m_03_TipCloseup_2x_1080p60_11s.mp4": 46.05,
+    "Compare_DanceOfSerenity_Ref_vs_UE58_1080p60.mp4": 58.35,
+    "P25m_vs_Ref_Board.png": 5.86
+  },
+  "phase25_folder_total_mb": 975.63,
+  "elapsed_seconds": 1479.9
+}

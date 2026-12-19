@@ -1,0 +1,174 @@
+{
+  "tag": "P25M_Stage1",
+  "asset": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster",
+  "map": "/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25",
+  "palette": "/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V16b",
+  "spawn_rate": 498000.0,
+  "grain_size": 1.08,
+  "pbd_radius": 0.55,
+  "mgc": 0.36,
+  "sha256": "88691ba69a41f8674adb58b87b4952e038db9edd3e56268a0b63ca8ff78a016a",
+  "editor_pid": 21020,
+  "editor_kept_open": true,
+  "exposed_user_parameters": [
+    "User.BoxHalfExtentX",
+    "User.BoxHalfExtentY",
+    "User.HeroFormationScale",
+    "User.FadeOutDurationScale",
+    "User.GroundDepthWave",
+    "User.GrainSize",
+    "User.PBDCollisionRadius",
+    "User.MineralGrainContrast",
+    "User.ColorTexture",
+    "User.ColorMode",
+    "User.CurtainThinness"
+  ],
+  "provenance": {
+    "hlsl_file": "D:\\01_Work_Projects\\Commercial\\Jobs\\Projects\\01_Projects\\05_sonat-niagara-fluids\\VFX_ArtQC\\Tasks\\SonatFlow\\ResearchSandbox\\Phase25_IntegratedHeroContinuum\\p25m_hlsl.py",
+    "hlsl_sha256": "33fdcd9280c67815e7981d43807cb947aa152bbb6044835fb83080314d868c8d",
+    "gate_timestamp": "2026-12-19T13:22:03.003382+00:00"
+  },
+  "hlsl_physics_lint_pass": true,
+  "simcache_probe_pass": true,
+  "fast_lookdev_or_sweep_pass": true,
+  "runtime_contracts_pass": true,
+  "physics_lint": {
+    "ground_init_P25m.hlsl": {
+      "pass": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ground_dynamics_P25m.hlsl": {
+      "pass": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ground_thin_P25m.hlsl": {
+      "pass": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ground_pigment_P25m.hlsl": {
+      "pass": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "applycolor_P25m.hlsl": {
+      "pass": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "veil_spawn_P25m.hlsl": {
+      "pass": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "veil_update_P25m.hlsl": {
+      "pass": true,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "stage_and_cameras": {
+    "sky": {
+      "label": "SkyLight_GalleryBounce",
+      "val": 2.65
+    },
+    "raking_key": {
+      "label": "DirLight_RakingKey",
+      "val": 15.2
+    },
+    "front_fill": {
+      "label": "DirLight_FrontBellyFill",
+      "val": 2.85
+    },
+    "side_camera": {
+      "label": "CineCamera_SideView",
+      "loc": [
+        -395.0,
+        0.0,
+        56.0
+      ],
+      "rot": [
+        -3.0,
+        0.0,
+        0.0
+      ],
+      "focal_length": 50.0
+    },
+    "hero_actor": "NS_SonatFlow_SerenityFinalMaster_Hero"
+  },
+  "simcache_metrics": {
+    "E1_particles_mean": 460800,
+    "E2_valid_particles_mean": 1397486,
+    "Total_live_particles_mean": 1858286,
+    "zp99_cm": 103.62,
+    "zp99_median_cm": 101.52,
+    "hero_vs_companion_height_ratio": 1.754,
+    "ground_grain_to_pbd_diameter_ratio": 0.985,
+    "e2_body_grain_median_cm": 1.327,
+    "ground_z_std_cm": 5.76,
+    "ground_vz_p75_cm_s": 8.87,
+    "true_sheet_thickness_iqr_cm": 1.095,
+    "high_bulb_return_pct": 0.0,
+    "low_vortex_recirc_pct": 21.22,
+    "low_vortex_actively_descending_pct": 10.51,
+    "fade_duration_s": 1.87,
+    "fade_duration_all_s": 1.812,
+    "G_F_root_seam_dE2000_median": 2.57,
+    "G_G_empty_4cm_bins_max": 0,
+    "G_H_e2_max_xy_cm": 108.44,
+    "G_D1_sim_e1_vxy_p50_cm_s": 10.92,
+    "G_D3_autocorr": {
+      "lag_10s": 0.0643,
+      "lag_20s": -0.003,
+      "lag_30s": 0.0
+    },
+    "G_D3_max_abs_autocorr": 0.0643
+  },
+  "visual_1080p_metrics": {
+    "visual_proof_path": "D:\\01_Work_Projects\\Commercial\\Jobs\\Projects\\01_Projects\\05_sonat-niagara-fluids\\VFX_ArtQC\\Tasks\\SonatFlow\\ResearchSandbox\\Phase25_IntegratedHeroContinuum\\P25m_Stage1_VisualProof.png",
+    "frames_checked_so": 3,
+    "e2_topdown_coverage_pct": 75.0,
+    "curl_interior_seethrough_pct": 2.39,
+    "G_C2_seethrough_pct": 2.39,
+    "high_canopy_gap_pct": 1.19,
+    "iso_e1_bald_t10": {
+      "bald_pct": 0.0419,
+      "max_hole_area_px": 47,
+      "max_hole_diam_px": 15,
+      "holes_gt_3px": 14,
+      "t08_bald_pct": 0.0528,
+      "max_bald_pct": 0.0528
+    },
+    "aspect_3x4_measured_ratio": 0.751,
+    "four_edge_clip_frames": 0,
+    "edge_max_luma": {
+      "top": 3,
+      "bot": 3,
+      "left": 3,
+      "right": 2
+    }
+  },
+  "pass_flags": {
+    "total_live_in_1_75m_1_92m": true,
+    "fade_duration_in_1_75_2_35": true,
+    "ground_z_std_ge_5_5": true,
+    "ground_vz_p75_ge_1_8": true,
+    "ground_grain_to_pbd_in_0_92_1_08": true,
+    "curl_interior_seethrough_le_4_5": true,
+    "high_canopy_gap_le_1_2": true,
+    "hero_vs_companion_ratio_ge_1_35": true,
+    "zp99_in_94_109": true,
+    "high_bulb_return_le_1_0": true,
+    "low_vortex_recirc_in_15_35": true,
+    "seam_dE_le_4_0": true,
+    "iso_e1_bald_le_0_16": true,
+    "zero_4edge_clip": true,
+    "empty_4cm_bins_le_4": true,
+    "aspect_3x4_verified": true,
+    "locks_34_of_34": true
+  },
+  "all_stage1_passed": true,
+  "elapsed_seconds": 533.3
+}

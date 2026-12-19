@@ -1,0 +1,38 @@
+﻿{
+    "FileVersion":  3,
+    "EngineAssociation":  "5.9",
+    "Category":  "",
+    "Description":  "UE 5.9 Hybrid Niagara Fluids + Custom Scratch Pad Organic Particle Flow (Codex Handoff)",
+    "Plugins":  [
+                    {
+                        "Name":  "Niagara",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "NiagaraFluids",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "MovieRenderPipeline",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "NiagaraMRQ",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "ModelingToolsEditorMode",
+                        "Enabled":  true,
+                        "TargetAllowList":  [
+                                                "Editor"
+                                            ]
+                    },
+                    {
+                        "Name":  "VFXForge",
+                        "Enabled":  true,
+                        "TargetAllowList":  [
+                                                "Editor"
+                                            ]
+                    }
+                ]
+}

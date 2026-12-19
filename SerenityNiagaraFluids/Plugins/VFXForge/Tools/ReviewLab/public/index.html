@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>VFX Review Lab · Forge</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=2">
+</head>
+<body>
+  <div id="app"><div class="loading">VFX Review Lab <span>Opening workspace…</span></div></div>
+  <dialog id="editor"><form id="editor-form"><div id="editor-content"></div><div class="dialog-actions"><button type="button" id="refresh-conflict" hidden>Load new data, keep input</button><button type="button" data-close>Cancel</button><button type="submit" class="button primary">Save Changes</button></div><p id="form-error" role="alert"></p></form></dialog>
+  <dialog id="brief-dialog" class="brief-dialog"><h2>Worker Brief</h2><p id="brief-warnings" class="warn-text"></p><pre id="brief-text" tabindex="0"></pre><div class="dialog-actions"><button type="button" id="brief-copy">Copy</button><button type="button" id="brief-download">Download Text File</button><button type="button" id="brief-close">Close</button></div></dialog>
+  <input id="media-upload" type="file" accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm" hidden>
+  <input id="workspace-import" type="file" accept="application/json,.json" hidden>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js?v=2"></script>
+</body>
+</html>

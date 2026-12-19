@@ -1,0 +1,45 @@
+{
+	"FileVersion": 3,
+	"Version": 3,
+	"VersionName": "0.2.1",
+	"FriendlyName": "Forge",
+	"Description": "Toolset-based AI authoring foundation for Unreal Engine VFX workflows.",
+	"Category": "Editor",
+	"CreatedBy": "HenryFX",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Installed": true,
+	"Plugins": [
+		{
+			"Name": "EngineCameras",
+			"Enabled": true
+		},
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		},
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "PlatformCrypto",
+			"Enabled": true
+		}
+	],
+	"Modules": [
+		{
+			"Name": "VFXForge",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}

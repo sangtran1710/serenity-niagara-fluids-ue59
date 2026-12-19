@@ -1,0 +1,26 @@
+# Unreal Engine 5.9 Generated & Cache Directories
+SerenityNiagaraFluids/Binaries/
+SerenityNiagaraFluids/DerivedDataCache/
+SerenityNiagaraFluids/Intermediate/
+SerenityNiagaraFluids/Saved/
+SerenityNiagaraFluids/.vs/
+SerenityNiagaraFluids/*.sln
+SerenityNiagaraFluids/*.suo
+SerenityNiagaraFluids/*.opensdf
+SerenityNiagaraFluids/*.sdf
+SerenityNiagaraFluids/*.VC.db
+SerenityNiagaraFluids/*.VC.opendb
+
+# Plugin Build Intermediates & Binaries (rebuilt cleanly via Setup_And_Build_UE59.ps1)
+SerenityNiagaraFluids/Plugins/*/Binaries/
+SerenityNiagaraFluids/Plugins/*/Intermediate/
+_tmp*/
+**/_tmp*/
+
+# Python & OS Temp Files
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
