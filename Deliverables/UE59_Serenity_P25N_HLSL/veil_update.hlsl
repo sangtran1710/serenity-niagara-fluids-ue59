@@ -306,14 +306,14 @@ CURL3_2POT (float3(px, py, zr - 7.0 * t) / 114.0 + float3(5.2, 0.0, 0.148 * t), 
 float curl_boost = 1.0 + 0.26 * w_h;
 float3 v_curl_raw = (c1 * 2.45 + c2 * 0.46) * curl_boost;
 float  c_spd = length(v_curl_raw);
-float3 v_curl = v_curl_raw * (7.2 * tanh(c_spd / 7.2) / max(c_spd, 1e-4)) * startup_ramp;
+float3 v_curl = v_curl_raw * (6.2 * tanh(c_spd / 6.2) / max(c_spd, 1e-4)) * startup_ramp;
 v_curl.z *= (is_butt ? b_taper : lerp(1.0, 0.48, smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr)));
 
 // Shared sweeping lateral & tangential glide (0.55*ev_vg + tDir*4.2*act_r)
 float glide_w = smoothstep(0.0, 0.85, t) * lerp(1.0, 0.52, smoothstep(46.0, 86.0, zr));
-float2 v_glide = (0.55 * ev_vg_u + tDir * (4.2 * act_r)) * glide_w;
+float2 v_glide = (0.44 * ev_vg_u + tDir * (3.4 * act_r)) * glide_w;
 
-float aC = lerp(0.28, 1.00, smoothstep(2.5, 16.0, zr));
+float aC = lerp(0.24, 0.85, smoothstep(2.5, 16.0, zr));
 float stretch_comp = is_butt ? 1.0 : (1.0 + 0.18 * smoothstep(0.18, 0.65, nAge));
 float3 u = float3(v_lean.x + v_collar.x + v_glide.x, v_lean.y + v_collar.y + v_glide.y, wL * stretch_comp) + aC * v_curl;
 
