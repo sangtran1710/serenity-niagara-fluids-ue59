@@ -1,0 +1,9 @@
+{
+  "runtime_pass": true,
+  "simcache_pass": false,
+  "seam": 15.460822736640049,
+  "empty": 0.4410400390625,
+  "holes": 96,
+  "flow": 74.65386594882209,
+  "coverage": 0.11915822723765433
+}
