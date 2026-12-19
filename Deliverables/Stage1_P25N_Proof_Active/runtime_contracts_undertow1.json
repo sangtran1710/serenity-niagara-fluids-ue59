@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "runtime_contracts_pass": true,
+  "elapsed_seconds": 7.810230098664761,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster",
+  "live_swap_zero_reset_contract": {
+    "tested": true,
+    "pass": true,
+    "system_age_pre_seconds": 0.1666666716337204,
+    "system_age_post_seconds": 0.18333333730697632,
+    "system_age_monotonic_zero_reset": true,
+    "expected_surviving_particles": 1587948,
+    "matched_surviving_particles": 1587948,
+    "continuity_ratio": 1,
+    "median_trajectory_error_cm": 0.005236083423444755
+  },
+  "pure_black_zero_lift_contract": {
+    "tested": true,
+    "pass": true,
+    "black_zero_lift_verified": true,
+    "max_simcache_black_rgb": 0,
+    "hardware_hdr_rendered": true,
+    "max_rendered_hdr_black_rgb": 0,
+    "black_rgb_epsilon": 0.0001,
+    "white_contrast_verified": true,
+    "max_white_response_rgb": 0.9415216445922852
+  },
+  "package_dirty_preserved": true
+}

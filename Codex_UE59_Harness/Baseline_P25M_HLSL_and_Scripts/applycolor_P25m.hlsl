@@ -1,5 +1,5 @@
 
-// ApplyColorMode / CurlVeilApplyColor (Phase 25M — preserved Palette V16b mineral pigment shader with PCG uint grain hash)
+// ApplyColorMode / CurlVeilApplyColor (Phase 25N — preserved Palette V16b mineral pigment shader with strict Pure Black 0,0,0 zero-lift)
 float u = UVIn.x;
 float4 c_stripe = float4(0.68, 0.015, 0.015, 1.0);
 if (u >= 0.75)      c_stripe = float4(0.014, 0.095, 0.74, 1.0);
@@ -96,4 +96,4 @@ if (EnableBrightnessNorm >= 0.5 || mgc > 0.001)
 }
 
 float4 c_serenity = float4(c_lit, SampledColor.a);
-OutColor = lerp(c_gs, c_serenity, a_tex);
+OutColor = (raw_luma <= 0.0005) ? float4(0.0, 0.0, 0.0, SampledColor.a) : lerp(c_gs, c_serenity, a_tex);

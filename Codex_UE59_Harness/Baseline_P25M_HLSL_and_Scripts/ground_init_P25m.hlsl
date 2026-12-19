@@ -89,87 +89,93 @@
     OUT_CURL = float3((BXY) * _g2.y + (AZ) * _g1.z, (AZ) * _g1.z - (BXY) * _g2.x, -(AZ) * (_g1.x + _g1.y)); \
 }
 
-// Rich Suminagashi color warp with dynamic rectangular box (Hx, Hy) UV mapping
-#define EVAL_P25M_COLOR_WARP(_QX, _QY, _QZREL, _QT, _QISSER, _HX, _HY, ev_D, ev_qa, ev_uv) \
+// Smooth 0.00%-folding broad Suminagashi Color Warp (3.20/0.35 @ 148/76cm, tap=40cm + wandering orbital meander 0.42*orb @ ot=72cm)
+#define EVAL_P25N_COLOR_WARP(_QX, _QY, _QZREL, _QT, _QISSER, _HX, _HY, ev_D, ev_qa, ev_uv) \
 { \
     float _wpx = clamp((_QX), -((_HX) - 1.0), (_HX) - 1.0); \
     float _wpy = clamp((_QY), -((_HY) - 1.0), (_HY) - 1.0); \
     float _wdw = min((_HX) - abs(_wpx), (_HY) - abs(_wpy)); \
-    float _wwtap = smoothstep(0.0, 20.0, _wdw - 1.5); \
+    float _wwtap = smoothstep(0.0, 40.0, _wdw - 1.5); \
+    float _otap  = smoothstep(0.0, 72.0, _wdw - 1.5); \
+    float2 _orb  = float2(28.0 * sin(0.17 * (_QT)), 26.0 * cos(0.14 * (_QT) - 0.5)); \
     float2 _vd1, _vd2; \
-    CURL2_SIMPLEX(_wpx / 76.0 - 11.2, _wpy / 76.0 + 5.7, 0.210 * (_QT) + 1.7, _vd1); \
-    CURL2_SIMPLEX(_wpx / 32.0 + 4.9,  _wpy / 32.0 - 8.3, 0.315 * (_QT) + 5.1, _vd2); \
-    ev_D = (_vd1 * 9.00 + _vd2 * 1.35) * _wwtap; \
-    float _wzstr = clamp((_QZREL), 0.0, 26.0); \
-    float _wwstr = (1.0 - smoothstep(1.5, 7.0, _wdw)) * (1.0 - smoothstep(20.0, 29.0, (_QZREL))) * (_QISSER); \
-    float _wsdx  = ((_wzstr - 11.0) * 0.60 + 2.8 * sin(_wzstr * 0.24 + _wpy * 0.032)) * _wwstr; \
-    float _wsdy  = ((_wzstr - 11.0) * 0.50 + 2.8 * cos(_wzstr * 0.22 - _wpx * 0.032)) * _wwstr; \
+    CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 148.0 - 11.2, (_wpy - 0.50 * _orb.y) / 148.0 + 5.7, 0.165 * (_QT) + 1.7, _vd1); \
+    CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 76.0  + 4.9,  (_wpy - 0.50 * _orb.y) / 76.0  - 8.3, 0.245 * (_QT) + 5.1, _vd2); \
+    ev_D = (_vd1 * 1.90 + _vd2 * 0.20) * _wwtap + (0.22 * _otap) * _orb; \
+    float _wzstr = clamp((_QZREL), 0.0, 30.0); \
+    float _wwstr = (1.0 - smoothstep(1.5, 7.0, _wdw)) * (1.0 - smoothstep(24.0, 34.0, (_QZREL))) * (_QISSER); \
+    float _wsdx  = ((_wzstr - 11.0) * 0.55 + 2.4 * sin(_wzstr * 0.22 + _wpy * 0.028)) * _wwstr; \
+    float _wsdy  = ((_wzstr - 11.0) * 0.45 + 2.4 * cos(_wzstr * 0.20 - _wpx * 0.028)) * _wwstr; \
     ev_qa = float2(_wpx + _wsdx, _wpy + _wsdy) - ev_D * (_QISSER); \
     ev_uv = clamp((ev_qa + float2(_HX, _HY)) / float2(2.0 * (_HX), 2.0 * (_HY)), float2(0.015, 0.015), float2(0.985, 0.985)); \
 }
 
-// Smooth 0.00%-folding geometric warp (3.60/0.40 @ 108/58cm)
-#define EVAL_P25M_GEO_WARP(_QX, _QY, _QT, _HX, _HY, ev_D_geo, ev_qa_geo) \
+// Smooth 0.00%-folding geometric warp (2.40/0.22 @ 132/68cm, tap=36cm)
+#define EVAL_P25N_GEO_WARP(_QX, _QY, _QT, _HX, _HY, ev_D_geo, ev_qa_geo) \
 { \
     float _wpx = clamp((_QX), -((_HX) - 1.0), (_HX) - 1.0); \
     float _wpy = clamp((_QY), -((_HY) - 1.0), (_HY) - 1.0); \
     float _wdw = min((_HX) - abs(_wpx), (_HY) - abs(_wpy)); \
-    float _wwtap = smoothstep(0.0, 20.0, _wdw - 1.5); \
+    float _wwtap = smoothstep(0.0, 36.0, _wdw - 1.5); \
     float2 _vdg1, _vdg2; \
-    CURL2_SIMPLEX(_wpx / 108.0 - 11.2, _wpy / 108.0 + 5.7, 0.185 * (_QT) + 1.7, _vdg1); \
-    CURL2_SIMPLEX(_wpx / 58.0  + 4.9,  _wpy / 58.0  - 8.3, 0.260 * (_QT) + 5.1, _vdg2); \
-    ev_D_geo = (_vdg1 * 3.60 + _vdg2 * 0.40) * _wwtap; \
+    CURL2_SIMPLEX(_wpx / 132.0 - 11.2, _wpy / 132.0 + 5.7, 0.185 * (_QT) + 1.7, _vdg1); \
+    CURL2_SIMPLEX(_wpx / 68.0  + 4.9,  _wpy / 68.0  - 8.3, 0.260 * (_QT) + 5.1, _vdg2); \
+    ev_D_geo = (_vdg1 * 2.40 + _vdg2 * 0.22) * _wwtap; \
     ev_qa_geo = float2(_wpx, _wpy) - ev_D_geo; \
 }
 
 // Moving Hero Spotlight W_hero(x, y, t) -> makes 1 formation ~1.6x larger while keeping companions compact
-#define EVAL_P25M_HERO_SPOT(_QA_GEO, _QT, _HX, _HY, _HSCALE, out_wHero) \
+#define EVAL_P25N_HERO_SPOT(_QA_GEO, _QT, _HX, _HY, _HSCALE, out_wHero) \
 { \
     float2 _hctr = float2(0.38 * (_HX) * sin(0.11 * (_QT) + 0.5), 0.38 * (_HY) * cos(0.09 * (_QT) - 0.7)); \
     float2 _hd = (_QA_GEO) - _hctr; \
-    out_wHero = exp(-0.5 * dot(_hd, _hd) / (48.0 * 48.0)) * max((_HSCALE), 0.0); \
+    out_wHero = exp(-0.5 * dot(_hd, _hd) / (52.0 * 52.0)) * max((_HSCALE), 0.0); \
 }
 
-// Pure organic 4-quadrant S-curve scalar ridge potential Phi(qa_geo, t) + smooth spire activity
-#define EVAL_P25M_RIDGE_FIELD(_QA_GEO, _QT, out_phi, out_gmag, out_nDir, out_tDir, out_act, out_spire) \
+// Broad traveling & rotating macro ridge field (148cm + 230cm) with orbital + curl meander
+#define EVAL_P25N_RIDGE_FIELD(_QA_GEO, _QT, out_phi, out_gmag, out_nDir, out_tDir, out_act, out_spire) \
 { \
+    float2 _r_orb = float2(38.0 * sin(0.165 * (_QT) + 0.3), 36.0 * cos(0.135 * (_QT) - 0.6)); \
+    float2 _r_meand; \
+    CURL2_SIMPLEX((_QA_GEO).x / 195.0 + 3.1, (_QA_GEO).y / 195.0 - 4.7, 0.115 * (_QT), _r_meand); \
+    float2 _rq = (_QA_GEO) - _r_orb - _r_meand * 18.0; \
     float _rf1 = 0.0, _rf2 = 0.0; float3 _grf1 = float3(0.0, 0.0, 0.0), _grf2 = float3(0.0, 0.0, 0.0); \
-    SNOISE3_GRAD(float3((_QA_GEO).x / 114.0, (_QA_GEO).y / 114.0, 0.135 * (_QT)), _rf1, _grf1); \
-    SNOISE3_GRAD(float3((_QA_GEO).x / 175.0 + 5.3, (_QA_GEO).y / 175.0 - 3.7, 0.095 * (_QT) + 2.1), _rf2, _grf2); \
-    out_phi = _rf1 + 0.38 * _rf2; \
-    float2 _gphi = _grf1.xy / 114.0 + (0.38 / 175.0) * _grf2.xy; \
-    out_gmag = max(length(_gphi), 0.0055); \
+    SNOISE3_GRAD(float3(_rq.x / 148.0, _rq.y / 148.0, 0.105 * (_QT)), _rf1, _grf1); \
+    SNOISE3_GRAD(float3(_rq.x / 230.0 + 5.3, _rq.y / 230.0 - 3.7, 0.075 * (_QT) + 2.1), _rf2, _grf2); \
+    out_phi = _rf1 + 0.36 * _rf2; \
+    float2 _gphi = _grf1.xy / 148.0 + (0.36 / 230.0) * _grf2.xy; \
+    out_gmag = max(length(_gphi), 0.0045); \
     out_nDir = _gphi / out_gmag; \
     out_tDir = float2(-out_nDir.y, out_nDir.x); \
     float _na = 0.0; float3 _gna = float3(0.0, 0.0, 0.0); \
-    SNOISE3_GRAD(float3((_QA_GEO).x / 128.0 - 7.1, (_QA_GEO).y / 128.0 + 9.4, 0.155 * (_QT) + 4.3), _na, _gna); \
+    SNOISE3_GRAD(float3(_rq.x / 160.0 - 7.1, _rq.y / 160.0 + 9.4, 0.125 * (_QT) + 4.3), _na, _gna); \
     out_act = _na; \
-    out_spire = smoothstep(0.38, 0.80, 0.5 + 0.5 * _na); \
+    out_spire = smoothstep(0.32, 0.76, 0.5 + 0.5 * _na); \
 }
 
-// 2 rich non-crossing level sets of Phi (-0.18 primary S-ribbon, +0.42 compact accent) spanning all 4 quadrants (dense cohesive ribbons + lush green valleys between curls)
-#define EVAL_P25M_BANDS(_QA_GEO, _PX, _PY, _QT, _HX, _HY, out_s0, out_s1, out_s2, out_nDir, out_tDir, out_act, out_spire, out_wRim, out_bandAll, out_moundAll, out_rootSync) \
+// 2 broad non-crossing S-fold level sets (-0.16, +0.38; 68/32%), wider mound support (14.5cm), tight rootSync (5.4cm)
+#define EVAL_P25N_BANDS(_QA_GEO, _PX, _PY, _QT, _HX, _HY, out_s0, out_s1, out_s2, out_nDir, out_tDir, out_act, out_spire, out_wRim, out_bandAll, out_moundAll, out_rootSync) \
 { \
     float _b_phi, _b_gmag; \
-    EVAL_P25M_RIDGE_FIELD((_QA_GEO), (_QT), _b_phi, _b_gmag, out_nDir, out_tDir, out_act, out_spire); \
-    out_s0 = (_b_phi + 0.18) / _b_gmag; \
-    out_s1 = (_b_phi - 0.42) / _b_gmag; \
+    EVAL_P25N_RIDGE_FIELD((_QA_GEO), (_QT), _b_phi, _b_gmag, out_nDir, out_tDir, out_act, out_spire); \
+    out_s0 = (_b_phi + 0.16) / _b_gmag; \
+    out_s1 = (_b_phi - 0.38) / _b_gmag; \
     out_s2 = out_s1; \
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     out_wRim = smoothstep(2.0, 22.0, _dw); \
-    float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.6 * 2.6)) * out_wRim; \
-    float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.5 * 2.5)) * out_wRim; \
-    out_bandAll = max(_b0, 0.92 * _b1); \
-    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (9.5 * 9.5)) * out_wRim; \
-    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (9.0 * 9.0)) * out_wRim; \
+    float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.8 * 2.8)) * out_wRim; \
+    float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.6 * 2.6)) * out_wRim; \
+    out_bandAll = max(_b0, 0.90 * _b1); \
+    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (23.0 * 23.0)) * out_wRim; \
+    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (13.5 * 13.5)) * out_wRim; \
     out_moundAll = max(_m0, 0.90 * _m1); \
-    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (20.0 * 20.0)) * out_wRim; \
-    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (19.0 * 19.0)) * out_wRim; \
+    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (8.5 * 8.5)) * out_wRim; \
+    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (8.5 * 8.5)) * out_wRim; \
     out_rootSync = max(_sy0, _sy1); \
 }
 
-// Rolling 3D Ground Topography H_target (5.8..30.5 cm sculptural rolling dunes -> G_D2 ~ 6.2 cm, ZERO hollow caves)
-#define EVAL_P25M_GROUND_HTARGET(_PX, _PY, _QT, _HX, _HY, _moundAll, _wHero, _gDepthWave, out_Htarget) \
+// Higher Volumetric Wave Pedestal H_target (7.0..34.5cm rising solidly into the belly of every wave!)
+#define EVAL_P25N_GROUND_HTARGET(_PX, _PY, _QT, _HX, _HY, _moundAll, _wHero, _gDepthWave, out_Htarget) \
 { \
     float _nb1, _nb2; float3 _gnb1, _gnb2; \
     SNOISE3_GRAD(float3((_PX) / 86.0 + 17.3, (_PY) / 86.0 - 9.1,  0.240 * (_QT)),       _nb1, _gnb1); \
@@ -177,34 +183,34 @@
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     float _w_edge = smoothstep(1.0, 14.0, _dw); \
     float _dune_macro  = (22.0 * _nb1 + 6.4 * _nb2) * max((_gDepthWave), 0.0); \
-    float _mound_swell = (12.0 + 4.5 * (_wHero)) * ((_moundAll) - 0.28); \
-    out_Htarget = clamp(17.50 + (_dune_macro + _mound_swell) * _w_edge, 7.0, 30.5); \
+    float _mound_swell = (16.5 + 4.5 * (_wHero)) * ((_moundAll) - 0.28); \
+    out_Htarget = clamp(17.50 + (_dune_macro + _mound_swell) * _w_edge, 7.0, 34.5); \
 }
 
-// Gentle incompressible mound convergence (<= 4.6 cm/s, sigma 16cm — ZERO tectonic rifts)
-#define EVAL_P25M_GENTLE_FEED(_PX, _PY, _HX, _HY, _s0, _s1, _s2, _nDir, _wRim, out_vfeed) \
+// Gentle incompressible mound convergence (<= 4.6 cm/s, sigma 18cm)
+#define EVAL_P25N_GENTLE_FEED(_PX, _PY, _HX, _HY, _s0, _s1, _s2, _nDir, _wRim, out_vfeed) \
 { \
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     float _w_keep = smoothstep(12.0, 34.0, _dw) * (_wRim); \
-    float2 _vf0 = (-(_nDir)) * (4.4 * _w_keep * clamp((_s0) / 14.0, -1.0, 1.0) * exp(-0.5 * ((_s0) * (_s0)) / (16.0 * 16.0))); \
-    float2 _vf1 = (-(_nDir)) * (4.0 * _w_keep * clamp((_s1) / 14.0, -1.0, 1.0) * exp(-0.5 * ((_s1) * (_s1)) / (16.0 * 16.0))); \
+    float2 _vf0 = (-(_nDir)) * (4.4 * _w_keep * clamp((_s0) / 16.0, -1.0, 1.0) * exp(-0.5 * ((_s0) * (_s0)) / (18.0 * 18.0))); \
+    float2 _vf1 = (-(_nDir)) * (4.0 * _w_keep * clamp((_s1) / 16.0, -1.0, 1.0) * exp(-0.5 * ((_s1) * (_s1)) / (18.0 * 18.0))); \
     float2 _vf_raw = _vf0 + _vf1; \
     float _vfm = length(_vf_raw); \
     out_vfeed = _vf_raw * (4.6 * tanh(_vfm / 4.6) / max(_vfm, 1e-4)); \
 }
 
-// Organic ground swirl (11.20/4.20 @ 64/30cm, tanh <= 24.5 cm/s) + dynamic (Hx, Hy) C1 two-way wall brake
-#define EVAL_P25M_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \
+// Purely divergence-free ground swirl boosted (17.80/5.20 @ 82/38cm, tanh <= 33.5 cm/s) + C1 two-way wall brake
+#define EVAL_P25N_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \
 { \
     float2 _vc1, _vc2; \
-    CURL2_SIMPLEX((_PX) / 64.0,        (_PY) / 64.0,        0.220 * (_QT),       _vc1); \
-    CURL2_SIMPLEX((_PX) / 30.0 + 7.3,  (_PY) / 30.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
+    CURL2_SIMPLEX((_PX) / 76.0,        (_PY) / 76.0,        0.220 * (_QT),       _vc1); \
+    CURL2_SIMPLEX((_PX) / 46.0 + 7.3,  (_PY) / 46.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     float _w_swirl_rim = 1.0 - 0.42 * (1.0 - smoothstep(2.5, 16.0, _dw)); \
     float _sw_ramp = smoothstep(0.0, 0.85, (_QT)); \
-    float2 _vsw = (_vc1 * 11.20 + _vc2 * 4.20) * _w_swirl_rim * _sw_ramp; \
+    float2 _vsw = (_vc1 * 17.80 + _vc2 * 5.20) * _w_swirl_rim * _sw_ramp; \
     float _vsm  = length(_vsw); \
-    _vsw *= (24.5 * tanh(_vsm / 24.5) / max(_vsm, 1e-4)); \
+    _vsw *= (33.5 * tanh(_vsm / 33.5) / max(_vsm, 1e-4)); \
     out_vg = _vsw + (_vfeed); \
     float _wox_out = smoothstep((_HX) - 9.5, (_HX) - 2.0, abs(_PX)); \
     float _woy_out = smoothstep((_HY) - 9.5, (_HY) - 2.0, abs(_PY)); \
@@ -220,7 +226,7 @@
     out_vg.y += _sy_c1 * (1.20 * smoothstep((_HY) - 16.0, (_HY) - 7.0, abs(_PY)) * (1.0 - smoothstep((_HY) - 5.0, (_HY) - 2.0, abs(_PY)))); \
 }
 
-// Emitter 1 SP_P4_InitGrainAndPBD (Phase 25M — dynamic BoxHalfExtentX/Y rectangular aspect-ratio scaling + matched UV/PBD init)
+// Emitter 1 SP_P4_InitGrainAndPBD (Phase 25N — dynamic Hx/Hy scaling + broad 0%-folding Suminagashi UV init)
 float Hx = max(BoxHalfExtentX, 40.0);
 float Hy = max(BoxHalfExtentY, 40.0);
 float3 loc_in = PosIn - OwnerPos;
@@ -236,7 +242,7 @@ float z_rel = max(loc.z - FloorZ, 0.0);
 float t = SystemAge;
 
 float2 ev_D, ev_qa, ev_uv;
-EVAL_P25M_COLOR_WARP(loc.x, loc.y, z_rel, t, 1.0, Hx, Hy, ev_D, ev_qa, ev_uv);
+EVAL_P25N_COLOR_WARP(loc.x, loc.y, z_rel, t, 1.0, Hx, Hy, ev_D, ev_qa, ev_uv);
 
 OutPos = pos_out;
 OutPrevPos = pos_out;
@@ -251,14 +257,14 @@ OutMass = 1.0;
 OutCollisionRadius = PBDCollisionRadius;
 OutCollides = PBDCollides;
 
-#undef EVAL_P25M_SWIRL_AND_VG
-#undef EVAL_P25M_GENTLE_FEED
-#undef EVAL_P25M_GROUND_HTARGET
-#undef EVAL_P25M_BANDS
-#undef EVAL_P25M_RIDGE_FIELD
-#undef EVAL_P25M_HERO_SPOT
-#undef EVAL_P25M_GEO_WARP
-#undef EVAL_P25M_COLOR_WARP
+#undef EVAL_P25N_SWIRL_AND_VG
+#undef EVAL_P25N_GENTLE_FEED
+#undef EVAL_P25N_GROUND_HTARGET
+#undef EVAL_P25N_BANDS
+#undef EVAL_P25N_RIDGE_FIELD
+#undef EVAL_P25N_HERO_SPOT
+#undef EVAL_P25N_GEO_WARP
+#undef EVAL_P25N_COLOR_WARP
 #undef CURL3_2POT
 #undef CURL3_ANISO
 #undef CURL2_SIMPLEX
