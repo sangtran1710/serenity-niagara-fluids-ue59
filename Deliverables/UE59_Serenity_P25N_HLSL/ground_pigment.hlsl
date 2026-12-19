@@ -166,11 +166,11 @@
     float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.8 * 2.8)) * out_wRim; \
     float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.6 * 2.6)) * out_wRim; \
     out_bandAll = max(_b0, 0.90 * _b1); \
-    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (14.5 * 14.5)) * out_wRim; \
-    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (14.0 * 14.0)) * out_wRim; \
+    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (23.0 * 23.0)) * out_wRim; \
+    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (13.5 * 13.5)) * out_wRim; \
     out_moundAll = max(_m0, 0.90 * _m1); \
-    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (5.4 * 5.4)) * out_wRim; \
-    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (5.4 * 5.4)) * out_wRim; \
+    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (8.5 * 8.5)) * out_wRim; \
+    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (8.5 * 8.5)) * out_wRim; \
     out_rootSync = max(_sy0, _sy1); \
 }
 
@@ -203,8 +203,8 @@
 #define EVAL_P25N_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \
 { \
     float2 _vc1, _vc2; \
-    CURL2_SIMPLEX((_PX) / 82.0,        (_PY) / 82.0,        0.220 * (_QT),       _vc1); \
-    CURL2_SIMPLEX((_PX) / 38.0 + 7.3,  (_PY) / 38.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
+    CURL2_SIMPLEX((_PX) / 76.0,        (_PY) / 76.0,        0.220 * (_QT),       _vc1); \
+    CURL2_SIMPLEX((_PX) / 46.0 + 7.3,  (_PY) / 46.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     float _w_swirl_rim = 1.0 - 0.42 * (1.0 - smoothstep(2.5, 16.0, _dw)); \
     float _sw_ramp = smoothstep(0.0, 0.85, (_QT)); \
@@ -226,7 +226,7 @@
     out_vg.y += _sy_c1 * (1.20 * smoothstep((_HY) - 16.0, (_HY) - 7.0, abs(_PY)) * (1.0 - smoothstep((_HY) - 5.0, (_HY) - 2.0, abs(_PY)))); \
 }
 
-// Emitter 1 CoherentPigmentAndTips (Phase 25N — HARD BAN on giant boba sub-grains: max_bc = 1.15 everywhere, zero glass-wall jump; Aperture Trap broken: k_relax = 0.055 open-ground, 8.80 synced only within +-5.4cm root_sync)
+// Emitter 1 CoherentPigmentAndTips (Phase 25N - HARD BAN on giant boba sub-grains: max_bc = 1.15 everywhere, zero glass-wall jump; Aperture Trap broken: k_relax = 0.082 open-ground, 6.40 synced only within +-8.5cm root_sync)
 float dt = clamp(DeltaTime, 0.0, 0.0333333);
 float Hx = max(BoxHalfExtentX, 40.0);
 float Hy = max(BoxHalfExtentY, 40.0);
@@ -263,7 +263,7 @@ if (t < 0.35)
 }
 else
 {
-    float k_rel_eff = (z_rel > 4.5) ? lerp(0.0550, 8.80, root_sync) : 0.0550;
+    float k_rel_eff = (z_rel > 4.5) ? lerp(0.0820, 6.40, root_sync) : 0.0820;
     uv_new = lerp(UVIn, ev_uv, 1.0 - exp(-k_rel_eff * dt));
 }
 

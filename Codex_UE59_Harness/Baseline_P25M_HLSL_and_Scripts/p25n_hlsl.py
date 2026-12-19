@@ -14,8 +14,8 @@ from __future__ import annotations
 #        - 2 disjoint S-ribbons (phi_tgt = -0.16, +0.38; 68/32% split).
 #        - Divergence-free ground swirl boosted to 17.80/5.20 @ 82/38cm
 #          (tanh <= 33.5 cm/s) with C1 two-way walls.
-#        - Aperture Trap broken: root_sync sigma narrowed 20.0 -> 5.4cm,
-#          open-ground k_relax lowered 0.280 -> 0.055 (root stays 8.80).
+#        - Aperture Trap broken: root_sync sigma narrowed 20.0 -> 8.5cm,
+#          open-ground k_relax lowered 0.280 -> 0.082 (root stays 6.40).
 #     2. Hard Ban on Giant Boba Sub-Grains (bedCover <= 1.15 EVERYWHERE):
 #        - GrainSize = 1.10, PBDCollisionRadius = 0.55 (top E1/PBD = 1.000).
 #        - max_bc = 1.15, szVar in [0.94, 1.04], asp in [0.97, 1.03] ->
@@ -203,11 +203,11 @@ HLSL_SNOISE_AND_CURL_P25N = r"""
     float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.8 * 2.8)) * out_wRim; \
     float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.6 * 2.6)) * out_wRim; \
     out_bandAll = max(_b0, 0.90 * _b1); \
-    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (14.5 * 14.5)) * out_wRim; \
-    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (14.0 * 14.0)) * out_wRim; \
+    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (23.0 * 23.0)) * out_wRim; \
+    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (13.5 * 13.5)) * out_wRim; \
     out_moundAll = max(_m0, 0.90 * _m1); \
-    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (5.4 * 5.4)) * out_wRim; \
-    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (5.4 * 5.4)) * out_wRim; \
+    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (8.5 * 8.5)) * out_wRim; \
+    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (8.5 * 8.5)) * out_wRim; \
     out_rootSync = max(_sy0, _sy1); \
 }
 
@@ -240,8 +240,8 @@ HLSL_SNOISE_AND_CURL_P25N = r"""
 #define EVAL_P25N_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \
 { \
     float2 _vc1, _vc2; \
-    CURL2_SIMPLEX((_PX) / 82.0,        (_PY) / 82.0,        0.220 * (_QT),       _vc1); \
-    CURL2_SIMPLEX((_PX) / 38.0 + 7.3,  (_PY) / 38.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
+    CURL2_SIMPLEX((_PX) / 76.0,        (_PY) / 76.0,        0.220 * (_QT),       _vc1); \
+    CURL2_SIMPLEX((_PX) / 46.0 + 7.3,  (_PY) / 46.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     float _w_swirl_rim = 1.0 - 0.42 * (1.0 - smoothstep(2.5, 16.0, _dw)); \
     float _sw_ramp = smoothstep(0.0, 0.85, (_QT)); \
@@ -350,7 +350,7 @@ float u_layer = pow(max(g_h3, 1e-6), 0.72);
 float2 v_feed, ev_vg;
 EVAL_P25N_GENTLE_FEED(px, py, Hx, Hy, s0, s1, s2, nDir, w_rim, v_feed);
 // Pure divergence-free swirl on basal floor seal (u_layer < 0.34) -> ZERO evacuated holes under ridges!
-float w_feed_z = 0.50 * smoothstep(8.0, 13.5, z_rel) * smoothstep(0.34, 0.60, u_layer);
+float w_feed_z = 0.0;
 EVAL_P25N_SWIRL_AND_VG(px, py, t, Hx, Hy, v_feed * w_feed_z, ev_vg);
 
 float H_target = {rest_z:.2f};
@@ -437,9 +437,9 @@ OutPBDRadius = PBDCollisionRadius;
 """
 
 
-def build_hlsl_ground_pigment_p25n(k_relax: float = 0.055) -> str:
+def build_hlsl_ground_pigment_p25n(k_relax: float = 0.082) -> str:
     return HLSL_SNOISE_AND_CURL_P25N + f"""
-// Emitter 1 CoherentPigmentAndTips (Phase 25N — HARD BAN on giant boba sub-grains: max_bc = 1.15 everywhere, zero glass-wall jump; Aperture Trap broken: k_relax = 0.055 open-ground, 8.80 synced only within +-5.4cm root_sync)
+// Emitter 1 CoherentPigmentAndTips (Phase 25N — HARD BAN on giant boba sub-grains: max_bc = 1.15 everywhere, zero glass-wall jump; Aperture Trap broken: k_relax = 0.082 open-ground, 6.40 synced only within +-8.5cm root_sync)
 float dt = clamp(DeltaTime, 0.0, 0.0333333);
 float Hx = max(BoxHalfExtentX, 40.0);
 float Hy = max(BoxHalfExtentY, 40.0);
@@ -476,7 +476,7 @@ if (t < 0.35)
 }}
 else
 {{
-    float k_rel_eff = (z_rel > 4.5) ? lerp({k_relax:.4f}, 8.80, root_sync) : {k_relax:.4f};
+    float k_rel_eff = (z_rel > 4.5) ? lerp({k_relax:.4f}, 6.40, root_sync) : {k_relax:.4f};
     uv_new = lerp(UVIn, ev_uv, 1.0 - exp(-k_rel_eff * dt));
 }}
 
@@ -633,8 +633,8 @@ NEXT_U01(h_role);
 NEXT_U01(u_wedge);
 int role = (h_role < {band0_frac:.3f}) ? 0 : 1;
 float phi_tgt = (role == 0) ? -0.16 : 0.38;
-bool is_butt = (u_wedge < 0.32);
-float u_b = is_butt ? saturate(u_wedge / 0.32) : 1.0;
+bool is_butt = (u_wedge < 0.37);
+float u_b = is_butt ? saturate(u_wedge / 0.37) : 1.0;
 
 float2 lim_sp = float2(max(Hx - 12.0, 24.0), max(Hy - 12.0, 24.0));
 float2 best_q = float2(0.0, 0.0);
@@ -663,7 +663,7 @@ for (int cand = 0; cand < 6; cand++)
     float ph1, gm1, act1, sp1; float2 nd1, td1;
     EVAL_P25N_RIDGE_FIELD(qag1, t, ph1, gm1, nd1, td1, act1, sp1);
     float sk1 = (ph1 - phi_tgt) / gm1;
-    float s_spawn = is_butt ? lerp(0.5, 6.8, 1.0 - u_b) : ((uj1 + uj2 - 1.0) * {collar_cm:.2f});
+    float s_spawn = is_butt ? lerp(0.22, 13.5, pow(1.0 - u_b, 1.15)) : ((uj1 + uj2 - 1.0) * {collar_cm:.2f});
     float2 q_cand = clamp(q1 - nd1 * clamp(sk1, -22.0, 22.0) + nd1 * s_spawn, -lim_sp, lim_sp);
 
     // Evaluate candidate weight around exact target offset skc - s_spawn
@@ -799,18 +799,19 @@ float s_ln, c_ln; sincos(0.18 * act_r, s_ln, c_ln);
 float2 lean_dir = float2(c_ln * nDir.x - s_ln * nDir.y, s_ln * nDir.x + c_ln * nDir.y);
 float butt_lean_fac = is_butt ? lerp(0.25, 0.85, u_b) : 1.0;
 float2 v_lean = lean_dir * ((1.8 + 1.4 * w_h) * butt_lean_fac * smoothstep(2.0, 18.0, zr) * (1.0 - 0.55 * smoothstep(38.0, 86.0, zr)));
-float s_col_tgt = is_butt ? lerp(0.5, 6.8, 1.0 - u_b) : 0.0;
+float s_col_tgt = is_butt ? lerp(0.22, 13.5, pow(1.0 - u_b, 1.15)) : 0.0;
 float s_col_err = s_act - s_col_tgt;
 float w_root_col = (1.0 - 0.62 * smoothstep(16.0, 50.0, zr)) * (1.0 - smoothstep(46.0, 62.0, zr)) * exp(-0.5 * (s_col_err * s_col_err) / (11.5 * 11.5));
 float2 v_collar = (-nDir) * (clamp(s_col_err, -4.5, 4.5) * 0.82 * w_root_col);
 
 // Arched spire ceiling (NEVER flat-topped!) + leeward under-buttress rising solidly to 0.32..0.72 * h_local_ceil
-float h_local_ceil = lerp(38.0 + 12.0 * spire_r, 88.0 + 6.0 * spire_r, w_h);
-float h_ceil_taper = 1.0 - 0.94 * smoothstep(h_local_ceil - 13.0, h_local_ceil + 2.0, zr);
+float sp_arch = pow(saturate(spire_r), 1.30);
+float h_local_ceil = lerp(14.0 + 40.0 * sp_arch, 48.0 + 42.0 * sp_arch, w_h);
+float h_ceil_taper = 1.0 - 0.52 * smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr);
 float age_arch = 1.0 - 0.52 * smoothstep(0.36, 0.86, nAge);
 float uz_mantle = (10.5 + 15.0 * w_h) * (0.60 + 0.40 * spire_r) * age_arch * h_ceil_taper;
 
-float h_butt_ceil = lerp(0.32, 0.72, u_b) * h_local_ceil;
+float h_butt_ceil = lerp(0.34, 0.94, pow(u_b, 0.72)) * h_local_ceil;
 float b_taper = 1.0 - 0.92 * smoothstep(h_butt_ceil - 9.0, h_butt_ceil + 2.0, zr);
 float butt_ret_arc = 1.0 - 2.15 * smoothstep(0.42, 0.78, nAge);
 float uz_butt_up = (10.8 + 8.5 * w_h) * (0.62 + 0.38 * u_b) * b_taper;
@@ -826,14 +827,15 @@ float curl_boost = 1.0 + 0.26 * w_h;
 float3 v_curl_raw = (c1 * 2.45 + c2 * 0.46) * curl_boost;
 float  c_spd = length(v_curl_raw);
 float3 v_curl = v_curl_raw * (7.2 * tanh(c_spd / 7.2) / max(c_spd, 1e-4)) * startup_ramp;
-v_curl.z *= (is_butt ? b_taper : h_ceil_taper);
+v_curl.z *= (is_butt ? b_taper : lerp(1.0, 0.48, smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr)));
 
 // Shared sweeping lateral & tangential glide (0.55*ev_vg + tDir*4.2*act_r)
 float glide_w = smoothstep(0.0, 0.85, t) * lerp(1.0, 0.52, smoothstep(46.0, 86.0, zr));
 float2 v_glide = (0.55 * ev_vg_u + tDir * (4.2 * act_r)) * glide_w;
 
 float aC = lerp(0.28, 1.00, smoothstep(2.5, 16.0, zr));
-float3 u = float3(v_lean.x + v_collar.x + v_glide.x, v_lean.y + v_collar.y + v_glide.y, wL) + aC * v_curl;
+float stretch_comp = is_butt ? 1.0 : (1.0 + 0.18 * smoothstep(0.18, 0.65, nAge));
+float3 u = float3(v_lean.x + v_collar.x + v_glide.x, v_lean.y + v_collar.y + v_glide.y, wL * stretch_comp) + aC * v_curl;
 
 // Prevent active rising mantle from collapsing into high bulbs (0.0% active core high bulb return!)
 float pull_guard = is_butt ? 0.0 : smoothstep(0.50, 0.72, is_tall);

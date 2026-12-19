@@ -7,7 +7,7 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
 SB = OUT.parent
-ROOT = SB.parents[3]
+ROOT = next((q for q in [SB, *SB.parents] if (q / "SerenityFlowUE59").exists()), SB.parents[2])
 PROJECT = ROOT / "SerenityFlowUE59"
 A_DIR = SB / "Phase15_CohesiveLaminarMaster"
 B_DIR = SB / "Phase17_C5_PorousFoliatedSilk_UE58_576k"

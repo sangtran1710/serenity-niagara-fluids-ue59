@@ -1,5 +1,5 @@
 
-// ApplyColorMode / CurlVeilApplyColor (Phase 25N — preserved Palette V16b mineral pigment shader with strict Pure Black 0,0,0 zero-lift)
+// ApplyColorMode / CurlVeilApplyColor (Phase 25N - preserved Palette V16b mineral pigment shader with strict Pure Black 0,0,0 zero-lift)
 float u = UVIn.x;
 float4 c_stripe = float4(0.68, 0.015, 0.015, 1.0);
 if (u >= 0.75)      c_stripe = float4(0.014, 0.095, 0.74, 1.0);

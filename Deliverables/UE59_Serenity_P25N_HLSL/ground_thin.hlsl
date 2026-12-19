@@ -1,5 +1,5 @@
 
-// Emitter 1 ThinFoldAndHooks (Phase 25N — dynamic Hx/Hy dt-invariant C1 two-way wall braking + raised 38.0cm 3D wave pedestal ceiling)
+// Emitter 1 ThinFoldAndHooks (Phase 25N - dynamic Hx/Hy dt-invariant C1 two-way wall braking + raised 38.0cm 3D wave pedestal ceiling)
 float dt = clamp(DeltaTime, 0.0, 0.0333333);
 float t = SystemAge;
 float Hx = max(BoxHalfExtentX, 40.0);

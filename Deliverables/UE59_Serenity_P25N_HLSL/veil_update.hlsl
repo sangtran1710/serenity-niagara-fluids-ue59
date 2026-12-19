@@ -166,11 +166,11 @@
     float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.8 * 2.8)) * out_wRim; \
     float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.6 * 2.6)) * out_wRim; \
     out_bandAll = max(_b0, 0.90 * _b1); \
-    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (14.5 * 14.5)) * out_wRim; \
-    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (14.0 * 14.0)) * out_wRim; \
+    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (23.0 * 23.0)) * out_wRim; \
+    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (13.5 * 13.5)) * out_wRim; \
     out_moundAll = max(_m0, 0.90 * _m1); \
-    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (5.4 * 5.4)) * out_wRim; \
-    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (5.4 * 5.4)) * out_wRim; \
+    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (8.5 * 8.5)) * out_wRim; \
+    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (8.5 * 8.5)) * out_wRim; \
     out_rootSync = max(_sy0, _sy1); \
 }
 
@@ -203,8 +203,8 @@
 #define EVAL_P25N_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \
 { \
     float2 _vc1, _vc2; \
-    CURL2_SIMPLEX((_PX) / 82.0,        (_PY) / 82.0,        0.220 * (_QT),       _vc1); \
-    CURL2_SIMPLEX((_PX) / 38.0 + 7.3,  (_PY) / 38.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
+    CURL2_SIMPLEX((_PX) / 76.0,        (_PY) / 76.0,        0.220 * (_QT),       _vc1); \
+    CURL2_SIMPLEX((_PX) / 46.0 + 7.3,  (_PY) / 46.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     float _w_swirl_rim = 1.0 - 0.42 * (1.0 - smoothstep(2.5, 16.0, _dw)); \
     float _sw_ramp = smoothstep(0.0, 0.85, (_QT)); \
@@ -226,7 +226,7 @@
     out_vg.y += _sy_c1 * (1.20 * smoothstep((_HY) - 16.0, (_HY) - 7.0, abs(_PY)) * (1.0 - smoothstep((_HY) - 5.0, (_HY) - 2.0, abs(_PY)))); \
 }
 
-// Emitter 2 CurlVeilUpdate (Phase 25N — 68% sweeping outer curling mantle + 32% volumetric leeward under-buttress closing Side View tunnels, shared sweeping lateral/tangential glide 0.55*ev_vg + tDir*4.2*act, subducting crest dissolve w_die holding >=90% bead size over first 62% of fade window, dynamic Hx/Hy 4-edge cone cushion)
+// Emitter 2 CurlVeilUpdate (Phase 25N - 68% sweeping outer curling mantle + 32% volumetric leeward under-buttress closing Side View tunnels, shared sweeping lateral/tangential glide 0.55*ev_vg + tDir*4.2*act, subducting crest dissolve w_die holding >=90% bead size over first 62% of fade window, dynamic Hx/Hy 4-edge cone cushion)
 float dt = clamp(DeltaTime, 0.0, 0.0333333);
 float t = SystemAge;
 float Hx = max(BoxHalfExtentX, 40.0);
@@ -279,18 +279,19 @@ float s_ln, c_ln; sincos(0.18 * act_r, s_ln, c_ln);
 float2 lean_dir = float2(c_ln * nDir.x - s_ln * nDir.y, s_ln * nDir.x + c_ln * nDir.y);
 float butt_lean_fac = is_butt ? lerp(0.25, 0.85, u_b) : 1.0;
 float2 v_lean = lean_dir * ((1.8 + 1.4 * w_h) * butt_lean_fac * smoothstep(2.0, 18.0, zr) * (1.0 - 0.55 * smoothstep(38.0, 86.0, zr)));
-float s_col_tgt = is_butt ? lerp(0.5, 6.8, 1.0 - u_b) : 0.0;
+float s_col_tgt = is_butt ? lerp(0.22, 13.5, pow(1.0 - u_b, 1.15)) : 0.0;
 float s_col_err = s_act - s_col_tgt;
 float w_root_col = (1.0 - 0.62 * smoothstep(16.0, 50.0, zr)) * (1.0 - smoothstep(46.0, 62.0, zr)) * exp(-0.5 * (s_col_err * s_col_err) / (11.5 * 11.5));
 float2 v_collar = (-nDir) * (clamp(s_col_err, -4.5, 4.5) * 0.82 * w_root_col);
 
 // Arched spire ceiling (NEVER flat-topped!) + leeward under-buttress rising solidly to 0.32..0.72 * h_local_ceil
-float h_local_ceil = lerp(38.0 + 12.0 * spire_r, 88.0 + 6.0 * spire_r, w_h);
-float h_ceil_taper = 1.0 - 0.94 * smoothstep(h_local_ceil - 13.0, h_local_ceil + 2.0, zr);
+float sp_arch = pow(saturate(spire_r), 1.30);
+float h_local_ceil = lerp(14.0 + 40.0 * sp_arch, 48.0 + 42.0 * sp_arch, w_h);
+float h_ceil_taper = 1.0 - 0.52 * smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr);
 float age_arch = 1.0 - 0.52 * smoothstep(0.36, 0.86, nAge);
 float uz_mantle = (10.5 + 15.0 * w_h) * (0.60 + 0.40 * spire_r) * age_arch * h_ceil_taper;
 
-float h_butt_ceil = lerp(0.32, 0.72, u_b) * h_local_ceil;
+float h_butt_ceil = lerp(0.34, 0.94, pow(u_b, 0.72)) * h_local_ceil;
 float b_taper = 1.0 - 0.92 * smoothstep(h_butt_ceil - 9.0, h_butt_ceil + 2.0, zr);
 float butt_ret_arc = 1.0 - 2.15 * smoothstep(0.42, 0.78, nAge);
 float uz_butt_up = (10.8 + 8.5 * w_h) * (0.62 + 0.38 * u_b) * b_taper;
@@ -306,14 +307,15 @@ float curl_boost = 1.0 + 0.26 * w_h;
 float3 v_curl_raw = (c1 * 2.45 + c2 * 0.46) * curl_boost;
 float  c_spd = length(v_curl_raw);
 float3 v_curl = v_curl_raw * (7.2 * tanh(c_spd / 7.2) / max(c_spd, 1e-4)) * startup_ramp;
-v_curl.z *= (is_butt ? b_taper : h_ceil_taper);
+v_curl.z *= (is_butt ? b_taper : lerp(1.0, 0.48, smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr)));
 
 // Shared sweeping lateral & tangential glide (0.55*ev_vg + tDir*4.2*act_r)
 float glide_w = smoothstep(0.0, 0.85, t) * lerp(1.0, 0.52, smoothstep(46.0, 86.0, zr));
 float2 v_glide = (0.55 * ev_vg_u + tDir * (4.2 * act_r)) * glide_w;
 
 float aC = lerp(0.28, 1.00, smoothstep(2.5, 16.0, zr));
-float3 u = float3(v_lean.x + v_collar.x + v_glide.x, v_lean.y + v_collar.y + v_glide.y, wL) + aC * v_curl;
+float stretch_comp = is_butt ? 1.0 : (1.0 + 0.18 * smoothstep(0.18, 0.65, nAge));
+float3 u = float3(v_lean.x + v_collar.x + v_glide.x, v_lean.y + v_collar.y + v_glide.y, wL * stretch_comp) + aC * v_curl;
 
 // Prevent active rising mantle from collapsing into high bulbs (0.0% active core high bulb return!)
 float pull_guard = is_butt ? 0.0 : smoothstep(0.50, 0.72, is_tall);
@@ -336,7 +338,7 @@ if (z_rel < 38.0 && nAge < 0.48)
 float g_h1, g_h2, g_h3;
 HASH3_UINT_FROM_F(PhaseLifeIn, g_h1, g_h2, g_h3);
 
-// Upgrade 4: Cohesive subducting crest dissolve — fold & descend onto the colored sand slope / under-buttress!
+// Upgrade 4: Cohesive subducting crest dissolve - fold & descend onto the colored sand slope / under-buttress!
 float u_die  = saturate((nAge - die_start) / max(1.0 - die_start, 0.05));
 float u_fade = smoothstep(0.0, 1.0, u_die);
 if (u_die > 0.001)

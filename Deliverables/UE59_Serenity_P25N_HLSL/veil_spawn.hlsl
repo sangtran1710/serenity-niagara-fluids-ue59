@@ -166,11 +166,11 @@
     float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.8 * 2.8)) * out_wRim; \
     float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.6 * 2.6)) * out_wRim; \
     out_bandAll = max(_b0, 0.90 * _b1); \
-    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (14.5 * 14.5)) * out_wRim; \
-    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (14.0 * 14.0)) * out_wRim; \
+    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (23.0 * 23.0)) * out_wRim; \
+    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (13.5 * 13.5)) * out_wRim; \
     out_moundAll = max(_m0, 0.90 * _m1); \
-    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (5.4 * 5.4)) * out_wRim; \
-    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (5.4 * 5.4)) * out_wRim; \
+    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (8.5 * 8.5)) * out_wRim; \
+    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (8.5 * 8.5)) * out_wRim; \
     out_rootSync = max(_sy0, _sy1); \
 }
 
@@ -203,8 +203,8 @@
 #define EVAL_P25N_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \
 { \
     float2 _vc1, _vc2; \
-    CURL2_SIMPLEX((_PX) / 82.0,        (_PY) / 82.0,        0.220 * (_QT),       _vc1); \
-    CURL2_SIMPLEX((_PX) / 38.0 + 7.3,  (_PY) / 38.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
+    CURL2_SIMPLEX((_PX) / 76.0,        (_PY) / 76.0,        0.220 * (_QT),       _vc1); \
+    CURL2_SIMPLEX((_PX) / 46.0 + 7.3,  (_PY) / 46.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \
     float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \
     float _w_swirl_rim = 1.0 - 0.42 * (1.0 - smoothstep(2.5, 16.0, _dw)); \
     float _sw_ramp = smoothstep(0.0, 0.85, (_QT)); \
@@ -226,7 +226,7 @@
     out_vg.y += _sy_c1 * (1.20 * smoothstep((_HY) - 16.0, (_HY) - 7.0, abs(_PY)) * (1.0 - smoothstep((_HY) - 5.0, (_HY) - 2.0, abs(_PY)))); \
 }
 
-// Emitter 2 CurlVeilSpawn (Phase 25N — 2 broad sweeping S-fold ridges -0.16/+0.38 at 68/32% split, 68% outer curling mantle s in [-0.30,+0.30] + 32% volumetric leeward under-buttress s in [+0.5,+6.8] on +nDir, 6-cand 2-step Newton, ~1.85-2.15s slow fade)
+// Emitter 2 CurlVeilSpawn (Phase 25N - 2 broad sweeping S-fold ridges -0.16/+0.38 at 68/32% split, 68% outer curling mantle s in [-0.30,+0.30] + 32% volumetric leeward under-buttress s in [+0.5,+6.8] on +nDir, 6-cand 2-step Newton, ~1.85-2.15s slow fade)
 float t = SystemAge;
 float Hx = max(BoxHalfExtentX, 40.0);
 float Hy = max(BoxHalfExtentY, 40.0);
@@ -242,8 +242,8 @@ NEXT_U01(h_role);
 NEXT_U01(u_wedge);
 int role = (h_role < 0.680) ? 0 : 1;
 float phi_tgt = (role == 0) ? -0.16 : 0.38;
-bool is_butt = (u_wedge < 0.32);
-float u_b = is_butt ? saturate(u_wedge / 0.32) : 1.0;
+bool is_butt = (u_wedge < 0.37);
+float u_b = is_butt ? saturate(u_wedge / 0.37) : 1.0;
 
 float2 lim_sp = float2(max(Hx - 12.0, 24.0), max(Hy - 12.0, 24.0));
 float2 best_q = float2(0.0, 0.0);
@@ -272,7 +272,7 @@ for (int cand = 0; cand < 6; cand++)
     float ph1, gm1, act1, sp1; float2 nd1, td1;
     EVAL_P25N_RIDGE_FIELD(qag1, t, ph1, gm1, nd1, td1, act1, sp1);
     float sk1 = (ph1 - phi_tgt) / gm1;
-    float s_spawn = is_butt ? lerp(0.5, 6.8, 1.0 - u_b) : ((uj1 + uj2 - 1.0) * 0.30);
+    float s_spawn = is_butt ? lerp(0.22, 13.5, pow(1.0 - u_b, 1.15)) : ((uj1 + uj2 - 1.0) * 0.30);
     float2 q_cand = clamp(q1 - nd1 * clamp(sk1, -22.0, 22.0) + nd1 * s_spawn, -lim_sp, lim_sp);
 
     // Evaluate candidate weight around exact target offset skc - s_spawn
