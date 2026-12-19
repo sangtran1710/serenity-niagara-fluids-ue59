@@ -1,5 +1,6 @@
 param(
     [string]$UE59Root = $env:UE59_ROOT,
+    [string]$VFXForgeSuiteRoot = $env:VFXFORGE_SUITE_ROOT,
     [switch]$SkipPluginBuild,
     [switch]$NoLaunchEditor
 )
@@ -48,6 +49,24 @@ function Find-UE59Root {
 
 $ResolvedUE = Find-UE59Root -Hint $UE59Root
 $env:UE59_ROOT = $ResolvedUE
+
+# Give the Editor Knowledge gateway a portable playbook root when the suite is
+# checked out beside the project. The repository path is derived from this
+# script location, so no drive letter is baked into the setup workflow.
+if (-not $VFXForgeSuiteRoot) {
+    $workspaceParent = Split-Path (Split-Path $HandoffRoot -Parent) -Parent
+    $siblingSuite = Join-Path $workspaceParent "VFXForge-Suite"
+    if (Test-Path (Join-Path $siblingSuite "playbook")) {
+        $VFXForgeSuiteRoot = $siblingSuite
+    }
+}
+if ($VFXForgeSuiteRoot -and (Test-Path (Join-Path $VFXForgeSuiteRoot "playbook"))) {
+    $env:VFXFORGE_SUITE_ROOT = (Resolve-Path $VFXForgeSuiteRoot).Path
+    Write-Host "[setup] VFXForge playbook root: $env:VFXFORGE_SUITE_ROOT" -ForegroundColor Cyan
+} else {
+    Write-Warning "VFXFORGE_SUITE_ROOT was not found. Knowledge search may report zero indexed documents. Pass -VFXForgeSuiteRoot or set the environment variable."
+}
+
 $UEExe = Join-Path $ResolvedUE "Engine\Binaries\Win64\UnrealEditor.exe"
 $RunUAT = Join-Path $ResolvedUE "Engine\Build\BatchFiles\RunUAT.bat"
 Write-Host "[1/3] Found Unreal Engine 5.9 at: $ResolvedUE" -ForegroundColor Cyan
