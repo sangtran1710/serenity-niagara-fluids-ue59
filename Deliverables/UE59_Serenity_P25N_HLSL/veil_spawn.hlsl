@@ -242,8 +242,8 @@ NEXT_U01(h_role);
 NEXT_U01(u_wedge);
 int role = (h_role < 0.680) ? 0 : 1;
 float phi_tgt = (role == 0) ? -0.16 : 0.38;
-bool is_butt = (u_wedge < 0.37);
-float u_b = is_butt ? saturate(u_wedge / 0.37) : 1.0;
+bool is_butt = (u_wedge < 0.50);
+float u_b = is_butt ? saturate(u_wedge / 0.50) : 1.0;
 
 float2 lim_sp = float2(max(Hx - 12.0, 24.0), max(Hy - 12.0, 24.0));
 float2 best_q = float2(0.0, 0.0);
