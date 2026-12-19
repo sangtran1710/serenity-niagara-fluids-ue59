@@ -502,7 +502,7 @@ OutSpawnUV = uv_new;
 OutSampleUV = clamp(uv_new + grain_uv_jit, float2(0.004, 0.004), float2(0.996, 0.996));
 OutPhaseAge = age_new;
 OutTipDetach = 0.0;
-OutSpriteSize = float2(sz * asp, sz / asp);
+OutSpriteSize = float2(0.82 * sz * asp, 0.82 * sz / asp);
 OutVel = VelIn;
 OutPopGridPos = PosIn;
 OutPrevPos = PosIn - VelIn * dt;
@@ -939,7 +939,7 @@ OutPrevPos = PosIn;
 OutVel = vel_new;
 OutSpawnUV = UVIn;
 OutSampleUV = clamp(UVIn + grain_uv_jit, float2(0.004, 0.004), float2(0.996, 0.996));
-OutSpriteSize = float2(sz * asp, sz / asp);
+OutSpriteSize = float2(0.82 * sz * asp, 0.82 * sz / asp);
 OutVeilData = float4(die_start, h_sz, role_branch, max_zr_new);
 OutAlive = alive;
 """ + HLSL_UNDEFS_P25N
