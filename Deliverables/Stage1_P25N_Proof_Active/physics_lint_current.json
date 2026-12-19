@@ -1,0 +1,11 @@
+{
+  "schema": "vfxforge.hlsl_physics_lint/v1.1",
+  "physics_lint_pass": true,
+  "elapsed_seconds": 0.01435009999840986,
+  "error_count": 0,
+  "warning_count": 0,
+  "findings": [],
+  "numeric_physics_audit": {
+    "simplex_kernel": "simplex_0p5_c3"
+  }
+}
