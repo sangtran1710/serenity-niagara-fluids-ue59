@@ -1,0 +1,50 @@
+{
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField",
+  "analysis_id": "analysis-AC3DEBE243DC91F36763C3B6DF8BA206",
+  "save_asset": false,
+  "change": "H4_CurlVisual radial cross-section, wider rr, Y/Z offsets, sprite overlap, tip taper; AddVelocity disabled in ParticleSpawn for both emitters",
+  "hlsl_sha256": "e2414879a68e244f9ea986202a8c011aedc4c3189c0c3328928750113fcfc5b4",
+  "captures": {
+    "front": {
+      "manifest": "Deliverables/H4_CPU_CurlField_Refined/front/CaptureManifest.json",
+      "manifest_sha256": "d0c9bcfdea7405c42d78db0cf6af70c129df3d4912f24f27303cac53f5272b43",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frames": 31,
+      "mean_active_coverage": 0.8273175527678216,
+      "mean_optical_speed_p50": 0.4159114102766926
+    },
+    "side": {
+      "manifest": "Deliverables/H4_CPU_CurlField_Refined/side/CaptureManifest.json",
+      "manifest_sha256": "b3fc93c77891c8f67468792c5f165b1cf6cc9b974c39f25fd6ced09e8aefe13f",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frames": 31,
+      "mean_active_coverage": 0.9212701612903226,
+      "mean_optical_speed_p50": 0.5734026819144912
+    },
+    "vertical_3x4": {
+      "manifest": "Deliverables/H4_CPU_CurlField_Refined/vertical_3x4/CaptureManifest.json",
+      "manifest_sha256": "1962993cf1e696248fb0a732182b230b51be90f453a3189135787731264ed369",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "frames": 31,
+      "mean_active_coverage": 0.5174746739346874,
+      "mean_optical_speed_p50": 0.3629600577701974
+    }
+  },
+  "visual_verdict": "FAIL",
+  "visual_notes": [
+    "Denser bead sheets and broad coverage",
+    "Detached ribbon strips remain",
+    "Curl interiors still have visible gaps",
+    "No convincing camera-ward tips",
+    "Default white bead appearance is not product art/material pass"
+  ]
+}
