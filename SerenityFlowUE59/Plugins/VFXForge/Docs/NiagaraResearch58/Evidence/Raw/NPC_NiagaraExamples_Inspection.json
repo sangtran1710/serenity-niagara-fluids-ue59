@@ -1,0 +1,111 @@
+{
+	"success": true,
+	"kind": "parameter_collection",
+	"asset_path": "/Game/NiagaraExamples/NPC_NiagaraExamples.NPC_NiagaraExamples",
+	"package_dirty": false,
+	"configuration":
+	{
+		"object_path": "/Game/NiagaraExamples/NPC_NiagaraExamples.NPC_NiagaraExamples",
+		"class_path": "/Script/Niagara.NiagaraParameterCollection",
+		"properties": [
+			{
+				"name": "Namespace",
+				"type": "FName",
+				"editable": true,
+				"value_text": "NPC_NiagaraExamples",
+				"text_truncated": false
+			},
+			{
+				"name": "Parameters",
+				"type": "TArray",
+				"editable": false,
+				"element_count": 6,
+				"elements": [
+					{
+						"value_text": "(Name=\"NPC.NPC_NiagaraExamples.WindDirection\",TypeDefHandle=(RegisteredTypeIndex=104))",
+						"text_truncated": false
+					},
+					{
+						"value_text": "(Name=\"NPC.NPC_NiagaraExamples.WindStrength\",TypeDefHandle=(RegisteredTypeIndex=99))",
+						"text_truncated": false
+					},
+					{
+						"value_text": "(Name=\"NPC.NPC_NiagaraExamples.WindTurbulenceScale\",TypeDefHandle=(RegisteredTypeIndex=99))",
+						"text_truncated": false
+					},
+					{
+						"value_text": "(Name=\"NPC.NPC_NiagaraExamples.WindTurbulenceFrequency\",TypeDefHandle=(RegisteredTypeIndex=99))",
+						"text_truncated": false
+					},
+					{
+						"value_text": "(VarData=(0,0,0,0),Name=\"NPC.NPC_NiagaraExamples.EmissiveAutoExposureCompensationMix\",TypeDefHandle=(RegisteredTypeIndex=99))",
+						"text_truncated": false
+					},
+					{
+						"value_text": "(VarData=(0,0,0,0),Name=\"NPC.NPC_NiagaraExamples.EmissiveExposureCompensation (EV/Stops)\",TypeDefHandle=(RegisteredTypeIndex=99))",
+						"text_truncated": false
+					}
+				],
+				"elements_truncated": false
+			},
+			{
+				"name": "SourceMaterialCollection",
+				"type": "TObjectPtr<UMaterialParameterCollection>",
+				"editable": true,
+				"object_path": "/Game/NiagaraExamples/MPC_NiagaraExamples.MPC_NiagaraExamples",
+				"depth_limited": false
+			},
+			{
+				"name": "DefaultInstance",
+				"type": "TObjectPtr<UNiagaraParameterCollectionInstance>",
+				"editable": false,
+				"object_path": "/Game/NiagaraExamples/NPC_NiagaraExamples.NPC_NiagaraExamples:Default Instance",
+				"object":
+				{
+					"object_path": "/Game/NiagaraExamples/NPC_NiagaraExamples.NPC_NiagaraExamples:Default Instance",
+					"class_path": "/Script/Niagara.NiagaraParameterCollectionInstance",
+					"properties": [
+						{
+							"name": "Collection",
+							"type": "TObjectPtr<UNiagaraParameterCollection>",
+							"editable": true,
+							"object_path": "/Game/NiagaraExamples/NPC_NiagaraExamples.NPC_NiagaraExamples",
+							"depth_limited": false
+						},
+						{
+							"name": "OverridenParameters",
+							"type": "TArray",
+							"editable": false,
+							"element_count": 0,
+							"elements": [],
+							"elements_truncated": false
+						},
+						{
+							"name": "ParameterStorage",
+							"type": "FNiagaraParameterStore",
+							"editable": false,
+							"value_text": "(SortedParameterOffsets=((Offset=24,Name=\"NPC.NPC_NiagaraExamples.EmissiveAutoExposureCompensationMix\",TypeDefHandle=(RegisteredTypeIndex=99)),(Offset=28,Name=\"NPC.NPC_NiagaraExamples.EmissiveExposureCompensation (EV/Stops)\",TypeDefHandle=(RegisteredTypeIndex=99)),(Offset=0,Name=\"NPC.NPC_NiagaraExamples.WindDirection\",TypeDefHandle=(RegisteredTypeIndex=104)),(Offset=12,Name=\"NPC.NPC_NiagaraExamples.WindStrength\",TypeDefHandle=(RegisteredTypeIndex=99)),(Offset=20,Name=\"NPC.NPC_NiagaraExamples.WindTurbulenceFrequency\",TypeDefHandle=(RegisteredTypeIndex=99)),(Offset=16,Name=\"NPC.NPC_NiagaraExamples.WindTurbulenceScale\",TypeDefHandle=(RegisteredTypeIndex=99))),ParameterData=(0,0,128,191,0,0,128,191,0,0,0,0,0,0,72,66,0,0,128,62,0,0,128,63,0,0,0,0,0,0,0,0))",
+							"text_truncated": false
+						}
+					],
+					"property_count": 3,
+					"properties_truncated": false,
+					"budget_exhausted": false
+				},
+				"depth_limited": false
+			},
+			{
+				"name": "CompileId",
+				"type": "FGuid",
+				"editable": false,
+				"value_text": "FBFB53AC482CC06B8710A1A19A6DE5DC",
+				"text_truncated": false
+			}
+		],
+		"property_count": 5,
+		"properties_truncated": false,
+		"budget_exhausted": false
+	},
+	"configuration_budget_exhausted": false,
+	"value_scope": "Serialized asset configuration, not runtime values or subscription propagation."
+}

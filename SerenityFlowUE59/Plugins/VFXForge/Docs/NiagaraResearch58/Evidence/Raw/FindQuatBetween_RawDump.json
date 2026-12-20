@@ -1,0 +1,242 @@
+{
+  "success": true,
+  "script_path": "/Niagara/Functions/Rotation/FindQuatBetween.FindQuatBetween",
+  "script_name": "FindQuatBetween",
+  "usage": "Function",
+  "usage_id": "00000000000000000000000000000000",
+  "last_compile_status": "NCS_Unknown",
+  "vm_executable_valid": false,
+  "graph_fingerprint_md5": "642c477d59ca72e73152eca5b58ea9f4",
+  "node_count": 4,
+  "returned_node_count": 4,
+  "returned_pin_total": 8,
+  "custom_hlsl_node_count": 1,
+  "max_nodes": 1024,
+  "max_pins_per_node": 256,
+  "nodes_truncated": false,
+  "called_scripts": [],
+  "nodes": [
+    {
+      "index": 0,
+      "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+      "class": "NiagaraNodeOutput",
+      "title": "Output Function",
+      "editor_x": 448,
+      "editor_y": -496,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "output_usage": "Function",
+      "output_usage_id": "00000000000000000000000000000000",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "E3F0053640E7D3810365AA94A88415FD",
+          "name": "NewOutput",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "Quat4f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A25A2A4455E3C692D3322A954DF887F",
+              "pin_id": "12A380004C38544BFE5DE8B3A8C6D666",
+              "pin_name": "Result"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "node_guid": "07E422E74A17B0297B0436A0D15FB696",
+      "class": "NiagaraNodeInput",
+      "title": "From",
+      "editor_x": -688,
+      "editor_y": -496,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "input_variable_name": "From",
+      "input_variable_type": "Vector3f",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "872022DB4D1FA34E594BCB92EF7F44F0",
+          "name": "Input",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A25A2A4455E3C692D3322A954DF887F",
+              "pin_id": "6706309E49D25C2BC5004A8361FDFD68",
+              "pin_name": "From"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "node_guid": "966FF4EF4B14D9B9F9D453A2ED2601E4",
+      "class": "NiagaraNodeInput",
+      "title": "To",
+      "editor_x": -672,
+      "editor_y": -416,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "input_variable_name": "To",
+      "input_variable_type": "Vector3f",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "9CB4DFA64A466BA02ED726A0574C3222",
+          "name": "Input",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A25A2A4455E3C692D3322A954DF887F",
+              "pin_id": "76A0953744A2E60846F2D0B3106B24AB",
+              "pin_name": "To"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "node_guid": "5A25A2A4455E3C692D3322A954DF887F",
+      "class": "NiagaraNodeCustomHlsl",
+      "title": "Custom Hlsl",
+      "editor_x": -64,
+      "editor_y": -496,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "function_name": "Custom Hlsl",
+      "custom_hlsl": "// From UE::Math::FindBetween_Helper()\r\nconst float NormAB = sqrt(dot(From, From) * dot(To, To));\r\n\r\nfloat W = NormAB + dot(From, To);\r\nfloat4 ValidResult = float4(cross(From, To), W);\r\nfloat4 FallbackX = float4(-From.z, 0.0f, From.x, 0.0f);\r\nfloat4 FallbackY = float4(0.0f, -From.z, From.y, 0.0f);\r\nfloat4 Identity = float4(0.0f, 0.0f, 0.0f, 1.0f);\r\n\r\nconst float Epsilon = 1e-6f;\r\n\r\nif (abs(From.x) > abs(From.y))\r\n{\r\n    Result = FallbackX;\r\n}\r\nelse \r\n{\r\n    Result = FallbackY;\r\n}\r\n\r\nif (W >= 1e-6f * NormAB)\r\n{\r\n    Result = ValidResult;\r\n}\r\n\r\nif (NormAB < Epsilon)\r\n{\r\n    Result = Identity;\r\n}\r\nelse\r\n{\r\n    // normalize the quat before returning\r\n    Result = normalize(Result);\r\n}",
+      "custom_hlsl_md5": "cc15eb7bdb5bbf8a426701ea2d0331b5",
+      "script_usage": "Function",
+      "pin_count": 5,
+      "returned_pin_count": 5,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "6706309E49D25C2BC5004A8361FDFD68",
+          "name": "From",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "Vector3f",
+          "default_value": "0.000,0.000,0.000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "07E422E74A17B0297B0436A0D15FB696",
+              "pin_id": "872022DB4D1FA34E594BCB92EF7F44F0",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "76A0953744A2E60846F2D0B3106B24AB",
+          "name": "To",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "Vector3f",
+          "default_value": "0.000,0.000,0.000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "966FF4EF4B14D9B9F9D453A2ED2601E4",
+              "pin_id": "9CB4DFA64A466BA02ED726A0574C3222",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "12A380004C38544BFE5DE8B3A8C6D666",
+          "name": "Result",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "Quat4f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+              "pin_id": "E3F0053640E7D3810365AA94A88415FD",
+              "pin_name": "NewOutput"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "pin_id": "30785400417BA5D37914AD93FA2D2374",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 4,
+          "pin_id": "753A3DA94E1CFBCA64903CBBB9875DD4",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        }
+      ]
+    }
+  ]
+}

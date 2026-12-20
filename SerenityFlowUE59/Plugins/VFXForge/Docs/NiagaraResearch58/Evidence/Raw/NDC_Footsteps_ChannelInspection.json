@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "kind": "data_channel",
+  "asset_path": "/Game/NiagaraExamples/FX_NDC/NDC_Footsteps.NDC_Footsteps",
+  "package_dirty": false,
+  "configuration": {
+    "object_path": "/Game/NiagaraExamples/FX_NDC/NDC_Footsteps.NDC_Footsteps",
+    "class_path": "/Script/Niagara.NiagaraDataChannelAsset",
+    "properties": [
+      {
+        "name": "DataChannel",
+        "type": "TObjectPtr<UNiagaraDataChannel>",
+        "editable": true,
+        "object_path": "/Game/NiagaraExamples/FX_NDC/NDC_Footsteps.NDC_Footsteps:NiagaraDataChannel_GameplayBurst_0",
+        "object": {
+          "object_path": "/Game/NiagaraExamples/FX_NDC/NDC_Footsteps.NDC_Footsteps:NiagaraDataChannel_GameplayBurst_0",
+          "class_path": "/Script/Niagara.NiagaraDataChannel_GameplayBurst",
+          "properties": [
+            {
+              "name": "CellSize",
+              "type": "FVector",
+              "editable": true,
+              "value_text": "(X=2500.000000,Y=2500.000000,Z=2500.000000)",
+              "text_truncated": false
+            },
+            {
+              "name": "SystemBoundsPadding",
+              "type": "FVector",
+              "editable": true,
+              "value_text": "(X=250.000000,Y=250.000000,Z=250.000000)",
+              "text_truncated": false
+            },
+            {
+              "name": "AttachmentSettings",
+              "type": "FNDCGameplayBurstAttachmentSettings",
+              "editable": true,
+              "value_text": "(SpeedThreshold=-1.000000,GameplayTags=())",
+              "text_truncated": false
+            },
+            {
+              "name": "DefaultSystemToSpawn",
+              "type": "TObjectPtr<UObject>",
+              "editable": true,
+              "object_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps",
+              "depth_limited": false
+            },
+            {
+              "name": "ChannelVariables",
+              "type": "TArray",
+              "editable": true,
+              "element_count": 8,
+              "elements": [
+                {
+                  "value_text": "(Version=65FA1B0B4E1A4C6F15C2428DDAD84B5B,Name=\"Position\",TypeDefHandle=(RegisteredTypeIndex=107))",
+                  "text_truncated": false
+                },
+                {
+                  "value_text": "(Version=A7096B654B52D155943161868F3DE501,Name=\"Normal\",TypeDefHandle=(RegisteredTypeIndex=90))",
+                  "text_truncated": false
+                },
+                {
+                  "value_text": "(Version=C75B0B054167AB388265A0B42B4149C8,Name=\"SurfaceType\",TypeDefHandle=(RegisteredTypeIndex=101))",
+                  "text_truncated": false
+                },
+                {
+                  "value_text": "(Version=1F396FFD4ABC34A1400B25B04D3BE9DC,Name=\"Distance\",TypeDefHandle=(RegisteredTypeIndex=93))",
+                  "text_truncated": false
+                },
+                {
+                  "value_text": "(Version=9FFD232741E959FFD402E68B0F07E6B8,Name=\"Facing\",TypeDefHandle=(RegisteredTypeIndex=90))",
+                  "text_truncated": false
+                },
+                {
+                  "value_text": "(Version=E4C206AF4AF7C8AF09BEBF8FD2D9AE62,Name=\"FootstepType\",TypeDefHandle=(RegisteredTypeIndex=101))",
+                  "text_truncated": false
+                },
+                {
+                  "value_text": "(Version=E4654E4940F0E4FA9D15C58AFE42DA5F,Name=\"Velocity\",TypeDefHandle=(RegisteredTypeIndex=90))",
+                  "text_truncated": false
+                },
+                {
+                  "value_text": "(Version=8B14B1624E4EC929DB177DA989268E3F,Name=\"Color\",TypeDefHandle=(RegisteredTypeIndex=106))",
+                  "text_truncated": false
+                }
+              ],
+              "elements_truncated": false
+            },
+            {
+              "name": "bKeepPreviousFrameData",
+              "type": "bool",
+              "editable": true,
+              "value_text": "True",
+              "text_truncated": false
+            },
+            {
+              "name": "bEnforceTickGroupReadWriteOrder",
+              "type": "bool",
+              "editable": true,
+              "value_text": "False",
+              "text_truncated": false
+            },
+            {
+              "name": "FinalWriteTickGroup",
+              "type": "TEnumAsByte<ETickingGroup>",
+              "editable": true,
+              "value_text": "TG_EndPhysics",
+              "text_truncated": false
+            },
+            {
+              "name": "VersionGuid",
+              "type": "FGuid",
+              "editable": false,
+              "value_text": "E7AAC07247CB49AF979151AB4782E4C1",
+              "text_truncated": false
+            }
+          ],
+          "property_count": 9,
+          "properties_truncated": false,
+          "budget_exhausted": false
+        },
+        "depth_limited": false
+      }
+    ],
+    "property_count": 1,
+    "properties_truncated": false,
+    "budget_exhausted": false
+  },
+  "configuration_budget_exhausted": false,
+  "value_scope": "Serialized asset configuration, not runtime values or subscription propagation.",
+  "has_channel_implementation": true
+}

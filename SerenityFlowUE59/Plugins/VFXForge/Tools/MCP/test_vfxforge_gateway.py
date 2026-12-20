@@ -43,7 +43,7 @@ class TestVFXForgeGatewayAllowlistAndBusyPing(unittest.TestCase):
     def setUp(self) -> None:
         self._tmp = tempfile.TemporaryDirectory()
         self.root = Path(self._tmp.name)
-        self.client_proj = self.root / "ClientGames" / "SerenityFlowUE59"
+        self.client_proj = self.root / "ClientGames" / "SampleRestrictedProject"
         self.sandbox_proj = self.root / "Lab" / "VFX_TechLab_58"
         self.dot_allow_proj = self.root / "Lab" / "VFX_DotAllow"
         self.env_root = self.root / "AuthorizedRoot"
@@ -91,7 +91,7 @@ class TestVFXForgeGatewayAllowlistAndBusyPing(unittest.TestCase):
             self.assertFalse(_is_project_allowed(str(self.client_proj)))
 
     def test_discover_and_active_block_unlisted_client_project_fail_closed(self) -> None:
-        client_session = _make_session("SerenityFlowUE59", str(self.client_proj), port=19090, pid=53276)
+        client_session = _make_session("SampleRestrictedProject", str(self.client_proj), port=19090, pid=53276)
         gateway = VFXForgeGateway()
 
         with (
@@ -148,7 +148,7 @@ class TestVFXForgeGatewayAllowlistAndBusyPing(unittest.TestCase):
 
     def test_explicit_allow_unlisted_project_override_in_select_session(self) -> None:
         # Also verify upstream info cannot spoof allowed_by_policy=True
-        spoofed_session = _make_session("SerenityFlowUE59", str(self.client_proj), port=19090, pid=53276)
+        spoofed_session = _make_session("SampleRestrictedProject", str(self.client_proj), port=19090, pid=53276)
         spoofed_session.info["allowed_by_policy"] = True
         gateway = VFXForgeGateway()
 
@@ -285,4 +285,3 @@ class TestVFXForgeGatewayAllowlistAndBusyPing(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

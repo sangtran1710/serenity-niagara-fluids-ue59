@@ -30,14 +30,44 @@ function Find-UE59Root {
             }
         } catch {}
     }
-    # Check Windows Registry custom builds / installs
-    foreach ($regPath in @("HKLM:\SOFTWARE\EpicGames\Unreal Engine\5.9", "HKCU:\SOFTWARE\EpicGames\Unreal Engine")) {
+    # Check Windows Registry custom builds / installs (Note: Epic uses "Epic Games" with space for Builds)
+    if (Test-Path "HKCU:\Software\Epic Games\Unreal Engine\Builds") {
+        try {
+            $builds = Get-ItemProperty "HKCU:\Software\Epic Games\Unreal Engine\Builds"
+            if ($builds.'5.9') { $candidates = @($builds.'5.9') + $candidates }
+            foreach ($prop in $builds.PSObject.Properties) {
+                if ($prop.Name -notlike "PS*" -and $prop.Value -is [string]) {
+                    $verFile = Join-Path $prop.Value "Engine\Build\Build.version"
+                    if (Test-Path $verFile) {
+                        $verJson = Get-Content $verFile -Raw | ConvertFrom-Json
+                        if ($verJson.MajorVersion -eq 5 -and $verJson.MinorVersion -eq 9) {
+                            $candidates += $prop.Value
+                        }
+                    }
+                }
+            }
+        } catch {}
+    }
+    foreach ($regPath in @("HKLM:\SOFTWARE\EpicGames\Unreal Engine\5.9", "HKLM:\SOFTWARE\Epic Games\Unreal Engine\5.9", "HKCU:\SOFTWARE\EpicGames\Unreal Engine")) {
         if (Test-Path $regPath) {
             try {
                 $props = Get-ItemProperty $regPath
                 if ($props.InstalledDirectory) { $candidates += $props.InstalledDirectory }
             } catch {}
         }
+    }
+    # Scan top-level and 1-level-deep folders on local fixed drives for UE_5.9
+    foreach ($drv in (Get-PSDrive -PSProvider FileSystem | Where-Object { $_.Root -match '^[A-Z]:\\$' })) {
+        $candidates += (Join-Path $drv.Root "UE_5.9")
+        $candidates += (Join-Path $drv.Root "Epic Games\UE_5.9")
+        try {
+            Get-ChildItem $drv.Root -Directory -ErrorAction SilentlyContinue | ForEach-Object {
+                $sub = Join-Path $_.FullName "UE_5.9"
+                if (Test-Path (Join-Path $sub "Engine\Binaries\Win64\UnrealEditor.exe")) {
+                    $candidates += $sub
+                }
+            }
+        } catch {}
     }
     foreach ($c in $candidates) {
         if ($c -and (Test-Path (Join-Path $c "Engine\Binaries\Win64\UnrealEditor.exe"))) {
@@ -74,16 +104,28 @@ Write-Host "[1/3] Found Unreal Engine 5.9 at: $ResolvedUE" -ForegroundColor Cyan
 # Ensure VFXForge binary exists for UE 5.9 (or build it cleanly via RunUAT BuildPlugin / UBT)
 $PluginDll = Join-Path $HandoffRoot "SerenityFlowUE59\Plugins\VFXForge\Binaries\Win64\UnrealEditor-VFXForge.dll"
 if ((-not $SkipPluginBuild) -and (Test-Path $PluginFile) -and (-not (Test-Path $PluginDll))) {
-    Write-Host "[2/3] Compiling VFXForge Editor MCP Plugin for UE 5.9..." -ForegroundColor Yellow
-    $TmpPkg = Join-Path $HandoffRoot "_tmp_vfxforge_ue59_build"
-    if (Test-Path $TmpPkg) { Remove-Item -Recurse -Force $TmpPkg }
-    & $RunUAT BuildPlugin -Plugin="$PluginFile" -Package="$TmpPkg" -TargetPlatforms=Win64 -Rocket
-    if ($LASTEXITCODE -eq 0 -and (Test-Path (Join-Path $TmpPkg "Binaries\Win64"))) {
-        $DestBin = Join-Path $HandoffRoot "SerenityFlowUE59\Plugins\VFXForge\Binaries"
-        if (Test-Path $DestBin) { Remove-Item -Recurse -Force $DestBin }
-        Copy-Item -Recurse -Force (Join-Path $TmpPkg "Binaries") $DestBin
-        Remove-Item -Recurse -Force $TmpPkg -ErrorAction SilentlyContinue
-        Write-Host "      VFXForge UE 5.9 compiled successfully!" -ForegroundColor Green
+    Write-Host "[2/3] Compiling VFXForge v1.3 Editor MCP Plugin for UE 5.9 (via UBT -NoUBA, sandbox-safe)..." -ForegroundColor Yellow
+    $DotnetExe = Join-Path $ResolvedUE "Engine\Binaries\ThirdParty\DotNet\8.0.412\win-x64\dotnet.exe"
+    if (-not (Test-Path $DotnetExe)) {
+        $DotnetFound = Get-ChildItem (Join-Path $ResolvedUE "Engine\Binaries\ThirdParty\DotNet") -Recurse -Filter "dotnet.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+        if ($DotnetFound) { $DotnetExe = $DotnetFound.FullName }
+    }
+    $UBTDll = Join-Path $ResolvedUE "Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll"
+    if ((Test-Path $DotnetExe) -and (Test-Path $UBTDll)) {
+        & $DotnetExe $UBTDll UnrealEditor Win64 Development "-Project=$UProject" -NoUBA -WaitMutex
+    } else {
+        $TmpPkg = Join-Path $HandoffRoot "_tmp_vfxforge_ue59_build"
+        if (Test-Path $TmpPkg) { Remove-Item -Recurse -Force $TmpPkg }
+        & $RunUAT BuildPlugin -Plugin="$PluginFile" -Package="$TmpPkg" -TargetPlatforms=Win64 -Rocket -NoUBA
+        if ($LASTEXITCODE -eq 0 -and (Test-Path (Join-Path $TmpPkg "Binaries\Win64"))) {
+            $DestBin = Join-Path $HandoffRoot "SerenityFlowUE59\Plugins\VFXForge\Binaries"
+            if (Test-Path $DestBin) { Remove-Item -Recurse -Force $DestBin }
+            Copy-Item -Recurse -Force (Join-Path $TmpPkg "Binaries") $DestBin
+            Remove-Item -Recurse -Force $TmpPkg -ErrorAction SilentlyContinue
+        }
+    }
+    if ($LASTEXITCODE -eq 0 -and (Test-Path $PluginDll)) {
+        Write-Host "      VFXForge v1.3 (UE 5.9) compiled successfully!" -ForegroundColor Green
     } else {
         Write-Warning "VFXForge C++ compile failed or Visual Studio C++ toolchain not installed. Disabling VFXForge in .uproject so UE 5.9 opens cleanly with stock PythonScriptPlugin."
         $upObj = Get-Content $UProject -Raw | ConvertFrom-Json

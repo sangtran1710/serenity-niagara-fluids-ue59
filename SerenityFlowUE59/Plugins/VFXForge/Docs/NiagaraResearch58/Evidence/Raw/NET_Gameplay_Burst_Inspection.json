@@ -1,0 +1,281 @@
+{
+  "success": true,
+  "asset_path": "/Game/NiagaraExamples/EffectTypes/NET_Gameplay_Burst.NET_Gameplay_Burst",
+  "update_frequency": "SpawnOnly",
+  "cull_reaction": "DeactivateImmediate",
+  "allow_culling_for_local_players": true,
+  "significance_handler_class": "/Script/Niagara.NiagaraSignificanceHandlerAge",
+  "system_scalability": {
+    "settings": [
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -31
+        },
+        "bCullByDistance": true,
+        "bCullMaxInstanceCount": false,
+        "bCullPerSystemMaxInstanceCount": false,
+        "maxDistance": 15000,
+        "maxInstances": 0,
+        "maxSystemInstances": 0,
+        "cullProxyMode": "None",
+        "maxSystemProxies": 32,
+        "visibilityCulling": {
+          "bCullWhenNotRendered": false,
+          "bCullByViewFrustum": false,
+          "bAllowPreCullingByViewFrustum": false,
+          "maxTimeOutsideViewFrustum": 0,
+          "maxTimeWithoutRender": 1
+        },
+        "budgetScaling": {
+          "bCullByGlobalBudget": false,
+          "bScaleMaxDistanceByGlobalBudgetUse": false,
+          "bScaleMaxInstanceCountByGlobalBudgetUse": false,
+          "bScaleSystemInstanceCountByGlobalBudgetUse": false,
+          "maxGlobalBudgetUsage": 1,
+          "maxDistanceScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxSystemInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          }
+        }
+      },
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -30
+        },
+        "bCullByDistance": true,
+        "bCullMaxInstanceCount": false,
+        "bCullPerSystemMaxInstanceCount": false,
+        "maxDistance": 20000,
+        "maxInstances": 0,
+        "maxSystemInstances": 0,
+        "cullProxyMode": "None",
+        "maxSystemProxies": 32,
+        "visibilityCulling": {
+          "bCullWhenNotRendered": false,
+          "bCullByViewFrustum": false,
+          "bAllowPreCullingByViewFrustum": false,
+          "maxTimeOutsideViewFrustum": 0,
+          "maxTimeWithoutRender": 1
+        },
+        "budgetScaling": {
+          "bCullByGlobalBudget": false,
+          "bScaleMaxDistanceByGlobalBudgetUse": false,
+          "bScaleMaxInstanceCountByGlobalBudgetUse": false,
+          "bScaleSystemInstanceCountByGlobalBudgetUse": false,
+          "maxGlobalBudgetUsage": 1,
+          "maxDistanceScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxSystemInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          }
+        }
+      },
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -28
+        },
+        "bCullByDistance": true,
+        "bCullMaxInstanceCount": false,
+        "bCullPerSystemMaxInstanceCount": false,
+        "maxDistance": 30000,
+        "maxInstances": 0,
+        "maxSystemInstances": 0,
+        "cullProxyMode": "None",
+        "maxSystemProxies": 32,
+        "visibilityCulling": {
+          "bCullWhenNotRendered": false,
+          "bCullByViewFrustum": false,
+          "bAllowPreCullingByViewFrustum": false,
+          "maxTimeOutsideViewFrustum": 0,
+          "maxTimeWithoutRender": 1
+        },
+        "budgetScaling": {
+          "bCullByGlobalBudget": false,
+          "bScaleMaxDistanceByGlobalBudgetUse": false,
+          "bScaleMaxInstanceCountByGlobalBudgetUse": false,
+          "bScaleSystemInstanceCountByGlobalBudgetUse": false,
+          "maxGlobalBudgetUsage": 1,
+          "maxDistanceScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxSystemInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          }
+        }
+      },
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -24
+        },
+        "bCullByDistance": true,
+        "bCullMaxInstanceCount": false,
+        "bCullPerSystemMaxInstanceCount": false,
+        "maxDistance": 50000,
+        "maxInstances": 0,
+        "maxSystemInstances": 0,
+        "cullProxyMode": "None",
+        "maxSystemProxies": 32,
+        "visibilityCulling": {
+          "bCullWhenNotRendered": false,
+          "bCullByViewFrustum": false,
+          "bAllowPreCullingByViewFrustum": false,
+          "maxTimeOutsideViewFrustum": 0,
+          "maxTimeWithoutRender": 1
+        },
+        "budgetScaling": {
+          "bCullByGlobalBudget": false,
+          "bScaleMaxDistanceByGlobalBudgetUse": false,
+          "bScaleMaxInstanceCountByGlobalBudgetUse": false,
+          "bScaleSystemInstanceCountByGlobalBudgetUse": false,
+          "maxGlobalBudgetUsage": 1,
+          "maxDistanceScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxSystemInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          }
+        }
+      },
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -16
+        },
+        "bCullByDistance": false,
+        "bCullMaxInstanceCount": false,
+        "bCullPerSystemMaxInstanceCount": false,
+        "maxDistance": 0,
+        "maxInstances": 0,
+        "maxSystemInstances": 0,
+        "cullProxyMode": "None",
+        "maxSystemProxies": 32,
+        "visibilityCulling": {
+          "bCullWhenNotRendered": false,
+          "bCullByViewFrustum": false,
+          "bAllowPreCullingByViewFrustum": false,
+          "maxTimeOutsideViewFrustum": 1,
+          "maxTimeWithoutRender": 1
+        },
+        "budgetScaling": {
+          "bCullByGlobalBudget": false,
+          "bScaleMaxDistanceByGlobalBudgetUse": false,
+          "bScaleMaxInstanceCountByGlobalBudgetUse": false,
+          "bScaleSystemInstanceCountByGlobalBudgetUse": false,
+          "maxGlobalBudgetUsage": 1,
+          "maxDistanceScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          },
+          "maxSystemInstanceCountScaleByGlobalBudgetUse": {
+            "startX": 0.5,
+            "startY": 1,
+            "endX": 1,
+            "endY": 0.5
+          }
+        }
+      }
+    ]
+  },
+  "emitter_scalability": {
+    "settings": [
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -31
+        },
+        "bScaleSpawnCount": true,
+        "spawnCountScale": 0.30000001192092896
+      },
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -30
+        },
+        "bScaleSpawnCount": true,
+        "spawnCountScale": 0.6000000238418579
+      },
+      {
+        "platforms": {
+          "deviceProfileStates": [],
+          "cVarConditions": [],
+          "qualityLevelMask": -28
+        },
+        "bScaleSpawnCount": true,
+        "spawnCountScale": 0.800000011920929
+      }
+    ]
+  },
+  "validation_rule_classes": [],
+  "validation_rule_sets": [],
+  "package_dirty": false
+}

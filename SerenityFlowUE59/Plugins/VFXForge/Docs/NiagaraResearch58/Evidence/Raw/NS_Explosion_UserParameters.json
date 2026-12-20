@@ -1,0 +1,42 @@
+{
+	"success": true,
+	"asset_path": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion.NS_Explosion",
+	"total_parameter_count": 3,
+	"returned_parameter_count": 3,
+	"parameters": [
+		{
+			"name": "User.Decal Material",
+			"type": "MaterialInterface",
+			"value_supported": false,
+			"value": null,
+			"value_unsupported_reason": "Type is outside the readable set; use inspect_niagara_system for structure only."
+		},
+		{
+			"name": "User.Dirt Color",
+			"type": "LinearColor",
+			"value_supported": true,
+			"param_type": "color",
+			"value":
+			{
+				"r": 0.69999998807907104,
+				"g": 0.69999998807907104,
+				"b": 0.69999998807907104,
+				"a": 1
+			}
+		},
+		{
+			"name": "User.Smoke Color",
+			"type": "LinearColor",
+			"value_supported": true,
+			"param_type": "color",
+			"value":
+			{
+				"r": 0.5,
+				"g": 0.5,
+				"b": 0.5,
+				"a": 0.69999998807907104
+			}
+		}
+	],
+	"package_dirty": false
+}

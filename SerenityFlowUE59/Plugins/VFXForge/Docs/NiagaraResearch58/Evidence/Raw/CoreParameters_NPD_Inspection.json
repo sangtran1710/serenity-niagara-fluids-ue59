@@ -1,0 +1,1501 @@
+{
+	"success": true,
+	"kind": "parameter_definitions",
+	"asset_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters",
+	"package_dirty": false,
+	"configuration":
+	{
+		"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters",
+		"class_path": "/Script/NiagaraEditor.NiagaraParameterDefinitions",
+		"properties": [
+			{
+				"name": "bPromoteToTopInAddMenus",
+				"type": "bool",
+				"editable": true,
+				"value_text": "True",
+				"text_truncated": false
+			},
+			{
+				"name": "MenuSortOrder",
+				"type": "int32",
+				"editable": true,
+				"value_text": "2",
+				"text_truncated": false
+			},
+			{
+				"name": "ScriptVariables",
+				"type": "TArray",
+				"editable": false,
+				"element_count": 17,
+				"elements": [
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_9'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_9",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Binding",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "(Name=\"Engine.Emitter.SimulationPosition\")",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0,0,0,0,0,0,0,0,0),Name=\"Particles.Position\",TypeDefHandle=(RegisteredTypeIndex=107))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"F69505AD458C77B84AAFEE8956C964E2\", \"The position of the particle. This is its own type for LWC support.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=FFB6DEA2420ADD65594830ACD999C7C0)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0,0,0,0,0,0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "D9C7EF6249C9977A95A554A4C895C83B",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_4'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_4",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),Name=\"Particles.Color\",TypeDefHandle=(RegisteredTypeIndex=106))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"B4ADE0C44EF2C8C81194739FC6E4ECBC\", \"The color of the particle.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=AA5992FC4E4CFAD50951E2A7F5C54521)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "FD32DD1C419E7884970BFFA3326D95EB",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_2'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_2",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0,0,0,0,0,0,0,0,0),Name=\"Particles.Velocity\",TypeDefHandle=(RegisteredTypeIndex=104))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"41AF3FCB4EC2369F0BF21AB5FD536D62\", \"The velocity in cm/s of the particle.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=D6EBA2EA45E29195472549B9CC48354A)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0,0,0,0,0,0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "C8B7A9344FB5D0BF46EC0886D54B0617",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_38'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_38",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0),Name=\"Particles.VisibilityTag\",TypeDefHandle=(RegisteredTypeIndex=101))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"33C2741E436028B3656D2EA5516445B1\", \"Used for selecting renderers to use when rendering this particle. Without this, the particle will render in all renderers.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=97CF0BB6468F841433C41989B13313AF)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "E0350E544EE4B935BF8868ADB102D8F6",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_6'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_6",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0),Name=\"Particles.NormalizedAge\",TypeDefHandle=(RegisteredTypeIndex=99))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"AAF8B08F46862195289405B0BD5759BA\", \"The age in seconds divided by lifetime in seconds. Useful for animation as the value is between 0 and 1.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=BB23987142A1A7299DB64095CAF08772)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "92344CE6428C0E9A86DD6A9FB999747C",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_22'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_22",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0),Name=\"Particles.MaterialRandom\",TypeDefHandle=(RegisteredTypeIndex=99))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"2B154E2F42B135FFBAB5AFAC92F9B995\", \"Used to drive the Particle Random node in the Material Editor. Without this set, any Particle Randoms will get 0.0.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=3DE9550446D6BC6D161CAFB9E2A7422D)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "13BD25734BB7B5040E55FD9060D848D8",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_19'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_19",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0),Name=\"Particles.CameraOffset\",TypeDefHandle=(RegisteredTypeIndex=99))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"E47E67634B79AF317E642F8FCA28B713\", \"Used to offset position in the direction of the camera. The value is multiplied by the direction vector from the camera to the particle.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=A6D6E6DB4897FE531DD78796B9F6F3D5)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "48B0B7DF48375CB69F24DFB05125AFE2",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_0'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_0",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(255,255,255,255),Name=\"Particles.ComponentsEnabled\",TypeDefHandle=(RegisteredTypeIndex=102))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"32955B8843F67152E5DC38AB73EA9DBB\", \"Used to check if component rendering should be enabled on a per-particle basis. Without this, the each particle will spawn a component.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=7003E2974395CDEE9A9620B1300F3B86)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(255,255,255,255),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "F8DB33404D95A37DE8F61EBC81E24734",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_14'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_14",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),Name=\"Particles.DynamicMaterialParameter3\",TypeDefHandle=(RegisteredTypeIndex=105))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"0A93ABC941C4D441926E1FA193941543\", \"The 4-float vector used to send custom data to renderer.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=520C61E3441B116F895B158E40784620)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "0C9F0EDB40E90ACC0A0115AC93F9242B",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_11'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_11",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),Name=\"Particles.DynamicMaterialParameter\",TypeDefHandle=(RegisteredTypeIndex=105))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"AF2939F3425D0B8BAF68D09516C8B110\", \"The 4-float vector used to send custom data to renderer.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=35F092DA4325FDD5729495892293BA38)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "5D95365A47441743C6EB0C926EA69D24",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_12'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_12",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),Name=\"Particles.DynamicMaterialParameter1\",TypeDefHandle=(RegisteredTypeIndex=105))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"F2D18F5D43B4105B378742AC079D6CAF\", \"The 4-float vector used to send custom data to renderer.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=A73B3BDE4F509FE7E666EFAF9ECD0A4C)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "C7B282254AA0962F837563B647DC5F56",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_13'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_13",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),Name=\"Particles.DynamicMaterialParameter2\",TypeDefHandle=(RegisteredTypeIndex=105))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"F92278CD49297AB0831C80AE49BA8A10\", \"The 4-float vector used to send custom data to renderer.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=251904A249548525E6F6D2915F75D715)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,128,63,0,0,128,63,0,0,128,63,0,0,128,63),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "91211AE64E322B320CB3C2BF8E98204B",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_1'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_1",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,160,64),Name=\"Particles.Lifetime\",TypeDefHandle=(RegisteredTypeIndex=99))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"88FAD3CF4942E69C61C64D979120A8EE\", \"The lifetime of a particle in seconds.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=7B90A93F476FC1F4D8F680B66B74A621)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,160,64),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "0DE23A9540049875767A089E457C8947",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_5'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_5",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0),Name=\"Particles.UniqueID\",TypeDefHandle=(RegisteredTypeIndex=101))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"BA32D2D84136AEB77FAB2EA2EACB93A9\", \"A monotonically increasing integer for each new particle born in an individual emitter. Provides a stable unique ID for a particle inside if its own emitter. For a stable ID, across emitters inside of a system, enable Persistent IDs in the emitter properties, at which time a Particles.ID attribute is created which is a two integer struct which uniquely identifies every particle across all the emitters in a System.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=0D4F18D94E92C46409790895749F2871)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "1049D3AA4191E240B713158AC8EE469A",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_7'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_7",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(255,255,255,255,255,255,255,255),Name=\"Particles.ID\",TypeDefHandle=(RegisteredTypeIndex=96))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"25BCEA0D448B0848EA1ECA9B40EB9872\", \"Enabling Persistent IDs in the emitter properties allows for the creation of Particles.ID which is a two integer struct that uniquely identifies every particle across all the emitters in a System.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=AF208EEE4739F4C7A7761486341E0D57)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0,0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "FEC93E904C1CBDBFFE47ECA3D59C6235",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_8'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_8",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,128,63),Name=\"Particles.Mass\",TypeDefHandle=(RegisteredTypeIndex=99))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"1F09338F4D35C76074A719BBC6110181\", \"Mass is factored into the Solver Calculations (Solve Forces and Solve Rotational Forces) where forces are converted into a final velocity. The more massive a particle, the more force is required to move it. \"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=B9B204044C89C3B699D5A79A6FBF4B5D)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,128,63),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "2F1890364AA903689D44E88F5F3BD31D",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					},
+					{
+						"value_text": "/Script/NiagaraEditor.NiagaraScriptVariable'/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_3'",
+						"text_truncated": false,
+						"object":
+						{
+							"object_path": "/Niagara/ParameterDefinitions/CoreParameters.CoreParameters:NiagaraScriptVariable_3",
+							"class_path": "/Script/NiagaraEditor.NiagaraScriptVariable",
+							"properties": [
+								{
+									"name": "DefaultMode",
+									"type": "ENiagaraDefaultMode",
+									"editable": true,
+									"value_text": "Value",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultBinding",
+									"type": "FNiagaraScriptVariableBinding",
+									"editable": true,
+									"value_text": "()",
+									"text_truncated": false
+								},
+								{
+									"name": "Variable",
+									"type": "FNiagaraVariable",
+									"editable": false,
+									"value_text": "(VarData=(0,0,0,0),Name=\"Particles.Age\",TypeDefHandle=(RegisteredTypeIndex=99))",
+									"text_truncated": false
+								},
+								{
+									"name": "Metadata",
+									"type": "FNiagaraVariableMetaData",
+									"editable": true,
+									"value_text": "(Description=NSLOCTEXT(\"\", \"811D471D4BC2EB952A6EB0BC3A1D7512\", \"The age in seconds. Useful for tracking how long a particle\\'s been present in the scene.\"),DisplayUnit=Unspecified,InlineParameterColorOverride=(R=0.000000,G=0.000000,B=0.000000,A=0.000000),InlineParameterBoolOverride=(),EditCondition=(),VisibleCondition=(),WidgetCustomization=(MaxValue=1.000000,StepWidth=1.000000),VariableGuid=F70903BE4BF01E3DBF21299C94DC3CAE)",
+									"text_truncated": false
+								},
+								{
+									"name": "DefaultValueVariant",
+									"type": "FNiagaraVariant",
+									"editable": true,
+									"value_text": "(Bytes=(0,0,0,0),CurrentMode=Bytes)",
+									"text_truncated": false
+								},
+								{
+									"name": "StaticSwitchDefaultValue",
+									"type": "int32",
+									"editable": false,
+									"value_text": "0",
+									"text_truncated": false
+								},
+								{
+									"name": "bIsStaticSwitch",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								},
+								{
+									"name": "bSubscribedToParameterDefinitions",
+									"type": "bool",
+									"editable": false,
+									"value_text": "True",
+									"text_truncated": false
+								},
+								{
+									"name": "ChangeId",
+									"type": "FGuid",
+									"editable": false,
+									"value_text": "4DCF384841CAE92E25514B902C203373",
+									"text_truncated": false
+								},
+								{
+									"name": "bOverrideParameterDefinitionsDefaultValue",
+									"type": "bool",
+									"editable": false,
+									"value_text": "False",
+									"text_truncated": false
+								}
+							],
+							"property_count": 10,
+							"properties_truncated": false,
+							"budget_exhausted": false
+						},
+						"depth_limited": false
+					}
+				],
+				"elements_truncated": false
+			},
+			{
+				"name": "ExternalParameterDefinitionsSubscriptions",
+				"type": "TArray",
+				"editable": false,
+				"element_count": 0,
+				"elements": [],
+				"elements_truncated": false
+			},
+			{
+				"name": "UniqueId",
+				"type": "FGuid",
+				"editable": false,
+				"value_text": "A4F115694D187A73931CCBAF63A16F78",
+				"text_truncated": false
+			}
+		],
+		"property_count": 5,
+		"properties_truncated": false,
+		"budget_exhausted": false
+	},
+	"configuration_budget_exhausted": false,
+	"value_scope": "Serialized asset configuration, not runtime values or subscription propagation."
+}

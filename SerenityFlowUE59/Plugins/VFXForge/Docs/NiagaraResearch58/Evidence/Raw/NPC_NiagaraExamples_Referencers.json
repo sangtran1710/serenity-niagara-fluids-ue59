@@ -1,0 +1,252 @@
+{
+	"success": true,
+	"asset_package_name": "/Game/NiagaraExamples/NPC_NiagaraExamples",
+	"category": "package",
+	"query": "all",
+	"total_matches": 15,
+	"returned_count": 15,
+	"truncated": false,
+	"referencers": [
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion",
+			"package_name": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion.NS_Dirt_Explosion",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion_Medium",
+			"package_name": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion_Medium",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion_Medium.NS_Dirt_Explosion_Medium",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion_Small",
+			"package_name": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion_Small",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Explosions/NS_Dirt_Explosion_Small.NS_Dirt_Explosion_Small",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion",
+			"package_name": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion.NS_Explosion",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion_Medium",
+			"package_name": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion_Medium",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion_Medium.NS_Explosion_Medium",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion_Small",
+			"package_name": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion_Small",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Explosions/NS_Explosion_Small.NS_Explosion_Small",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Footstep/NS_Footstep_Fire",
+			"package_name": "/Game/NiagaraExamples/FX_Footstep/NS_Footstep_Fire",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Footstep/NS_Footstep_Fire.NS_Footstep_Fire",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Misc/NS_Fire",
+			"package_name": "/Game/NiagaraExamples/FX_Misc/NS_Fire",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Misc/NS_Fire.NS_Fire",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps_Fire",
+			"package_name": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps_Fire",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps_Fire.NS_NDC_Footsteps_Fire",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Impacts",
+			"package_name": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Impacts",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Impacts.NS_NDC_Impacts",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Smoke/NS_Chimney_Smoke",
+			"package_name": "/Game/NiagaraExamples/FX_Smoke/NS_Chimney_Smoke",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Smoke/NS_Chimney_Smoke.NS_Chimney_Smoke",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Smoke/NS_Smoke_Plume",
+			"package_name": "/Game/NiagaraExamples/FX_Smoke/NS_Smoke_Plume",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Smoke/NS_Smoke_Plume.NS_Smoke_Plume",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst",
+			"package_name": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Continuous",
+			"package_name": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Continuous",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Continuous.NS_Spark_Continuous",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		},
+		{
+			"identifier": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Concrete",
+			"package_name": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Concrete",
+			"object_name": "None",
+			"value_name": "None",
+			"primary_asset_id": "",
+			"category": "package",
+			"properties": [
+				"hard",
+				"game"
+			],
+			"strength": "hard",
+			"package_asset_count": 1,
+			"asset_path": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Concrete.NS_Impact_Concrete",
+			"class_path": "/Script/Niagara.NiagaraSystem"
+		}
+	],
+	"registry_is_loading": false
+}

@@ -1,0 +1,912 @@
+{
+  "success": true,
+  "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:ReadFromNDC",
+  "script_name": "ReadFromNDC",
+  "usage": "Module",
+  "usage_id": "00000000000000000000000000000000",
+  "last_compile_status": "NCS_Unknown",
+  "vm_executable_valid": false,
+  "graph_fingerprint_md5": "5e939f528024cbe1e55d8851a09d8579",
+  "node_count": 7,
+  "returned_node_count": 7,
+  "returned_pin_total": 40,
+  "custom_hlsl_node_count": 0,
+  "max_nodes": 512,
+  "max_pins_per_node": 128,
+  "nodes_truncated": false,
+  "called_scripts": [],
+  "nodes": [
+    {
+      "index": 0,
+      "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+      "class": "NiagaraNodeOutput",
+      "title": "Output Module",
+      "editor_x": 1152,
+      "editor_y": -96,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "output_usage": "Module",
+      "output_usage_id": "00000000000000000000000000000000",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "56EE0A53416C847EB072009C7845031E",
+          "name": "OutputMap",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "93589F764AAAC02BADCB47A77EC614B8",
+              "pin_name": "Dest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+      "class": "NiagaraNodeInput",
+      "title": "InputMap",
+      "editor_x": -624,
+      "editor_y": -96,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "input_variable_name": "InputMap",
+      "input_variable_type": "NiagaraParameterMap",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "34D05B1C45BB4050FF95298311BA0501",
+          "name": "Input",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+              "pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+              "pin_name": "Source"
+            },
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "F3921B7A4404E1D75DA04A861CA45D7E",
+              "pin_name": "Source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+      "class": "NiagaraNodeParameterMapGet",
+      "title": "Map Get",
+      "editor_x": -448,
+      "editor_y": 0,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "pin_count": 6,
+      "returned_pin_count": 6,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+          "name": "Source",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+              "pin_id": "34D05B1C45BB4050FF95298311BA0501",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+          "name": "Module.NDCRead",
+          "friendly_name": "Module.NDCRead",
+          "direction": "output",
+          "niagara_type": "NiagaraDataInterfaceDataChannelRead",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "6A4AB89E483D605466028D845593D455",
+              "pin_name": "DataChannel interface"
+            },
+            {
+              "node_guid": "006C1BDE4026A9F52F3845946871C9DC",
+              "pin_id": "7BF8FE4F4586BE1BA9F3E5A09BC77D41",
+              "pin_name": "DataChannel interface"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "C7B628F249368960D21A2388FEC791A3",
+          "name": "Engine.Emitter.ID",
+          "friendly_name": "Engine.Emitter.ID",
+          "direction": "output",
+          "niagara_type": "NiagaraEmitterID",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "006C1BDE4026A9F52F3845946871C9DC",
+              "pin_id": "2AF82B2A4D076441C2AB9184230E462B",
+              "pin_name": "Emitter ID"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "pin_id": "EED7963F45FF0022E4FEFB9C3C2528A3",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraDataInterfaceDataChannelRead",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 4,
+          "pin_id": "3DA6265941AE9CE76164E5B83C90958D",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 5,
+          "pin_id": "725A55924B62F9D924A15B8F848C6A38",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraEmitterID",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+      "class": "NiagaraNodeParameterMapSet",
+      "title": "Map Set",
+      "editor_x": 704,
+      "editor_y": -96,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "pin_count": 13,
+      "returned_pin_count": 13,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "F3921B7A4404E1D75DA04A861CA45D7E",
+          "name": "Source",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+              "pin_id": "34D05B1C45BB4050FF95298311BA0501",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "93589F764AAAC02BADCB47A77EC614B8",
+          "name": "Dest",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+              "pin_id": "56EE0A53416C847EB072009C7845031E",
+              "pin_name": "OutputMap"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "C89D9CAF4ECE6EE7DFE353AA9714DEFE",
+          "name": "StackContext.Module.Position",
+          "friendly_name": "StackContext.Module.Position",
+          "direction": "input",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "96D1602F4B70B08201E19EA513E84159",
+              "pin_name": "Position"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "pin_id": "CA673F584DE5C5DF999F6D86BFBB6F7E",
+          "name": "StackContext.Module.Normal",
+          "friendly_name": "StackContext.Module.Normal",
+          "direction": "input",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "F1E06D3D47550E4457A4EAA744661D4C",
+              "pin_name": "Normal"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "pin_id": "19BB59D0429D4CD5EA2356A22CE8EA79",
+          "name": "StackContext.Module.SurfaceType",
+          "friendly_name": "StackContext.Module.SurfaceType",
+          "direction": "input",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "5B3841504DA0B1EC2244F98FD3A6E4AA",
+              "pin_name": "SurfaceType"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "pin_id": "4957DF904E236C18056CEC8491D094A4",
+          "name": "StackContext.Module.Distance",
+          "friendly_name": "StackContext.Module.Distance",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "8D57844B4B1699AFBD1092B08EFEAB7E",
+              "pin_name": "Distance"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "pin_id": "B3CA6DF845C04EDEDD135F8BDC1250C3",
+          "name": "StackContext.Module.Facing",
+          "friendly_name": "StackContext.Module.Facing",
+          "direction": "input",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "DED5F3394C68FDFEC24E3EAE16CC9D0B",
+              "pin_name": "Facing"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "pin_id": "AD009DDA404A2C075D91568433A34C41",
+          "name": "StackContext.Module.FootstepType",
+          "friendly_name": "StackContext.Module.FootstepType",
+          "direction": "input",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "8AB0C44E4E238028D610FE860600B975",
+              "pin_name": "FootstepType"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "pin_id": "2054798F4FB37E77FD9459BA14AD2B19",
+          "name": "StackContext.Module.Velocity",
+          "friendly_name": "StackContext.Module.Velocity",
+          "direction": "input",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "73D81CD04FCFEFCDB153BF932139F69A",
+              "pin_name": "Velocity"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "pin_id": "27EB215E4C3EA1DF8A5E61A1A36C5C9E",
+          "name": "StackContext.Module.Color",
+          "friendly_name": "StackContext.Module.Color",
+          "direction": "input",
+          "niagara_type": "LinearColor",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "992630E94A85A57C653883A1CF951ACC",
+              "pin_name": "Color"
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "pin_id": "FC917BEF4B5067294ECB9092260592B4",
+          "name": "StackContext.Module.NDC Spawn Index",
+          "friendly_name": "StackContext.Module.NDC Spawn Index",
+          "direction": "input",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "006C1BDE4026A9F52F3845946871C9DC",
+              "pin_id": "9499ECFB4EE931DF4C0B0F80568236A5",
+              "pin_name": "NDC Spawn Index"
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "pin_id": "9EC452DA4FE74508FD058290CCFBA864",
+          "name": "StackContext.Module.NDC Spawn Count",
+          "friendly_name": "StackContext.Module.NDC Spawn Count",
+          "direction": "input",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "006C1BDE4026A9F52F3845946871C9DC",
+              "pin_id": "89EC024048F09F9E7CE60BB4D8D96748",
+              "pin_name": "NDC Spawn Count"
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "pin_id": "D1A31B28416B1C2DF09CBEB29E9C417B",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "node_guid": "A3D171FE477FEDCF6FF9768C8FB73CDC",
+      "class": "NiagaraNodeOp",
+      "title": "Execution Index",
+      "editor_x": -384,
+      "editor_y": 480,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "5D1D20224D65DD96A7881CBB71FDA946",
+          "name": "Result",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "006C1BDE4026A9F52F3845946871C9DC",
+              "pin_id": "F0EFC7524DE735811BB63BBC2780FB8D",
+              "pin_name": "Spawned Particle Exec Index"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "node_guid": "CA122CBD4415D615326A26B965007894",
+      "class": "NiagaraNodeFunctionCall",
+      "title": "Read",
+      "editor_x": 0,
+      "editor_y": 48,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "function_name": "Read",
+      "pin_count": 12,
+      "returned_pin_count": 12,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "6A4AB89E483D605466028D845593D455",
+          "name": "DataChannel interface",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraDataInterfaceDataChannelRead",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+              "pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+              "pin_name": "Module.NDCRead"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "B05906C14E2D8DC9F6F22B98E3DEEE3C",
+          "name": "Index",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "0",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "006C1BDE4026A9F52F3845946871C9DC",
+              "pin_id": "7CE304B3405624FB714E288E87A707E3",
+              "pin_name": "NDC Index"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "3D5BAD70453BC49C0607D5AAAD63B2B7",
+          "name": "Success",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraBool",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 3,
+          "pin_id": "96D1602F4B70B08201E19EA513E84159",
+          "name": "Position",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "C89D9CAF4ECE6EE7DFE353AA9714DEFE",
+              "pin_name": "StackContext.Module.Position"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "pin_id": "F1E06D3D47550E4457A4EAA744661D4C",
+          "name": "Normal",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "CA673F584DE5C5DF999F6D86BFBB6F7E",
+              "pin_name": "StackContext.Module.Normal"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "pin_id": "5B3841504DA0B1EC2244F98FD3A6E4AA",
+          "name": "SurfaceType",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "19BB59D0429D4CD5EA2356A22CE8EA79",
+              "pin_name": "StackContext.Module.SurfaceType"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "pin_id": "8D57844B4B1699AFBD1092B08EFEAB7E",
+          "name": "Distance",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "4957DF904E236C18056CEC8491D094A4",
+              "pin_name": "StackContext.Module.Distance"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "pin_id": "DED5F3394C68FDFEC24E3EAE16CC9D0B",
+          "name": "Facing",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "B3CA6DF845C04EDEDD135F8BDC1250C3",
+              "pin_name": "StackContext.Module.Facing"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "pin_id": "8AB0C44E4E238028D610FE860600B975",
+          "name": "FootstepType",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "AD009DDA404A2C075D91568433A34C41",
+              "pin_name": "StackContext.Module.FootstepType"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "pin_id": "73D81CD04FCFEFCDB153BF932139F69A",
+          "name": "Velocity",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "Vector3f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "2054798F4FB37E77FD9459BA14AD2B19",
+              "pin_name": "StackContext.Module.Velocity"
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "pin_id": "992630E94A85A57C653883A1CF951ACC",
+          "name": "Color",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "LinearColor",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "27EB215E4C3EA1DF8A5E61A1A36C5C9E",
+              "pin_name": "StackContext.Module.Color"
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "pin_id": "CE22BEC9473064DF47E0F7A96D397F7F",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "node_guid": "006C1BDE4026A9F52F3845946871C9DC",
+      "class": "NiagaraNodeFunctionCall",
+      "title": "Get NDCSpawn Data",
+      "editor_x": -144,
+      "editor_y": 400,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "function_name": "GetNDCSpawnData",
+      "pin_count": 6,
+      "returned_pin_count": 6,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "7BF8FE4F4586BE1BA9F3E5A09BC77D41",
+          "name": "DataChannel interface",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraDataInterfaceDataChannelRead",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+              "pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+              "pin_name": "Module.NDCRead"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "2AF82B2A4D076441C2AB9184230E462B",
+          "name": "Emitter ID",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraEmitterID",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+              "pin_id": "C7B628F249368960D21A2388FEC791A3",
+              "pin_name": "Engine.Emitter.ID"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "F0EFC7524DE735811BB63BBC2780FB8D",
+          "name": "Spawned Particle Exec Index",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "0",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "A3D171FE477FEDCF6FF9768C8FB73CDC",
+              "pin_id": "5D1D20224D65DD96A7881CBB71FDA946",
+              "pin_name": "Result"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "pin_id": "7CE304B3405624FB714E288E87A707E3",
+          "name": "NDC Index",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "CA122CBD4415D615326A26B965007894",
+              "pin_id": "B05906C14E2D8DC9F6F22B98E3DEEE3C",
+              "pin_name": "Index"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "pin_id": "9499ECFB4EE931DF4C0B0F80568236A5",
+          "name": "NDC Spawn Index",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "FC917BEF4B5067294ECB9092260592B4",
+              "pin_name": "StackContext.Module.NDC Spawn Index"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "pin_id": "89EC024048F09F9E7CE60BB4D8D96748",
+          "name": "NDC Spawn Count",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraInt32",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "9EC452DA4FE74508FD058290CCFBA864",
+              "pin_name": "StackContext.Module.NDC Spawn Count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

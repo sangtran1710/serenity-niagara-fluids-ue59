@@ -1,0 +1,767 @@
+{
+  "success": true,
+  "asset_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps",
+  "asset_name": "NS_NDC_Footsteps",
+  "system_fixed_bounds_enabled": false,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-100.000 Y=-100.000 Z=-100.000), Max=(X=100.000 Y=100.000 Z=100.000)",
+  "compile_outstanding": true,
+  "effect_type_path": "/Game/NiagaraExamples/EffectTypes/NET_Gameplay_Looping.NET_Gameplay_Looping",
+  "emitter_handle_count": 3,
+  "returned_emitter_count": 3,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [
+    {
+      "name": "Decal",
+      "handle_id": "7660F1564EC31BC199F87BB98EA35FBF",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Decal",
+      "instance_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Decal_0",
+      "local_space": false,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "CPUSim",
+      "interpolated_spawn_mode": "RunUpdateScript",
+      "calculate_bounds_mode": "Dynamic",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Decal_0.EmitterSpawnScript_2",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Decal_0.EmitterUpdateScript_3",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Decal_0.SpawnScript_0",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Decal_0.UpdateScript_1",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraDecalRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/NiagaraExamples/FX_Footstep/Materials/M_Footprint_Decal.M_Footprint_Decal"
+          ]
+        }
+      ],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 3,
+          "returned_module_count": 3,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnDirect",
+              "enabled": false,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:SpawnDirect"
+            },
+            {
+              "function_name": "SpawnConditional",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:SpawnConditional"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 4,
+          "returned_module_count": 4,
+          "modules": [
+            {
+              "function_name": "ReadFromNDC",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:ReadFromNDC"
+            },
+            {
+              "function_name": "SetVariables_001CA5CE4D0472ED06A1E788B333BD5D",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Decal_0.NiagaraScriptSource_1.NiagaraGraph_0.NiagaraNodeAssignment_0.SetVariables_001CA5CE4D0472ED06A1E788B333BD5D"
+            },
+            {
+              "function_name": "SetVariables_59C6D835491BE26037B62F816105138D",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Decal_0.NiagaraScriptSource_1.NiagaraGraph_0.NiagaraNodeAssignment_4.SetVariables_59C6D835491BE26037B62F816105138D"
+            },
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "Decal_Attributes",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Decal/Decal_Attributes.Decal_Attributes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Smoke",
+      "handle_id": "7E41771A4A2714B2F2F2A58C69395059",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Smoke",
+      "instance_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Smoke_1",
+      "local_space": false,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "RunUpdateScript",
+      "calculate_bounds_mode": "Dynamic",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Smoke_1.EmitterSpawnScript_2",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Smoke_1.EmitterUpdateScript_3",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Smoke_1.SpawnScript_0",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Smoke_1.UpdateScript_1",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/NiagaraExamples/Materials/MI_SmokePuffLight_8x8.MI_SmokePuffLight_8x8"
+          ],
+          "material_path": "/Game/NiagaraExamples/Materials/MI_SmokePuffLight_8x8.MI_SmokePuffLight_8x8",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 8,
+            "y": 8
+          }
+        }
+      ],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnDirect",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:SpawnDirect"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 6,
+          "returned_module_count": 6,
+          "modules": [
+            {
+              "function_name": "ReadFromNDC",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:ReadFromNDC"
+            },
+            {
+              "function_name": "SetVariables_33E3F00A4959A4B341DB4AA0453BAD58",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Smoke_1.NiagaraScriptSource_1.NiagaraGraph_0.NiagaraNodeAssignment_0.SetVariables_33E3F00A4959A4B341DB4AA0453BAD58"
+            },
+            {
+              "function_name": "SetVariables_24C2328D49ADD59893C105923239BF30",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Smoke_1.NiagaraScriptSource_1.NiagaraGraph_0.NiagaraNodeAssignment_1.SetVariables_24C2328D49ADD59893C105923239BF30"
+            },
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            },
+            {
+              "function_name": "AddVelocity",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity"
+            },
+            {
+              "function_name": "AddVelocity001",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 8,
+          "returned_module_count": 8,
+          "modules": [
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "Drag",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Forces/Drag.Drag"
+            },
+            {
+              "function_name": "GravityForce",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Forces/GravityForce.GravityForce"
+            },
+            {
+              "function_name": "SolveForcesAndVelocity",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
+            },
+            {
+              "function_name": "SubUVAnimation",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/SubUV/V2/SubUVAnimation.SubUVAnimation"
+            },
+            {
+              "function_name": "ScaleColor",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Color/ScaleColor.ScaleColor"
+            },
+            {
+              "function_name": "ScaleSpriteSize",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Size/ScaleSpriteSize.ScaleSpriteSize"
+            },
+            {
+              "function_name": "CameraOffset",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Camera/CameraOffset.CameraOffset"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Debris",
+      "handle_id": "02D927814C1B8C4219236290AEB13E74",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Debris",
+      "instance_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3",
+      "local_space": false,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Dynamic",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3.EmitterSpawnScript_3",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3.EmitterUpdateScript_4",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3.SpawnScript_1",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3.UpdateScript_2",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraMeshRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/NiagaraExamples/StaticMesh/Concrete_Rubble_uc1iccejw/MI_Concrete_Rubble_uc1iccejw_1K.MI_Concrete_Rubble_uc1iccejw_1K",
+            "/Game/NiagaraExamples/StaticMesh/Concrete_Rubble_uc1jagbjw/MI_Concrete_Rubble_uc1jagbjw_1K.MI_Concrete_Rubble_uc1jagbjw_1K",
+            "/Game/NiagaraExamples/StaticMesh/Concrete_Rubble_uc1jagnjw/MI_Concrete_Rubble_uc1jagnjw_1K.MI_Concrete_Rubble_uc1jagnjw_1K"
+          ],
+          "facing_mode": "Default",
+          "override_materials": false,
+          "meshes": [
+            {
+              "mesh_path": "/Game/NiagaraExamples/StaticMesh/S_Concrete_Rubble_uc1iccejw.S_Concrete_Rubble_uc1iccejw",
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "pivot_offset": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation": "R(0)"
+            },
+            {
+              "mesh_path": "/Game/NiagaraExamples/StaticMesh/S_Concrete_Rubble_uc1jagbjw.S_Concrete_Rubble_uc1jagbjw",
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "pivot_offset": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation": "R(0)"
+            },
+            {
+              "mesh_path": "/Game/NiagaraExamples/StaticMesh/S_Concrete_Rubble_uc1jagnjw.S_Concrete_Rubble_uc1jagnjw",
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "pivot_offset": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation": "R(0)"
+            }
+          ],
+          "explicit_material_overrides": []
+        }
+      ],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnConditional",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:SpawnConditional"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 9,
+          "returned_module_count": 9,
+          "modules": [
+            {
+              "function_name": "ReadFromNDC",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:ReadFromNDC"
+            },
+            {
+              "function_name": "SetVariables_C5305B7F46456D8DDF9695B9169849B2",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3.NiagaraScriptSource_2.NiagaraGraph_0.NiagaraNodeAssignment_5.SetVariables_C5305B7F46456D8DDF9695B9169849B2"
+            },
+            {
+              "function_name": "SetVariables_EF4395E14EFBCBDFF19E03B8DA78A844",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3.NiagaraScriptSource_2.NiagaraGraph_0.NiagaraNodeAssignment_4.SetVariables_EF4395E14EFBCBDFF19E03B8DA78A844"
+            },
+            {
+              "function_name": "SetVariables_554DF5A14921D8C106A834AA9A18D6A4",
+              "enabled": true,
+              "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:Debris_3.NiagaraScriptSource_2.NiagaraGraph_0.NiagaraNodeAssignment_2.SetVariables_554DF5A14921D8C106A834AA9A18D6A4"
+            },
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            },
+            {
+              "function_name": "ShapeLocation",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Location/V2/ShapeLocation.ShapeLocation"
+            },
+            {
+              "function_name": "AddVelocity",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity"
+            },
+            {
+              "function_name": "AddVelocity001",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity"
+            },
+            {
+              "function_name": "InitialMeshOrientation",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Orientation/V3/InitialMeshOrientation.InitialMeshOrientation"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 7,
+          "returned_module_count": 7,
+          "modules": [
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "Drag",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Forces/Drag.Drag"
+            },
+            {
+              "function_name": "GravityForce",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Forces/GravityForce.GravityForce"
+            },
+            {
+              "function_name": "Collision",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Collision/Collision.Collision"
+            },
+            {
+              "function_name": "SolveForcesAndVelocity",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
+            },
+            {
+              "function_name": "UpdateMeshOrientation",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Orientation/V3/UpdateMeshOrientation.UpdateMeshOrientation"
+            },
+            {
+              "function_name": "ScaleMeshSize",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Size/ScaleMeshSize.ScaleMeshSize"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "system_stages": [
+    {
+      "stage": "SystemSpawn",
+      "usage": "SystemSpawnScript",
+      "module_count": 0,
+      "returned_module_count": 0,
+      "modules": []
+    },
+    {
+      "stage": "SystemUpdate",
+      "usage": "SystemUpdateScript",
+      "module_count": 3,
+      "returned_module_count": 3,
+      "modules": [
+        {
+          "function_name": "SystemState",
+          "enabled": true,
+          "script_path": "/Niagara/Modules/System/SystemState.SystemState"
+        },
+        {
+          "function_name": "SetVariables_ABF93BFB42F53036DED05294DAE8158B",
+          "enabled": true,
+          "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:SystemSpawnScript.SystemScriptSource.SystemScriptGraph.NiagaraNodeAssignment_0.SetVariables_ABF93BFB42F53036DED05294DAE8158B"
+        },
+        {
+          "function_name": "CompleteIfUnused",
+          "enabled": true,
+          "script_path": "/Niagara/Modules/System/CompleteIfUnused.CompleteIfUnused"
+        }
+      ]
+    }
+  ],
+  "returned_module_total": 46,
+  "max_modules": 200,
+  "hard_max_modules": 500,
+  "modules_truncated": false,
+  "exposed_parameter_count": 13,
+  "exposed_parameters": [
+    {
+      "name": "User.Debris Color Gain",
+      "type": "LinearColor",
+      "default_value": {
+        "r": 0.34375,
+        "g": 0.34375,
+        "b": 0.34375,
+        "a": 1
+      },
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Debris Count Max",
+      "type": "NiagaraInt32",
+      "default_value": 20,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Debris Count Min",
+      "type": "NiagaraInt32",
+      "default_value": 15,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Debris Size",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Directional Speed",
+      "type": "NiagaraFloat",
+      "default_value": 1.5,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Lifetime Scale",
+      "type": "NiagaraFloat",
+      "default_value": 3,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Smoke Color",
+      "type": "LinearColor",
+      "default_value": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 0.5
+      },
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Spark Burst Probability",
+      "type": "NiagaraFloat",
+      "default_value": 0.25,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Spark Color Gain",
+      "type": "LinearColor",
+      "default_value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Spark Count Max",
+      "type": "NiagaraInt32",
+      "default_value": 6,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Spark Count Min",
+      "type": "NiagaraInt32",
+      "default_value": 3,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Spark Size",
+      "type": "NiagaraFloat",
+      "default_value": 0.5,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Speed",
+      "type": "NiagaraFloat",
+      "default_value": 0.5,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    }
+  ],
+  "system_script_compile_statuses": [
+    {
+      "stage": "SystemSpawn",
+      "script_resolved": true,
+      "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:SystemSpawnScript",
+      "usage": "SystemSpawnScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_Unknown",
+      "vm_executable_valid": false
+    },
+    {
+      "stage": "SystemUpdate",
+      "script_resolved": true,
+      "script_path": "/Game/NiagaraExamples/FX_NDC/NS_NDC_Footsteps.NS_NDC_Footsteps:SystemUpdateScript",
+      "usage": "SystemUpdateScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_Unknown",
+      "vm_executable_valid": false
+    }
+  ],
+  "has_editor_data": true,
+  "has_overview_graph": true,
+  "overview_system_nodes": 1,
+  "overview_emitter_nodes": 3,
+  "overview_nodes_without_handle": [],
+  "owned_emitter_object_count": 3,
+  "handle_instance_emitter_count": 3,
+  "merge_snapshot_emitter_count": 0,
+  "unattributed_emitter_paths": []
+}

@@ -1,0 +1,347 @@
+{
+	"success": true,
+	"script_path": "/Niagara/Functions/FindAngleBetweenVectors.FindAngleBetweenVectors",
+	"script_name": "FindAngleBetweenVectors",
+	"usage": "Function",
+	"usage_id": "00000000000000000000000000000000",
+	"last_compile_status": "NCS_Unknown",
+	"vm_executable_valid": false,
+	"graph_fingerprint_md5": "0e6d1a1661efb4c1c947c4508abe633a",
+	"node_count": 6,
+	"returned_node_count": 6,
+	"returned_pin_total": 11,
+	"custom_hlsl_node_count": 0,
+	"max_nodes": 1000,
+	"max_pins_per_node": 256,
+	"nodes_truncated": false,
+	"called_scripts": [],
+	"nodes": [
+		{
+			"index": 0,
+			"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+			"class": "NiagaraNodeOutput",
+			"title": "Output Function",
+			"editor_x": 256,
+			"editor_y": -96,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"output_usage": "Function",
+			"output_usage_id": "00000000000000000000000000000000",
+			"pin_count": 2,
+			"returned_pin_count": 2,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "80FF9DC445C6604E39C0808C1EDB546D",
+					"name": "Angle in Degrees",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "99D193C441F4C44C7AE6FB874D8AFFE3",
+							"pin_id": "64EE45444BF0BA55986BFA89BFC3A3DD",
+							"pin_name": "Result"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "5AD9EDC345A08226D54F76870BBB3024",
+					"name": "Angle in Radians",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "B77A660347C8D2B98C8ED992CC69E64C",
+							"pin_id": "7F7C6D21421F418A301836B6C2BEDF65",
+							"pin_name": "Result"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 1,
+			"node_guid": "F187DD5049B84E68F67670A5DD64A73C",
+			"class": "NiagaraNodeInput",
+			"title": "Normalized Vector A",
+			"editor_x": -336,
+			"editor_y": -132,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "Normalized Vector A",
+			"input_variable_type": "Vector3f",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "99C2C98843A94432D9E7E28720F55FC7",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "Vector3f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "CA7845BA4D28A74E17C57496C642CE22",
+							"pin_id": "7A37AB584CA4F9C3C982E6AE4B637834",
+							"pin_name": "A"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 2,
+			"node_guid": "D604F6CA4B005192FB834D86C1C12FD2",
+			"class": "NiagaraNodeInput",
+			"title": "Normalized Vector B",
+			"editor_x": -336,
+			"editor_y": -48,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "Normalized Vector B",
+			"input_variable_type": "Vector3f",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "C1E08B9D4503143D8F29B09561797CD6",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "Vector3f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "CA7845BA4D28A74E17C57496C642CE22",
+							"pin_id": "DE8F77CA4C6AADA45676F5BEE724BB6E",
+							"pin_name": "B"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 3,
+			"node_guid": "99D193C441F4C44C7AE6FB874D8AFFE3",
+			"class": "NiagaraNodeOp",
+			"title": "ArcCosine(Degrees)",
+			"editor_x": 80,
+			"editor_y": -112,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"pin_count": 2,
+			"returned_pin_count": 2,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "D4A52C4D460441225A11C6BF22949B05",
+					"name": "A",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "1.0",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "CA7845BA4D28A74E17C57496C642CE22",
+							"pin_id": "DD26DB82402510BF0A1B84B95B8A6E45",
+							"pin_name": "Result"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "64EE45444BF0BA55986BFA89BFC3A3DD",
+					"name": "Result",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+							"pin_id": "80FF9DC445C6604E39C0808C1EDB546D",
+							"pin_name": "Angle in Degrees"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 4,
+			"node_guid": "B77A660347C8D2B98C8ED992CC69E64C",
+			"class": "NiagaraNodeOp",
+			"title": "ArcCosine(Radians)",
+			"editor_x": 80,
+			"editor_y": -48,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"pin_count": 2,
+			"returned_pin_count": 2,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "A5C2CA4B40AB4B40548FE9A62CFB8DCA",
+					"name": "A",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "1.0",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "CA7845BA4D28A74E17C57496C642CE22",
+							"pin_id": "DD26DB82402510BF0A1B84B95B8A6E45",
+							"pin_name": "Result"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "7F7C6D21421F418A301836B6C2BEDF65",
+					"name": "Result",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+							"pin_id": "5AD9EDC345A08226D54F76870BBB3024",
+							"pin_name": "Angle in Radians"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 5,
+			"node_guid": "CA7845BA4D28A74E17C57496C642CE22",
+			"class": "NiagaraNodeOp",
+			"title": "Dot",
+			"editor_x": -96,
+			"editor_y": -96,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"pin_count": 3,
+			"returned_pin_count": 3,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "7A37AB584CA4F9C3C982E6AE4B637834",
+					"name": "A",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "1.0",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "F187DD5049B84E68F67670A5DD64A73C",
+							"pin_id": "99C2C98843A94432D9E7E28720F55FC7",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "DE8F77CA4C6AADA45676F5BEE724BB6E",
+					"name": "B",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "1.0",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "D604F6CA4B005192FB834D86C1C12FD2",
+							"pin_id": "C1E08B9D4503143D8F29B09561797CD6",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 2,
+					"pin_id": "DD26DB82402510BF0A1B84B95B8A6E45",
+					"name": "Result",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "99D193C441F4C44C7AE6FB874D8AFFE3",
+							"pin_id": "D4A52C4D460441225A11C6BF22949B05",
+							"pin_name": "A"
+						},
+						{
+							"node_guid": "B77A660347C8D2B98C8ED992CC69E64C",
+							"pin_id": "A5C2CA4B40AB4B40548FE9A62CFB8DCA",
+							"pin_name": "A"
+						}
+					]
+				}
+			]
+		}
+	]
+}

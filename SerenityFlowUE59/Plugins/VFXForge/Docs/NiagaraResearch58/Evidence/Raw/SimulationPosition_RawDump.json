@@ -1,0 +1,180 @@
+{
+  "success": true,
+  "script_path": "/Niagara/Functions/Localspace/SimulationPosition.SimulationPosition",
+  "script_name": "SimulationPosition",
+  "usage": "Function",
+  "usage_id": "00000000000000000000000000000000",
+  "last_compile_status": "NCS_Unknown",
+  "vm_executable_valid": false,
+  "graph_fingerprint_md5": "ca4d7c42311eb5b893edc4b61fff08e4",
+  "node_count": 3,
+  "returned_node_count": 3,
+  "returned_pin_total": 6,
+  "custom_hlsl_node_count": 0,
+  "max_nodes": 512,
+  "max_pins_per_node": 128,
+  "nodes_truncated": false,
+  "called_scripts": [],
+  "nodes": [
+    {
+      "index": 0,
+      "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+      "class": "NiagaraNodeOutput",
+      "title": "Output Function",
+      "editor_x": 320,
+      "editor_y": -128,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "output_usage": "Function",
+      "output_usage_id": "00000000000000000000000000000000",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "A390D53743402C8DF806A5B38FB0DDD0",
+          "name": "SimulationPosition",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "98C0537848782D67AD55CFBC62FCA3E5",
+              "pin_id": "3C08759248DBD920938953AD51826C73",
+              "pin_name": "NiagaraPosition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "node_guid": "98C0537848782D67AD55CFBC62FCA3E5",
+      "class": "NiagaraNodeStaticSwitch",
+      "title": "Static Switch (Emitter.LocalSpace)",
+      "editor_x": -80,
+      "editor_y": -128,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "pin_count": 4,
+      "returned_pin_count": 4,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "7C2CC91042EFE5219C974B833322719F",
+          "name": "NiagaraPosition if true",
+          "friendly_name": "NiagaraPosition",
+          "direction": "input",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "0.000,0.000,0.000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 1,
+          "pin_id": "58EFA2584136152EDCBD59ABB4AD44FD",
+          "name": "NiagaraPosition if false",
+          "friendly_name": "NiagaraPosition",
+          "direction": "input",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "0.000,0.000,0.000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "D59551214AB4914558185BBF091E7295",
+              "pin_id": "7FF78AD846E3E8737E6229A39CAAFA66",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "3C08759248DBD920938953AD51826C73",
+          "name": "NiagaraPosition",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+              "pin_id": "A390D53743402C8DF806A5B38FB0DDD0",
+              "pin_name": "SimulationPosition"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "pin_id": "EA5702CE42D2EC3F261639BDAD033A82",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "node_guid": "D59551214AB4914558185BBF091E7295",
+      "class": "NiagaraNodeInput",
+      "title": "Engine.Owner.Position",
+      "editor_x": -400,
+      "editor_y": -16,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "input_variable_name": "Engine.Owner.Position",
+      "input_variable_type": "NiagaraPosition",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "7FF78AD846E3E8737E6229A39CAAFA66",
+          "name": "Input",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "98C0537848782D67AD55CFBC62FCA3E5",
+              "pin_id": "58EFA2584136152EDCBD59ABB4AD44FD",
+              "pin_name": "NiagaraPosition if false"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Fluids pipeline — UE 5.8.3 lab proof
+
+Status: bounded technical pilot, **not deployed**. Read [EpicChannelContract.md](EpicChannelContract.md) before choosing channels. [FlipbookManifestProposal.md](FlipbookManifestProposal.md) is a proposal only; Source Art v1 still rejects non-texture kinds.
+
+## Installed content and inspected examples
+
+Disk inventory of the installed NiagaraFluids plugin contains Blueprints, DataChannels, DynamicInput, EffectTypes, Enums, Functions, Materials, Meshes, Modules, Tags, Templates, Textures and VolumeTextures. Templates has Gas/Liquid/Sand/Utility; Modules has Grid2D/Grid3D/Particles/Staging. Folder presence is not a test of every template or solver.
+
+Native inspection of the copied `NS_SmokePuffLight` found three emitter handles: GPU `Grid3D_Gas_Master_Emitter`, GPU `ParticleSourceEmitter`, CPU `NormalsBackground`. The gas emitter has 18 simulation stages, including Baker Tools with `Grid3D_BakeAmbientOcclusionAndNormals`. Exposed controls include DrawBounds, ResolutionMaxAxis (196 in that example), WorldSpaceSize (250 cubed). The exact saved example is retained, not edited. `NS_ExplosionRoil` supplies a related three-emitter gas setup with native Baker configuration: start3, duration2.5, simulation30fps lock, 8x8, Cinematic, Occlusion output4096 with512 cells. These are inspected examples, not universal Fluids defaults.
+
+This pilot uses an owned copy, `NS_FluidsSource`, resolution32, world size(225,300,225), gas/source deterministic seed3. Dependencies on Niagara/NiagaraFluids stock modules remain explicit; this is not a recipe independent of those plugins. A newly created `NS_FluidsSmokeLoop` embeds one BakedLoop emitter copied from the Niagara SingleLoopingParticle template. No reusable project NE asset was required.
+
+The Shuffle/CrossFade utilities and support material graphs were read before implementing pack. Their exact behavior is documented in EpicChannelContract. `EUB_HeightToNormals` was **not executed or verified** in this pilot; no behavior is asserted from its name. The historical ancestry of Epic's final 2048 textures versus utility-folder4096 textures remains unknown.
+
+## Reproducible bounded flow
+
+1. Use `Niagara.get_niagara_baker_settings` to read native camera/output/timing. Use `Niagara.begin_niagara_small_bake` on a **saved owned copy**, new atlas package and descriptive effect/bake labels. Existing packages and exports are refused, not overwritten. Poll with `Niagara.get_niagara_small_bake_job`; a busy slot is reported instead of replacing work.
+2. For the inspected stock gas emitter, pass `fluid_emitter_name: Grid3D_Gas_Master_Emitter` and `fluid_bake_mode: emissive`, `occlusion`, or `normals`. This version-scoped adapter verifies the exact stock InitializeBakerTools script and pre-existing static RI, edits only the transient job duplicate, compiles it and records before/after values. It does not loosen the generic static-input writer. For emissive/opacity, explicitly exclude `NormalsBackground` using `excluded_emitter_names`; an opaque background would invalidate alpha transport.
+3. Three successful same-source receipts are inputs to `Niagara.pack_niagara_fluids_loop`. Supply distinct new `eoo_asset_path`, `normals_asset_path`, `effect_name`, `bake_name`, approved `analysis_id`. Clean saved atlas files and receipt hashes, equal saved source hash, camera/timing/output settings, size and modes are checked. This is not a signed receipt system or full unsaved graph revision certificate. Seed state is recorded in each raw receipt; compare it during review.
+4. Pack uses linear RGBA16F EOO `(clamp(E.R), clamp(O.R), 0, clamp(E.A))`. The SceneColorHDR alpha inversion occurs once during raw capture. Separate normals use TC_Normalmap. Half-count row-major shift and cell-constant smoothstep crossfade follow the inspected utility. Signed RGB normals are normalized after blending. PNG packed previews use linear `ToFColor(false)`; raw Baker preview RGB uses `ToFColor(true)`. Neither preview should replace float mask source data silently.
+5. Publish is create-only (Windows CREATE_NEW for files). If publication partially fails, receipt lists what exists; inspect it before manually removing only newly created outputs. No multi-asset atomic-save claim. Supported bounds: square even4..64 cells,16..128 cell size, atlas<=1024. EOO linear TC_HDR, normals linear TC_Normalmap, Wrap, no mips. Production padding/mips/compression policy is not solved by this pilot.
+
+## Timing and the actual sprite consumer
+
+64 atlas samples are **not**75 simulation ticks. Native requested sample age is `3 + i*(2.5/64)`, i0..63; endpoint excluded. Simulation seek step is1/30. DesiredAge execution is quantized and requested ages are not measured GPU wall-clock timestamps.
+
+The consumer is a real Niagara SpriteRenderer: SubImageSize8x8, SubImageBlend=true, CPU one-particle population, deterministic seed3. SubUV Animation uses **Manual**8x8 setup, Infinite Loop, LoopsPerSecond mode. For this inspected module, index slope is `(64-1)*PlayRate`; therefore PlayRate=`25.6/63` (0.40634920635), not0.4. Actual buffer readback over67 frames measured25.60055 cells/s, expected25.6 (1/240 integration quantization). Index is unbounded; the shader's row UV goes beyond1. **Wrap** on both atlas textures is essential for last-to-first blending; Clamp froze/smeared the final row in an earlier prototype.
+
+`M_FluidsSprite` uses two native ParticleSubUV samples, EOO linear-color and normals normal sampler. EOO.G supplies AO/directional diagnostic shading, EOO.R adds emission, EOO.A supplies opacity, ParticleColor modulates. No Time-driven UV math, plane actor or Custom HLSL substitutes for particle animation. Native Normalmap sampling reconstructs positive Z from RG; source B is not runtime Z. This unlit diagnostic material is not a full reproduction of Epic's art shader.
+
+## Evidence and boundaries
+
+In the lab under `Saved/Forge/Tools/Tests/FluidsPipeline/`: 05_EpicGraphEvidence.json (before pack),04_EpicPixels/channels.receipt.json,06_SourceChannelTest (1/1),18_FinalRoundtrip (1/1),19_FinalEvidence.json and22_LiveFinalChecks.json. Regression71/71 and prior SmallBake integration2/2 used the final DLL (ReviewControl/27_FluidsLoop and SmallBake/28_FluidsRegression). Some tests intentionally log warning/negative cases; no failed tests.
+
+Final raw bakes: `Saved/Forge/Effects/FluidsSmokeLoop/Bakes/05_Emissive`,03_Occlusion,04_Normals. Final pack:08_LoopReady. Native fresh-process decode verified all RGBA preview bytes match, B exactly0, opacity range0..1, encoded normals unit length within0.002. Alpha MAE63->0=.01118767 versus maximum adjacent=.01860094; this is a source-data continuity measure, not an art pass.
+
+Real D3D12 SM6 sprite captures: Captures/05_LoopStart,06_LoopContinue,07_LoopSeam;67 requested ages0.01953125..2.59765625, camera(0,-600,100) toward(0,0,100), FOV40, EV1000, seed offset0, integration1/240. All show one CPU particle, source revision unchanged and clean. First/mid/seam PNGs were inspected. Repeatability is **not** certified. Smoke is visibly soft at64px cells; no performance profiling, mip/edge production approval or nonzero fire-emission visual proof (this chosen smoke pass has R=0 but nonconstant alpha). Nonzero emissive packing is covered by a numeric unit test, not a fire render.
+
+Only separately authorized67 PNGs and a new effect were published via HTTP to Review Lab4318, effect **Fluids Smoke Loop**, sequence **01 · Baked Loop**. Existing effects were readback-compared unchanged. ReviewLab source code was not edited. A plain-folder sequence begins display t0 at requested simulation age0.01953125; that offset is recorded in the sequence note. No accepted marks or human art approval were claimed.
+
+One initial native TGA exporter call on Epic's float texture asserted SupportsTexture and crashed the owned lab editor. Log/crash are retained; this path was not retried. Native Source.GetMipImage was used afterward. Stale gate remains unchanged; its earlier root cause is **unknown**, no further investigation here. UE5.3, full private Baker parity, other fluid families, runtime stability under load and production budgets remain unverified.

@@ -1,0 +1,242 @@
+{
+	"success": true,
+	"script_path": "/Niagara/Functions/Rotation/MultiplyQuaternion.MultiplyQuaternion",
+	"script_name": "MultiplyQuaternion",
+	"usage": "Function",
+	"usage_id": "00000000000000000000000000000000",
+	"last_compile_status": "NCS_Unknown",
+	"vm_executable_valid": false,
+	"graph_fingerprint_md5": "12181dc7442367ea3efe5b48dbc89408",
+	"node_count": 4,
+	"returned_node_count": 4,
+	"returned_pin_total": 8,
+	"custom_hlsl_node_count": 1,
+	"max_nodes": 512,
+	"max_pins_per_node": 128,
+	"nodes_truncated": false,
+	"called_scripts": [],
+	"nodes": [
+		{
+			"index": 0,
+			"node_guid": "EC241C5A41EB292739531F8E9B720C03",
+			"class": "NiagaraNodeOutput",
+			"title": "Output Function",
+			"editor_x": 912,
+			"editor_y": -464,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"output_usage": "Function",
+			"output_usage_id": "00000000000000000000000000000000",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "30D4717049B4797F7056F49C371D5AA3",
+					"name": "Quaternion",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "624D816540ECD5F976902A85E139007C",
+							"pin_id": "7E5F9C7E43672F6085D592BE0DB22F07",
+							"pin_name": "Result"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 1,
+			"node_guid": "67EF18B946E97FE57512F69D50430790",
+			"class": "NiagaraNodeInput",
+			"title": "Quaternion A",
+			"editor_x": -400,
+			"editor_y": -592,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "Quaternion A",
+			"input_variable_type": "Quat4f",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "1559F51347928DFD1E712DBFD455AD74",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "624D816540ECD5F976902A85E139007C",
+							"pin_id": "753B12C74B6EDD031A5E4CAFF547A26C",
+							"pin_name": "Quat1"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 2,
+			"node_guid": "2FFCA60448E0347EAC57989D1690DF5F",
+			"class": "NiagaraNodeInput",
+			"title": "Quaternion B",
+			"editor_x": -352,
+			"editor_y": -128,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "Quaternion B",
+			"input_variable_type": "Quat4f",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "77A0C9F0429B4A98DCAD07BA094A9C1B",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "624D816540ECD5F976902A85E139007C",
+							"pin_id": "593B60D34AE3E7BE62C3E781367BF37D",
+							"pin_name": "Quat2"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 3,
+			"node_guid": "624D816540ECD5F976902A85E139007C",
+			"class": "NiagaraNodeCustomHlsl",
+			"title": "Custom Hlsl 001",
+			"editor_x": 128,
+			"editor_y": -480,
+			"comment": "Port from UE4 codebase",
+			"comment_bubble_visible": true,
+			"enabled": true,
+			"function_name": "Custom Hlsl 001",
+			"custom_hlsl": "float4 SIGN_MASK0 = float4( 1.f, -1.f, 1.f, -1.f );\r\nfloat4 SIGN_MASK1 = float4( 1.f, 1.f, -1.f, -1.f );\r\nfloat4 SIGN_MASK2 = float4( -1.f, 1.f, 1.f, -1.f );\r\nResult = (Quat1.wwww * Quat2);\r\nResult = ((Quat1.xxxx * Quat2.wzyx) * SIGN_MASK0) + Result;\r\nResult = ((Quat1.yyyy * Quat2.zwxy)* SIGN_MASK1) + Result;\r\nResult = ((Quat1.zzzz * Quat2.yxwz)* SIGN_MASK2) + Result;",
+			"custom_hlsl_md5": "f27fde80ef312f2ee50fb854ebb1b31e",
+			"script_usage": "Function",
+			"pin_count": 5,
+			"returned_pin_count": 5,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "753B12C74B6EDD031A5E4CAFF547A26C",
+					"name": "Quat1",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "67EF18B946E97FE57512F69D50430790",
+							"pin_id": "1559F51347928DFD1E712DBFD455AD74",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "593B60D34AE3E7BE62C3E781367BF37D",
+					"name": "Quat2",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "2FFCA60448E0347EAC57989D1690DF5F",
+							"pin_id": "77A0C9F0429B4A98DCAD07BA094A9C1B",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 2,
+					"pin_id": "7E5F9C7E43672F6085D592BE0DB22F07",
+					"name": "Result",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "EC241C5A41EB292739531F8E9B720C03",
+							"pin_id": "30D4717049B4797F7056F49C371D5AA3",
+							"pin_name": "Quaternion"
+						}
+					]
+				},
+				{
+					"index": 3,
+					"pin_id": "FC06BD75486BE044754DABB56F03B72F",
+					"name": "Add",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 4,
+					"pin_id": "29EE06DC403C3BD264CE578A1BD2BFC0",
+					"name": "Add",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				}
+			]
+		}
+	]
+}

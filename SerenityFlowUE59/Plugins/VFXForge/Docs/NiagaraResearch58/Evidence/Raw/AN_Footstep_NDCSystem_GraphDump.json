@@ -1,0 +1,2265 @@
+{
+  "success": true,
+  "graph_name": "NDCSystem",
+  "node_count": 51,
+  "nodes": [
+    {
+      "node_id": "03AE8E7B-4213-1B95-BF56-EC8245CFC1B8",
+      "node_class": "/Script/BlueprintGraph.K2Node_FunctionEntry",
+      "title": "NDCSystem",
+      "pins": [
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Mesh Comp",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "04441788-4DB9-E6B8-CCA0-27A8A191FFBA",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "GetOwner",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "77D308B7-4902-6F88-4AF7-38BF684B6362",
+      "node_class": "/Script/BlueprintGraph.K2Node_DynamicCast",
+      "title": "Cast To Character",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "CastFailed",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Object",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "AsCharacter",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "bSuccess",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "7A6A210E-4A47-BDE8-940E-7D9DCB9456C8",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Mesh",
+      "pins": [
+        {
+          "name": "Mesh",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "BEFA88AF-4C82-0406-4465-28B3104E3FFB",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "title": "Set Foot Location",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Foot Location",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Output_Get",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "D1539352-4ACE-E0C3-CFE4-48832E1C1EEA",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "title": "Set Foot Direction",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Foot Direction",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Output_Get",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "A66A6F23-4639-75AD-53F2-DF93B7CDBB93",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "title": "Set Character Velocity",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Character Velocity",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Output_Get",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "14122CC2-4CF7-D3A8-6C40-AEA799360756",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot Socket Names",
+      "pins": [
+        {
+          "name": "Foot Socket Names",
+          "direction": "output",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "E82FAD2F-4CFC-42FC-0C2F-0C824E87411D",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot",
+      "pins": [
+        {
+          "name": "Foot",
+          "direction": "output",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "BB655436-4BF5-E9CB-47FF-9CADCA84EFE1",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "Find",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Engine.Default__BlueprintMapLibrary",
+          "linked": false
+        },
+        {
+          "name": "TargetMap",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Key",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Value",
+          "direction": "output",
+          "category": "name",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "D1558EC8-4680-316E-FDC5-67B2524163F1",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "GetSocketLocation",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "InSocketName",
+          "direction": "input",
+          "category": "name",
+          "sub_category": "None",
+          "default_value": "None",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "A569ED06-4EE5-0ABA-DF92-4AA6D87D3E1A",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "GetSocketRotation",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "InSocketName",
+          "direction": "input",
+          "category": "name",
+          "sub_category": "None",
+          "default_value": "None",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "820E2839-4061-7113-6989-FE90D283E106",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "Get Rotation X Vector",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Engine.Default__KismetMathLibrary",
+          "linked": false
+        },
+        {
+          "name": "InRot",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "FAA666C0-41EE-9713-4DF7-FFA6B50ACD60",
+      "node_class": "/Script/BlueprintGraph.K2Node_PromotableOperator",
+      "title": "vector - vector",
+      "pins": [
+        {
+          "name": "A",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "B",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0.000000,0.000000,25.000000",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "F248206B-4027-E353-0EBB-C5BC5FB31854",
+      "node_class": "/Script/BlueprintGraph.K2Node_IfThenElse",
+      "title": "Branch",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Condition",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "true",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "else",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "1BAE4D16-4D5A-77AF-5881-50A1FA3912CC",
+      "node_class": "/Script/BlueprintGraph.K2Node_PromotableOperator",
+      "title": "vector + vector",
+      "pins": [
+        {
+          "name": "A",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "B",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0.000000,0.000000,25.000000",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "ACB644C0-4119-4615-6001-BF8AFA0A1AE2",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot Location",
+      "pins": [
+        {
+          "name": "Foot Location",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "0F644549-4042-7AED-3A49-3D9F38883B4A",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "Line Trace By Channel",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Engine.Default__KismetSystemLibrary",
+          "linked": false
+        },
+        {
+          "name": "WorldContextObject",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Start",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "End",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "TraceChannel",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "TraceTypeQuery1",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "bTraceComplex",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ActorsToIgnore",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "DrawDebugType",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "None",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "OutHit",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "bIgnoreSelf",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "true",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "TraceColor",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "(R=1.000000,G=0.000000,B=0.000000,A=1.000000)",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "TraceHitColor",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "(R=0.000000,G=1.000000,B=0.000000,A=1.000000)",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "DrawTime",
+          "direction": "input",
+          "category": "real",
+          "sub_category": "float",
+          "default_value": "5.000000",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "923FC495-410F-8E4A-CC6F-CA83D8A9401B",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "BreakHitResult",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Engine.Default__GameplayStatics",
+          "linked": false
+        },
+        {
+          "name": "Hit",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "bBlockingHit",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "bInitialOverlap",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Time",
+          "direction": "output",
+          "category": "real",
+          "sub_category": "float",
+          "default_value": "0.0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Distance",
+          "direction": "output",
+          "category": "real",
+          "sub_category": "float",
+          "default_value": "0.0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Location",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ImpactPoint",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Normal",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ImpactNormal",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "PhysMat",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "HitActor",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "HitComponent",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "HitBoneName",
+          "direction": "output",
+          "category": "name",
+          "sub_category": "None",
+          "default_value": "None",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "BoneName",
+          "direction": "output",
+          "category": "name",
+          "sub_category": "None",
+          "default_value": "None",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "HitItem",
+          "direction": "output",
+          "category": "int",
+          "sub_category": "None",
+          "default_value": "0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ElementIndex",
+          "direction": "output",
+          "category": "int",
+          "sub_category": "None",
+          "default_value": "0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "FaceIndex",
+          "direction": "output",
+          "category": "int",
+          "sub_category": "None",
+          "default_value": "0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "TraceStart",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "TraceEnd",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "DC8EFBF3-410E-E42C-3D0E-C1B7837D49E8",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "title": "Set Hit Location",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Hit Location",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Output_Get",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "6E825CA1-4017-0988-56D8-C6962F0FB95D",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "title": "Set Hit Normal",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Hit Normal",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Output_Get",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "AB89FA98-4678-374A-E1C5-178CC1E0C130",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot Direction Multiplier",
+      "pins": [
+        {
+          "name": "Foot Direction Multiplier",
+          "direction": "output",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "48217208-4770-73B4-3F2D-FF8EBE077841",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "Find",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Engine.Default__BlueprintMapLibrary",
+          "linked": false
+        },
+        {
+          "name": "TargetMap",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Key",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Value",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "12586CF2-496A-87C0-1759-F5BDA3EA277A",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot",
+      "pins": [
+        {
+          "name": "Foot",
+          "direction": "output",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "B3DDB738-4909-3551-0E2B-D386F573CE1F",
+      "node_class": "/Script/BlueprintGraph.K2Node_PromotableOperator",
+      "title": "vector * vector",
+      "pins": [
+        {
+          "name": "A",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "B",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "EB8C9AAC-46B0-105B-4C64-3795DA5857F2",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "GetVelocity",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "59183BF3-401A-069B-DD27-6BA5CDFAE8DE",
+      "node_class": "/Script/BlueprintGraph.K2Node_Knot",
+      "title": "Reroute Node",
+      "pins": [
+        {
+          "name": "InputPin",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "OutputPin",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "FB55FB30-49F7-9EE8-10E9-5BB49864DE73",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Character Velocity",
+      "pins": [
+        {
+          "name": "Character Velocity",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "C0716502-45AA-8B5B-D04E-C0B9963361E8",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot Direction",
+      "pins": [
+        {
+          "name": "Foot Direction",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "D3D8CB56-4AE6-A428-A1D0-CBBF1B1E96F0",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Hit Normal",
+      "pins": [
+        {
+          "name": "Hit Normal",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "59D3DE4F-4865-ECDB-6D43-8F862D1F78B0",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot Index",
+      "pins": [
+        {
+          "name": "Foot Index",
+          "direction": "output",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "FFC3CB8A-451F-1484-6DF4-FBB619B195A3",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "Find",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Engine.Default__BlueprintMapLibrary",
+          "linked": false
+        },
+        {
+          "name": "TargetMap",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Key",
+          "direction": "input",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Value",
+          "direction": "output",
+          "category": "int",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "33336F2F-4A97-891C-D10B-2687D8C8538B",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Foot",
+      "pins": [
+        {
+          "name": "Foot",
+          "direction": "output",
+          "category": "byte",
+          "sub_category": "None",
+          "default_value": "NewEnumerator0",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "75622535-456A-9186-3E45-48BE8A9C5A14",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Hit Location",
+      "pins": [
+        {
+          "name": "Hit Location",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0, 0, 0",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "node_class": "/Script/NiagaraBlueprintNodes.K2Node_WriteDataChannelSingle_WithContext",
+      "title": "Write To Niagara Data Channel",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Niagara.Default__NiagaraDataChannelLibrary",
+          "linked": false
+        },
+        {
+          "name": "WorldContextObject",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Channel",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Game/NiagaraExamples/FX_NDC/NDC_Footsteps.NDC_Footsteps",
+          "linked": false
+        },
+        {
+          "name": "AccessContext",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "bVisibleToBlueprint",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "true",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "bVisibleToNiagaraCPU",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "true",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "bVisibleToNiagaraGPU",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "true",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Position",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Normal",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "SurfaceType",
+          "direction": "input",
+          "category": "int",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Distance",
+          "direction": "input",
+          "category": "real",
+          "sub_category": "double",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "Facing",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "FootstepType",
+          "direction": "input",
+          "category": "int",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Velocity",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Color",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "(R=0.000000,G=0.000000,B=0.000000,A=1.000000)",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "0792716D-47A5-3D76-EE57-86A2D7CD8090",
+      "node_class": "/Script/NiagaraBlueprintNodes.K2Node_DataChannelAccessContext_Make",
+      "title": "Make (NDCAccess Context Gameplay Burst) Instance",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Niagara.Default__NiagaraDataChannelLibrary",
+          "linked": false
+        },
+        {
+          "name": "ContextStruct",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Location",
+          "direction": "input",
+          "category": "struct",
+          "sub_category": "None",
+          "default_value": "0.000000,0.000000,0.000000",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "bOverrideSystemToSpawn",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "true",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "bReturnExistingSystems",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "False",
+          "default_object_path": "",
+          "linked": false
+        },
+        {
+          "name": "SystemToSpawn",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "8FDF54FD-4477-BA46-B1ED-26AAB347D85C",
+      "node_class": "/Script/UnrealEd.EdGraphNode_Comment",
+      "title": "Comment",
+      "pins": []
+    },
+    {
+      "node_id": "5AB5700A-4367-74F9-1CAE-D4B1F9415238",
+      "node_class": "/Script/UnrealEd.EdGraphNode_Comment",
+      "title": "Comment",
+      "pins": []
+    },
+    {
+      "node_id": "CC03AE01-41C9-125F-DBCE-3CB13B1268C5",
+      "node_class": "/Script/UnrealEd.EdGraphNode_Comment",
+      "title": "Comment",
+      "pins": []
+    },
+    {
+      "node_id": "9EDC9B47-4FAF-91B0-763D-8B911ECB2471",
+      "node_class": "/Script/UnrealEd.EdGraphNode_Comment",
+      "title": "Comment",
+      "pins": []
+    },
+    {
+      "node_id": "840DD7CC-4B62-887C-76AB-C7A80DEF573B",
+      "node_class": "/Script/UnrealEd.EdGraphNode_Comment",
+      "title": "Comment",
+      "pins": []
+    },
+    {
+      "node_id": "21F5261E-4B43-2536-E2D7-D9AC00E00350",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Niagara System",
+      "pins": [
+        {
+          "name": "Niagara System",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "EDA9BB0A-4307-28D1-C7D6-1AAE8426E56F",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "title": "Set Hit Phys Mat",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Hit Phys Mat",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Output_Get",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "CCAD3FB5-48B4-6C52-014D-9E83EA82FF63",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Phys Mat Systems",
+      "pins": [
+        {
+          "name": "Phys Mat Systems",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "AED8A1F7-4567-54E4-091F-508363DE8BF0",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "title": "Get Hit Phys Mat",
+      "pins": [
+        {
+          "name": "Hit Phys Mat",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "502E8091-4951-EBBF-0286-47ADA12417AE",
+      "node_class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "title": "Find",
+      "pins": [
+        {
+          "name": "self",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "/Script/Engine.Default__BlueprintMapLibrary",
+          "linked": false
+        },
+        {
+          "name": "TargetMap",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Key",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Value",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "ReturnValue",
+          "direction": "output",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "false",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "EF2E61A8-48CA-8555-644C-0A90C2E7CEDB",
+      "node_class": "/Script/BlueprintGraph.K2Node_IfThenElse",
+      "title": "Branch",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Condition",
+          "direction": "input",
+          "category": "bool",
+          "sub_category": "None",
+          "default_value": "true",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "else",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "D4CECD80-4089-5438-2496-F8ACF783E19D",
+      "node_class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "title": "Set Niagara System",
+      "pins": [
+        {
+          "name": "execute",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "then",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Niagara System",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "Output_Get",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": false
+        }
+      ]
+    },
+    {
+      "node_id": "ECD1162D-41A1-3FDB-AEB4-C4A8A0A674C1",
+      "node_class": "/Script/BlueprintGraph.K2Node_Knot",
+      "title": "Reroute Node",
+      "pins": [
+        {
+          "name": "InputPin",
+          "direction": "input",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "OutputPin",
+          "direction": "output",
+          "category": "exec",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "9AB04538-4AD2-EC4E-F3DC-D2BCE5B8B61B",
+      "node_class": "/Script/BlueprintGraph.K2Node_Knot",
+      "title": "Reroute Node",
+      "pins": [
+        {
+          "name": "InputPin",
+          "direction": "input",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        },
+        {
+          "name": "OutputPin",
+          "direction": "output",
+          "category": "object",
+          "sub_category": "None",
+          "default_value": "",
+          "default_object_path": "",
+          "linked": true
+        }
+      ]
+    },
+    {
+      "node_id": "E3BA268D-4F31-AF66-0762-DFAD9DB4AD0A",
+      "node_class": "/Script/UnrealEd.EdGraphNode_Comment",
+      "title": "Comment",
+      "pins": []
+    }
+  ],
+  "edges": [
+    {
+      "from_node_id": "03AE8E7B-4213-1B95-BF56-EC8245CFC1B8",
+      "from_pin_name": "then",
+      "to_node_id": "77D308B7-4902-6F88-4AF7-38BF684B6362",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "03AE8E7B-4213-1B95-BF56-EC8245CFC1B8",
+      "from_pin_name": "Mesh Comp",
+      "to_node_id": "04441788-4DB9-E6B8-CCA0-27A8A191FFBA",
+      "to_pin_name": "self"
+    },
+    {
+      "from_node_id": "04441788-4DB9-E6B8-CCA0-27A8A191FFBA",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "77D308B7-4902-6F88-4AF7-38BF684B6362",
+      "to_pin_name": "Object"
+    },
+    {
+      "from_node_id": "77D308B7-4902-6F88-4AF7-38BF684B6362",
+      "from_pin_name": "then",
+      "to_node_id": "A66A6F23-4639-75AD-53F2-DF93B7CDBB93",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "77D308B7-4902-6F88-4AF7-38BF684B6362",
+      "from_pin_name": "AsCharacter",
+      "to_node_id": "EB8C9AAC-46B0-105B-4C64-3795DA5857F2",
+      "to_pin_name": "self"
+    },
+    {
+      "from_node_id": "77D308B7-4902-6F88-4AF7-38BF684B6362",
+      "from_pin_name": "AsCharacter",
+      "to_node_id": "59183BF3-401A-069B-DD27-6BA5CDFAE8DE",
+      "to_pin_name": "InputPin"
+    },
+    {
+      "from_node_id": "7A6A210E-4A47-BDE8-940E-7D9DCB9456C8",
+      "from_pin_name": "Mesh",
+      "to_node_id": "D1558EC8-4680-316E-FDC5-67B2524163F1",
+      "to_pin_name": "self"
+    },
+    {
+      "from_node_id": "7A6A210E-4A47-BDE8-940E-7D9DCB9456C8",
+      "from_pin_name": "Mesh",
+      "to_node_id": "A569ED06-4EE5-0ABA-DF92-4AA6D87D3E1A",
+      "to_pin_name": "self"
+    },
+    {
+      "from_node_id": "BEFA88AF-4C82-0406-4465-28B3104E3FFB",
+      "from_pin_name": "then",
+      "to_node_id": "D1539352-4ACE-E0C3-CFE4-48832E1C1EEA",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "D1539352-4ACE-E0C3-CFE4-48832E1C1EEA",
+      "from_pin_name": "then",
+      "to_node_id": "0F644549-4042-7AED-3A49-3D9F38883B4A",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "A66A6F23-4639-75AD-53F2-DF93B7CDBB93",
+      "from_pin_name": "then",
+      "to_node_id": "BEFA88AF-4C82-0406-4465-28B3104E3FFB",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "14122CC2-4CF7-D3A8-6C40-AEA799360756",
+      "from_pin_name": "Foot Socket Names",
+      "to_node_id": "BB655436-4BF5-E9CB-47FF-9CADCA84EFE1",
+      "to_pin_name": "TargetMap"
+    },
+    {
+      "from_node_id": "E82FAD2F-4CFC-42FC-0C2F-0C824E87411D",
+      "from_pin_name": "Foot",
+      "to_node_id": "BB655436-4BF5-E9CB-47FF-9CADCA84EFE1",
+      "to_pin_name": "Key"
+    },
+    {
+      "from_node_id": "BB655436-4BF5-E9CB-47FF-9CADCA84EFE1",
+      "from_pin_name": "Value",
+      "to_node_id": "D1558EC8-4680-316E-FDC5-67B2524163F1",
+      "to_pin_name": "InSocketName"
+    },
+    {
+      "from_node_id": "BB655436-4BF5-E9CB-47FF-9CADCA84EFE1",
+      "from_pin_name": "Value",
+      "to_node_id": "A569ED06-4EE5-0ABA-DF92-4AA6D87D3E1A",
+      "to_pin_name": "InSocketName"
+    },
+    {
+      "from_node_id": "D1558EC8-4680-316E-FDC5-67B2524163F1",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "BEFA88AF-4C82-0406-4465-28B3104E3FFB",
+      "to_pin_name": "Foot Location"
+    },
+    {
+      "from_node_id": "A569ED06-4EE5-0ABA-DF92-4AA6D87D3E1A",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "820E2839-4061-7113-6989-FE90D283E106",
+      "to_pin_name": "InRot"
+    },
+    {
+      "from_node_id": "820E2839-4061-7113-6989-FE90D283E106",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "B3DDB738-4909-3551-0E2B-D386F573CE1F",
+      "to_pin_name": "A"
+    },
+    {
+      "from_node_id": "FAA666C0-41EE-9713-4DF7-FFA6B50ACD60",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "0F644549-4042-7AED-3A49-3D9F38883B4A",
+      "to_pin_name": "End"
+    },
+    {
+      "from_node_id": "F248206B-4027-E353-0EBB-C5BC5FB31854",
+      "from_pin_name": "then",
+      "to_node_id": "DC8EFBF3-410E-E42C-3D0E-C1B7837D49E8",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "1BAE4D16-4D5A-77AF-5881-50A1FA3912CC",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "0F644549-4042-7AED-3A49-3D9F38883B4A",
+      "to_pin_name": "Start"
+    },
+    {
+      "from_node_id": "ACB644C0-4119-4615-6001-BF8AFA0A1AE2",
+      "from_pin_name": "Foot Location",
+      "to_node_id": "1BAE4D16-4D5A-77AF-5881-50A1FA3912CC",
+      "to_pin_name": "A"
+    },
+    {
+      "from_node_id": "ACB644C0-4119-4615-6001-BF8AFA0A1AE2",
+      "from_pin_name": "Foot Location",
+      "to_node_id": "FAA666C0-41EE-9713-4DF7-FFA6B50ACD60",
+      "to_pin_name": "A"
+    },
+    {
+      "from_node_id": "0F644549-4042-7AED-3A49-3D9F38883B4A",
+      "from_pin_name": "then",
+      "to_node_id": "F248206B-4027-E353-0EBB-C5BC5FB31854",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "0F644549-4042-7AED-3A49-3D9F38883B4A",
+      "from_pin_name": "OutHit",
+      "to_node_id": "923FC495-410F-8E4A-CC6F-CA83D8A9401B",
+      "to_pin_name": "Hit"
+    },
+    {
+      "from_node_id": "0F644549-4042-7AED-3A49-3D9F38883B4A",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "F248206B-4027-E353-0EBB-C5BC5FB31854",
+      "to_pin_name": "Condition"
+    },
+    {
+      "from_node_id": "923FC495-410F-8E4A-CC6F-CA83D8A9401B",
+      "from_pin_name": "ImpactPoint",
+      "to_node_id": "DC8EFBF3-410E-E42C-3D0E-C1B7837D49E8",
+      "to_pin_name": "Hit Location"
+    },
+    {
+      "from_node_id": "923FC495-410F-8E4A-CC6F-CA83D8A9401B",
+      "from_pin_name": "ImpactNormal",
+      "to_node_id": "6E825CA1-4017-0988-56D8-C6962F0FB95D",
+      "to_pin_name": "Hit Normal"
+    },
+    {
+      "from_node_id": "923FC495-410F-8E4A-CC6F-CA83D8A9401B",
+      "from_pin_name": "PhysMat",
+      "to_node_id": "EDA9BB0A-4307-28D1-C7D6-1AAE8426E56F",
+      "to_pin_name": "Hit Phys Mat"
+    },
+    {
+      "from_node_id": "DC8EFBF3-410E-E42C-3D0E-C1B7837D49E8",
+      "from_pin_name": "then",
+      "to_node_id": "6E825CA1-4017-0988-56D8-C6962F0FB95D",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "6E825CA1-4017-0988-56D8-C6962F0FB95D",
+      "from_pin_name": "then",
+      "to_node_id": "EDA9BB0A-4307-28D1-C7D6-1AAE8426E56F",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "AB89FA98-4678-374A-E1C5-178CC1E0C130",
+      "from_pin_name": "Foot Direction Multiplier",
+      "to_node_id": "48217208-4770-73B4-3F2D-FF8EBE077841",
+      "to_pin_name": "TargetMap"
+    },
+    {
+      "from_node_id": "48217208-4770-73B4-3F2D-FF8EBE077841",
+      "from_pin_name": "Value",
+      "to_node_id": "B3DDB738-4909-3551-0E2B-D386F573CE1F",
+      "to_pin_name": "B"
+    },
+    {
+      "from_node_id": "12586CF2-496A-87C0-1759-F5BDA3EA277A",
+      "from_pin_name": "Foot",
+      "to_node_id": "48217208-4770-73B4-3F2D-FF8EBE077841",
+      "to_pin_name": "Key"
+    },
+    {
+      "from_node_id": "B3DDB738-4909-3551-0E2B-D386F573CE1F",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "D1539352-4ACE-E0C3-CFE4-48832E1C1EEA",
+      "to_pin_name": "Foot Direction"
+    },
+    {
+      "from_node_id": "EB8C9AAC-46B0-105B-4C64-3795DA5857F2",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "A66A6F23-4639-75AD-53F2-DF93B7CDBB93",
+      "to_pin_name": "Character Velocity"
+    },
+    {
+      "from_node_id": "59183BF3-401A-069B-DD27-6BA5CDFAE8DE",
+      "from_pin_name": "OutputPin",
+      "to_node_id": "7A6A210E-4A47-BDE8-940E-7D9DCB9456C8",
+      "to_pin_name": "self"
+    },
+    {
+      "from_node_id": "FB55FB30-49F7-9EE8-10E9-5BB49864DE73",
+      "from_pin_name": "Character Velocity",
+      "to_node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "to_pin_name": "Velocity"
+    },
+    {
+      "from_node_id": "C0716502-45AA-8B5B-D04E-C0B9963361E8",
+      "from_pin_name": "Foot Direction",
+      "to_node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "to_pin_name": "Facing"
+    },
+    {
+      "from_node_id": "D3D8CB56-4AE6-A428-A1D0-CBBF1B1E96F0",
+      "from_pin_name": "Hit Normal",
+      "to_node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "to_pin_name": "Normal"
+    },
+    {
+      "from_node_id": "59D3DE4F-4865-ECDB-6D43-8F862D1F78B0",
+      "from_pin_name": "Foot Index",
+      "to_node_id": "FFC3CB8A-451F-1484-6DF4-FBB619B195A3",
+      "to_pin_name": "TargetMap"
+    },
+    {
+      "from_node_id": "FFC3CB8A-451F-1484-6DF4-FBB619B195A3",
+      "from_pin_name": "Value",
+      "to_node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "to_pin_name": "FootstepType"
+    },
+    {
+      "from_node_id": "33336F2F-4A97-891C-D10B-2687D8C8538B",
+      "from_pin_name": "Foot",
+      "to_node_id": "FFC3CB8A-451F-1484-6DF4-FBB619B195A3",
+      "to_pin_name": "Key"
+    },
+    {
+      "from_node_id": "75622535-456A-9186-3E45-48BE8A9C5A14",
+      "from_pin_name": "Hit Location",
+      "to_node_id": "0792716D-47A5-3D76-EE57-86A2D7CD8090",
+      "to_pin_name": "Location"
+    },
+    {
+      "from_node_id": "75622535-456A-9186-3E45-48BE8A9C5A14",
+      "from_pin_name": "Hit Location",
+      "to_node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "to_pin_name": "Position"
+    },
+    {
+      "from_node_id": "0792716D-47A5-3D76-EE57-86A2D7CD8090",
+      "from_pin_name": "then",
+      "to_node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "0792716D-47A5-3D76-EE57-86A2D7CD8090",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "C8718456-414C-DA72-1F0B-77AB0B59F00C",
+      "to_pin_name": "AccessContext"
+    },
+    {
+      "from_node_id": "21F5261E-4B43-2536-E2D7-D9AC00E00350",
+      "from_pin_name": "Niagara System",
+      "to_node_id": "0792716D-47A5-3D76-EE57-86A2D7CD8090",
+      "to_pin_name": "SystemToSpawn"
+    },
+    {
+      "from_node_id": "EDA9BB0A-4307-28D1-C7D6-1AAE8426E56F",
+      "from_pin_name": "then",
+      "to_node_id": "EF2E61A8-48CA-8555-644C-0A90C2E7CEDB",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "CCAD3FB5-48B4-6C52-014D-9E83EA82FF63",
+      "from_pin_name": "Phys Mat Systems",
+      "to_node_id": "502E8091-4951-EBBF-0286-47ADA12417AE",
+      "to_pin_name": "TargetMap"
+    },
+    {
+      "from_node_id": "AED8A1F7-4567-54E4-091F-508363DE8BF0",
+      "from_pin_name": "Hit Phys Mat",
+      "to_node_id": "502E8091-4951-EBBF-0286-47ADA12417AE",
+      "to_pin_name": "Key"
+    },
+    {
+      "from_node_id": "502E8091-4951-EBBF-0286-47ADA12417AE",
+      "from_pin_name": "Value",
+      "to_node_id": "9AB04538-4AD2-EC4E-F3DC-D2BCE5B8B61B",
+      "to_pin_name": "InputPin"
+    },
+    {
+      "from_node_id": "502E8091-4951-EBBF-0286-47ADA12417AE",
+      "from_pin_name": "ReturnValue",
+      "to_node_id": "EF2E61A8-48CA-8555-644C-0A90C2E7CEDB",
+      "to_pin_name": "Condition"
+    },
+    {
+      "from_node_id": "EF2E61A8-48CA-8555-644C-0A90C2E7CEDB",
+      "from_pin_name": "then",
+      "to_node_id": "D4CECD80-4089-5438-2496-F8ACF783E19D",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "EF2E61A8-48CA-8555-644C-0A90C2E7CEDB",
+      "from_pin_name": "else",
+      "to_node_id": "ECD1162D-41A1-3FDB-AEB4-C4A8A0A674C1",
+      "to_pin_name": "InputPin"
+    },
+    {
+      "from_node_id": "D4CECD80-4089-5438-2496-F8ACF783E19D",
+      "from_pin_name": "then",
+      "to_node_id": "ECD1162D-41A1-3FDB-AEB4-C4A8A0A674C1",
+      "to_pin_name": "InputPin"
+    },
+    {
+      "from_node_id": "ECD1162D-41A1-3FDB-AEB4-C4A8A0A674C1",
+      "from_pin_name": "OutputPin",
+      "to_node_id": "0792716D-47A5-3D76-EE57-86A2D7CD8090",
+      "to_pin_name": "execute"
+    },
+    {
+      "from_node_id": "9AB04538-4AD2-EC4E-F3DC-D2BCE5B8B61B",
+      "from_pin_name": "OutputPin",
+      "to_node_id": "D4CECD80-4089-5438-2496-F8ACF783E19D",
+      "to_pin_name": "Niagara System"
+    }
+  ]
+}

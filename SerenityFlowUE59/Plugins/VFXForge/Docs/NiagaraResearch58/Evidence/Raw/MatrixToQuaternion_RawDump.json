@@ -1,0 +1,153 @@
+{
+    "success": true,
+    "script_path": "/Niagara/Functions/Rotation/MatrixToQuaternion.MatrixToQuaternion",
+    "script_name": "MatrixToQuaternion",
+    "usage": "Function",
+    "usage_id": "00000000000000000000000000000000",
+    "last_compile_status": "NCS_Unknown",
+    "vm_executable_valid": false,
+    "graph_fingerprint_md5": "7168c990087625df09dac7c0e237c09d",
+    "node_count": 3,
+    "returned_node_count": 3,
+    "returned_pin_total": 4,
+    "custom_hlsl_node_count": 0,
+    "max_nodes": 512,
+    "max_pins_per_node": 128,
+    "nodes_truncated": false,
+    "called_scripts": [],
+    "nodes": [
+        {
+            "index": 0,
+            "node_guid": "EC241C5A41EB292739531F8E9B720C03",
+            "class": "NiagaraNodeOutput",
+            "title": "Output Function",
+            "editor_x": -624,
+            "editor_y": 496,
+            "comment": "",
+            "comment_bubble_visible": false,
+            "enabled": true,
+            "output_usage": "Function",
+            "output_usage_id": "00000000000000000000000000000000",
+            "pin_count": 1,
+            "returned_pin_count": 1,
+            "pins_truncated": false,
+            "pins": [
+                {
+                    "index": 0,
+                    "pin_id": "978107F94569B06AC0B656804644CC1C",
+                    "name": "Quat",
+                    "friendly_name": "",
+                    "direction": "input",
+                    "niagara_type": "Quat4f",
+                    "default_value": "",
+                    "default_text_value": "",
+                    "default_object_path": "",
+                    "orphaned": false,
+                    "hidden": false,
+                    "links": [
+                        {
+                            "node_guid": "1A5A097F4D5340EE74E707A5C7909381",
+                            "pin_id": "AD1DF0254EA17E7107E1EBA6FF163692",
+                            "pin_name": "Quat"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "index": 1,
+            "node_guid": "1A5A097F4D5340EE74E707A5C7909381",
+            "class": "NiagaraNodeFunctionCall",
+            "title": "Fast Matrix to Quaternion",
+            "editor_x": -864,
+            "editor_y": 496,
+            "comment": "",
+            "comment_bubble_visible": false,
+            "enabled": true,
+            "function_name": "FastMatrixToQuaternion",
+            "pin_count": 2,
+            "returned_pin_count": 2,
+            "pins_truncated": false,
+            "pins": [
+                {
+                    "index": 0,
+                    "pin_id": "E6369CC74558563B0B36B88F85268529",
+                    "name": "Mat",
+                    "friendly_name": "",
+                    "direction": "input",
+                    "niagara_type": "NiagaraMatrix",
+                    "default_value": "",
+                    "default_text_value": "",
+                    "default_object_path": "",
+                    "orphaned": false,
+                    "hidden": false,
+                    "links": [
+                        {
+                            "node_guid": "E1BD3FA74BD5FAA07B1EB88B73888631",
+                            "pin_id": "99D94EC94EFFB2DE5BE79CAFE429CF28",
+                            "pin_name": "Input"
+                        }
+                    ]
+                },
+                {
+                    "index": 1,
+                    "pin_id": "AD1DF0254EA17E7107E1EBA6FF163692",
+                    "name": "Quat",
+                    "friendly_name": "",
+                    "direction": "output",
+                    "niagara_type": "Quat4f",
+                    "default_value": "",
+                    "default_text_value": "",
+                    "default_object_path": "",
+                    "orphaned": false,
+                    "hidden": false,
+                    "links": [
+                        {
+                            "node_guid": "EC241C5A41EB292739531F8E9B720C03",
+                            "pin_id": "978107F94569B06AC0B656804644CC1C",
+                            "pin_name": "Quat"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "index": 2,
+            "node_guid": "E1BD3FA74BD5FAA07B1EB88B73888631",
+            "class": "NiagaraNodeInput",
+            "title": "NewInput",
+            "editor_x": -1040,
+            "editor_y": 496,
+            "comment": "",
+            "comment_bubble_visible": false,
+            "enabled": true,
+            "input_variable_name": "NewInput",
+            "input_variable_type": "NiagaraMatrix",
+            "pin_count": 1,
+            "returned_pin_count": 1,
+            "pins_truncated": false,
+            "pins": [
+                {
+                    "index": 0,
+                    "pin_id": "99D94EC94EFFB2DE5BE79CAFE429CF28",
+                    "name": "Input",
+                    "friendly_name": "",
+                    "direction": "output",
+                    "niagara_type": "NiagaraMatrix",
+                    "default_value": "",
+                    "default_text_value": "",
+                    "default_object_path": "",
+                    "orphaned": false,
+                    "hidden": false,
+                    "links": [
+                        {
+                            "node_guid": "1A5A097F4D5340EE74E707A5C7909381",
+                            "pin_id": "E6369CC74558563B0B36B88F85268529",
+                            "pin_name": "Mat"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

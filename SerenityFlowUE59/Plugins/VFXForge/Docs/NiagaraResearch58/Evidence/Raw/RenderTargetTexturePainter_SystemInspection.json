@@ -1,0 +1,1340 @@
+{
+  "success": true,
+  "asset_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter",
+  "asset_name": "RenderTargetTexturePainter",
+  "system_fixed_bounds_enabled": false,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-100.000 Y=-100.000 Z=-100.000), Max=(X=100.000 Y=100.000 Z=100.000)",
+  "compile_outstanding": true,
+  "emitter_handle_count": 1,
+  "returned_emitter_count": 1,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [
+    {
+      "name": "PaintGrid",
+      "handle_id": "4B89689A46C4E313CB17558CD307CE9A",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "PaintGrid",
+      "instance_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0",
+      "local_space": false,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Dynamic",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.EmitterSpawnScript",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.EmitterUpdateScript",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.SpawnScript",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.UpdateScript",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "SimulationStage[PaintToGrid]",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_0.SimulationStage_0",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "DCFD78744493BF93C2D74B81893560EF",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "SimulationStage[BlurGrid]",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_1.SimulationStage_0",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "C021F6AA4BB52BB8FFE6CF899473A531",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "SimulationStage[AdvectGrid]",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_2.SimulationStage_0",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "F344BC524DA0FA931DC04BACB43172CA",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "SimulationStage[RenderGridToRenderTarget]",
+          "script_resolved": true,
+          "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_3.SimulationStage_0",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "97161CED48E4F6288460F0BE848D3318",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Emitter",
+          "resolved_materials": [
+            "/Niagara/DefaultAssets/DefaultTextureSpriteMaterial.DefaultTextureSpriteMaterial"
+          ],
+          "material_path": "/Niagara/DefaultAssets/DefaultTextureSpriteMaterial.DefaultTextureSpriteMaterial",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 4,
+      "simulation_stages": [
+        {
+          "index": 0,
+          "stage_name": "PaintToGrid",
+          "usage_id": "DCFD78744493BF93C2D74B81893560EF",
+          "enabled": true,
+          "recipe_properties": {
+            "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_0",
+            "class": "NiagaraSimulationStageGeneric",
+            "class_path": "/Script/Niagara.NiagaraSimulationStageGeneric",
+            "properties": {
+              "EnabledBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "None",
+                  "ParamMapVariable": {
+                    "name": "None",
+                    "type": "NiagaraBool"
+                  },
+                  "DataSetName": "None",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "None",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": false
+                }
+              },
+              "IterationSource": {
+                "name": "DataInterface",
+                "value": 1
+              },
+              "NumIterations": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ExecuteBehavior": {
+                "name": "Always",
+                "value": 0
+              },
+              "bDisablePartialParticleUpdate": false,
+              "DataInterface": {
+                "struct_type": "NiagaraVariableDataInterfaceBinding",
+                "fields": {
+                  "BoundVariable": {
+                    "name": "Emitter.Grid2D Collection",
+                    "type": "Vector4f"
+                  }
+                }
+              },
+              "bParticleIterationStateEnabled": false,
+              "ParticleIterationStateBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "StateIndex",
+                  "ParamMapVariable": {
+                    "name": "Particles.StateIndex",
+                    "type": "NiagaraInt32"
+                  },
+                  "DataSetName": "StateIndex",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "Particles.StateIndex",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": true
+                }
+              },
+              "ParticleIterationStateRange": {
+                "struct_type": "IntPoint",
+                "fields": {
+                  "X": 0,
+                  "Y": 0
+                }
+              },
+              "bGpuDispatchForceLinear": false,
+              "bOverrideGpuDispatchNumThreads": false,
+              "OverrideGpuDispatchNumThreadsX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    64,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "DirectDispatchType": {
+                "name": "OneD",
+                "value": 0
+              },
+              "DirectDispatchElementType": {
+                "name": "NumThreads",
+                "value": 0
+              },
+              "ElementCountX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "Script": {
+                "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_0.SimulationStage_0",
+                "class": "NiagaraScript",
+                "class_path": "/Script/Niagara.NiagaraScript"
+              },
+              "SimulationStageName": "PaintToGrid",
+              "bEnabled": true,
+              "OuterEmitterVersion": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": 2008580518,
+                  "B": -477025405,
+                  "C": -688296918,
+                  "D": 359244262
+                }
+              },
+              "MergeId": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": -587368332,
+                  "B": 1150533523,
+                  "C": -1026077823,
+                  "D": -1992990481
+                }
+              }
+            }
+          },
+          "recipe_snapshot_stats": {
+            "properties_visited": 72,
+            "properties_serialized": 72,
+            "export_text_fallbacks": 0,
+            "truncated_values": 0,
+            "fallback_types": [],
+            "complete": true
+          },
+          "iteration_source": "DataInterface",
+          "execute_behavior": "Always",
+          "num_iterations": 1,
+          "data_interface_parameter": "Emitter.Grid2D Collection",
+          "data_interface_type": "Vector4f"
+        },
+        {
+          "index": 1,
+          "stage_name": "BlurGrid",
+          "usage_id": "C021F6AA4BB52BB8FFE6CF899473A531",
+          "enabled": true,
+          "recipe_properties": {
+            "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_1",
+            "class": "NiagaraSimulationStageGeneric",
+            "class_path": "/Script/Niagara.NiagaraSimulationStageGeneric",
+            "properties": {
+              "EnabledBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "None",
+                  "ParamMapVariable": {
+                    "name": "None",
+                    "type": "NiagaraBool"
+                  },
+                  "DataSetName": "None",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "None",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": false
+                }
+              },
+              "IterationSource": {
+                "name": "DataInterface",
+                "value": 1
+              },
+              "NumIterations": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    4,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ExecuteBehavior": {
+                "name": "Always",
+                "value": 0
+              },
+              "bDisablePartialParticleUpdate": false,
+              "DataInterface": {
+                "struct_type": "NiagaraVariableDataInterfaceBinding",
+                "fields": {
+                  "BoundVariable": {
+                    "name": "Emitter.Grid2D Collection",
+                    "type": "Vector4f"
+                  }
+                }
+              },
+              "bParticleIterationStateEnabled": false,
+              "ParticleIterationStateBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "StateIndex",
+                  "ParamMapVariable": {
+                    "name": "Particles.StateIndex",
+                    "type": "NiagaraInt32"
+                  },
+                  "DataSetName": "StateIndex",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "Particles.StateIndex",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": true
+                }
+              },
+              "ParticleIterationStateRange": {
+                "struct_type": "IntPoint",
+                "fields": {
+                  "X": 0,
+                  "Y": 0
+                }
+              },
+              "bGpuDispatchForceLinear": false,
+              "bOverrideGpuDispatchNumThreads": false,
+              "OverrideGpuDispatchNumThreadsX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    64,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "DirectDispatchType": {
+                "name": "OneD",
+                "value": 0
+              },
+              "DirectDispatchElementType": {
+                "name": "NumThreads",
+                "value": 0
+              },
+              "ElementCountX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "Script": {
+                "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_1.SimulationStage_0",
+                "class": "NiagaraScript",
+                "class_path": "/Script/Niagara.NiagaraScript"
+              },
+              "SimulationStageName": "BlurGrid",
+              "bEnabled": true,
+              "OuterEmitterVersion": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": 2008580518,
+                  "B": -477025405,
+                  "C": -688296918,
+                  "D": 359244262
+                }
+              },
+              "MergeId": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": -1071515990,
+                  "B": 1270164408,
+                  "C": -1650807,
+                  "D": -1804360399
+                }
+              }
+            }
+          },
+          "recipe_snapshot_stats": {
+            "properties_visited": 72,
+            "properties_serialized": 72,
+            "export_text_fallbacks": 0,
+            "truncated_values": 0,
+            "fallback_types": [],
+            "complete": true
+          },
+          "iteration_source": "DataInterface",
+          "execute_behavior": "Always",
+          "num_iterations": 4,
+          "data_interface_parameter": "Emitter.Grid2D Collection",
+          "data_interface_type": "Vector4f"
+        },
+        {
+          "index": 2,
+          "stage_name": "AdvectGrid",
+          "usage_id": "F344BC524DA0FA931DC04BACB43172CA",
+          "enabled": true,
+          "recipe_properties": {
+            "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_2",
+            "class": "NiagaraSimulationStageGeneric",
+            "class_path": "/Script/Niagara.NiagaraSimulationStageGeneric",
+            "properties": {
+              "EnabledBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "None",
+                  "ParamMapVariable": {
+                    "name": "None",
+                    "type": "NiagaraBool"
+                  },
+                  "DataSetName": "None",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "None",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": false
+                }
+              },
+              "IterationSource": {
+                "name": "DataInterface",
+                "value": 1
+              },
+              "NumIterations": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ExecuteBehavior": {
+                "name": "Always",
+                "value": 0
+              },
+              "bDisablePartialParticleUpdate": false,
+              "DataInterface": {
+                "struct_type": "NiagaraVariableDataInterfaceBinding",
+                "fields": {
+                  "BoundVariable": {
+                    "name": "Emitter.Grid2D Collection",
+                    "type": "Vector4f"
+                  }
+                }
+              },
+              "bParticleIterationStateEnabled": false,
+              "ParticleIterationStateBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "StateIndex",
+                  "ParamMapVariable": {
+                    "name": "Particles.StateIndex",
+                    "type": "NiagaraInt32"
+                  },
+                  "DataSetName": "StateIndex",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "Particles.StateIndex",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": true
+                }
+              },
+              "ParticleIterationStateRange": {
+                "struct_type": "IntPoint",
+                "fields": {
+                  "X": 0,
+                  "Y": 0
+                }
+              },
+              "bGpuDispatchForceLinear": false,
+              "bOverrideGpuDispatchNumThreads": false,
+              "OverrideGpuDispatchNumThreadsX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    64,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "DirectDispatchType": {
+                "name": "OneD",
+                "value": 0
+              },
+              "DirectDispatchElementType": {
+                "name": "NumThreads",
+                "value": 0
+              },
+              "ElementCountX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "Script": {
+                "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_2.SimulationStage_0",
+                "class": "NiagaraScript",
+                "class_path": "/Script/Niagara.NiagaraScript"
+              },
+              "SimulationStageName": "AdvectGrid",
+              "bEnabled": true,
+              "OuterEmitterVersion": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": 2008580518,
+                  "B": -477025405,
+                  "C": -688296918,
+                  "D": 359244262
+                }
+              },
+              "MergeId": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": -213599150,
+                  "B": 1302395539,
+                  "C": 499141548,
+                  "D": -1271827766
+                }
+              }
+            }
+          },
+          "recipe_snapshot_stats": {
+            "properties_visited": 72,
+            "properties_serialized": 72,
+            "export_text_fallbacks": 0,
+            "truncated_values": 0,
+            "fallback_types": [],
+            "complete": true
+          },
+          "iteration_source": "DataInterface",
+          "execute_behavior": "Always",
+          "num_iterations": 1,
+          "data_interface_parameter": "Emitter.Grid2D Collection",
+          "data_interface_type": "Vector4f"
+        },
+        {
+          "index": 3,
+          "stage_name": "RenderGridToRenderTarget",
+          "usage_id": "97161CED48E4F6288460F0BE848D3318",
+          "enabled": true,
+          "recipe_properties": {
+            "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_3",
+            "class": "NiagaraSimulationStageGeneric",
+            "class_path": "/Script/Niagara.NiagaraSimulationStageGeneric",
+            "properties": {
+              "EnabledBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "None",
+                  "ParamMapVariable": {
+                    "name": "None",
+                    "type": "NiagaraBool"
+                  },
+                  "DataSetName": "None",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "None",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": false
+                }
+              },
+              "IterationSource": {
+                "name": "DataInterface",
+                "value": 1
+              },
+              "NumIterations": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ExecuteBehavior": {
+                "name": "Always",
+                "value": 0
+              },
+              "bDisablePartialParticleUpdate": false,
+              "DataInterface": {
+                "struct_type": "NiagaraVariableDataInterfaceBinding",
+                "fields": {
+                  "BoundVariable": {
+                    "name": "Emitter.Render Target 2D",
+                    "type": "Vector4f"
+                  }
+                }
+              },
+              "bParticleIterationStateEnabled": false,
+              "ParticleIterationStateBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "StateIndex",
+                  "ParamMapVariable": {
+                    "name": "Particles.StateIndex",
+                    "type": "NiagaraInt32"
+                  },
+                  "DataSetName": "StateIndex",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "Particles.StateIndex",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": true
+                }
+              },
+              "ParticleIterationStateRange": {
+                "struct_type": "IntPoint",
+                "fields": {
+                  "X": 0,
+                  "Y": 0
+                }
+              },
+              "bGpuDispatchForceLinear": false,
+              "bOverrideGpuDispatchNumThreads": false,
+              "OverrideGpuDispatchNumThreadsX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    64,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "DirectDispatchType": {
+                "name": "OneD",
+                "value": 0
+              },
+              "DirectDispatchElementType": {
+                "name": "NumThreads",
+                "value": 0
+              },
+              "ElementCountX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "Script": {
+                "object_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraSimulationStageGeneric_3.SimulationStage_0",
+                "class": "NiagaraScript",
+                "class_path": "/Script/Niagara.NiagaraScript"
+              },
+              "SimulationStageName": "RenderGridToRenderTarget",
+              "bEnabled": true,
+              "OuterEmitterVersion": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": 2008580518,
+                  "B": -477025405,
+                  "C": -688296918,
+                  "D": 359244262
+                }
+              },
+              "MergeId": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": -1760158483,
+                  "B": 1222964776,
+                  "C": -2074021698,
+                  "D": -2071121128
+                }
+              }
+            }
+          },
+          "recipe_snapshot_stats": {
+            "properties_visited": 72,
+            "properties_serialized": 72,
+            "export_text_fallbacks": 0,
+            "truncated_values": 0,
+            "fallback_types": [],
+            "complete": true
+          },
+          "iteration_source": "DataInterface",
+          "execute_behavior": "Always",
+          "num_iterations": 1,
+          "data_interface_parameter": "Emitter.Render Target 2D",
+          "data_interface_type": "Vector4f"
+        }
+      ],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "SetVariables_ABF12D0C490169ED189883A40AEF5B31",
+              "enabled": true,
+              "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:PaintGrid_0.NiagaraScriptSource_0.NiagaraGraph_0.NiagaraNodeAssignment_0.SetVariables_ABF12D0C490169ED189883A40AEF5B31"
+            },
+            {
+              "function_name": "InitializeGridToRenderTargetSize",
+              "enabled": true,
+              "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:InitializeGridToRenderTargetSize"
+            }
+          ]
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 1,
+          "returned_module_count": 1,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "SimulationStage[PaintToGrid]",
+          "usage": "ParticleSimulationStageScript",
+          "module_count": 1,
+          "returned_module_count": 1,
+          "modules": [
+            {
+              "function_name": "RenderCircleToGrid",
+              "enabled": true,
+              "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:RenderCircleToGrid"
+            }
+          ]
+        },
+        {
+          "stage": "SimulationStage[BlurGrid]",
+          "usage": "ParticleSimulationStageScript",
+          "module_count": 1,
+          "returned_module_count": 1,
+          "modules": [
+            {
+              "function_name": "BlurGridValues",
+              "enabled": true,
+              "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:BlurGridValues"
+            }
+          ]
+        },
+        {
+          "stage": "SimulationStage[AdvectGrid]",
+          "usage": "ParticleSimulationStageScript",
+          "module_count": 1,
+          "returned_module_count": 1,
+          "modules": [
+            {
+              "function_name": "AdvectGrid",
+              "enabled": true,
+              "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:AdvectGrid"
+            }
+          ]
+        },
+        {
+          "stage": "SimulationStage[RenderGridToRenderTarget]",
+          "usage": "ParticleSimulationStageScript",
+          "module_count": 1,
+          "returned_module_count": 1,
+          "modules": [
+            {
+              "function_name": "RenderGrid",
+              "enabled": true,
+              "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:RenderGrid"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "system_stages": [
+    {
+      "stage": "SystemSpawn",
+      "usage": "SystemSpawnScript",
+      "module_count": 0,
+      "returned_module_count": 0,
+      "modules": []
+    },
+    {
+      "stage": "SystemUpdate",
+      "usage": "SystemUpdateScript",
+      "module_count": 1,
+      "returned_module_count": 1,
+      "modules": [
+        {
+          "function_name": "SystemState",
+          "enabled": true,
+          "script_path": "/Niagara/Modules/System/SystemState.SystemState"
+        }
+      ]
+    }
+  ],
+  "returned_module_total": 8,
+  "max_modules": 200,
+  "hard_max_modules": 500,
+  "modules_truncated": false,
+  "exposed_parameter_count": 0,
+  "exposed_parameters": [],
+  "system_script_compile_statuses": [
+    {
+      "stage": "SystemSpawn",
+      "script_resolved": true,
+      "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:SystemSpawnScript",
+      "usage": "SystemSpawnScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_Unknown",
+      "vm_executable_valid": false
+    },
+    {
+      "stage": "SystemUpdate",
+      "script_resolved": true,
+      "script_path": "/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.RenderTargetTexturePainter:SystemUpdateScript",
+      "usage": "SystemUpdateScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_Unknown",
+      "vm_executable_valid": false
+    }
+  ],
+  "has_editor_data": true,
+  "has_overview_graph": true,
+  "overview_system_nodes": 1,
+  "overview_emitter_nodes": 1,
+  "overview_nodes_without_handle": [],
+  "owned_emitter_object_count": 1,
+  "handle_instance_emitter_count": 1,
+  "merge_snapshot_emitter_count": 0,
+  "unattributed_emitter_paths": []
+}

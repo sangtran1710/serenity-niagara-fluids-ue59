@@ -1,0 +1,560 @@
+{
+	"success": true,
+	"script_path": "/Niagara/Functions/Rotation/XYZRotationToQuaternion.XYZRotationToQuaternion",
+	"script_name": "XYZRotationToQuaternion",
+	"usage": "Function",
+	"usage_id": "00000000000000000000000000000000",
+	"last_compile_status": "NCS_Unknown",
+	"vm_executable_valid": false,
+	"graph_fingerprint_md5": "6dec3f48cd455f420a530d6b7c240897",
+	"node_count": 8,
+	"returned_node_count": 8,
+	"returned_pin_total": 22,
+	"custom_hlsl_node_count": 1,
+	"max_nodes": 512,
+	"max_pins_per_node": 128,
+	"nodes_truncated": false,
+	"called_scripts": [
+		"/Niagara/Functions/Rotation/AngleUnitConverter.AngleUnitConverter"
+	],
+	"nodes": [
+		{
+			"index": 0,
+			"node_guid": "EC241C5A41EB292739531F8E9B720C03",
+			"class": "NiagaraNodeOutput",
+			"title": "Output Function",
+			"editor_x": -336,
+			"editor_y": 144,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"output_usage": "Function",
+			"output_usage_id": "00000000000000000000000000000000",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "364F0C8B45813EF2AF1BB89F8BF2BBE3",
+					"name": "Quaternion",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "E4749C3F466E2F628A8C8D8EC6986A01",
+							"pin_id": "9C43FB9E438B19C48C9153A425ABEA87",
+							"pin_name": "RotationQuat"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 1,
+			"node_guid": "ACEBBDBA48FA681E3DD5EBB1B975C7EB",
+			"class": "NiagaraNodeInput",
+			"title": "X",
+			"editor_x": -1504,
+			"editor_y": -32,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "X",
+			"input_variable_type": "NiagaraFloat",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "F3D04EC64B1D1F0B6E8DF2853C9E5D8C",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "49AEBC8345CC1912E2CC14B13346CF79",
+							"pin_id": "23C510BD40609F9C4A61AAB3B02D6FC6",
+							"pin_name": "Angle"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 2,
+			"node_guid": "DAD6E3BE4E540CC7FC00EFBDF192CFDD",
+			"class": "NiagaraNodeInput",
+			"title": "Y",
+			"editor_x": -1520,
+			"editor_y": 144,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "Y",
+			"input_variable_type": "NiagaraFloat",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "8FD1118D406B211A7B8681B0E8125B2D",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "022CB2F84AF72A595AE4828C91A5B6A9",
+							"pin_id": "23C510BD40609F9C4A61AAB3B02D6FC6",
+							"pin_name": "Angle"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 3,
+			"node_guid": "D2619DD7472427E90379CEAF9AF6930F",
+			"class": "NiagaraNodeInput",
+			"title": "Z",
+			"editor_x": -1520,
+			"editor_y": 352,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "Z",
+			"input_variable_type": "NiagaraFloat",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "6F56658D4DFC9E8585ED0F91526B27AA",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "A06A0BD64FFD017C24490F8F507CD122",
+							"pin_id": "23C510BD40609F9C4A61AAB3B02D6FC6",
+							"pin_name": "Angle"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 4,
+			"node_guid": "E4749C3F466E2F628A8C8D8EC6986A01",
+			"class": "NiagaraNodeCustomHlsl",
+			"title": "Custom Hlsl",
+			"editor_x": -752,
+			"editor_y": 144,
+			"comment": "1pi = 1 full rotation",
+			"comment_bubble_visible": true,
+			"enabled": true,
+			"function_name": "Custom Hlsl",
+			"custom_hlsl": "\tfloat ModulationValue = 3.1415927;\r\n\r\n\tfloat SP = sin(Pitch*ModulationValue);\r\n\tfloat SY = sin(Yaw*ModulationValue);\r\n\tfloat SR = sin(Roll*ModulationValue);\r\n\tfloat CP = cos(Pitch*ModulationValue);\r\n\tfloat CY = cos(Yaw*ModulationValue);\r\n\tfloat CR = cos(Roll*ModulationValue);\r\n\r\n\tRotationQuat.x =  CR*SP*SY - SR*CP*CY;\r\n\tRotationQuat.y = -CR*SP*CY - SR*CP*SY;\r\n\tRotationQuat.z =  CR*CP*SY - SR*SP*CY;\r\n\tRotationQuat.w =  CR*CP*CY + SR*SP*SY;\r\n",
+			"custom_hlsl_md5": "d904a0b8c82d6d5c2d81ecfbba640561",
+			"script_usage": "Function",
+			"pin_count": 6,
+			"returned_pin_count": 6,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "9FF5EC94456D49E135478C9CFC9DB67F",
+					"name": "Roll",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "49AEBC8345CC1912E2CC14B13346CF79",
+							"pin_id": "155EB91149E98A1E5B49E2826B7BB31D",
+							"pin_name": "ConvertedAngle"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "E7DFAC4D45F2E5E946D3D9982307E049",
+					"name": "Pitch",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "022CB2F84AF72A595AE4828C91A5B6A9",
+							"pin_id": "155EB91149E98A1E5B49E2826B7BB31D",
+							"pin_name": "ConvertedAngle"
+						}
+					]
+				},
+				{
+					"index": 2,
+					"pin_id": "C71B699641693F76E3F073A6A1086BF7",
+					"name": "Yaw",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "A06A0BD64FFD017C24490F8F507CD122",
+							"pin_id": "155EB91149E98A1E5B49E2826B7BB31D",
+							"pin_name": "ConvertedAngle"
+						}
+					]
+				},
+				{
+					"index": 3,
+					"pin_id": "9C43FB9E438B19C48C9153A425ABEA87",
+					"name": "RotationQuat",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "Quat4f",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "EC241C5A41EB292739531F8E9B720C03",
+							"pin_id": "364F0C8B45813EF2AF1BB89F8BF2BBE3",
+							"pin_name": "Quaternion"
+						}
+					]
+				},
+				{
+					"index": 4,
+					"pin_id": "FBBAF8894CF076540EB4808A7D66A6CD",
+					"name": "Add",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 5,
+					"pin_id": "7E2116C94F17F5A161776B8B79054A92",
+					"name": "Add",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				}
+			]
+		},
+		{
+			"index": 5,
+			"node_guid": "49AEBC8345CC1912E2CC14B13346CF79",
+			"class": "NiagaraNodeFunctionCall",
+			"title": "Angle Unit Converter",
+			"editor_x": -1264,
+			"editor_y": -32,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"function_name": "AngleUnitConverter",
+			"function_script_path": "/Niagara/Functions/Rotation/AngleUnitConverter.AngleUnitConverter",
+			"pin_count": 4,
+			"returned_pin_count": 4,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "23C510BD40609F9C4A61AAB3B02D6FC6",
+					"name": "Angle",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "0.000000",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "ACEBBDBA48FA681E3DD5EBB1B975C7EB",
+							"pin_id": "F3D04EC64B1D1F0B6E8DF2853C9E5D8C",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "45F4B63D42D19EB01517FD90836BA1A0",
+					"name": "Angle Input",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "ENiagara_AngleInput",
+					"default_value": "NewEnumerator1",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 2,
+					"pin_id": "E9CB0D534795357B8E6DBFA63625A78E",
+					"name": "Angle Output",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "ENiagara_AngleInput",
+					"default_value": "NewEnumerator1",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 3,
+					"pin_id": "155EB91149E98A1E5B49E2826B7BB31D",
+					"name": "ConvertedAngle",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "E4749C3F466E2F628A8C8D8EC6986A01",
+							"pin_id": "9FF5EC94456D49E135478C9CFC9DB67F",
+							"pin_name": "Roll"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 6,
+			"node_guid": "022CB2F84AF72A595AE4828C91A5B6A9",
+			"class": "NiagaraNodeFunctionCall",
+			"title": "Angle Unit Converter 001",
+			"editor_x": -1264,
+			"editor_y": 160,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"function_name": "AngleUnitConverter001",
+			"function_script_path": "/Niagara/Functions/Rotation/AngleUnitConverter.AngleUnitConverter",
+			"pin_count": 4,
+			"returned_pin_count": 4,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "23C510BD40609F9C4A61AAB3B02D6FC6",
+					"name": "Angle",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "0.000000",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "DAD6E3BE4E540CC7FC00EFBDF192CFDD",
+							"pin_id": "8FD1118D406B211A7B8681B0E8125B2D",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "45F4B63D42D19EB01517FD90836BA1A0",
+					"name": "Angle Input",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "ENiagara_AngleInput",
+					"default_value": "NewEnumerator1",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 2,
+					"pin_id": "E9CB0D534795357B8E6DBFA63625A78E",
+					"name": "Angle Output",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "ENiagara_AngleInput",
+					"default_value": "NewEnumerator1",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 3,
+					"pin_id": "155EB91149E98A1E5B49E2826B7BB31D",
+					"name": "ConvertedAngle",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "E4749C3F466E2F628A8C8D8EC6986A01",
+							"pin_id": "E7DFAC4D45F2E5E946D3D9982307E049",
+							"pin_name": "Pitch"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 7,
+			"node_guid": "A06A0BD64FFD017C24490F8F507CD122",
+			"class": "NiagaraNodeFunctionCall",
+			"title": "Angle Unit Converter 002",
+			"editor_x": -1264,
+			"editor_y": 352,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"function_name": "AngleUnitConverter002",
+			"function_script_path": "/Niagara/Functions/Rotation/AngleUnitConverter.AngleUnitConverter",
+			"pin_count": 4,
+			"returned_pin_count": 4,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "23C510BD40609F9C4A61AAB3B02D6FC6",
+					"name": "Angle",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "0.000000",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "D2619DD7472427E90379CEAF9AF6930F",
+							"pin_id": "6F56658D4DFC9E8585ED0F91526B27AA",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "45F4B63D42D19EB01517FD90836BA1A0",
+					"name": "Angle Input",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "ENiagara_AngleInput",
+					"default_value": "NewEnumerator1",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 2,
+					"pin_id": "E9CB0D534795357B8E6DBFA63625A78E",
+					"name": "Angle Output",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "ENiagara_AngleInput",
+					"default_value": "NewEnumerator1",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 3,
+					"pin_id": "155EB91149E98A1E5B49E2826B7BB31D",
+					"name": "ConvertedAngle",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "E4749C3F466E2F628A8C8D8EC6986A01",
+							"pin_id": "C71B699641693F76E3F073A6A1086BF7",
+							"pin_name": "Yaw"
+						}
+					]
+				}
+			]
+		}
+	]
+}

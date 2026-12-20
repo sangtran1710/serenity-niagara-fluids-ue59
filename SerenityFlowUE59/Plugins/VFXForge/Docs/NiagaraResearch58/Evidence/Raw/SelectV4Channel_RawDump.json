@@ -1,0 +1,428 @@
+{
+  "success": true,
+  "script_path": "/Niagara/Functions/ChannelMasks/SelectV4Channel.SelectV4Channel",
+  "script_name": "SelectV4Channel",
+  "usage": "Function",
+  "usage_id": "00000000000000000000000000000000",
+  "last_compile_status": "NCS_Unknown",
+  "vm_executable_valid": false,
+  "graph_fingerprint_md5": "d9b4877fded80c4f6f54c8c77af8795f",
+  "node_count": 5,
+  "returned_node_count": 5,
+  "returned_pin_total": 17,
+  "custom_hlsl_node_count": 0,
+  "max_nodes": 1024,
+  "max_pins_per_node": 256,
+  "nodes_truncated": false,
+  "called_scripts": [],
+  "nodes": [
+    {
+      "index": 0,
+      "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+      "class": "NiagaraNodeOutput",
+      "title": "Output Function",
+      "editor_x": 944,
+      "editor_y": -304,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "output_usage": "Function",
+      "output_usage_id": "00000000000000000000000000000000",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "A114D1BA43DB53A610865397F43DB5C1",
+          "name": "NewOutput",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "839865CE4CE4249B5A4456A2214ED4A2",
+              "pin_id": "19D3B4F245DA6AF30C3EAE91D1842C68",
+              "pin_name": "NiagaraFloat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "node_guid": "D499AA874A6184BA37F0CF88B4F6ACF1",
+      "class": "NiagaraNodeInput",
+      "title": "Float4",
+      "editor_x": -304,
+      "editor_y": -256,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "input_variable_name": "Float4",
+      "input_variable_type": "Vector4f",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "9652FE0D4428451BF37B81A7885F0D53",
+          "name": "Input",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "Vector4f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "1F5D13A44FF3F5C93B466AAAE0744DC3",
+              "pin_id": "CC3EEEBA4B3ABF0F8C9826A8D8780F30",
+              "pin_name": "Input 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "node_guid": "9200B7A9468B9AF085616DBF6A40CA98",
+      "class": "NiagaraNodeInput",
+      "title": "Target Channel",
+      "editor_x": 320,
+      "editor_y": -48,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "input_variable_name": "Target Channel",
+      "input_variable_type": "ENiagaraVector4_Channels",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "39137B7A4ACEBCC4E1DC98847E1D7AEC",
+          "name": "Input",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "ENiagaraVector4_Channels",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "839865CE4CE4249B5A4456A2214ED4A2",
+              "pin_id": "CEEABD1F4DEFFA8384B1B78852627A67",
+              "pin_name": "Selector"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "node_guid": "1F5D13A44FF3F5C93B466AAAE0744DC3",
+      "class": "NiagaraNodeConvert",
+      "title": "Break Vector 4",
+      "editor_x": -112,
+      "editor_y": -288,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "pin_count": 7,
+      "returned_pin_count": 7,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "CC3EEEBA4B3ABF0F8C9826A8D8780F30",
+          "name": "Input 1",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "Vector4f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "D499AA874A6184BA37F0CF88B4F6ACF1",
+              "pin_id": "9652FE0D4428451BF37B81A7885F0D53",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "2B1BFC10479B6E43C13F6388A2A78605",
+          "name": "X",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "839865CE4CE4249B5A4456A2214ED4A2",
+              "pin_id": "1EF818CD4F4A651CD7CFCEBF936244C8",
+              "pin_name": "NiagaraFloat if X"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "E3D109B540FF47F9C49A1BB4EEF6F073",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 3,
+          "pin_id": "74602C654A46DE3C96667797D8918C60",
+          "name": "Y",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "839865CE4CE4249B5A4456A2214ED4A2",
+              "pin_id": "CBC6996345EFB49A0937D98577E2C9BA",
+              "pin_name": "NiagaraFloat if Y"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "pin_id": "4515C9124285A099C2ABE681BBEFC9DC",
+          "name": "Z",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "839865CE4CE4249B5A4456A2214ED4A2",
+              "pin_id": "E9B79DB642B846032298F29514D2AFED",
+              "pin_name": "NiagaraFloat if Z"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "pin_id": "4EF6B66649B1CA4C0FD13A95F9BC2ED0",
+          "name": "W",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "839865CE4CE4249B5A4456A2214ED4A2",
+              "pin_id": "D94AEA5544230A51CCBF82B0F6FADF4C",
+              "pin_name": "NiagaraFloat if W"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "pin_id": "03F6A8AB438F151C6EE1CA929EA4EBC8",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "node_guid": "839865CE4CE4249B5A4456A2214ED4A2",
+      "class": "NiagaraNodeSelect",
+      "title": "Select",
+      "editor_x": 608,
+      "editor_y": -320,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "pin_count": 7,
+      "returned_pin_count": 7,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "1EF818CD4F4A651CD7CFCEBF936244C8",
+          "name": "NiagaraFloat if X",
+          "friendly_name": "NiagaraFloat",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "1F5D13A44FF3F5C93B466AAAE0744DC3",
+              "pin_id": "2B1BFC10479B6E43C13F6388A2A78605",
+              "pin_name": "X"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "CBC6996345EFB49A0937D98577E2C9BA",
+          "name": "NiagaraFloat if Y",
+          "friendly_name": "NiagaraFloat",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "1F5D13A44FF3F5C93B466AAAE0744DC3",
+              "pin_id": "74602C654A46DE3C96667797D8918C60",
+              "pin_name": "Y"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "pin_id": "E9B79DB642B846032298F29514D2AFED",
+          "name": "NiagaraFloat if Z",
+          "friendly_name": "NiagaraFloat",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "1F5D13A44FF3F5C93B466AAAE0744DC3",
+              "pin_id": "4515C9124285A099C2ABE681BBEFC9DC",
+              "pin_name": "Z"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "pin_id": "D94AEA5544230A51CCBF82B0F6FADF4C",
+          "name": "NiagaraFloat if W",
+          "friendly_name": "NiagaraFloat",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "1F5D13A44FF3F5C93B466AAAE0744DC3",
+              "pin_id": "4EF6B66649B1CA4C0FD13A95F9BC2ED0",
+              "pin_name": "W"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "pin_id": "CEEABD1F4DEFFA8384B1B78852627A67",
+          "name": "Selector",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "ENiagaraVector4_Channels",
+          "default_value": "NewEnumerator0",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "9200B7A9468B9AF085616DBF6A40CA98",
+              "pin_id": "39137B7A4ACEBCC4E1DC98847E1D7AEC",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "pin_id": "19D3B4F245DA6AF30C3EAE91D1842C68",
+          "name": "NiagaraFloat",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+              "pin_id": "A114D1BA43DB53A610865397F43DB5C1",
+              "pin_name": "NewOutput"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "pin_id": "332157E84EC52D6906FC82808390DE75",
+          "name": "Add",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        }
+      ]
+    }
+  ]
+}

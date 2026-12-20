@@ -1,0 +1,289 @@
+{
+	"success": true,
+	"script_path": "/Niagara/Functions/Math/CentimeterMeterConversion.CentimeterMeterConversion",
+	"script_name": "CentimeterMeterConversion",
+	"usage": "Function",
+	"usage_id": "00000000000000000000000000000000",
+	"last_compile_status": "NCS_Unknown",
+	"vm_executable_valid": false,
+	"graph_fingerprint_md5": "8ca1f32a492d0358368dabd1e9197737",
+	"node_count": 4,
+	"returned_node_count": 4,
+	"returned_pin_total": 11,
+	"custom_hlsl_node_count": 0,
+	"max_nodes": 512,
+	"max_pins_per_node": 128,
+	"nodes_truncated": false,
+	"called_scripts": [],
+	"nodes": [
+		{
+			"index": 0,
+			"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+			"class": "NiagaraNodeOutput",
+			"title": "Output Function",
+			"editor_x": 144,
+			"editor_y": 224,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"output_usage": "Function",
+			"output_usage_id": "00000000000000000000000000000000",
+			"pin_count": 2,
+			"returned_pin_count": 2,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "3A1E541749B8C3F0F16B7A808132DCF6",
+					"name": "Centimeters to Meters",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "66E58815491798AE1C14C48775E05A83",
+							"pin_id": "A33489F8497B9E6DE4A4479D38FB0C35",
+							"pin_name": "Result"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "59C930F64135736BD14BE699D209894B",
+					"name": "Meters to Centimeters",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "C3AC6B4941A368D858545DB0F238332E",
+							"pin_id": "A33489F8497B9E6DE4A4479D38FB0C35",
+							"pin_name": "Result"
+						}
+					]
+				}
+			]
+		},
+		{
+			"index": 1,
+			"node_guid": "66E58815491798AE1C14C48775E05A83",
+			"class": "NiagaraNodeOp",
+			"title": "Multiply",
+			"editor_x": -64,
+			"editor_y": 144,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"pin_count": 4,
+			"returned_pin_count": 4,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "3264D4D74D3ADB6B45EBB9A5E0C250DC",
+					"name": "A",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "1.0",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "3A1F89C64CAE92A4480002ADF186C14D",
+							"pin_id": "C1834F8B493A9C4534174AB9D58D0F5D",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "12BDBDC54FFDC2904A976796C1BD7D4A",
+					"name": "B",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "0.010000",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 2,
+					"pin_id": "A33489F8497B9E6DE4A4479D38FB0C35",
+					"name": "Result",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+							"pin_id": "3A1E541749B8C3F0F16B7A808132DCF6",
+							"pin_name": "Centimeters to Meters"
+						}
+					]
+				},
+				{
+					"index": 3,
+					"pin_id": "3F51401B4E8D92E16C3718BDBECC3D0A",
+					"name": "Add",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				}
+			]
+		},
+		{
+			"index": 2,
+			"node_guid": "C3AC6B4941A368D858545DB0F238332E",
+			"class": "NiagaraNodeOp",
+			"title": "Multiply",
+			"editor_x": -64,
+			"editor_y": 272,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"pin_count": 4,
+			"returned_pin_count": 4,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "3264D4D74D3ADB6B45EBB9A5E0C250DC",
+					"name": "A",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "1.0",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "3A1F89C64CAE92A4480002ADF186C14D",
+							"pin_id": "C1834F8B493A9C4534174AB9D58D0F5D",
+							"pin_name": "Input"
+						}
+					]
+				},
+				{
+					"index": 1,
+					"pin_id": "12BDBDC54FFDC2904A976796C1BD7D4A",
+					"name": "B",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "NiagaraFloat",
+					"default_value": "100.000000",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				},
+				{
+					"index": 2,
+					"pin_id": "A33489F8497B9E6DE4A4479D38FB0C35",
+					"name": "Result",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+							"pin_id": "59C930F64135736BD14BE699D209894B",
+							"pin_name": "Meters to Centimeters"
+						}
+					]
+				},
+				{
+					"index": 3,
+					"pin_id": "3F51401B4E8D92E16C3718BDBECC3D0A",
+					"name": "Add",
+					"friendly_name": "",
+					"direction": "input",
+					"niagara_type": "",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": []
+				}
+			]
+		},
+		{
+			"index": 3,
+			"node_guid": "3A1F89C64CAE92A4480002ADF186C14D",
+			"class": "NiagaraNodeInput",
+			"title": "Input",
+			"editor_x": -272,
+			"editor_y": 240,
+			"comment": "",
+			"comment_bubble_visible": false,
+			"enabled": true,
+			"input_variable_name": "Input",
+			"input_variable_type": "NiagaraNumeric",
+			"pin_count": 1,
+			"returned_pin_count": 1,
+			"pins_truncated": false,
+			"pins": [
+				{
+					"index": 0,
+					"pin_id": "C1834F8B493A9C4534174AB9D58D0F5D",
+					"name": "Input",
+					"friendly_name": "",
+					"direction": "output",
+					"niagara_type": "NiagaraNumeric",
+					"default_value": "",
+					"default_text_value": "",
+					"default_object_path": "",
+					"orphaned": false,
+					"hidden": false,
+					"links": [
+						{
+							"node_guid": "66E58815491798AE1C14C48775E05A83",
+							"pin_id": "3264D4D74D3ADB6B45EBB9A5E0C250DC",
+							"pin_name": "A"
+						},
+						{
+							"node_guid": "C3AC6B4941A368D858545DB0F238332E",
+							"pin_id": "3264D4D74D3ADB6B45EBB9A5E0C250DC",
+							"pin_name": "A"
+						}
+					]
+				}
+			]
+		}
+	]
+}
