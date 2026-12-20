@@ -1,0 +1,36 @@
+{
+  "decision": "DERIVED_PROBE_ONLY",
+  "outputs": [
+    {
+      "source": "P26v3_StraightOn_1080p.png",
+      "output": "P26v3_StraightOn_3x4_DerivedProbe.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "method": "letterbox-derived-from-16x9",
+      "black_border_required_for_release": true
+    },
+    {
+      "source": "P26v3_3Quarter_1080p.png",
+      "output": "P26v3_3Quarter_3x4_DerivedProbe.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "method": "letterbox-derived-from-16x9",
+      "black_border_required_for_release": true
+    },
+    {
+      "source": "P26v3_SideView_1080p.png",
+      "output": "P26v3_SideView_3x4_DerivedProbe.png",
+      "size": [
+        1080,
+        1440
+      ],
+      "method": "letterbox-derived-from-16x9",
+      "black_border_required_for_release": true
+    }
+  ],
+  "note": "These are framing probes, not native 3:4 renders. Native 3:4 capture remains required."
+}

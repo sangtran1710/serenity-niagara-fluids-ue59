@@ -1,0 +1,88 @@
+{
+  "artifact_dir": "Deliverables/P26_Lookdev_Preview",
+  "pngs": [
+    {
+      "file": "Deliverables/P26_Lookdev_Preview\\P26v3_3Quarter_1080p.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "35d19ada09e9d17b921b4bdcb6868dc303294954d6e807d5b436665c45a47d58",
+      "edge_mean_luma_0_255": 2.8966666666664906,
+      "edge_max_rgb": 5,
+      "near_black_fraction": 0.0036964699074074074
+    },
+    {
+      "file": "Deliverables/P26_Lookdev_Preview\\P26v3_CloseUp_1to1_SpireAndDitherFade.png",
+      "width": 420,
+      "height": 420,
+      "sha256": "f74e35236253c0c71b28d1f3b0f51845556382674c30ff855fd0bb60d604751a",
+      "edge_mean_luma_0_255": 148.04206349206345,
+      "edge_max_rgb": 246,
+      "near_black_fraction": 0.0
+    },
+    {
+      "file": "Deliverables/P26_Lookdev_Preview\\P26v3_CloseUp_1to1_WhipRibbon.png",
+      "width": 420,
+      "height": 420,
+      "sha256": "91d539b2d4c9b2c8ae4d728f8b50014975874c5fe956d1f732d1516e21647142",
+      "edge_mean_luma_0_255": 132.28908730158759,
+      "edge_max_rgb": 246,
+      "near_black_fraction": 0.0
+    },
+    {
+      "file": "Deliverables/P26_Lookdev_Preview\\P26v3_SideView_1080p.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "09919da9b45b28b08a80f23de43bd981a6f7ed9e8a782b332f342fbdd59066a9",
+      "edge_mean_luma_0_255": 1.5415000000000618,
+      "edge_max_rgb": 5,
+      "near_black_fraction": 0.3441758294753086
+    },
+    {
+      "file": "Deliverables/P26_Lookdev_Preview\\P26v3_StraightOn_1080p.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "682c71c81d19da7492c0445a68371f53ce2e314424490ce0ff17a0c40324802c",
+      "edge_mean_luma_0_255": 2.8976111111109355,
+      "edge_max_rgb": 5,
+      "near_black_fraction": 0.0
+    }
+  ],
+  "script": "Codex_UE59_Harness/apply_p26_lookdev.py",
+  "script_sha256": "0b553fdb50a33733e6fdd30a86cb709d5a17a890d3198e81f97966f8618919e0",
+  "user_parameters": [
+    "User.BoxHalfExtentX",
+    "User.BoxHalfExtentY",
+    "User.ColorBrightnessNorm",
+    "User.ColorMode",
+    "User.ColorTexture",
+    "User.CurtainThinness",
+    "User.EffectiveGravityZ",
+    "User.EnableBrightnessNorm",
+    "User.FadeOutDurationScale",
+    "User.FloorZ",
+    "User.GrainSize",
+    "User.GroundDepthWave",
+    "User.HeroFormationScale",
+    "User.LifecycleMaxSeconds",
+    "User.LifecycleMinSeconds",
+    "User.MesoCurlStrength",
+    "User.MineralGrainContrast",
+    "User.OverhangCurl",
+    "User.PBDCollides",
+    "User.PBDCollisionRadius",
+    "User.PlumeForceScale",
+    "User.TipTaperStrength",
+    "User.UndertowCarve"
+  ],
+  "checks": {
+    "png_dimensions_consistent": true,
+    "black_frame": true,
+    "has_3quarter": true,
+    "has_straighton": true,
+    "has_closeup_1to1": true,
+    "user_parameter_declarations_present": true,
+    "border_clean_full_res": true,
+    "closeup_border_check": "not applicable to frame-edge clipping"
+  },
+  "decision": "PASS_EVIDENCE_ONLY: files are present and technically valid, but no runtime FPS, SimCache, or visual art pass is claimed"
+}
