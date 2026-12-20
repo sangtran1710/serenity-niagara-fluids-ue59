@@ -24,7 +24,7 @@ Alongside your earlier `H4` anti-review checkpoint (`ANTI_REVIEW_H4_STATUS.md`),
 When watched directly in `P26v3_StraightOn_1080p30_Preview.mp4` and side-by-side in `Compare_DanceOfSerenity_Ref_vs_UE59_P26v3_Preview.mp4`, the visual read is **still not acceptable**:
 
 1. **Wave structures are visually unclear in Straight-On view:** Instead of reading immediately as bold, sculptural 3D sand folds with deep shadow pockets underneath overhanging crests and crisp granular relief across every lifted surface, the waves blend vaguely into the background and read flat/velvety from the front camera.
-2. **Colors look muddy and indistinct:** Color zones and pigment striations lack clarity, rich contrast, and natural layered separation. Compared against `References/ScreenRecording_11-08-2026 19-10-11_1.mov`, `References/ArtDirection_Notes_Dec19_0921AM/IMG_5787.webp`, and `References/ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg`, the colors in `P26v3` smear together awkwardly instead of revealing clean, expressive multi-hue sand strata as formations lift, twist, and fold.
+2. **Colors look muddy and indistinct:** Color zones and pigment striations lack clarity, rich contrast, and natural layered separation. Compared against `References/TARGET_01_DanceOfSerenity_MasterVideoRef_CleanCrop.mp4` (*Dance of Serenity*) and `References/ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg` (`+ 03_Insta_Ref_12Step_Board.jpg`), the colors in `P26v3` smear together awkwardly instead of revealing clean, expressive multi-hue sand strata as formations lift, twist, and fold.
 3. **Feels mechanical, synthetic, and unnatural ("uncanny" feel):** Most importantly, the formations look artificially placed and procedurally stiff — like separate mechanical fins or scripted shapes sitting on a bed — rather than **one natural, organic, living medium of fine sand** where fluid motion wells up seamlessly from the bed, sweeps into graceful S-curved drapery and vortices, and tapers naturally into distinct pulled tips.
 
 ---
@@ -39,10 +39,7 @@ When watched directly in `P26v3_StraightOn_1080p30_Preview.mp4` and side-by-side
 
 ## 3. Switch Active Composition & Primary Deliverables to `3:4` Vertical Aspect Ratio
 
-Starting immediately, **switch the active scene framing and primary composition to the `3:4` vertical portrait aspect ratio (`width : height = 3 : 4`)**, matching the vertical framing shown in:
-- `References/ArtDirection_Notes_Dec19_0921AM/IMG_5787.webp`
-- `References/ArtDirection_Notes_Dec19_0921AM/ScreenRecording_12-19-2026_05-05-46_1.mov`
-- `References/IMG_4662.mov` (`1080x1440`)
+Starting immediately, **switch the active scene framing and primary composition to the `3:4` vertical portrait aspect ratio (`width : height = 3 : 4`, e.g. `1080x1440`)**, matching the `3:4` proportion diagram in `References/ArtDirection_Notes_Dec19_0921AM/IMG_5787.webp` — while matching the **visual quality, sculptural lighting, color clarity, organic motion, defined pulled tips, unified grain spacing, and slow fade-out** of **`References/TARGET_01_DanceOfSerenity_MasterVideoRef_CleanCrop.mp4`** and **`References/ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg`** (see `00_REFERENCE_MAP_READ_FIRST.md` — **do NOT imitate the rough early UE draft `IMG_4662.mov`!**).
 
 Make sure that in **`3:4` mode**:
 1. The sand bed and curl formations fill a clean **`3:4` vertical rectangle** surrounded on **all four sides by pure black `(0,0,0)`** — ensure no wider `1:1` background floor mesh pokes out horizontally beyond the `3:4` sand container, and ensure simulation/grid bounds never clip or truncate the top/bottom edges of the `3:4` rectangle.

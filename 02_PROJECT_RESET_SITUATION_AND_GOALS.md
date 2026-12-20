@@ -26,24 +26,25 @@
 
 Before and during lookdev, inspect these exact reference files in `References/` directly:
 
-1. **Primary Motion & Aesthetic Reference (*Dance of Serenity*):**
-   - `References/ScreenRecording_11-08-2026 19-10-11_1.mov`
+1. **Primary Motion & Aesthetic Reference (*Dance of Serenity* — WATCH THIS FIRST):**
+   - `References/TARGET_01_DanceOfSerenity_MasterVideoRef_CleanCrop.mp4` (clean `1168x1168 @ 60fps` artwork-only crop of `References/ScreenRecording_11-08-2026 19-10-11_1.mov` — see `00_REFERENCE_MAP_READ_FIRST.md` for every file in `References/`)
+   - Annotated *Dance of Serenity* breakdown stills: `References/Ref_Annotated_Deneme.jpg`, `References/ArtDirection_Notes_Dec07/03_Deneme_Extra_452AM.png`, `References/ArtDirection_Notes_Dec09/01_Deneme_Dec09_244AM.png`, `References/ArtDirection_Notes_Dec17/01_Deneme_Dec17.png`
 2. **Unified Grain Spacing, Zero-Gap Cloth & Continuous Ground-to-Curl Flow Reference:**
-   - `References/ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg`
-   - `References/ArtDirection_Notes_Dec19_0921AM/Deneme.mp4` (direct comparison of clean non-overlapping ground spacing vs over-packed ground + curl gaps)
+   - `References/ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg` & `References/ArtDirection_Notes_Dec09/03_Insta_Ref_12Step_Board.jpg`
+   - `References/ArtDirection_Notes_Dec19_0921AM/Deneme.mp4` (**LEFT HALF ONLY** = *Dance of Serenity* clean non-overlapping ground grains; **RIGHT HALF** = rejected old UE build with over-packed green ground + curl gaps)
    - `References/ArtDirection_Notes_Dec19_0921AM/ArtDirection_Notes_Dec19_0921AM.md`
 3. **Defined Pulled "Tips", Thin Sculpted Formations & Vortex Character Reference:**
-   - `References/ArtDirection_Notes_Dec19/Deneme.png` (left = unwanted thick blunt fold; right = desired slender formation pulled outward into a sharp, distinct tip)
-   - `References/ArtDirection_Notes_Dec19/Deneme_13.png`
+   - `References/ArtDirection_Notes_Dec19/Deneme.png` (LEFT = unwanted thick blunt fold; **RIGHT `AI SAMPLE` = desired slender formation pulled outward into a sharp, distinct tip**)
+   - `References/ArtDirection_Notes_Dec19/Deneme_13.png` (**TOP `AI SAMPLE` = desired slender sculpted curls, vortex eye & pulled tips**; BOTTOM = old UE pass)
    - `References/ArtDirection_Notes_Dec19/IMG_5764_BulbAppearance.png` (example of unwanted thick rounded "bulb" returning entirely to the ground)
    - `References/ArtDirection_Notes_Dec19/ArtDirection_Notes_Dec19_0234AM.md`
    - `References/ArtDirection_Notes_Dec19/CurlNoiseForce_Patreon.uasset` (reference Niagara module asset)
-4. **Slow, Gradual Particle Fade-Out Reference:**
-   - `References/ArtDirection_Notes_Dec19_0921AM/ScreenRecording_12-19-2026_05-05-46_1.mov`
-5. **Target `3:4` Vertical Composition Example:**
-   - `References/ArtDirection_Notes_Dec19_0921AM/IMG_5787.webp`
-6. **Negative / Failure Examples You Must Surpass & Eliminate:**
-   - `References/IMG_4662.mov` — rough initial prototype; our final result must look dramatically closer to *Dance of Serenity* and the references above, not like `IMG_4662.mov`'s tipless wrinkled surface.
+4. **Target `3:4` Vertical Aspect Ratio Diagram:**
+   - `References/ArtDirection_Notes_Dec19_0921AM/IMG_5787.webp` (chart showing `3:4` vertical proportions `width:height = 3:4`)
+5. **Negative / Rejected Old UE Clips & Bug Callouts You Must Surpass & Eliminate (`DO NOT IMITATE!`):**
+   - `References/IMG_4662.mov` — **ROUGH EARLY UE PROTOTYPE (skybox + checkerboard floor) — NOT A TARGET REFERENCE!** Only its `3:4` aspect ratio is relevant; visually our result must match *Dance of Serenity* (`TARGET_01_DanceOfSerenity_MasterVideoRef_CleanCrop.mp4`), NOT `IMG_4662.mov`'s tipless wrinkled surface.
+   - `References/ArtDirection_Notes_Dec08/02_ScreenRecording_12-08-2026_00-43-02_1.mp4` — **REJECTED old Dec 08 flat blue/white UE WIP — DO NOT IMITATE!**
+   - `References/ArtDirection_Notes_Dec19_0921AM/ScreenRecording_12-19-2026_05-05-46_1.mov` — **BUG CALLOUT recording of an older UE pass** showing particles at the curl edge disappearing **TOO FAST / snapping into dots** (your fade-out must be much slower, smoother, and more gradual than this clip, matching the fading tips in `TARGET_01_DanceOfSerenity_MasterVideoRef_CleanCrop.mp4` and `01_Deneme_Dec17.png`).
    - `References/ArtDirection_Notes_Dec20_Review/IMG_5812.png`, `IMG_5813.png`, `IMG_5814.png` (and `References/ArtDirection_Notes_Dec19_0921AM/IMG_5783.png`–`IMG_5785.png`) — unacceptable particle gaps and isolated dots inside curl formations.
 
 ---
@@ -66,7 +67,7 @@ Do not trade one goal off against another. The final UE 5.9 result must satisfy 
 - **Curl formations:** Tight, cohesive particle spacing within the formations with **virtually zero visible gaps, webby holes, or scattered isolated dots** (zero occurrences of the defects shown in `IMG_5812.png`–`IMG_5814.png` across the entire clip).
 
 ### Goal 4 — Genuinely Slow, Gradual, Organic Particle Death / Fade-Out
-- When particles at the tips and edges disappear, their death and fade-out must look **genuinely slow, smooth, and gradual in 60 fps motion** (matching `ScreenRecording_12-19-2026_05-05-46_1.mov`).
+- When particles at the tips and edges disappear, their death and fade-out must look **genuinely slow, smooth, and gradual in 60 fps motion** (like the slowly dissolving curl tips in `TARGET_01_DanceOfSerenity_MasterVideoRef_CleanCrop.mp4` and `ArtDirection_Notes_Dec17/01_Deneme_Dec17.png`, **much slower and smoother** than the abrupt fade bug shown in `ScreenRecording_12-19-2026_05-05-46_1.mov`).
 - Avoid abrupt end-of-life pop-offs and avoid fade behaviors that turn dying regions into sparse, separated polka-dots floating over dark holes.
 
 ### Goal 5 — Texture-Driven Colors, `3:4` + `1:1` Parametric Control & Real-Time UE 5.9 Delivery

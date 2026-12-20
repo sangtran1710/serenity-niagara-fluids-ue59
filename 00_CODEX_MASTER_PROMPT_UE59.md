@@ -29,7 +29,7 @@ Your workspace is the root of this self-contained handoff folder (`serenity-niag
 ## 1. PROJECT OBJECTIVE & CLIENT BRIEF (SERENITY GRANULAR CONTINUUM — *DANCE OF SERENITY* IN UE 5.9)
 
 We are building an organic, museum-grade real-time 3D granular fluid continuum in **Unreal Engine 5.9** (`SerenityFlowUE59/SerenityFlowUE59.uproject`, stock `Niagara` + `NiagaraFluids` plugins only — zero paid/third-party runtime plugins; `VFXForge` is an Editor-only MCP automation plugin) inspired by:
-1. **Primary Motion & Macro Silhouette Reference:** Yuma Yanagisawa's *Dance of Serenity* (`References/ScreenRecording_11-08-2026 19-10-11_1.mov` and `References/IMG_4662.mov`).
+1. **Primary Motion & Macro Silhouette Reference:** Yuma Yanagisawa's *Dance of Serenity* (`References/TARGET_01_DanceOfSerenity_MasterVideoRef_CleanCrop.mp4` / `References/ScreenRecording_11-08-2026 19-10-11_1.mov` — **NOTE:** `References/IMG_4662.mov` is a rejected rough early UE prototype, NOT a target visual reference; see `00_REFERENCE_MAP_READ_FIRST.md`!).
 2. **Primary Grain Spacing, Unified Continuum & 3D Depth Reference (Sent by client Art Director on Dec 19):** `@bacthomsen` 4K granular cloth (`References/ArtDirection_Notes_Dec19_0921AM/Instagram_DUrV0NWksl9_Cover.jpg`), plus Art Direction's direct comparison clips and annotated callouts (`References/ArtDirection_Notes_Dec19_0921AM/ArtDirection_Notes_Dec19_0921AM.md`, `Deneme.mp4`, `ScreenRecording_12-19-2026_05-05-46_1.mov`, `IMG_5783.png`, `IMG_5784.png`, `IMG_5785.png`, `IMG_5787.webp`, and `References/ArtDirection_Notes_Dec19/ArtDirection_Notes_Dec19_0234AM.md`).
 
 ### Mandatory Client & Technical Contracts (ALL Must Pass):
