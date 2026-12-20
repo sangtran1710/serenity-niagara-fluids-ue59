@@ -1,0 +1,12 @@
+{
+  "V17": {
+    "p75_px_per_s": 46.2236,
+    "raw_gray_d1": 2.9387,
+    "warped_gray_d1": 1.191
+  },
+  "V18": {
+    "p75_px_per_s": 62.0152,
+    "raw_gray_d1": 3.8652,
+    "warped_gray_d1": 1.9825
+  }
+}

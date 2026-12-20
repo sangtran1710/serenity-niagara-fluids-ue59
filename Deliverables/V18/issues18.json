@@ -1,0 +1,40 @@
+{
+ "success": true,
+ "read_only": true,
+ "source_unchanged": true,
+ "complete": true,
+ "compiled": false,
+ "saved": false,
+ "asset_path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V18_FoldedCurrents.NS_Scratch_V18_FoldedCurrents",
+ "source_revision": "C0A5BD5EAD868D16CCFBFFBB9CE47BA0567EF102",
+ "inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+ "visited_entries": 627,
+ "issues": [
+  {
+   "severity": "warning",
+   "native_severity": "warning",
+   "short_text": "Missing FIndActors.",
+   "long_text": "RigidMeshCollisionQuery is missing call to FindActors which is needed to find collision primitives.",
+   "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery",
+   "diagnostic_source": "native_data_interface_feedback",
+   "category": "data_interface_validation",
+   "is_compile_diagnostic": false,
+   "can_be_dismissed": false,
+   "reviewed_info_dismiss_supported": false,
+   "stage": "UserParameters",
+   "emitter_name": "System",
+   "emitter_handle_id": "",
+   "module_guid": "",
+   "module_name": "",
+   "input_name": "User.Collide_Meshes"
+  }
+ ],
+ "issue_count": 1,
+ "error_count": 0,
+ "warning_count": 1,
+ "info_count": 0,
+ "deprecated_module_count": 0,
+ "edit_condition_error_count": 0,
+ "data_interface_issue_count": 1,
+ "dependency_error_count": 0
+}

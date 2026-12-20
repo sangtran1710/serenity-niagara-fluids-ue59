@@ -1,0 +1,160 @@
+{
+  "grey": {
+    "instances": 1424692,
+    "bed": 525696,
+    "stride": 23,
+    "bed_age_range_s": [
+      6.5167,
+      6.5167
+    ],
+    "bed_alpha_min": 1.0,
+    "plume_count": 898996,
+    "plume_alpha_medians_30ms": {
+      "3.0": 1.0,
+      "3.8": 0.84435,
+      "4.6": 0.4994,
+      "5.4": 0.157,
+      "6.1": 0.003
+    },
+    "plume_sprite_size_cm": [
+      1.178,
+      1.24
+    ],
+    "returning_above_25cm": 4936,
+    "rising_above_25cm": 6078,
+    "peak_height_over_bed_cm": 104.87,
+    "peak_bin_lower_xy_cm": [
+      70,
+      -50
+    ],
+    "overlapping_bins_over_75cm": 21,
+    "front": {
+      "zero": 0,
+      "dark": 0,
+      "p05": 53
+    }
+  },
+  "color": {
+    "instances": 1424692,
+    "bed": 525696,
+    "stride": 23,
+    "bed_age_range_s": [
+      12.5,
+      12.5
+    ],
+    "bed_alpha_min": 1.0,
+    "plume_count": 898996,
+    "plume_alpha_medians_30ms": {
+      "3.0": 1.0,
+      "3.8": 0.8438,
+      "4.6": 0.50025,
+      "5.4": 0.1564,
+      "6.1": 0.0031
+    },
+    "plume_sprite_size_cm": [
+      1.178,
+      1.24
+    ],
+    "returning_above_25cm": 5335,
+    "rising_above_25cm": 6587,
+    "peak_height_over_bed_cm": 103.82,
+    "peak_bin_lower_xy_cm": [
+      55,
+      -35
+    ],
+    "overlapping_bins_over_75cm": 17,
+    "front": {
+      "zero": 0,
+      "dark": 11,
+      "p05": 25
+    }
+  },
+  "color_frame_0119": {
+    "instances": 1424692,
+    "bed": 525696,
+    "stride": 23,
+    "bed_age_range_s": [
+      8.5,
+      8.5
+    ],
+    "bed_alpha_min": 1.0,
+    "plume_count": 898996,
+    "plume_alpha_medians_30ms": {
+      "3.0": 1.0,
+      "3.8": 0.8433,
+      "4.6": 0.5007,
+      "5.4": 0.1563,
+      "6.1": 0.0028
+    },
+    "plume_sprite_size_cm": [
+      1.178,
+      1.24
+    ],
+    "returning_above_25cm": 5514,
+    "rising_above_25cm": 5651,
+    "peak_height_over_bed_cm": 83.23,
+    "peak_bin_lower_xy_cm": [
+      75,
+      5
+    ],
+    "overlapping_bins_over_75cm": 8
+  },
+  "color_frame_0239": {
+    "instances": 1424692,
+    "bed": 525696,
+    "stride": 23,
+    "bed_age_range_s": [
+      10.5,
+      10.5
+    ],
+    "bed_alpha_min": 1.0,
+    "plume_count": 898996,
+    "plume_alpha_medians_30ms": {
+      "3.0": 1.0,
+      "3.8": 0.8443,
+      "4.6": 0.49995,
+      "5.4": 0.1558,
+      "6.1": 0.0029
+    },
+    "plume_sprite_size_cm": [
+      1.178,
+      1.24
+    ],
+    "returning_above_25cm": 5383,
+    "rising_above_25cm": 6356,
+    "peak_height_over_bed_cm": 75.25,
+    "peak_bin_lower_xy_cm": [
+      25,
+      20
+    ],
+    "overlapping_bins_over_75cm": 1
+  },
+  "V17": {
+    "roi": {
+      "d1": 2.9608,
+      "d10": 8.0024,
+      "ratio": 0.37
+    },
+    "calm": {
+      "d1": 0.3968,
+      "d10": 2.2584,
+      "ratio": 0.1757
+    },
+    "worst_zero": 2,
+    "lowest_p05": 24
+  },
+  "V18": {
+    "roi": {
+      "d1": 4.3266,
+      "d10": 12.1581,
+      "ratio": 0.3559
+    },
+    "calm": {
+      "d1": 4.1661,
+      "d10": 10.4613,
+      "ratio": 0.3982
+    },
+    "worst_zero": 2,
+    "lowest_p05": 22
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "frames": 360,
+  "unique_sources": 360,
+  "unique_decoded": 360,
+  "fps": 60,
+  "edge_max": 0,
+  "min_margin_rgb_above_15": 80,
+  "median_12_frame_flow_px_per_second": 9.16
+}
