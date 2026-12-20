@@ -1,0 +1,32 @@
+{
+ "success": true,
+ "asset_path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian.NS_Scratch_V17_3DCurl_Lagrangian",
+ "compile_requested": true,
+ "outstanding_compilation": false,
+ "compile_healthy": true,
+ "validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+ "stack_validation_performed": false,
+ "next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+ "scripts": [
+  {
+   "path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian.NS_Scratch_V17_3DCurl_Lagrangian:SystemSpawnScript",
+   "status": "NCS_UpToDate"
+  },
+  {
+   "path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian.NS_Scratch_V17_3DCurl_Lagrangian:SystemUpdateScript",
+   "status": "NCS_UpToDate"
+  },
+  {
+   "path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian.NS_Scratch_V17_3DCurl_Lagrangian:Serenity_CurlVeils_0.SpawnScript",
+   "status": "NCS_UpToDate"
+  },
+  {
+   "path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian.NS_Scratch_V17_3DCurl_Lagrangian:Serenity_CurlVeils_0.UpdateScript",
+   "status": "NCS_UpToDate"
+  },
+  {
+   "path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian.NS_Scratch_V17_3DCurl_Lagrangian:Serenity_CurlVeils_0.GPUComputeScript",
+   "status": "NCS_UpToDate"
+  }
+ ]
+}
