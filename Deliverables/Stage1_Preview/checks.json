@@ -1,0 +1,32 @@
+{
+  "V15_3x4_Preview.mp4": {
+    "asset": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15",
+    "sha256": "1901472fb530bee11d644b724cac817da6c981185093c3707de96cb2f347aed3",
+    "verified_pngs": 120,
+    "unique_pngs": 120,
+    "decoded_frames": 120,
+    "fps": 60.0,
+    "seconds": 2.0,
+    "width": 810,
+    "height": 1080,
+    "max_decoded_border_rgb": 0,
+    "mean_adjacent_decoded_delta_8bit": 0.2729481408475598,
+    "first_png_sha256": "67fed0ad7a02cb2a443f6fbe2a2ce5df163a6e5ae6b38d3b2f80cf3d8a87b6f9",
+    "last_png_sha256": "6c932c67d6ddb20737899781a6af4c6cebaff4362570ec8500e79cd511f616e3"
+  },
+  "Stage1_P25N_Proof_Active.mp4": {
+    "asset": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster",
+    "sha256": "f6c5e0fd47229e94eb536296c9dfd1b2d3ecceacca6b3f49c43aa90dfee991eb",
+    "verified_pngs": 30,
+    "unique_pngs": 30,
+    "decoded_frames": 30,
+    "fps": 60.0,
+    "seconds": 0.5,
+    "width": 1920,
+    "height": 1080,
+    "max_decoded_border_rgb": 11,
+    "mean_adjacent_decoded_delta_8bit": 2.1917814650737903,
+    "first_png_sha256": "f197155d658f9b018e051ea55cf72f15c7f86293f994919e4b857b5c785b8807",
+    "last_png_sha256": "8fe82e8330ffeae97ede90df4df96dea29bbe09f4408d55bf981be2229bbac27"
+  }
+}
