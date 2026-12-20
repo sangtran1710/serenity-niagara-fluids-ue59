@@ -1,5 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'copymore','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-an='analysis-ADB6D834461C498E8B4E74914D5D2136'; src='/Game/VFX/SonatFlow/Research/NS_H2_ThreeRibbon_Test2'; dst='/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster'; ids=[('Ribbon1','A1EC7C584F0FBE5193845A8E7D3AA05D'),('Ribbon2','0C22844F4FF8EC1D033046855B3C5DF9')]
-for i,(n,g) in enumerate(ids):
- a={'source_asset_path':src,'source_emitter_name':n,'expected_source_emitter_handle_id':g,'destination_asset_path':dst,'emitter_name':'H2_Carrier_'+n,'save_asset':False,'analysis_id':an}; r=s.post(u,json={'jsonrpc':'2.0','id':i+2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':'copy_niagara_emitter_instance_between_systems','arguments':a}}}); print(r.text[:1600])

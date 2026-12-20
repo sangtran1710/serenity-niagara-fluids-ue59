@@ -1,5 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();h={'Content-Type':'application/json','Accept':'application/json'}
-r=s.post(u,headers=h,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-11-25','capabilities':{},'clientInfo':{'name':'x','version':'1'}}});h['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,headers=h,json={'jsonrpc':'2.0','method':'notifications/initialized'})
-N=['NiagaraToolsets.NiagaraToolset_System.CreateNiagaraSystem','NiagaraToolsets.NiagaraToolset_System.AddEmitter','NiagaraToolsets.NiagaraToolset_System.AddRenderer','NiagaraToolsets.NiagaraToolset_System.AddModule','NiagaraToolsets.NiagaraToolset_System.GetSystemSchema','NiagaraToolsets.NiagaraToolset_System.GetEmitterTopology','NiagaraToolsets.NiagaraToolset_System.GetScriptStackTopology']
-r=s.post(u,headers=h,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'tool_name':'describe_tools','arguments':{'tool_names':N}}}});print(r.text[:50000])

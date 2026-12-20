@@ -1,6 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'cpu','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-def c(i,tool,args):
- r=s.post(u,json={'jsonrpc':'2.0','id':i,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':tool,'arguments':args}}}).json(); print(tool,r.get('result',{}).get('structuredContent',{})); return r
-an='analysis-1085EE7E401250166FC14DBAD1803693'; base='/Game/VFX/SonatFlow/Research/'; sys=base+'NS_H3_CPU_Field'; ep=base+'NE_H3_CPU_Field';
-c(2,'create_niagara_system',{'asset_path':sys,'save_asset':False,'analysis_id':an}); c(3,'create_niagara_emitter',{'asset_path':ep,'add_default_modules_and_renderer':True,'save_asset':False,'analysis_id':an}); c(4,'add_niagara_emitter',{'asset_path':sys,'source_emitter_path':ep+'.NE_H3_CPU_Field','emitter_name':'SpriteFieldCPU','save_asset':False,'analysis_id':an});

@@ -1,7 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'try','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-def c(n,a,i):
- r=s.post(u,json={'jsonrpc':'2.0','id':i,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':n,'arguments':a}}}); print(r.text[:5000]); return r
-an='analysis-ADB6D834461C498E8B4E74914D5D2136'; asset='/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test'
-c('create_niagara_scratch_pad_module',{'asset_path':asset,'emitter_name':'H2_Carrier','stage':'ParticleSpawn','module_name':'H2_CarrierSpawn2','save_asset':False,'analysis_id':an},2)
-c('set_niagara_scratch_pad_custom_hlsl',{'asset_path':asset,'module_name':'H2_CarrierSpawn2','node_name':'CarrierHLSL2','hlsl_code':'float f = (float)UID; OutPosition = float3(frac(f*0.17)*120.0-60.0, 0.0, 10.0); OutSpriteSize = float2(3.0,3.0);','inputs':[{'name':'UID','type':'int','source_parameter':'Particles.UniqueID'}],'outputs':[{'name':'OutPosition','type':'position','target_parameter':'Particles.Position'},{'name':'OutSpriteSize','type':'vec2','target_parameter':'Particles.SpriteSize'}],'save_asset':False,'analysis_id':an},3)

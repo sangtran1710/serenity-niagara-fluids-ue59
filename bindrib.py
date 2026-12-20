@@ -1,9 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'ribbind','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-def c(n,a,i):
- r=s.post(u,json={'jsonrpc':'2.0','id':i,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':n,'arguments':a}}}); print(n,r.text[:5000])
-an='analysis-ADB6D834461C498E8B4E74914D5D2136'; asset='/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test'
-h='''float f=(float)UID; float t=frac(f*0.618); float b=floor(frac(f*0.113)*3.0); float s=sin(3.14159*t); float y=(b-1.0)*56.0+(t-0.5)*34.0; float z=10.0+62.0*s; OutPosition=float3(-lerp(2.0,92.0,pow(t,0.86)),y,z); OutSpriteSize=float2(3.0,3.0); OutRibbonID=(int)b; OutRibbonOrder=t;'''
-c('set_niagara_scratch_pad_custom_hlsl',{'asset_path':asset,'module_name':'H2_CarrierSpawn3','node_name':'CarrierHLSL3','hlsl_code':h,'inputs':[{'name':'UID','type':'int','source_parameter':'Particles.UniqueID'}],'outputs':[{'name':'OutPosition','type':'position','target_parameter':'Particles.Position'},{'name':'OutSpriteSize','type':'vec2','target_parameter':'Particles.SpriteSize'},{'name':'OutRibbonID','type':'int','target_parameter':'Particles.RibbonID'},{'name':'OutRibbonOrder','type':'float','target_parameter':'Particles.RibbonLinkOrder'}],'save_asset':False,'analysis_id':an},2)
-c('compile_niagara_system',{'asset_path':asset,'force':True},3)
-c('set_niagara_ribbon_link_order_binding',{'asset_path':asset,'emitter_name':'H2_Carrier','renderer_index':1,'attribute_name':'Particles.RibbonLinkOrder','save_asset':False,'analysis_id':an},4)

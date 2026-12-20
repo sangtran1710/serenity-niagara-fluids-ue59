@@ -1,5 +1,0 @@
-import requests,json,os
-u='http://127.0.0.1:19090/mcp';s=requests.Session();h={'Content-Type':'application/json','Accept':'application/json'}
-r=s.post(u,headers=h,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-11-25','capabilities':{},'clientInfo':{'name':'leadcap','version':'1'}}});print('init',r.status_code);h['Mcp-Session-Id']=r.headers.get('Mcp-Session-Id');s.post(u,headers=h,json={'jsonrpc':'2.0','method':'notifications/initialized'})
-args={'toolset_name':'Niagara','tool_name':'niagara_deterministic_capture','arguments':{'asset_path':'/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratch','resolution_x':810,'resolution_y':1080,'frame_count':8,'warmup_ticks':60,'dt':1/60,'isolated_preview':True,'save_frames':True,'output_dir':'E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/ScratchCapture_3x4_20261220','cleanup_temp_files':False}}
-r=s.post(u,headers=h,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':args}},timeout=180);print(r.status_code);print(r.text[:30000]);open('scratch_capture_result.json','w').write(r.text)

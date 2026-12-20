@@ -1,4 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'mi','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-for i,p in enumerate(['/Game/VFX/SonatFlow/Materials/M_SonatFlow_GalleryGrain','/Game/VFX/SonatFlow/Materials/M_SonatFlow_StudioGroundGrain','/Game/VFX/SonatFlow/Materials/MI_SonatFlow_StudioGroundGrain','/Game/VFX/SonatFlow/Materials/MI_SonatFlow_FloorGrain'],2):
- r=s.post(u,json={'jsonrpc':'2.0','id':i,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Material','tool_name':'inspect_material','arguments':{'asset_path':p}}}}); print(p,r.text[:1200])

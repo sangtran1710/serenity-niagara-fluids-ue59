@@ -1,4 +1,0 @@
-import requests
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'dens','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-a={'asset_path':'/Game/VFX/SonatFlow/Research/NS_H3_CPU_Field','emitter_name':'SpriteFieldCPU','stage':'EmitterUpdate','module_name':'SpawnRate','input_name':'Module.SpawnRate','input_type':'float','value':12000.0,'save_asset':False,'analysis_id':'analysis-1085EE7E401250166FC14DBAD1803693'}
-r=s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':'set_niagara_module_input','arguments':a}}});print(r.text[:1500])

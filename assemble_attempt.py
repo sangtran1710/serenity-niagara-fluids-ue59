@@ -1,6 +1,0 @@
-import requests,json,time
-u='http://127.0.0.1:19090/mcp';s=requests.Session();h={'Content-Type':'application/json','Accept':'application/json'}
-r=s.post(u,headers=h,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-11-25','capabilities':{},'clientInfo':{'name':'build','version':'1'}}});print(r.status_code);h['Mcp-Session-Id']=r.headers.get('Mcp-Session-Id');s.post(u,headers=h,json={'jsonrpc':'2.0','method':'notifications/initialized'})
-spec={'asset_path':'/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratch','save_asset':True,'overwrite_existing':False,'analysis_id':'analysis-C2767D4E42CA671BE94BC9B960A028F0','emitters':[{'emitter_name':'GroundCarrier','kind':'standard','sim_target':'CPU','local_space':False,'clear_default_renderers':False,'modules':[],'renderers':[]},{'emitter_name':'HeroCurl','kind':'standard','sim_target':'CPU','local_space':False,'clear_default_renderers':False,'modules':[],'renderers':[]}]}
-args={'toolset_name':'Niagara','tool_name':'assemble_system_from_spec','arguments':spec}
-r=s.post(u,headers=h,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':args}},timeout=120);print(r.status_code);print(r.text[:20000]);open('assemble_attempt.json','w').write(r.text)

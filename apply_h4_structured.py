@@ -1,6 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'h4refine','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-an='analysis-AC3DEBE243DC91F36763C3B6DF8BA206'; asset='/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField'; h=open('h4_structured.hlsl').read()
-a={'asset_path':asset,'module_name':'H4_CurlVisual','node_name':'H4CurlHLSL','hlsl_code':h,'inputs':[{'name':'UID','type':'int','source_parameter':'Particles.UniqueID'},{'name':'Age','type':'float','source_parameter':'Particles.Age'},{'name':'Lifetime','type':'float','source_parameter':'Particles.Lifetime'}],'outputs':[{'name':'OutPosition','type':'position','target_parameter':'Particles.Position'},{'name':'OutSpriteSize','type':'vec2','target_parameter':'Particles.SpriteSize'},{'name':'OutColor','type':'color','target_parameter':'Particles.Color'}],'save_asset':False,'analysis_id':an}
-r=s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':'set_niagara_scratch_pad_custom_hlsl','arguments':a}}}); print(r.text[:12000])
-

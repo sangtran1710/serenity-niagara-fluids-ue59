@@ -1,4 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19091/mcp';s=requests.Session();headers={'Content-Type':'application/json','Accept':'application/json'};r=s.post(u,headers=headers,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-11-25','capabilities':{},'clientInfo':{'name':'spawn','version':'1'}}});headers['Mcp-Session-Id']=r.headers.get('Mcp-Session-Id');s.post(u,headers=headers,json={'jsonrpc':'2.0','method':'notifications/initialized'})
-a={'toolset_name':'Niagara','tool_name':'spawn_niagara_system','arguments':{'asset_path':'/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV4','label':'V4_DenseGroundCarrier_HeroCurl','location':{'x':0,'y':0,'z':0},'analysis_id':'analysis-E3BCF60846A1D0C1E58D45940D3F94DD'}}
-r=s.post(u,headers=headers,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':a}});print(r.text)

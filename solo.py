@@ -1,4 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'solo','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-a={'asset_path':'/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster','timestamps_seconds':[0.5,1.0,1.5,2.0],'solo_emitter':'Serenity_TipCarriers_Test','analysis_id':'analysis-ADB6D834461C498E8B4E74914D5D2136'}
-r=s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'VFXReview','tool_name':'capture_niagara_editor_preview_sequence','arguments':a}}}); print(r.text[:12000]);open('solo_seq.json','w').write(r.text)

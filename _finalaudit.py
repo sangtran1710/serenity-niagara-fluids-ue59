@@ -1,9 +1,0 @@
-import json,requests,time
-U='http://127.0.0.1:19090/mcp'; s=requests.Session(); r=s.post(U,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'final-audit','version':'1'}}}); s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id']; s.post(U,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-P='/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster'
-def c(t,a):
- r=s.post(U,json={'jsonrpc':'2.0','id':int(time.time()*1000000)%100000000,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':t,'arguments':a}}}).json(); return r['result']['structuredContent']
-rt=c('verify_niagara_runtime_contracts',{'asset_path':P,'color_or_texture_parameter':'User.ColorTexture','warmup_ticks':10,'black_settle_ticks':10})
-sc=c('probe_niagara_simcache',{'asset_path':P,'dt':1/60,'warmup_ticks':60,'random_seed_offset':42,'occupancy_plane':'XY','occupancy_grid_dims':[32,32,8],'overhang_dz_hollow_cm':4.0,'min_valid_z':-20.0,'seam_medium_mode':'continuous_single_medium','max_allowed_seam_de2000':4.5,'isolated_preview':True})
-cap=c('niagara_deterministic_capture',{'asset_path':P,'resolution_x':1920,'resolution_y':1080,'dt':1/60,'warmup_ticks':60,'frame_count':8,'capture_every_n_ticks':1,'random_seed_offset':42,'isolated_preview':False,'camera_location':{'x':-400,'y':0,'z':140},'camera_rotation':{'pitch':-17.28,'yaw':0,'roll':0},'fov_degrees':82,'save_frames':False})
-print(json.dumps({'runtime_pass':rt.get('runtime_contracts_pass'),'simcache_pass':sc.get('simcache_probe_pass'),'seam':sc.get('worst_seam_p90_cie_de2000'),'empty':sc.get('occupancy_audit',{}).get('empty_fraction'),'holes':sc.get('occupancy_audit',{}).get('interior_cavitation_hole_bins'),'flow':cap.get('summary_metrics',{}).get('median_optical_speed_px_per_sec'),'coverage':cap.get('summary_metrics',{}).get('mean_active_coverage')},indent=2))

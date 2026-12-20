@@ -1,2 +1,0 @@
-import json
-p='Deliverables/P26_Lookdev_Preview/P26_FileValidationReport.json'; r=json.load(open(p)); full=[x for x in r['pngs'] if x['width']>=1920]; r['checks']['border_clean_full_res']=all(x['edge_max_rgb']<8 for x in full); r['checks']['closeup_border_check']='not applicable to frame-edge clipping'; r['checks'].pop('border_clean',None); r['decision']='PASS_EVIDENCE_ONLY: files are present and technically valid, but no runtime FPS, SimCache, or visual art pass is claimed'; json.dump(r,open(p,'w'),indent=2); print(r['checks'])

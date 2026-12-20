@@ -1,9 +1,0 @@
-import requests,json
-u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'cpu3','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
-def c(i,tool,args):
- r=s.post(u,json={'jsonrpc':'2.0','id':i,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':tool,'arguments':args}}}).json(); print(tool,json.dumps(r)[:1800]); return r
-an='analysis-1085EE7E401250166FC14DBAD1803693'; asset='/Game/VFX/SonatFlow/Research/NS_H3_CPU_Field';
-c(2,'create_niagara_scratch_pad_module',{'asset_path':asset,'emitter_name':'SpriteFieldCPU','stage':'ParticleSpawn','module_name':'H3_CPU_Reshape','save_asset':False,'analysis_id':an})
-h='''float3 q=Particles.Position; float u=saturate((q.x+50.0)/100.0); float v=saturate((q.y+50.0)/100.0); float w=saturate((q.z+50.0)/100.0); float scale=lerp(0.6,1.5,saturate(v)); float p=pow(u,0.82); float x=8.0-118.0*scale*p; float y=(v-0.5)*92.0+sin(p*3.14159265)*10.0*scale; float z=7.0+(24.0+44.0*scale)*sin(3.14159265*p)+(w-0.5)*10.0; OutPosition=float3(x,y,z); OutSpriteSize=float2(1.4+1.8*scale*(1.0-0.55*p),1.4+1.8*scale*(1.0-0.55*p));'''
-c(3,'set_niagara_scratch_pad_custom_hlsl',{'asset_path':asset,'module_name':'H3_CPU_Reshape','node_name':'CPUReshapeHLSL','hlsl_code':h,'inputs':[{'name':'Position','type':'position','source_parameter':'Particles.Position'}],'outputs':[{'name':'OutPosition','type':'position','target_parameter':'Particles.Position'},{'name':'OutSpriteSize','type':'vec2','target_parameter':'Particles.SpriteSize'}],'save_asset':False,'analysis_id':an})
-c(4,'compile_niagara_system',{'asset_path':asset,'force':True})
