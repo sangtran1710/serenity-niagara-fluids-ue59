@@ -1,0 +1,37 @@
+{
+  "instances": 1637992,
+  "colors": 1637992,
+  "stride": 401,
+  "age_alpha_samples": 4085,
+  "age_window_s": 0.03,
+  "medians": [
+    {
+      "age_s": 3.5,
+      "alpha": 1.0
+    },
+    {
+      "age_s": 4.0,
+      "alpha": 0.9253
+    },
+    {
+      "age_s": 4.5,
+      "alpha": 0.7406
+    },
+    {
+      "age_s": 5.0,
+      "alpha": 0.504
+    },
+    {
+      "age_s": 5.5,
+      "alpha": 0.2554
+    },
+    {
+      "age_s": 6.0,
+      "alpha": 0.0735
+    },
+    {
+      "age_s": 6.45,
+      "alpha": 0.0012
+    }
+  ]
+}
