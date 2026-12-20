@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "read_only": true,
+  "source_unchanged": true,
+  "complete": true,
+  "compiled": false,
+  "saved": false,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15",
+  "source_revision": "24BB72E96DDB1C4B16BBCD03D49059B095D389A2",
+  "inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+  "visited_entries": 457,
+  "issues": [],
+  "issue_count": 0,
+  "error_count": 0,
+  "warning_count": 0,
+  "info_count": 0,
+  "deprecated_module_count": 0,
+  "edit_condition_error_count": 0,
+  "data_interface_issue_count": 0,
+  "dependency_error_count": 0
+}

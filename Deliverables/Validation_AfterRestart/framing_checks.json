@@ -1,0 +1,46 @@
+{
+  "tool": "PIL crop from existing 1920x1080 frame",
+  "source_manifest": "Deliverables/Stage1_P25N_Proof_Active/CaptureManifest.json",
+  "source_resolution": [
+    1920,
+    1080
+  ],
+  "rows": [
+    {
+      "name": "1x1_center",
+      "source": "Deliverables/Stage1_P25N_Proof_Active/frame_0015.png",
+      "source_sha256": "4b66d6c1a9426536a0487bf0c9bf5bc2aead8c0af0c4fdf931e7a49974f24722",
+      "crop_box": [
+        420,
+        0,
+        1500,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "sha256": "aafeb9896dca5c5e636a164b63c2164b1458f8cf22f8bf3032ee50558f34d7bb",
+      "edge_touch_metric": "not available from crop-only inspection",
+      "active_coverage_metric": "not available from crop-only inspection"
+    },
+    {
+      "name": "3x4_center",
+      "source": "Deliverables/Stage1_P25N_Proof_Active/frame_0015.png",
+      "source_sha256": "4b66d6c1a9426536a0487bf0c9bf5bc2aead8c0af0c4fdf931e7a49974f24722",
+      "crop_box": [
+        555,
+        0,
+        1365,
+        1080
+      ],
+      "width": 810,
+      "height": 1080,
+      "sha256": "1223a1d0db9cfab0ebd97cb8283cf58c4de001e3cc360ab12eab86efbb7dd5f5",
+      "edge_touch_metric": "not available from crop-only inspection",
+      "active_coverage_metric": "not available from crop-only inspection"
+    }
+  ],
+  "limitations": [
+    "Derived crops are not fresh 1:1 or 3:4 captures",
+    "No independent edge/coverage metric can be claimed from these crops"
+  ]
+}

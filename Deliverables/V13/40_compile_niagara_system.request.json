@@ -1,0 +1,8 @@
+{
+  "toolset_name": "Niagara",
+  "tool_name": "compile_niagara_system",
+  "arguments": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13",
+    "force": true
+  }
+}

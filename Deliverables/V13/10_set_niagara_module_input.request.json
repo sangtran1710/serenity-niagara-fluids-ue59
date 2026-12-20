@@ -1,0 +1,15 @@
+{
+  "toolset_name": "Niagara",
+  "tool_name": "set_niagara_module_input",
+  "arguments": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13",
+    "emitter_name": "GroundCarrierCPU",
+    "stage": "EmitterUpdate",
+    "module_name": "SpawnRate",
+    "input_name": "Module.SpawnRate",
+    "input_type": "float",
+    "value": 60000.0,
+    "save_asset": false,
+    "analysis_id": "analysis-E3BCF60846A1D0C1E58D45940D3F94DD"
+  }
+}

@@ -1,0 +1,20 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"ASSET_ALREADY_EXISTS\",\r\n\t\"error_message\": \"Destination package already exists: /Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13. Creation is add-only; choose a different path.\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "ASSET_ALREADY_EXISTS",
+			"error_message": "Destination package already exists: /Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13. Creation is add-only; choose a different path."
+		},
+		"isError": true
+	}
+}

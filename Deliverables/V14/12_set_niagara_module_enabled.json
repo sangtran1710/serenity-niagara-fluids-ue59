@@ -1,0 +1,30 @@
+{
+	"jsonrpc": "2.0",
+	"id": 12,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"operation\": \"set_enabled\",\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV14\",\r\n\t\"emitter_name\": \"GroundCarrierCPU\",\r\n\t\"stage\": \"ParticleSpawn\",\r\n\t\"module_index\": 1,\r\n\t\"module_name\": \"AddVelocity\",\r\n\t\"module_script_path\": \"/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity\",\r\n\t\"enabled\": false,\r\n\t\"value_changed\": true,\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"operation": "set_enabled",
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV14",
+			"emitter_name": "GroundCarrierCPU",
+			"stage": "ParticleSpawn",
+			"module_index": 1,
+			"module_name": "AddVelocity",
+			"module_script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity",
+			"enabled": false,
+			"value_changed": true,
+			"compile_status": "compiled",
+			"saved": false,
+			"package_dirty": true
+		},
+		"isError": false
+	}
+}

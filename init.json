@@ -1,0 +1,39 @@
+{
+	"jsonrpc": "2.0",
+	"id": 1,
+	"result":
+	{
+		"protocolVersion": "2024-11-05",
+		"capabilities":
+		{
+			"resources":
+			{
+			},
+			"tools":
+			{
+				"listChanged": true
+			}
+		},
+		"serverInfo":
+		{
+			"name": "unreal-mcp",
+			"title": "",
+			"version": "5.9.0-61469031"
+		},
+		"_meta":
+		{
+			"com.epicgames.unrealengine/instance":
+			{
+				"instanceId": "f013dfe1-406c-731d-437a-e0862db2dfa6",
+				"processId": 30364,
+				"engineVersion": "5.9.0-61469031",
+				"engineBranch": "//UE5/Release-5.9",
+				"engineChangelist": 61469031,
+				"projectName": "SerenityFlowUE59",
+				"engineDirectory": "C:/Users/sang.tran/Epic Games/UE_5.9/Engine/",
+				"projectDirectory": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/",
+				"projectFile": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/SerenityFlowUE59.uproject"
+			}
+		}
+	}
+}

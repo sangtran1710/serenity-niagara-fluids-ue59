@@ -1,0 +1,839 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"toolset_name\": \"VFXAssets\",\r\n\t\"total_tools_in_toolset\": 21,\r\n\t\"matched_tool_count\": 21,\r\n\t\"tools\": [\r\n\t\t{\r\n\t\t\t\"name\": \"apply_source_art_import\",\r\n\t\t\t\"description\": \"Apply an explicitly approved session-owned Source Art import plan through the same native service as the human menu. Rechecks source/receipt/manifest/target, backs up updates, and reports real rollback outcomes. Consumes plan; does not open Designer or change art.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"plan_token\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Approved token from this session; expires after10minutes.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"plan_token\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"approve_source_art_import\",\r\n\t\t\t\"description\": \"Explicitly approve a reviewed session-owned import preview. Echo target/image/manifest identity and acknowledge render warnings. No texture write; CLI warnings still require existing diagnostic approval. Use only within the user's authorized import task.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"plan_token\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Token from preview_source_art_import in this session.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"target_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Exact target_path from reviewed preview.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"image_sha256\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Exact image_sha256 from preview.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"manifest_sha256\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Exact manifest_sha256 from preview.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"acknowledge_render_warnings\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"True only after reviewing render_warnings; never grants CLI diagnostic approval.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"plan_token\",\r\n\t\t\t\t\t\"target_path\",\r\n\t\t\t\t\t\"image_sha256\",\r\n\t\t\t\t\t\"manifest_sha256\",\r\n\t\t\t\t\t\"acknowledge_render_warnings\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"consume_vfx_asset_manifest\",\r\n\t\t\t\"description\": \"End-to-end Saga-journaled consumer for vfx_asset.manifest/v1.5. Validates gates & checksums, imports active passes (skipping import_to_unreal=false passes, supporting TC_Alpha cutout masks), provisions canonical Master Material family + MI_<AssetName>, executes Two-Phase apply_niagara_batch, and saves or rolls back atomically.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"manifest_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Absolute path to vfx_asset.manifest.json (schema vfx_asset.manifest/v1.5).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"target_folder\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Destination /Game/... folder for textures, Material Instance, and Niagara System.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"master_material_folder\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional /Game/... folder for shared canonical Master Materials (default /Game/VFXForge/MasterMaterials).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"niagara_system_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional existing /Game/... UNiagaraSystem path; creates NS_<AssetName> if omitted.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"emitter_name\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional emitter handle name (default MainEmitter).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"renderer_index\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional Sprite renderer index (default 0).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"save_assets\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Optional flag to save packages to disk (default true).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"allow_reuse_existing\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Optional flag to idempotently reuse matching existing assets (default true).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"inject_phase2_failure\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Optional failure-injection switch to test Saga compensation rollback on Phase 2 failure (default false).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"manifest_path\",\r\n\t\t\t\t\t\"target_folder\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"create_source_art_job\",\r\n\t\t\t\"description\": \"Apply a session-owned create plan without overwrite. Creates source SBS, manifest and source shortcut; reports partial creation with recovery receipt. Never opens Designer.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"plan_token\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Token from plan_source_art_job in same session.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"plan_token\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"create_vdb_material\",\r\n\t\t\t\"description\": \"Create a native Volume-domain material sampling an imported Sparse Volume Texture, with density, emissive tint and emissive intensity parameters. Create-only, compile checked and optionally saved.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"vdb_asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Imported /Game/ Sparse Volume Texture.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"destination\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"New /Game/ Material path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"save_asset\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Save after successful compile.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"vdb_asset_path\",\r\n\t\t\t\t\t\"destination\",\r\n\t\t\t\t\t\"save_asset\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"export_source_art_job\",\r\n\t\t\t\"description\": \"Start native headless export worker for one source shortcut. Checks diagnostics, source snapshots and PNG contract before publish outside Content. Does not launch Designer or import texture.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Exact source shortcut object path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"timeout_seconds\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Positive native CLI deadline up to120seconds each.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"asset_path\",\r\n\t\t\t\t\t\"timeout_seconds\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"houdini_source_job\",\r\n\t\t\t\"description\": \"Plan/create an editable blank H22 HIP and editor-only SRC shortcut, or inspect a link. Create requires the same authenticated session's plan token. Never opens Houdini or exports.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"action\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"asset_folder\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"job_name\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"plan_token\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"action\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"import_vdb_sequence\",\r\n\t\t\t\"description\": \"Create-only automated OpenVDB import through UE 5.7's native Sparse Volume Texture factory. Reads direct .vdb files only, records SHA-256 and preview metadata, and never enables Niagara Fluids.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"source_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"First/direct .vdb file under an allowed source root.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"destination\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"New /Game/ Sparse Volume Texture path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"save_asset\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Save the new package.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"source_path\",\r\n\t\t\t\t\t\"destination\",\r\n\t\t\t\t\t\"save_asset\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"import_vfx_flipbook\",\r\n\t\t\t\"description\": \"Create-only import of a VFX atlas texture with explicit rows, columns, frame count, sRGB, and pass-specific compression_settings (TC_Default, TC_BC7, TC_HDR, TC_HDR_Compressed, TC_VectorDisplacementmap, TC_Masks, TC_Normalmap, TC_Grayscale). Records source path/SHA-256 in asset metadata and Saved/VFXForge/Imports, then optionally saves.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"source_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Direct image file under an allowed source root.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"destination\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"New /Game/ texture asset path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"rows\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Atlas rows.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"columns\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Atlas columns.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"frame_count\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Used frames, no greater than rows*columns.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"srgb\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Texture sRGB flag (must be false for linear/HDR/vector/mask/normal passes).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"compression_settings\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional pass compression setting: TC_Default, TC_BC7, TC_HDR, TC_HDR_Compressed, TC_VectorDisplacementmap, TC_Masks, TC_Normalmap, TC_Grayscale.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"generate_mips\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Generate mip chain when true.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"save_asset\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Save the new package.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"source_path\",\r\n\t\t\t\t\t\"destination\",\r\n\t\t\t\t\t\"rows\",\r\n\t\t\t\t\t\"columns\",\r\n\t\t\t\t\t\"frame_count\",\r\n\t\t\t\t\t\"srgb\",\r\n\t\t\t\t\t\"generate_mips\",\r\n\t\t\t\t\t\"save_asset\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"inspect_source_art_link\",\r\n\t\t\t\"description\": \"Read-only Job ID resolution of an editor-only source shortcut. Reports ambiguity or displaced source; never opens Designer or moves files.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Exact /Game source shortcut object path.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"asset_path\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"inspect_vfx_source\",\r\n\t\t\t\"description\": \"Read-only inspection of one direct image or OpenVDB file from project SourceAssets or a configured VFX Source Root Path. Reports SHA-256 and image/VDB structure; archives are refused and never extracted.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"source_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Absolute path to a direct source file.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"source_path\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"plan_source_art_job\",\r\n\t\t\t\"description\": \"Plan create-only SD source, manifest and editor-only shortcut. Authenticated session token expires after10minutes. Does not write files or launch Designer.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"asset_folder\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"FX folder under /Game.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"job_name\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"New job name.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"format\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"grayscale8 or rgba8.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"size\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Square power-of-two16..8192.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"srgb\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"False for current mask adapters.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"generate_mips\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Texture mip contract.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"asset_folder\",\r\n\t\t\t\t\t\"job_name\",\r\n\t\t\t\t\t\"format\",\r\n\t\t\t\t\t\"size\",\r\n\t\t\t\t\t\"srgb\",\r\n\t\t\t\t\t\"generate_mips\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"poll_source_art_export\",\r\n\t\t\t\"description\": \"Read an export result by its session-owned job_id. New jobs never replace previous results. Reports published image/receipt or actual failure.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"job_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Export job ID from export_source_art_job, same session.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"job_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"preview_source_art_import\",\r\n\t\t\t\"description\": \"Inspect a verified exported PNG and build a session-owned texture import/update diff. Resolves targets by Job ID, refuses stale source/receipt, ambiguity and unlinked collisions. No asset write or automatic approval.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"preview\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Exact source shortcut object path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"export_receipt\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Native export receipt inside this job's external Saved runs folder.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"asset_path\",\r\n\t\t\t\t\t\"export_receipt\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"preview_source_art_job\",\r\n\t\t\t\"description\": \"Read-only placement preview. No files, asset, export or Designer launch. Defaults to project source placement.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"preview\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"asset_folder\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"/Game folder for the FX.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"job_name\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Letters, digits, underscore; up to64characters.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"asset_folder\",\r\n\t\t\t\t\t\"job_name\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"preview_source_art_relocation\",\r\n\t\t\t\"description\": \"Read-only source relocation file/hash map using the human menu service. No move, approval, plan token or Designer launch. Registered consumers only; human must review external consumers.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"preview\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Exact /Game source shortcut object path.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"asset_path\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"validate_vdb_asset\",\r\n\t\t\t\"description\": \"Read-only validation of an imported Sparse Volume Texture: frames, resolution, transform, formats, mip count, memory and optional Volume-domain material binding.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"/Game/ Sparse Volume Texture path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"expected_frames\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional expected frame count.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"material_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional Heterogeneous Volume material to validate.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"asset_path\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"validate_vfx_flipbook\",\r\n\t\t\t\"description\": \"Read-only validation of atlas dimensions, cell layout, used alpha (optional for data/additive passes), pass compression/sRGB readback, mip count and estimated texture memory. Optionally validates a Niagara Sprite renderer SubImageSize and ParticleSubUV material.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"texture_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Imported /Game/ UTexture2D path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"rows\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Expected rows.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"columns\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Expected columns.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"frame_count\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Expected used frames.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"expected_compression\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional expected compression setting (e.g. TC_Default, TC_BC7, TC_HDR, TC_VectorDisplacementmap, TC_Masks, TC_Normalmap).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"expected_srgb\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Optional expected sRGB flag.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"allow_opaque_alpha\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Allow opaque/unused alpha for additive RGB or data passes (Motion Vector, Six-Point).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"niagara_system_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional Niagara System to validate binding.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"emitter_name\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required with niagara_system_path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"renderer_index\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Required with niagara_system_path.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"texture_path\",\r\n\t\t\t\t\t\"rows\",\r\n\t\t\t\t\t\"columns\",\r\n\t\t\t\t\t\"frame_count\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"verify_manifest_render_truth\",\r\n\t\t\t\"description\": \"Execute live hardware D3D12 RHI Render Truth Gate (black-box shader behavioral checks + 3D PreviewScene multi-background captures) across consumed Golden Slice fixtures. Fails closed under -NullRHI.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"golden_receipt_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional path to golden_ue58_l5_receipt.json.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"out_sheet_png_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional output path for UE58_D3D12_RenderTruth_Sheet.png.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"out_receipt_json_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional output path for d3d12_render_truth_receipt.json.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"verify_material_parameter_influence\",\r\n\t\t\t\"description\": \"Black-box D3D12 GPU behavioral check catching PARAMETER_NO_OBSERVABLE_RENDER_EFFECT when scalar/vector parameter interventions produce zero pixel delta.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"material_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Target /Game/... UMaterialInterface path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"material_path\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"verify_texture_gpu_fidelity\",\r\n\t\t\t\"description\": \"Hardware D3D12 RTF_RGBA32f texture numerical truth verifier (packed_rgba, normal, periodic_mip, flowmap_adaptive precision-budget optimizer).\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"texture_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Target /Game/... UTexture2D path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"mode\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"packed_rgba | normal | periodic_mip | flowmap_adaptive.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"source_png_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional disk path to original 16-bit/8-bit PNG.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"texture_path\",\r\n\t\t\t\t\t\"mode\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"toolset_name": "VFXAssets",
+			"total_tools_in_toolset": 21,
+			"matched_tool_count": 21,
+			"tools": [
+				{
+					"name": "apply_source_art_import",
+					"description": "Apply an explicitly approved session-owned Source Art import plan through the same native service as the human menu. Rechecks source/receipt/manifest/target, backs up updates, and reports real rollback outcomes. Consumes plan; does not open Designer or change art.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"plan_token":
+							{
+								"type": "string",
+								"description": "Approved token from this session; expires after10minutes."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"plan_token",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "approve_source_art_import",
+					"description": "Explicitly approve a reviewed session-owned import preview. Echo target/image/manifest identity and acknowledge render warnings. No texture write; CLI warnings still require existing diagnostic approval. Use only within the user's authorized import task.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"plan_token":
+							{
+								"type": "string",
+								"description": "Token from preview_source_art_import in this session."
+							},
+							"target_path":
+							{
+								"type": "string",
+								"description": "Exact target_path from reviewed preview."
+							},
+							"image_sha256":
+							{
+								"type": "string",
+								"description": "Exact image_sha256 from preview."
+							},
+							"manifest_sha256":
+							{
+								"type": "string",
+								"description": "Exact manifest_sha256 from preview."
+							},
+							"acknowledge_render_warnings":
+							{
+								"type": "boolean",
+								"description": "True only after reviewing render_warnings; never grants CLI diagnostic approval."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"plan_token",
+							"target_path",
+							"image_sha256",
+							"manifest_sha256",
+							"acknowledge_render_warnings",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "consume_vfx_asset_manifest",
+					"description": "End-to-end Saga-journaled consumer for vfx_asset.manifest/v1.5. Validates gates & checksums, imports active passes (skipping import_to_unreal=false passes, supporting TC_Alpha cutout masks), provisions canonical Master Material family + MI_<AssetName>, executes Two-Phase apply_niagara_batch, and saves or rolls back atomically.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"manifest_path":
+							{
+								"type": "string",
+								"description": "Absolute path to vfx_asset.manifest.json (schema vfx_asset.manifest/v1.5)."
+							},
+							"target_folder":
+							{
+								"type": "string",
+								"description": "Destination /Game/... folder for textures, Material Instance, and Niagara System."
+							},
+							"master_material_folder":
+							{
+								"type": "string",
+								"description": "Optional /Game/... folder for shared canonical Master Materials (default /Game/VFXForge/MasterMaterials)."
+							},
+							"niagara_system_path":
+							{
+								"type": "string",
+								"description": "Optional existing /Game/... UNiagaraSystem path; creates NS_<AssetName> if omitted."
+							},
+							"emitter_name":
+							{
+								"type": "string",
+								"description": "Optional emitter handle name (default MainEmitter)."
+							},
+							"renderer_index":
+							{
+								"type": "number",
+								"description": "Optional Sprite renderer index (default 0)."
+							},
+							"save_assets":
+							{
+								"type": "boolean",
+								"description": "Optional flag to save packages to disk (default true)."
+							},
+							"allow_reuse_existing":
+							{
+								"type": "boolean",
+								"description": "Optional flag to idempotently reuse matching existing assets (default true)."
+							},
+							"inject_phase2_failure":
+							{
+								"type": "boolean",
+								"description": "Optional failure-injection switch to test Saga compensation rollback on Phase 2 failure (default false)."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"manifest_path",
+							"target_folder",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "create_source_art_job",
+					"description": "Apply a session-owned create plan without overwrite. Creates source SBS, manifest and source shortcut; reports partial creation with recovery receipt. Never opens Designer.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"plan_token":
+							{
+								"type": "string",
+								"description": "Token from plan_source_art_job in same session."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"plan_token",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "create_vdb_material",
+					"description": "Create a native Volume-domain material sampling an imported Sparse Volume Texture, with density, emissive tint and emissive intensity parameters. Create-only, compile checked and optionally saved.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"vdb_asset_path":
+							{
+								"type": "string",
+								"description": "Imported /Game/ Sparse Volume Texture."
+							},
+							"destination":
+							{
+								"type": "string",
+								"description": "New /Game/ Material path."
+							},
+							"save_asset":
+							{
+								"type": "boolean",
+								"description": "Save after successful compile."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"vdb_asset_path",
+							"destination",
+							"save_asset",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "export_source_art_job",
+					"description": "Start native headless export worker for one source shortcut. Checks diagnostics, source snapshots and PNG contract before publish outside Content. Does not launch Designer or import texture.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"asset_path":
+							{
+								"type": "string",
+								"description": "Exact source shortcut object path."
+							},
+							"timeout_seconds":
+							{
+								"type": "number",
+								"description": "Positive native CLI deadline up to120seconds each."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"asset_path",
+							"timeout_seconds",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "houdini_source_job",
+					"description": "Plan/create an editable blank H22 HIP and editor-only SRC shortcut, or inspect a link. Create requires the same authenticated session's plan token. Never opens Houdini or exports.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"properties":
+						{
+							"action":
+							{
+								"type": "string"
+							},
+							"asset_folder":
+							{
+								"type": "string"
+							},
+							"job_name":
+							{
+								"type": "string"
+							},
+							"plan_token":
+							{
+								"type": "string"
+							},
+							"asset_path":
+							{
+								"type": "string"
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"action",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "import_vdb_sequence",
+					"description": "Create-only automated OpenVDB import through UE 5.7's native Sparse Volume Texture factory. Reads direct .vdb files only, records SHA-256 and preview metadata, and never enables Niagara Fluids.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"source_path":
+							{
+								"type": "string",
+								"description": "First/direct .vdb file under an allowed source root."
+							},
+							"destination":
+							{
+								"type": "string",
+								"description": "New /Game/ Sparse Volume Texture path."
+							},
+							"save_asset":
+							{
+								"type": "boolean",
+								"description": "Save the new package."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"source_path",
+							"destination",
+							"save_asset",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "import_vfx_flipbook",
+					"description": "Create-only import of a VFX atlas texture with explicit rows, columns, frame count, sRGB, and pass-specific compression_settings (TC_Default, TC_BC7, TC_HDR, TC_HDR_Compressed, TC_VectorDisplacementmap, TC_Masks, TC_Normalmap, TC_Grayscale). Records source path/SHA-256 in asset metadata and Saved/VFXForge/Imports, then optionally saves.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"source_path":
+							{
+								"type": "string",
+								"description": "Direct image file under an allowed source root."
+							},
+							"destination":
+							{
+								"type": "string",
+								"description": "New /Game/ texture asset path."
+							},
+							"rows":
+							{
+								"type": "number",
+								"description": "Atlas rows."
+							},
+							"columns":
+							{
+								"type": "number",
+								"description": "Atlas columns."
+							},
+							"frame_count":
+							{
+								"type": "number",
+								"description": "Used frames, no greater than rows*columns."
+							},
+							"srgb":
+							{
+								"type": "boolean",
+								"description": "Texture sRGB flag (must be false for linear/HDR/vector/mask/normal passes)."
+							},
+							"compression_settings":
+							{
+								"type": "string",
+								"description": "Optional pass compression setting: TC_Default, TC_BC7, TC_HDR, TC_HDR_Compressed, TC_VectorDisplacementmap, TC_Masks, TC_Normalmap, TC_Grayscale."
+							},
+							"generate_mips":
+							{
+								"type": "boolean",
+								"description": "Generate mip chain when true."
+							},
+							"save_asset":
+							{
+								"type": "boolean",
+								"description": "Save the new package."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"source_path",
+							"destination",
+							"rows",
+							"columns",
+							"frame_count",
+							"srgb",
+							"generate_mips",
+							"save_asset",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "inspect_source_art_link",
+					"description": "Read-only Job ID resolution of an editor-only source shortcut. Reports ambiguity or displaced source; never opens Designer or moves files.",
+					"requires_knowledge_gate": false,
+					"side_effect": "read_only",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"asset_path":
+							{
+								"type": "string",
+								"description": "Exact /Game source shortcut object path."
+							}
+						},
+						"required": [
+							"asset_path"
+						]
+					}
+				},
+				{
+					"name": "inspect_vfx_source",
+					"description": "Read-only inspection of one direct image or OpenVDB file from project SourceAssets or a configured VFX Source Root Path. Reports SHA-256 and image/VDB structure; archives are refused and never extracted.",
+					"requires_knowledge_gate": false,
+					"side_effect": "read_only",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"source_path":
+							{
+								"type": "string",
+								"description": "Absolute path to a direct source file."
+							}
+						},
+						"required": [
+							"source_path"
+						]
+					}
+				},
+				{
+					"name": "plan_source_art_job",
+					"description": "Plan create-only SD source, manifest and editor-only shortcut. Authenticated session token expires after10minutes. Does not write files or launch Designer.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"asset_folder":
+							{
+								"type": "string",
+								"description": "FX folder under /Game."
+							},
+							"job_name":
+							{
+								"type": "string",
+								"description": "New job name."
+							},
+							"format":
+							{
+								"type": "string",
+								"description": "grayscale8 or rgba8."
+							},
+							"size":
+							{
+								"type": "number",
+								"description": "Square power-of-two16..8192."
+							},
+							"srgb":
+							{
+								"type": "boolean",
+								"description": "False for current mask adapters."
+							},
+							"generate_mips":
+							{
+								"type": "boolean",
+								"description": "Texture mip contract."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"asset_folder",
+							"job_name",
+							"format",
+							"size",
+							"srgb",
+							"generate_mips",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "poll_source_art_export",
+					"description": "Read an export result by its session-owned job_id. New jobs never replace previous results. Reports published image/receipt or actual failure.",
+					"requires_knowledge_gate": false,
+					"side_effect": "read_only",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"job_id":
+							{
+								"type": "string",
+								"description": "Export job ID from export_source_art_job, same session."
+							}
+						},
+						"required": [
+							"job_id"
+						]
+					}
+				},
+				{
+					"name": "preview_source_art_import",
+					"description": "Inspect a verified exported PNG and build a session-owned texture import/update diff. Resolves targets by Job ID, refuses stale source/receipt, ambiguity and unlinked collisions. No asset write or automatic approval.",
+					"requires_knowledge_gate": false,
+					"side_effect": "preview",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"asset_path":
+							{
+								"type": "string",
+								"description": "Exact source shortcut object path."
+							},
+							"export_receipt":
+							{
+								"type": "string",
+								"description": "Native export receipt inside this job's external Saved runs folder."
+							}
+						},
+						"required": [
+							"asset_path",
+							"export_receipt"
+						]
+					}
+				},
+				{
+					"name": "preview_source_art_job",
+					"description": "Read-only placement preview. No files, asset, export or Designer launch. Defaults to project source placement.",
+					"requires_knowledge_gate": false,
+					"side_effect": "preview",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"asset_folder":
+							{
+								"type": "string",
+								"description": "/Game folder for the FX."
+							},
+							"job_name":
+							{
+								"type": "string",
+								"description": "Letters, digits, underscore; up to64characters."
+							}
+						},
+						"required": [
+							"asset_folder",
+							"job_name"
+						]
+					}
+				},
+				{
+					"name": "preview_source_art_relocation",
+					"description": "Read-only source relocation file/hash map using the human menu service. No move, approval, plan token or Designer launch. Registered consumers only; human must review external consumers.",
+					"requires_knowledge_gate": false,
+					"side_effect": "preview",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"asset_path":
+							{
+								"type": "string",
+								"description": "Exact /Game source shortcut object path."
+							}
+						},
+						"required": [
+							"asset_path"
+						]
+					}
+				},
+				{
+					"name": "validate_vdb_asset",
+					"description": "Read-only validation of an imported Sparse Volume Texture: frames, resolution, transform, formats, mip count, memory and optional Volume-domain material binding.",
+					"requires_knowledge_gate": false,
+					"side_effect": "read_only",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"asset_path":
+							{
+								"type": "string",
+								"description": "/Game/ Sparse Volume Texture path."
+							},
+							"expected_frames":
+							{
+								"type": "number",
+								"description": "Optional expected frame count."
+							},
+							"material_path":
+							{
+								"type": "string",
+								"description": "Optional Heterogeneous Volume material to validate."
+							}
+						},
+						"required": [
+							"asset_path"
+						]
+					}
+				},
+				{
+					"name": "validate_vfx_flipbook",
+					"description": "Read-only validation of atlas dimensions, cell layout, used alpha (optional for data/additive passes), pass compression/sRGB readback, mip count and estimated texture memory. Optionally validates a Niagara Sprite renderer SubImageSize and ParticleSubUV material.",
+					"requires_knowledge_gate": false,
+					"side_effect": "read_only",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"texture_path":
+							{
+								"type": "string",
+								"description": "Imported /Game/ UTexture2D path."
+							},
+							"rows":
+							{
+								"type": "number",
+								"description": "Expected rows."
+							},
+							"columns":
+							{
+								"type": "number",
+								"description": "Expected columns."
+							},
+							"frame_count":
+							{
+								"type": "number",
+								"description": "Expected used frames."
+							},
+							"expected_compression":
+							{
+								"type": "string",
+								"description": "Optional expected compression setting (e.g. TC_Default, TC_BC7, TC_HDR, TC_VectorDisplacementmap, TC_Masks, TC_Normalmap)."
+							},
+							"expected_srgb":
+							{
+								"type": "boolean",
+								"description": "Optional expected sRGB flag."
+							},
+							"allow_opaque_alpha":
+							{
+								"type": "boolean",
+								"description": "Allow opaque/unused alpha for additive RGB or data passes (Motion Vector, Six-Point)."
+							},
+							"niagara_system_path":
+							{
+								"type": "string",
+								"description": "Optional Niagara System to validate binding."
+							},
+							"emitter_name":
+							{
+								"type": "string",
+								"description": "Required with niagara_system_path."
+							},
+							"renderer_index":
+							{
+								"type": "number",
+								"description": "Required with niagara_system_path."
+							}
+						},
+						"required": [
+							"texture_path",
+							"rows",
+							"columns",
+							"frame_count"
+						]
+					}
+				},
+				{
+					"name": "verify_manifest_render_truth",
+					"description": "Execute live hardware D3D12 RHI Render Truth Gate (black-box shader behavioral checks + 3D PreviewScene multi-background captures) across consumed Golden Slice fixtures. Fails closed under -NullRHI.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"golden_receipt_path":
+							{
+								"type": "string",
+								"description": "Optional path to golden_ue58_l5_receipt.json."
+							},
+							"out_sheet_png_path":
+							{
+								"type": "string",
+								"description": "Optional output path for UE58_D3D12_RenderTruth_Sheet.png."
+							},
+							"out_receipt_json_path":
+							{
+								"type": "string",
+								"description": "Optional output path for d3d12_render_truth_receipt.json."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "verify_material_parameter_influence",
+					"description": "Black-box D3D12 GPU behavioral check catching PARAMETER_NO_OBSERVABLE_RENDER_EFFECT when scalar/vector parameter interventions produce zero pixel delta.",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"material_path":
+							{
+								"type": "string",
+								"description": "Target /Game/... UMaterialInterface path."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"material_path",
+							"analysis_id"
+						]
+					}
+				},
+				{
+					"name": "verify_texture_gpu_fidelity",
+					"description": "Hardware D3D12 RTF_RGBA32f texture numerical truth verifier (packed_rgba, normal, periodic_mip, flowmap_adaptive precision-budget optimizer).",
+					"requires_knowledge_gate": true,
+					"side_effect": "mutate",
+					"input_schema":
+					{
+						"type": "object",
+						"additionalProperties": false,
+						"properties":
+						{
+							"texture_path":
+							{
+								"type": "string",
+								"description": "Target /Game/... UTexture2D path."
+							},
+							"mode":
+							{
+								"type": "string",
+								"description": "packed_rgba | normal | periodic_mip | flowmap_adaptive."
+							},
+							"source_png_path":
+							{
+								"type": "string",
+								"description": "Optional disk path to original 16-bit/8-bit PNG."
+							},
+							"analysis_id":
+							{
+								"type": "string",
+								"description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+							}
+						},
+						"required": [
+							"texture_path",
+							"mode",
+							"analysis_id"
+						]
+					}
+				}
+			]
+		},
+		"isError": false
+	}
+}

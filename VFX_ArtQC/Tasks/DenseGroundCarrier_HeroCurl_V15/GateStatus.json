@@ -1,0 +1,17 @@
+{
+  "execution_mode": "REVIEW_ONLY",
+  "technical_qc": "PASS",
+  "technical_scope": "V15 compile, stack and framed PNG edges only",
+  "art_qc": "FAIL",
+  "final_approval": "PENDING",
+  "evidence": "Deliverables/Stage_DenseGroundCarrier_HeroCurl_Status.md",
+  "critical_anchors": {
+    "continuity": 1,
+    "filled_section": 1,
+    "crevice_occlusion": 0,
+    "pulled_tip": 1,
+    "spacing": 1
+  },
+  "motion": "UNPROVEN",
+  "scalar_tuning": "STOPPED"
+}

@@ -1,0 +1,158 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n\t\"analysis_id\": \"analysis-8D8A53134334D36BCA36238B6F48BCA7\",\r\n\t\"status\": \"draft\",\r\n\t\"domain\": \"niagara\",\r\n\t\"request_summary\": \"Replace the failed P25N scalar loop with a verified UE5.9 granular fluid continuum whose ground and curl formations read as one dense 3D flow.\",\r\n\t\"observations\": [\r\n\t\t\"The Dec20 1:1 crops show isolated dots and large dark holes inside curl pockets, especially blue-white and green loops.\",\r\n\t\t\"Current P25N straight-on capture reads as a broad low mound with blunt rounded folds, uniform formation scale, and no camera-ward tip hierarchy.\",\r\n\t\t\"Art direction requires dense non-overlapping ground, gap-free curl formations, subtle ground depth movement, distinct tips toward camera, scale hierarchy, slow fade, and 1:1 plus 3:4 framing.\",\r\n\t\t\"Current Niagara inspection reports two GPU emitters, a 13-stage Grid3D FLIP control emitter and a sprite curl emitter using MI_SonatFlow_LitGrainSprite.\"\r\n\t],\r\n\t\"knowledge_refs\": [\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md\",\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md\",\r\n\t\t\"knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/22. Niagara CPU-GPU Simulation & Renderer Contract.md\",\r\n\t\t\"knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/04_Niagara_Simulation_Stage_Debugging.md\",\r\n\t\t\"knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/03_Niagara_Namespace_Scope_and_Lifetime.md\",\r\n\t\t\"knowledge://E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json\"\r\n\t],\r\n\t\"visual_structure\":\r\n\t{\r\n\t\t\"silhouette\": \"Low continuous bed with a few slender S-curved and spiral formations pulled into pointed tips, with clear large, medium, and small scale hierarchy.\",\r\n\t\t\"topology\": \"One continuous 3D granular continuum composed of a dense ground layer and cohesive volumetric/ribbon-like curl sheets sharing the same particle field.\",\r\n\t\t\"spatial_organization\": \"Dense non-overlapping bed across the container, with curl anchors distributed hierarchically and extending along camera depth from selected ground points.\",\r\n\t\t\"motion_model\": \"GPU FLIP/PBD flow with divergence-free horizontal transport, bounded curl advection, depth heave on the ground, and age-ramped tip dissolution.\",\r\n\t\t\"value_structure\": \"Dark exterior frame, readable midtone bed, brighter grain ridges around cohesive curl crests, no white blown-out blanket that hides holes.\",\r\n\t\t\"color_structure\": \"Exposed ColorTexture drives grain tint and must preserve pure black input as black, with gentle contrast and natural sculptural shading.\",\r\n\t\t\"layer_decomposition\": [\r\n\t\t\t\"ground continuum\",\r\n\t\t\t\"hero pulled tip formations\",\r\n\t\t\t\"secondary smaller vortices\",\r\n\t\t\t\"age-ramped dissolve tail\",\r\n\t\t\t\"camera and aspect-ratio controls\"\r\n\t\t],\r\n\t\t\"representation_constraints\": [\r\n\t\t\t\"GPU simulation stages remain compilable in UE5.9\",\r\n\t\t\t\"No flat-bottomed airborne cards\",\r\n\t\t\t\"No stale CutoutTexture when the sprite renderer uses a new material\",\r\n\t\t\t\"No shader Power alpha exponent below 0.85 without radial edge mask\"\r\n\t\t],\r\n\t\t\"performance_constraints\": [\r\n\t\t\t\"Keep stage resolution and iterations bounded\",\r\n\t\t\t\"Prefer GPU parallel work and avoid per-particle CPU readback\",\r\n\t\t\t\"Budget sprite overdraw and fixed bounds\",\r\n\t\t\t\"Validate 60s wall-clock standalone CSV at exact 1920x1080\"\r\n\t\t]\r\n\t},\r\n\t\"rejection_criteria\": [\r\n\t\t\"Any isolated 1:1 frame still shows dark pocket holes with scattered dots in curl formations.\",\r\n\t\t\"Tips remain blunt or do not move toward camera in side and 3/4 views.\",\r\n\t\t\"All formations remain the same apparent scale.\",\r\n\t\t\"Ground and curl layers show a visible seam or disconnected motion.\",\r\n\t\t\"Fade still pops within a few frames.\",\r\n\t\t\"Mean standalone performance is below 60 FPS or hitches exceed 50 ms.\"\r\n\t],\r\n\t\"hypotheses\": [\r\n\t\t{\r\n\t\t\t\"id\": \"H1\",\r\n\t\t\t\"representation\": \"Single GPU FLIP/PBD continuum with an explicit curl-tip advection field and one sprite renderer\",\r\n\t\t\t\"rationale\": \"Preserves one-medium continuity and lets ground plus curls share pressure and density, while a bounded depth-axis pull and taper can make true tips.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Keep Grid3D FLIP control and replace macro curl force with divergence-free orbital anchors\",\r\n\t\t\t\t\"Add a depth-axis tip pull shaped by arclength and age-ramped taper\",\r\n\t\t\t\t\"Use density-aware particle spacing or radius so ground stays readable while curl sheets close gaps\",\r\n\t\t\t\t\"Drive fade with a long smooth lifetime curve and preserve near-tip density until final tail\",\r\n\t\t\t\t\"Expose aspect ratio and hierarchy controls\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"One continuous medium\",\r\n\t\t\t\t\"True 3D depth motion\",\r\n\t\t\t\t\"Shared density and no emitter seam\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"GPU stage cost may exceed budget\",\r\n\t\t\t\t\"Existing FLIP pressure may cavitate under aggressive pull\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"H2\",\r\n\t\t\t\"representation\": \"Ground FLIP emitter plus authored GPU ribbon/mesh curl carriers linked by sampled ground anchors\",\r\n\t\t\t\"rationale\": \"A carrier topology gives direct control over slender silhouettes and sharp tips while ground remains dense and stable.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Build three scale-tier curl carriers with tapered widths\",\r\n\t\t\t\t\"Sample or bind anchor positions from ground field\",\r\n\t\t\t\t\"Advect carriers with the same divergence-free velocity field\",\r\n\t\t\t\t\"Use sprite/mesh rendering only after material inspection\",\r\n\t\t\t\t\"Cross-fade carrier particles into ground\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Precise tip silhouettes\",\r\n\t\t\t\t\"Clear scale hierarchy\",\r\n\t\t\t\t\"Lower simulation risk\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"Can look like disconnected layers\",\r\n\t\t\t\t\"Requires seam and continuity audit\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"H3\",\r\n\t\t\t\"representation\": \"GPU FLIP ground plus a low-cost stateless tip accent emitter\",\r\n\t\t\t\"rationale\": \"A small accent layer can clarify hero tips without duplicating the full curl population.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Keep current ground and curl sim\",\r\n\t\t\t\t\"Add sparse tip accent with scale hierarchy and long fade\",\r\n\t\t\t\t\"Constrain accents to anchors and depth pull\",\r\n\t\t\t\t\"Validate isolated crops for holes and gaps\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Small cost\",\r\n\t\t\t\t\"Fast readability improvement\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"Does not solve internal curl gaps or unified medium by itself\"\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"constraints\": [\r\n\t\t\"Stock UE5.9 Niagara and NiagaraFluids only for the shipped asset.\",\r\n\t\t\"No blind material or texture assignment. Existing sprite material must be inspected and renderer CutoutTexture state kept clean.\",\r\n\t\t\"Use dt-invariant damping, soft-clipped curl, bounded non-folding warp, and avoid fixed-dt-only performance claims.\",\r\n\t\t\"Target 1920x1080 Standalone mean >=60 FPS with no hitches >50 ms.\",\r\n\t\t\"Do not accept JSON metrics as an art pass without 1:1 isolated frame and motion review.\"\r\n\t],\r\n\t\"organization_audit\":\r\n\t{\r\n\t\t\"mode\": \"warn\",\r\n\t\t\"status\": \"warn\",\r\n\t\t\"blocking\": false,\r\n\t\t\"read_only\": true,\r\n\t\t\"issues\": [\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PROFILE_MISSING_OR_INVALID\",\r\n\t\t\t\t\"message\": \"Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PLAN_MISSING\",\r\n\t\t\t\t\"message\": \"Add organization_plan to the existing visual analysis.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"profile_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json\"\r\n\t}\r\n}"
+      }
+    ],
+    "structuredContent": {
+      "analysis_id": "analysis-8D8A53134334D36BCA36238B6F48BCA7",
+      "status": "draft",
+      "domain": "niagara",
+      "request_summary": "Replace the failed P25N scalar loop with a verified UE5.9 granular fluid continuum whose ground and curl formations read as one dense 3D flow.",
+      "observations": [
+        "The Dec20 1:1 crops show isolated dots and large dark holes inside curl pockets, especially blue-white and green loops.",
+        "Current P25N straight-on capture reads as a broad low mound with blunt rounded folds, uniform formation scale, and no camera-ward tip hierarchy.",
+        "Art direction requires dense non-overlapping ground, gap-free curl formations, subtle ground depth movement, distinct tips toward camera, scale hierarchy, slow fade, and 1:1 plus 3:4 framing.",
+        "Current Niagara inspection reports two GPU emitters, a 13-stage Grid3D FLIP control emitter and a sprite curl emitter using MI_SonatFlow_LitGrainSprite."
+      ],
+      "knowledge_refs": [
+        "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+        "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md",
+        "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/22. Niagara CPU-GPU Simulation & Renderer Contract.md",
+        "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/04_Niagara_Simulation_Stage_Debugging.md",
+        "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/03_Niagara_Namespace_Scope_and_Lifetime.md",
+        "knowledge://E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json"
+      ],
+      "visual_structure": {
+        "silhouette": "Low continuous bed with a few slender S-curved and spiral formations pulled into pointed tips, with clear large, medium, and small scale hierarchy.",
+        "topology": "One continuous 3D granular continuum composed of a dense ground layer and cohesive volumetric/ribbon-like curl sheets sharing the same particle field.",
+        "spatial_organization": "Dense non-overlapping bed across the container, with curl anchors distributed hierarchically and extending along camera depth from selected ground points.",
+        "motion_model": "GPU FLIP/PBD flow with divergence-free horizontal transport, bounded curl advection, depth heave on the ground, and age-ramped tip dissolution.",
+        "value_structure": "Dark exterior frame, readable midtone bed, brighter grain ridges around cohesive curl crests, no white blown-out blanket that hides holes.",
+        "color_structure": "Exposed ColorTexture drives grain tint and must preserve pure black input as black, with gentle contrast and natural sculptural shading.",
+        "layer_decomposition": [
+          "ground continuum",
+          "hero pulled tip formations",
+          "secondary smaller vortices",
+          "age-ramped dissolve tail",
+          "camera and aspect-ratio controls"
+        ],
+        "representation_constraints": [
+          "GPU simulation stages remain compilable in UE5.9",
+          "No flat-bottomed airborne cards",
+          "No stale CutoutTexture when the sprite renderer uses a new material",
+          "No shader Power alpha exponent below 0.85 without radial edge mask"
+        ],
+        "performance_constraints": [
+          "Keep stage resolution and iterations bounded",
+          "Prefer GPU parallel work and avoid per-particle CPU readback",
+          "Budget sprite overdraw and fixed bounds",
+          "Validate 60s wall-clock standalone CSV at exact 1920x1080"
+        ]
+      },
+      "rejection_criteria": [
+        "Any isolated 1:1 frame still shows dark pocket holes with scattered dots in curl formations.",
+        "Tips remain blunt or do not move toward camera in side and 3/4 views.",
+        "All formations remain the same apparent scale.",
+        "Ground and curl layers show a visible seam or disconnected motion.",
+        "Fade still pops within a few frames.",
+        "Mean standalone performance is below 60 FPS or hitches exceed 50 ms."
+      ],
+      "hypotheses": [
+        {
+          "id": "H1",
+          "representation": "Single GPU FLIP/PBD continuum with an explicit curl-tip advection field and one sprite renderer",
+          "rationale": "Preserves one-medium continuity and lets ground plus curls share pressure and density, while a bounded depth-axis pull and taper can make true tips.",
+          "implementation_steps": [
+            "Keep Grid3D FLIP control and replace macro curl force with divergence-free orbital anchors",
+            "Add a depth-axis tip pull shaped by arclength and age-ramped taper",
+            "Use density-aware particle spacing or radius so ground stays readable while curl sheets close gaps",
+            "Drive fade with a long smooth lifetime curve and preserve near-tip density until final tail",
+            "Expose aspect ratio and hierarchy controls"
+          ],
+          "expected_strengths": [
+            "One continuous medium",
+            "True 3D depth motion",
+            "Shared density and no emitter seam"
+          ],
+          "failure_risks": [
+            "GPU stage cost may exceed budget",
+            "Existing FLIP pressure may cavitate under aggressive pull"
+          ]
+        },
+        {
+          "id": "H2",
+          "representation": "Ground FLIP emitter plus authored GPU ribbon/mesh curl carriers linked by sampled ground anchors",
+          "rationale": "A carrier topology gives direct control over slender silhouettes and sharp tips while ground remains dense and stable.",
+          "implementation_steps": [
+            "Build three scale-tier curl carriers with tapered widths",
+            "Sample or bind anchor positions from ground field",
+            "Advect carriers with the same divergence-free velocity field",
+            "Use sprite/mesh rendering only after material inspection",
+            "Cross-fade carrier particles into ground"
+          ],
+          "expected_strengths": [
+            "Precise tip silhouettes",
+            "Clear scale hierarchy",
+            "Lower simulation risk"
+          ],
+          "failure_risks": [
+            "Can look like disconnected layers",
+            "Requires seam and continuity audit"
+          ]
+        },
+        {
+          "id": "H3",
+          "representation": "GPU FLIP ground plus a low-cost stateless tip accent emitter",
+          "rationale": "A small accent layer can clarify hero tips without duplicating the full curl population.",
+          "implementation_steps": [
+            "Keep current ground and curl sim",
+            "Add sparse tip accent with scale hierarchy and long fade",
+            "Constrain accents to anchors and depth pull",
+            "Validate isolated crops for holes and gaps"
+          ],
+          "expected_strengths": [
+            "Small cost",
+            "Fast readability improvement"
+          ],
+          "failure_risks": [
+            "Does not solve internal curl gaps or unified medium by itself"
+          ]
+        }
+      ],
+      "constraints": [
+        "Stock UE5.9 Niagara and NiagaraFluids only for the shipped asset.",
+        "No blind material or texture assignment. Existing sprite material must be inspected and renderer CutoutTexture state kept clean.",
+        "Use dt-invariant damping, soft-clipped curl, bounded non-folding warp, and avoid fixed-dt-only performance claims.",
+        "Target 1920x1080 Standalone mean >=60 FPS with no hitches >50 ms.",
+        "Do not accept JSON metrics as an art pass without 1:1 isolated frame and motion review."
+      ],
+      "organization_audit": {
+        "mode": "warn",
+        "status": "warn",
+        "blocking": false,
+        "read_only": true,
+        "issues": [
+          {
+            "status": "warn",
+            "code": "PROFILE_MISSING_OR_INVALID",
+            "message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+            "path": ""
+          },
+          {
+            "status": "warn",
+            "code": "PLAN_MISSING",
+            "message": "Add organization_plan to the existing visual analysis.",
+            "path": ""
+          }
+        ],
+        "profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+      }
+    },
+    "isError": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+	"jsonrpc": "2.0",
+	"id": 44,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"editor_restart_seconds\": 0,\r\n\t\"elapsed_seconds\": 0.15677409991621971,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15\",\r\n\t\"capture_mode\": \"isolated_preview\",\r\n\t\"width\": 810,\r\n\t\"height\": 1080,\r\n\t\"dt\": 0.016666666666666666,\r\n\t\"warmup_ticks\": 60,\r\n\t\"frame_count\": 1,\r\n\t\"capture_every_n_ticks\": 1,\r\n\t\"seed\": 42,\r\n\t\"frames_saved\": true,\r\n\t\"temp_files_cleaned\": false,\r\n\t\"output_dir\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/V15/grey_portrait/side\",\r\n\t\"capture_manifest_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/V15/grey_portrait/side/CaptureManifest.json\",\r\n\t\"camera\":\r\n\t{\r\n\t\t\"source\": \"explicit_transform\",\r\n\t\t\"manual_exposure_ev100\": 0,\r\n\t\t\"tonemap_mode\": \"aces_tonemapped\",\r\n\t\t\"location\": \"X=0.000 Y=-560.000 Z=225.000\",\r\n\t\t\"rotation\": \"P=-18.000000 Y=90.000000 R=-0.000000\",\r\n\t\t\"fov_degrees\": 60\r\n\t},\r\n\t\"all_assets_fully_resident\": true,\r\n\t\"asset_residency\": [],\r\n\t\"summary_metrics\":\r\n\t{\r\n\t\t\"mean_luma\": 0.017589661425722415,\r\n\t\t\"max_rgb\": 0.72119140625,\r\n\t\t\"mean_active_coverage\": 0.1559190672153635,\r\n\t\t\"max_edge_touch_ratio\": 0.020833333333333332,\r\n\t\t\"four_edge_clean\": false,\r\n\t\t\"median_optical_speed_px_per_sec\": 0\r\n\t},\r\n\t\"frames\": [\r\n\t\t{\r\n\t\t\t\"frame_index\": 0,\r\n\t\t\t\"sim_tick\": 60,\r\n\t\t\t\"sim_time_seconds\": 1,\r\n\t\t\t\"mean_luma\": 0.017589661425722415,\r\n\t\t\t\"p95_luma\": 0.11925708699902249,\r\n\t\t\t\"p99_rgb\": 0.33040078201368522,\r\n\t\t\t\"max_rgb\": 0.72119140625,\r\n\t\t\t\"active_coverage\": 0.1559190672153635,\r\n\t\t\t\"edge_top_touch_ratio\": 0,\r\n\t\t\t\"edge_bottom_touch_ratio\": 0,\r\n\t\t\t\"edge_left_touch_ratio\": 0.015277777777777777,\r\n\t\t\t\"edge_right_touch_ratio\": 0.020833333333333332,\r\n\t\t\t\"max_edge_touch_ratio\": 0.020833333333333332,\r\n\t\t\t\"centroid_u\": 0.50263263318220108,\r\n\t\t\t\"centroid_v\": 0.57590723442730762,\r\n\t\t\t\"mean_abs_frame_delta\": 0,\r\n\t\t\t\"optical_speed_p50_px_per_sec\": 0,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/V15/grey_portrait/side/frame_0000.png\",\r\n\t\t\t\"sha256\": \"4cbbcf551d2efbe357c4e54fd6d2cc8c21af58777786b953387dc528a8e696d6\",\r\n\t\t\t\"file_size_bytes\": 340036,\r\n\t\t\t\"world_time_seconds\": 1,\r\n\t\t\t\"timestamp_s\": 1\r\n\t\t}\r\n\t],\r\n\t\"package_dirty_preserved\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"editor_restart_seconds": 0,
+			"elapsed_seconds": 0.15677409991621971,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15",
+			"capture_mode": "isolated_preview",
+			"width": 810,
+			"height": 1080,
+			"dt": 0.016666666666666666,
+			"warmup_ticks": 60,
+			"frame_count": 1,
+			"capture_every_n_ticks": 1,
+			"seed": 42,
+			"frames_saved": true,
+			"temp_files_cleaned": false,
+			"output_dir": "E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/V15/grey_portrait/side",
+			"capture_manifest_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/V15/grey_portrait/side/CaptureManifest.json",
+			"camera":
+			{
+				"source": "explicit_transform",
+				"manual_exposure_ev100": 0,
+				"tonemap_mode": "aces_tonemapped",
+				"location": "X=0.000 Y=-560.000 Z=225.000",
+				"rotation": "P=-18.000000 Y=90.000000 R=-0.000000",
+				"fov_degrees": 60
+			},
+			"all_assets_fully_resident": true,
+			"asset_residency": [],
+			"summary_metrics":
+			{
+				"mean_luma": 0.017589661425722415,
+				"max_rgb": 0.72119140625,
+				"mean_active_coverage": 0.1559190672153635,
+				"max_edge_touch_ratio": 0.020833333333333332,
+				"four_edge_clean": false,
+				"median_optical_speed_px_per_sec": 0
+			},
+			"frames": [
+				{
+					"frame_index": 0,
+					"sim_tick": 60,
+					"sim_time_seconds": 1,
+					"mean_luma": 0.017589661425722415,
+					"p95_luma": 0.11925708699902249,
+					"p99_rgb": 0.33040078201368522,
+					"max_rgb": 0.72119140625,
+					"active_coverage": 0.1559190672153635,
+					"edge_top_touch_ratio": 0,
+					"edge_bottom_touch_ratio": 0,
+					"edge_left_touch_ratio": 0.015277777777777777,
+					"edge_right_touch_ratio": 0.020833333333333332,
+					"max_edge_touch_ratio": 0.020833333333333332,
+					"centroid_u": 0.50263263318220108,
+					"centroid_v": 0.57590723442730762,
+					"mean_abs_frame_delta": 0,
+					"optical_speed_p50_px_per_sec": 0,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/V15/grey_portrait/side/frame_0000.png",
+					"sha256": "4cbbcf551d2efbe357c4e54fd6d2cc8c21af58777786b953387dc528a8e696d6",
+					"file_size_bytes": 340036,
+					"world_time_seconds": 1,
+					"timestamp_s": 1
+				}
+			],
+			"package_dirty_preserved": true
+		},
+		"isError": false
+	}
+}

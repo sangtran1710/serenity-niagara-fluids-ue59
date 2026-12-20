@@ -1,0 +1,36 @@
+{
+	"jsonrpc": "2.0",
+	"id": 41,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"read_only\": true,\r\n\t\"source_unchanged\": true,\r\n\t\"complete\": true,\r\n\t\"compiled\": false,\r\n\t\"saved\": false,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13\",\r\n\t\"source_revision\": \"AC5687332087E57D4769917433965B600EC7A352\",\r\n\t\"inspection_scope\": \"Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.\",\r\n\t\"visited_entries\": 457,\r\n\t\"issues\": [],\r\n\t\"issue_count\": 0,\r\n\t\"error_count\": 0,\r\n\t\"warning_count\": 0,\r\n\t\"info_count\": 0,\r\n\t\"deprecated_module_count\": 0,\r\n\t\"edit_condition_error_count\": 0,\r\n\t\"data_interface_issue_count\": 0,\r\n\t\"dependency_error_count\": 0\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"read_only": true,
+			"source_unchanged": true,
+			"complete": true,
+			"compiled": false,
+			"saved": false,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13",
+			"source_revision": "AC5687332087E57D4769917433965B600EC7A352",
+			"inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+			"visited_entries": 457,
+			"issues": [],
+			"issue_count": 0,
+			"error_count": 0,
+			"warning_count": 0,
+			"info_count": 0,
+			"deprecated_module_count": 0,
+			"edit_condition_error_count": 0,
+			"data_interface_issue_count": 0,
+			"dependency_error_count": 0
+		},
+		"isError": false
+	}
+}

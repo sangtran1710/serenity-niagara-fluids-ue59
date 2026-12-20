@@ -1,0 +1,61 @@
+{
+  "tool": "Niagara.niagara_deterministic_capture",
+  "captures": [
+    {
+      "name": "Fresh_1x1",
+      "manifest": "Deliverables/Carrier_Validation/Fresh_1x1/CaptureManifest.json",
+      "manifest_sha256": "8e93dd2d003cb22dc5dec69d9cf7ce695541a140174eea67a52788b3cae168ec",
+      "resolution": [
+        1080,
+        1080
+      ],
+      "dt": 0.016666666666666666,
+      "warmup_ticks": 60,
+      "frame_count": 12,
+      "duration_seconds": 0.18333333333333335,
+      "seed": 42,
+      "coverage_start": 0,
+      "coverage_end": 0,
+      "coverage_min": 0,
+      "coverage_max": 0,
+      "edge_max": 0,
+      "median_optical_speed": 0,
+      "mean_luma_start": 0,
+      "mean_luma_end": 0,
+      "fade_inference": "unproven, only .1833s"
+    },
+    {
+      "name": "Fresh_3x4",
+      "manifest": "Deliverables/Carrier_Validation/Fresh_3x4/CaptureManifest.json",
+      "manifest_sha256": "da1037cf23a1f2a50ca17827024b7fecf1691bebfa9274d102915a486afd285b",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "dt": 0.016666666666666666,
+      "warmup_ticks": 60,
+      "frame_count": 12,
+      "duration_seconds": 0.18333333333333335,
+      "seed": 42,
+      "coverage_start": 0,
+      "coverage_end": 0,
+      "coverage_min": 0,
+      "coverage_max": 0,
+      "edge_max": 0,
+      "median_optical_speed": 0,
+      "mean_luma_start": 0,
+      "mean_luma_end": 0,
+      "fade_inference": "unproven, only .1833s"
+    }
+  ],
+  "gate_matrix": {
+    "fresh_1x1": "PASS_EVIDENCE_ONLY",
+    "fresh_3x4": "PASS_EVIDENCE_ONLY",
+    "edge_clean": "PASS",
+    "motion_duration_over_0.5s": "FAIL",
+    "fade_curve": "UNPROVEN",
+    "simcache": "UNPROVEN",
+    "standalone_60s_1080p": "UNPROVEN",
+    "overall": "FAIL"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15",
+  "asset_name": "NS_DenseGroundCarrier_HeroCurlScratchV15",
+  "system_fixed_bounds_enabled": false,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-100.000 Y=-100.000 Z=-100.000), Max=(X=100.000 Y=100.000 Z=100.000)",
+  "compile_outstanding": false,
+  "emitter_handle_count": 1,
+  "returned_emitter_count": 1,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [
+    {
+      "name": "GroundCarrierCPU",
+      "handle_id": "5373D5214B161EA1F6635F97EAE34178",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "GroundCarrierCPU",
+      "instance_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0",
+      "local_space": false,
+      "emitter_version_guid": "C9E09D14-5EF5-6426-83CD-C6AC8CA568EE",
+      "requires_persistent_ids": false,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "CPUSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Dynamic",
+      "parent_path": "/Game/VFX/SonatFlow/Research/NE_DenseGroundCarrier_HeroCurlScratchV15.NE_DenseGroundCarrier_HeroCurlScratchV15",
+      "parent_at_last_merge_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.NE_DenseGroundCarrier_HeroCurlScratchV15",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.EmitterSpawnScript_1_0",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.EmitterUpdateScript_1_0",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.SpawnScript_1_0",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.UpdateScript_1_0",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial"
+          ],
+          "material_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "cached_update_event_generators": [],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnRate",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 4,
+          "returned_module_count": 4,
+          "modules": [
+            {
+              "function_name": "SystemLocation",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Location/SystemLocation.SystemLocation"
+            },
+            {
+              "function_name": "AddVelocity",
+              "enabled": false,
+              "script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity"
+            },
+            {
+              "function_name": "SetVariables_E472E61948E1F9EE5365E4B8576462A1",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.NiagaraScriptSource_0.NiagaraGraph_0.NiagaraNodeAssignment_0.SetVariables_E472E61948E1F9EE5365E4B8576462A1"
+            },
+            {
+              "function_name": "GroundCarrierSpawnV15",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierSpawnV15"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 3,
+          "returned_module_count": 3,
+          "modules": [
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "Color",
+              "enabled": false,
+              "script_path": "/Niagara/Modules/Update/Color/Color.Color"
+            },
+            {
+              "function_name": "SolveForcesAndVelocity",
+              "enabled": false,
+              "script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "system_stages": [
+    {
+      "stage": "SystemSpawn",
+      "usage": "SystemSpawnScript",
+      "module_count": 0,
+      "returned_module_count": 0,
+      "modules": []
+    },
+    {
+      "stage": "SystemUpdate",
+      "usage": "SystemUpdateScript",
+      "module_count": 1,
+      "returned_module_count": 1,
+      "modules": [
+        {
+          "function_name": "SystemState",
+          "enabled": true,
+          "script_path": "/Niagara/Modules/System/SystemState.SystemState"
+        }
+      ]
+    }
+  ],
+  "returned_module_total": 10,
+  "max_modules": 200,
+  "hard_max_modules": 500,
+  "modules_truncated": false,
+  "exposed_parameter_count": 0,
+  "exposed_parameters": [],
+  "system_script_compile_statuses": [
+    {
+      "stage": "SystemSpawn",
+      "script_resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:SystemSpawnScript",
+      "usage": "SystemSpawnScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_UpToDate",
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "SystemUpdate",
+      "script_resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:SystemUpdateScript",
+      "usage": "SystemUpdateScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_UpToDate",
+      "vm_executable_valid": true
+    }
+  ],
+  "has_editor_data": true,
+  "has_overview_graph": true,
+  "overview_system_nodes": 1,
+  "overview_emitter_nodes": 1,
+  "overview_nodes_without_handle": [],
+  "owned_emitter_object_count": 2,
+  "handle_instance_emitter_count": 1,
+  "merge_snapshot_emitter_count": 1,
+  "unattributed_emitter_paths": []
+}

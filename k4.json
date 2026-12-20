@@ -1,0 +1,57 @@
+{
+	"jsonrpc": "2.0",
+	"id": 4,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"query\": \"H2 ribbon carrier field camera ward tips\",\r\n\t\"indexed_document_count\": 3,\r\n\t\"results\": [\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md\",\r\n\t\t\t\"title\": \"02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 6,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"camera\",\r\n\t\t\t\t\"ward\",\r\n\t\t\t\t\"tips\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \" Mound + Volumetric Under-Buttress)\\r\\n- Thin `1 cm` outer curling mantles leaning `+8..14 cm` along `+nDir` create hollow dark railway tunnels underneath when viewed from a low-angle horizontal `Side View` camera (`CineCamera_SideView` at `[-455, 0, 62]`, `pitch = -2.2`, `focal_length = 45 mm`).\\r\\n- **Two-Part Continuum Fill:**\\r\\n  1. Widen the `E1` sand pedestal asymmetrically on the leeward `+nDir` side (`sigma_pos = 23.0 cm` vs `sigma_neg = 13.5 cm`, swelling `H_target` up to `33.5 cm` under active curls).\\r\\n  2. Split `E2` finite-lifetime spawn (`~454k - 460k/s`, `~1.88M` total live grains) into `~63%` crisp outer curling mantle (`s in [-0.30, +0.30 cm]`) and `~37%` continuous leeward under-buttress (`s_spawn = lerp(0.22, 13.5, pow(1.0 - u_b, 1.15))`, `h_butt_ceil = lerp(0.34, 0.94, u_b^0.72) * h_local_ceil`), forming a solid 3D sand-cloth ramp down into the `E1` dune slope (`<= 2.0%` enclosed tunnel void).\\r\\n\\r\\n## 3. Cohesive Subducting Crest Dissolve & Upper Canopy Stretch Compensation\\r\\n- Never fade particles in mid-air via early linear shrink (`1 - u_die`), which exposes isolated shrinking polka-dot clusters suspended over black voids.\\r\\n- Hold grain diameter `>= 90%` across the first `62%` of the `~1.95 - 2.10s` fade window (`w_die = pow(max(1.0 - pow(u_die, 5.2), 0.0), 1.15)`), add upper-mantle stretch compensation (`1.0 + 0.18 * smoothstep(0.18, 0.65, nAge)`), and curl dying tips downward and inward (`-nDir`) onto the leeward buttress slope (`high_canopy_gap <= 1.2%`).\\r\\n\\r\\n## 4. Studio Gallery Orthogonal Side Bounce (`SLS_CAPTURED_SCENE` Black-Void Fix)\\r\\n- In a pure-black\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/03_UE59_SimCache_Verification_and_Runtime_Contracts.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/03_UE59_SimCache_Verification_and_Runtime_Contracts.md\",\r\n\t\t\t\"title\": \"03_UE59_SimCache_Verification_and_Runtime_Contracts\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 2,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"camera\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \" PSOs for `>= 20s` (`>= 600` ticks) before starting the first CSV capture so cold PSO compilation does not introduce startup hitches (`0` hitches `> 50 ms`, `Mean FPS >= 60.0` on both `3/4` and `Straight-On` cameras).\\r\\n- Verify `User.ColorTexture` `LiveSwap` continuity (`System.Age` advancing monotonically with `> 1.0M` active curtain particles and `0` simulation reset) and strict `(0, 0, 0)` pure-black zero-lift (`max_rgb <= 1e-5` on both emitters).\\r\\n\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md\",\r\n\t\t\t\"title\": \"01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 2,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"field\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \" with smooth C1 two-way wall tapering (`smoothstep`) and `tanh` speed soft-clipping (`<= 32.5-35.0 cm/s` at `76/46 cm` scales). Move macro wave formations via orbital + curl phase meandering of the ridge level-set field rather than draining tank mass.\\r\\n\\r\\n## 2. Smooth Non-Folding Domain Warping (Jacobian Gate)\\r\\n- Any 2D spatial or UV domain warp `q(x) = x - D(x, t)` must satisfy `det(I - J_D) > 0.10` (`0.00%` Jacobian folding) across the entire tank.\\r\\n- High-frequency (`<= 36 cm`) or excessive-amplitude warps fold space (`det(J) <= 0`), shredding smooth Suminagashi bands into ragged cow-spot blotches and tearing level-set ridges (`|grad(Phi)| -> 0`).\\r\\n- Separate broad Color Warp (`148 / 76 cm` + orbital meander) from smooth Geometric Warp (`132 / 68 cm`), and verify `0.00%` folding in NumPy before GPU compilation.\\r\\n\\r\\n## 3. Breaking the UV Relaxation Aperture Trap\\r\\n- If open-ground `k_relax` is too high (`>= 0.28/s`) or `root_sync` is too wide (`sigma >= 20 cm`), `UVIn` relaxes rapidly back to Eulerian `ev_uv(x, t)` so color bands appear frozen while grains slide underneath (Aperture Trap).\\r\\n- Keep open-ground `k_relax` low (`~0.075 - 0.10/s`, `~10-13s` Lagrangian advection memory) and restrict rapid `root_sync` (`~6.4 - 8.8/s`) to a tight `sigma ~ 6.8 - 8.5 cm` collar hidden directly beneath the launching curtain root (`CIE dE2000 <= 4.0`).\\r\\n\\r\\n## 4. Sub-Surface Grain Sizing & Pure Black Contract\\r\\n- Never inflate sub-surface `bedCover > 1.16` (`max(E1.SpriteSize) / GrainSize <= 1.25`); oversized `2.5x` sub-grains poke through sloped 3D dunes as giant marbles.\\r\\n- Gate all brig\"\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"query": "H2 ribbon carrier field camera ward tips",
+			"indexed_document_count": 3,
+			"results": [
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md",
+					"title": "02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting",
+					"scope": "plugin",
+					"score": 6,
+					"matched_terms": [
+						"camera",
+						"ward",
+						"tips"
+					],
+					"excerpt": " Mound + Volumetric Under-Buttress)\r\n- Thin `1 cm` outer curling mantles leaning `+8..14 cm` along `+nDir` create hollow dark railway tunnels underneath when viewed from a low-angle horizontal `Side View` camera (`CineCamera_SideView` at `[-455, 0, 62]`, `pitch = -2.2`, `focal_length = 45 mm`).\r\n- **Two-Part Continuum Fill:**\r\n  1. Widen the `E1` sand pedestal asymmetrically on the leeward `+nDir` side (`sigma_pos = 23.0 cm` vs `sigma_neg = 13.5 cm`, swelling `H_target` up to `33.5 cm` under active curls).\r\n  2. Split `E2` finite-lifetime spawn (`~454k - 460k/s`, `~1.88M` total live grains) into `~63%` crisp outer curling mantle (`s in [-0.30, +0.30 cm]`) and `~37%` continuous leeward under-buttress (`s_spawn = lerp(0.22, 13.5, pow(1.0 - u_b, 1.15))`, `h_butt_ceil = lerp(0.34, 0.94, u_b^0.72) * h_local_ceil`), forming a solid 3D sand-cloth ramp down into the `E1` dune slope (`<= 2.0%` enclosed tunnel void).\r\n\r\n## 3. Cohesive Subducting Crest Dissolve & Upper Canopy Stretch Compensation\r\n- Never fade particles in mid-air via early linear shrink (`1 - u_die`), which exposes isolated shrinking polka-dot clusters suspended over black voids.\r\n- Hold grain diameter `>= 90%` across the first `62%` of the `~1.95 - 2.10s` fade window (`w_die = pow(max(1.0 - pow(u_die, 5.2), 0.0), 1.15)`), add upper-mantle stretch compensation (`1.0 + 0.18 * smoothstep(0.18, 0.65, nAge)`), and curl dying tips downward and inward (`-nDir`) onto the leeward buttress slope (`high_canopy_gap <= 1.2%`).\r\n\r\n## 4. Studio Gallery Orthogonal Side Bounce (`SLS_CAPTURED_SCENE` Black-Void Fix)\r\n- In a pure-black"
+				},
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/03_UE59_SimCache_Verification_and_Runtime_Contracts.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/03_UE59_SimCache_Verification_and_Runtime_Contracts.md",
+					"title": "03_UE59_SimCache_Verification_and_Runtime_Contracts",
+					"scope": "plugin",
+					"score": 2,
+					"matched_terms": [
+						"camera"
+					],
+					"excerpt": " PSOs for `>= 20s` (`>= 600` ticks) before starting the first CSV capture so cold PSO compilation does not introduce startup hitches (`0` hitches `> 50 ms`, `Mean FPS >= 60.0` on both `3/4` and `Straight-On` cameras).\r\n- Verify `User.ColorTexture` `LiveSwap` continuity (`System.Age` advancing monotonically with `> 1.0M` active curtain particles and `0` simulation reset) and strict `(0, 0, 0)` pure-black zero-lift (`max_rgb <= 1e-5` on both emitters).\r\n"
+				},
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+					"title": "01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics",
+					"scope": "plugin",
+					"score": 2,
+					"matched_terms": [
+						"field"
+					],
+					"excerpt": " with smooth C1 two-way wall tapering (`smoothstep`) and `tanh` speed soft-clipping (`<= 32.5-35.0 cm/s` at `76/46 cm` scales). Move macro wave formations via orbital + curl phase meandering of the ridge level-set field rather than draining tank mass.\r\n\r\n## 2. Smooth Non-Folding Domain Warping (Jacobian Gate)\r\n- Any 2D spatial or UV domain warp `q(x) = x - D(x, t)` must satisfy `det(I - J_D) > 0.10` (`0.00%` Jacobian folding) across the entire tank.\r\n- High-frequency (`<= 36 cm`) or excessive-amplitude warps fold space (`det(J) <= 0`), shredding smooth Suminagashi bands into ragged cow-spot blotches and tearing level-set ridges (`|grad(Phi)| -> 0`).\r\n- Separate broad Color Warp (`148 / 76 cm` + orbital meander) from smooth Geometric Warp (`132 / 68 cm`), and verify `0.00%` folding in NumPy before GPU compilation.\r\n\r\n## 3. Breaking the UV Relaxation Aperture Trap\r\n- If open-ground `k_relax` is too high (`>= 0.28/s`) or `root_sync` is too wide (`sigma >= 20 cm`), `UVIn` relaxes rapidly back to Eulerian `ev_uv(x, t)` so color bands appear frozen while grains slide underneath (Aperture Trap).\r\n- Keep open-ground `k_relax` low (`~0.075 - 0.10/s`, `~10-13s` Lagrangian advection memory) and restrict rapid `root_sync` (`~6.4 - 8.8/s`) to a tight `sigma ~ 6.8 - 8.5 cm` collar hidden directly beneath the launching curtain root (`CIE dE2000 <= 4.0`).\r\n\r\n## 4. Sub-Surface Grain Sizing & Pure Black Contract\r\n- Never inflate sub-surface `bedCover > 1.16` (`max(E1.SpriteSize) / GrainSize <= 1.25`); oversized `2.5x` sub-grains poke through sloped 3D dunes as giant marbles.\r\n- Gate all brig"
+				}
+			]
+		},
+		"isError": false
+	}
+}

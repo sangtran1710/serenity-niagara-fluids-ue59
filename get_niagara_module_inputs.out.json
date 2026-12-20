@@ -1,0 +1,146 @@
+{
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField\",\r\n\t\"asset_name\": \"NS_H4_CPU_CurlField\",\r\n\t\"compile_outstanding\": false,\r\n\t\"emitter_filter\": \"CurlFieldCPU\",\r\n\t\"stage_filter\": \"ParticleUpdate\",\r\n\t\"module_filter\": \"H4_CurlVisual\",\r\n\t\"emitters\": [\r\n\t\t{\r\n\t\t\t\"name\": \"CurlFieldCPU\",\r\n\t\t\t\"unique_emitter_name\": \"CurlFieldCPU\",\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"emitter_mode\": \"Standard\",\r\n\t\t\t\"stages\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"ParticleUpdate\",\r\n\t\t\t\t\t\"usage\": \"ParticleUpdateScript\",\r\n\t\t\t\t\t\"stage_script_resolved\": true,\r\n\t\t\t\t\t\"module_count\": 4,\r\n\t\t\t\t\t\"matched_module_count\": 1,\r\n\t\t\t\t\t\"returned_module_count\": 1,\r\n\t\t\t\t\t\"modules\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"H4_CurlVisual\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField:H4_CurlVisual\",\r\n\t\t\t\t\t\t\t\"input_count\": 3,\r\n\t\t\t\t\t\t\t\"returned_input_count\": 3,\r\n\t\t\t\t\t\t\t\"inputs_truncated\": false,\r\n\t\t\t\t\t\t\t\"inputs\": [\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"name\": \"Particles.UniqueID\",\r\n\t\t\t\t\t\t\t\t\t\"display_name\": \"UniqueID\",\r\n\t\t\t\t\t\t\t\t\t\"namespace\": \"Particles\",\r\n\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\",\r\n\t\t\t\t\t\t\t\t\t\"write_type\": \"int\",\r\n\t\t\t\t\t\t\t\t\t\"is_hidden\": false,\r\n\t\t\t\t\t\t\t\t\t\"is_hidden_scope\": \"graph_input_filter_only\",\r\n\t\t\t\t\t\t\t\t\t\"is_hidden_in_stack\": true,\r\n\t\t\t\t\t\t\t\t\t\"is_collapsed_in_stack\": null,\r\n\t\t\t\t\t\t\t\t\t\"stack_visibility_source\": \"graph_dependency_not_stack_input\",\r\n\t\t\t\t\t\t\t\t\t\"is_module_input\": false,\r\n\t\t\t\t\t\t\t\t\t\"aliased_name\": \"Particles.UniqueID\",\r\n\t\t\t\t\t\t\t\t\t\"has_static_switch_pin\": false,\r\n\t\t\t\t\t\t\t\t\t\"is_static_switch_input\": false,\r\n\t\t\t\t\t\t\t\t\t\"literal_writable\": false,\r\n\t\t\t\t\t\t\t\t\t\"rapid_iteration_name\": \"Constants.CurlFieldCPU.Particles.UniqueID\",\r\n\t\t\t\t\t\t\t\t\t\"rapid_iteration_present\": false,\r\n\t\t\t\t\t\t\t\t\t\"has_override_pin\": false,\r\n\t\t\t\t\t\t\t\t\t\"script_default_mode\": \"FailIfPreviouslyNotSet\",\r\n\t\t\t\t\t\t\t\t\t\"source\": \"script_default\",\r\n\t\t\t\t\t\t\t\t\t\"value_supported\": true,\r\n\t\t\t\t\t\t\t\t\t\"value\": 0,\r\n\t\t\t\t\t\t\t\t\t\"literal_write_tool\": \"none\",\r\n\t\t\t\t\t\t\t\t\t\"literal_write_mode\": \"none\"\r\n\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"name\": \"Particles.Age\",\r\n\t\t\t\t\t\t\t\t\t\"display_name\": \"Age\",\r\n\t\t\t\t\t\t\t\t\t\"namespace\": \"Particles\",\r\n\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\t\t\t\t\"write_type\": \"float\",\r\n\t\t\t\t\t\t\t\t\t\"is_hidden\": false,\r\n\t\t\t\t\t\t\t\t\t\"is_hidden_scope\": \"graph_input_filter_only\",\r\n\t\t\t\t\t\t\t\t\t\"is_hidden_in_stack\": true,\r\n\t\t\t\t\t\t\t\t\t\"is_collapsed_in_stack\": null,\r\n\t\t\t\t\t\t\t\t\t\"stack_visibility_source\": \"graph_dependency_not_stack_input\",\r\n\t\t\t\t\t\t\t\t\t\"is_module_input\": false,\r\n\t\t\t\t\t\t\t\t\t\"aliased_name\": \"Particles.Age\",\r\n\t\t\t\t\t\t\t\t\t\"has_static_switch_pin\": false,\r\n\t\t\t\t\t\t\t\t\t\"is_static_switch_input\": false,\r\n\t\t\t\t\t\t\t\t\t\"literal_writable\": false,\r\n\t\t\t\t\t\t\t\t\t\"rapid_iteration_name\": \"Constants.CurlFieldCPU.Particles.Age\",\r\n\t\t\t\t\t\t\t\t\t\"rapid_iteration_present\": false,\r\n\t\t\t\t\t\t\t\t\t\"has_override_pin\": false,\r\n\t\t\t\t\t\t\t\t\t\"script_default_mode\": \"FailIfPreviouslyNotSet\",\r\n\t\t\t\t\t\t\t\t\t\"source\": \"script_default\",\r\n\t\t\t\t\t\t\t\t\t\"value_supported\": true,\r\n\t\t\t\t\t\t\t\t\t\"value\": 0,\r\n\t\t\t\t\t\t\t\t\t\"literal_write_tool\": \"none\",\r\n\t\t\t\t\t\t\t\t\t\"literal_write_mode\": \"none\"\r\n\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"name\": \"Particles.Lifetime\",\r\n\t\t\t\t\t\t\t\t\t\"display_name\": \"Lifetime\",\r\n\t\t\t\t\t\t\t\t\t\"namespace\": \"Particles\",\r\n\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\t\t\t\t\"write_type\": \"float\",\r\n\t\t\t\t\t\t\t\t\t\"is_hidden\": false,\r\n\t\t\t\t\t\t\t\t\t\"is_hidden_scope\": \"graph_input_filter_only\",\r\n\t\t\t\t\t\t\t\t\t\"is_hidden_in_stack\": true,\r\n\t\t\t\t\t\t\t\t\t\"is_collapsed_in_stack\": null,\r\n\t\t\t\t\t\t\t\t\t\"stack_visibility_source\": \"graph_dependency_not_stack_input\",\r\n\t\t\t\t\t\t\t\t\t\"is_module_input\": false,\r\n\t\t\t\t\t\t\t\t\t\"aliased_name\": \"Particles.Lifetime\",\r\n\t\t\t\t\t\t\t\t\t\"has_static_switch_pin\": false,\r\n\t\t\t\t\t\t\t\t\t\"is_static_switch_input\": false,\r\n\t\t\t\t\t\t\t\t\t\"literal_writable\": false,\r\n\t\t\t\t\t\t\t\t\t\"rapid_iteration_name\": \"Constants.CurlFieldCPU.Particles.Lifetime\",\r\n\t\t\t\t\t\t\t\t\t\"rapid_iteration_present\": false,\r\n\t\t\t\t\t\t\t\t\t\"has_override_pin\": false,\r\n\t\t\t\t\t\t\t\t\t\"script_default_mode\": \"FailIfPreviouslyNotSet\",\r\n\t\t\t\t\t\t\t\t\t\"source\": \"script_default\",\r\n\t\t\t\t\t\t\t\t\t\"value_supported\": true,\r\n\t\t\t\t\t\t\t\t\t\"value\": 0,\r\n\t\t\t\t\t\t\t\t\t\"literal_write_tool\": \"none\",\r\n\t\t\t\t\t\t\t\t\t\"literal_write_mode\": \"none\"\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t]\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"system_stages\": [],\r\n\t\"returned_module_total\": 1,\r\n\t\"returned_input_total\": 3,\r\n\t\"max_modules\": 500,\r\n\t\"hard_max_modules\": 500,\r\n\t\"modules_truncated\": false,\r\n\t\"max_inputs_per_module\": 100,\r\n\t\"hard_max_inputs_per_module\": 200,\r\n\t\"max_source_depth\": 16,\r\n\t\"hard_max_source_depth\": 64,\r\n\t\"max_source_nodes_per_input\": 1024,\r\n\t\"hard_max_source_nodes_per_input\": 10000,\r\n\t\"live_stack_available\": false,\r\n\t\"live_stack_traversal_complete\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField",
+			"asset_name": "NS_H4_CPU_CurlField",
+			"compile_outstanding": false,
+			"emitter_filter": "CurlFieldCPU",
+			"stage_filter": "ParticleUpdate",
+			"module_filter": "H4_CurlVisual",
+			"emitters": [
+				{
+					"name": "CurlFieldCPU",
+					"unique_emitter_name": "CurlFieldCPU",
+					"enabled": true,
+					"emitter_mode": "Standard",
+					"stages": [
+						{
+							"stage": "ParticleUpdate",
+							"usage": "ParticleUpdateScript",
+							"stage_script_resolved": true,
+							"module_count": 4,
+							"matched_module_count": 1,
+							"returned_module_count": 1,
+							"modules": [
+								{
+									"function_name": "H4_CurlVisual",
+									"enabled": true,
+									"script_path": "/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField:H4_CurlVisual",
+									"input_count": 3,
+									"returned_input_count": 3,
+									"inputs_truncated": false,
+									"inputs": [
+										{
+											"name": "Particles.UniqueID",
+											"display_name": "UniqueID",
+											"namespace": "Particles",
+											"type": "NiagaraInt32",
+											"write_type": "int",
+											"is_hidden": false,
+											"is_hidden_scope": "graph_input_filter_only",
+											"is_hidden_in_stack": true,
+											"is_collapsed_in_stack": null,
+											"stack_visibility_source": "graph_dependency_not_stack_input",
+											"is_module_input": false,
+											"aliased_name": "Particles.UniqueID",
+											"has_static_switch_pin": false,
+											"is_static_switch_input": false,
+											"literal_writable": false,
+											"rapid_iteration_name": "Constants.CurlFieldCPU.Particles.UniqueID",
+											"rapid_iteration_present": false,
+											"has_override_pin": false,
+											"script_default_mode": "FailIfPreviouslyNotSet",
+											"source": "script_default",
+											"value_supported": true,
+											"value": 0,
+											"literal_write_tool": "none",
+											"literal_write_mode": "none"
+										},
+										{
+											"name": "Particles.Age",
+											"display_name": "Age",
+											"namespace": "Particles",
+											"type": "NiagaraFloat",
+											"write_type": "float",
+											"is_hidden": false,
+											"is_hidden_scope": "graph_input_filter_only",
+											"is_hidden_in_stack": true,
+											"is_collapsed_in_stack": null,
+											"stack_visibility_source": "graph_dependency_not_stack_input",
+											"is_module_input": false,
+											"aliased_name": "Particles.Age",
+											"has_static_switch_pin": false,
+											"is_static_switch_input": false,
+											"literal_writable": false,
+											"rapid_iteration_name": "Constants.CurlFieldCPU.Particles.Age",
+											"rapid_iteration_present": false,
+											"has_override_pin": false,
+											"script_default_mode": "FailIfPreviouslyNotSet",
+											"source": "script_default",
+											"value_supported": true,
+											"value": 0,
+											"literal_write_tool": "none",
+											"literal_write_mode": "none"
+										},
+										{
+											"name": "Particles.Lifetime",
+											"display_name": "Lifetime",
+											"namespace": "Particles",
+											"type": "NiagaraFloat",
+											"write_type": "float",
+											"is_hidden": false,
+											"is_hidden_scope": "graph_input_filter_only",
+											"is_hidden_in_stack": true,
+											"is_collapsed_in_stack": null,
+											"stack_visibility_source": "graph_dependency_not_stack_input",
+											"is_module_input": false,
+											"aliased_name": "Particles.Lifetime",
+											"has_static_switch_pin": false,
+											"is_static_switch_input": false,
+											"literal_writable": false,
+											"rapid_iteration_name": "Constants.CurlFieldCPU.Particles.Lifetime",
+											"rapid_iteration_present": false,
+											"has_override_pin": false,
+											"script_default_mode": "FailIfPreviouslyNotSet",
+											"source": "script_default",
+											"value_supported": true,
+											"value": 0,
+											"literal_write_tool": "none",
+											"literal_write_mode": "none"
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"system_stages": [],
+			"returned_module_total": 1,
+			"returned_input_total": 3,
+			"max_modules": 500,
+			"hard_max_modules": 500,
+			"modules_truncated": false,
+			"max_inputs_per_module": 100,
+			"hard_max_inputs_per_module": 200,
+			"max_source_depth": 16,
+			"hard_max_source_depth": 64,
+			"max_source_nodes_per_input": 1024,
+			"hard_max_source_nodes_per_input": 10000,
+			"live_stack_available": false,
+			"live_stack_traversal_complete": true
+		},
+		"isError": false
+	}
+}

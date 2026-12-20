@@ -1,0 +1,27 @@
+{
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NE_DenseGroundCarrier_HeroCurlScratchV14.NE_DenseGroundCarrier_HeroCurlScratchV14\",\r\n\t\"asset_type\": \"NiagaraEmitter\",\r\n\t\"template\": \"default_sprite\",\r\n\t\"module_count\": 8,\r\n\t\"renderer_count\": 1,\r\n\t\"resolved_material_renderer_count\": 1,\r\n\t\"exposed_version_guid\": \"0171673D-40A6-421F-016E-BD4C0379DA8B\",\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NE_DenseGroundCarrier_HeroCurlScratchV14.NE_DenseGroundCarrier_HeroCurlScratchV14",
+			"asset_type": "NiagaraEmitter",
+			"template": "default_sprite",
+			"module_count": 8,
+			"renderer_count": 1,
+			"resolved_material_renderer_count": 1,
+			"exposed_version_guid": "0171673D-40A6-421F-016E-BD4C0379DA8B",
+			"saved": false,
+			"package_dirty": true
+		},
+		"isError": false
+	}
+}

@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-12-20T04:05:31.221565Z",
+  "baseline_asset": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster",
+  "baseline_capture_attempt": "aborted after tool stall, no files written",
+  "graph_fingerprint": "284b68744406280e16dac2ffd0fc4df3",
+  "compile_diagnostics": {
+    "compile_healthy": true,
+    "error_script_count": 0,
+    "warning_script_count": 0
+  },
+  "candidate": "none",
+  "protocol": {
+    "front": "1920x1080",
+    "side": "1920x1080",
+    "vertical_3x4": "1080x1440",
+    "dt": 0.016666666666666666,
+    "warmup_ticks": 60,
+    "seed": 42
+  },
+  "fail_matrix": [
+    {
+      "criterion": "camera_ward_defined_tips",
+      "status": "fail",
+      "evidence": "Current spawn uses XY + Z only, no camera-ward carrier axis. Full-frame visual remains blunt mound."
+    },
+    {
+      "criterion": "formation_scale_hierarchy",
+      "status": "fail",
+      "evidence": "Hero spotlight modulates density only. No explicit large/medium/small centerline scale bands."
+    },
+    {
+      "criterion": "ground_curl_continuity",
+      "status": "fail",
+      "evidence": "Current sprite grains cannot guarantee gap-free curl interior. Dec20 defects remain unresolved."
+    },
+    {
+      "criterion": "slow_fade",
+      "status": "fail",
+      "evidence": "Existing fade uses sprite size attenuation and remains visually abrupt in prior inspection."
+    },
+    {
+      "criterion": "3x4_support",
+      "status": "unknown",
+      "evidence": "No successful 3:4 candidate capture was written."
+    },
+    {
+      "criterion": "black_frame",
+      "status": "pass",
+      "evidence": "Post-restart baseline capture via _cap.py had mean_luma 0.1094 and coverage 0.203."
+    },
+    {
+      "criterion": "edge_clipping",
+      "status": "pass",
+      "evidence": "Post-restart baseline max_edge_touch_ratio 0."
+    },
+    {
+      "criterion": "compile_errors",
+      "status": "pass",
+      "evidence": "get_niagara_compile_diagnostics.json reports healthy, 0 errors, 0 warnings."
+    }
+  ],
+  "decision": "FAIL. No mutation or commit. Stop experiment."
+}

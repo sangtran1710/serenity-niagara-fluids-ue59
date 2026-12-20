@@ -1,0 +1,40 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"runtime_contracts_pass\": false,\r\n\t\"elapsed_seconds\": 382.695481300354,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster\",\r\n\t\"live_swap_zero_reset_contract\":\r\n\t{\r\n\t\t\"tested\": true,\r\n\t\t\"pass\": false,\r\n\t\t\"system_age_pre_seconds\": 0.99999970197677612,\r\n\t\t\"system_age_post_seconds\": 1.0166664123535156,\r\n\t\t\"system_age_monotonic_zero_reset\": true,\r\n\t\t\"expected_surviving_particles\": 1560603,\r\n\t\t\"matched_surviving_particles\": 707130,\r\n\t\t\"continuity_ratio\": 0.45311331581446401,\r\n\t\t\"median_trajectory_error_cm\": 5.3711831549061397\r\n\t},\r\n\t\"pure_black_zero_lift_contract\":\r\n\t{\r\n\t\t\"tested\": false,\r\n\t\t\"pass\": true,\r\n\t\t\"note\": \"Pass color_or_texture_parameter or black_test_parameters to verify pure-black (0,0,0) zero-lift preservation.\"\r\n\t},\r\n\t\"package_dirty_preserved\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"runtime_contracts_pass": false,
+			"elapsed_seconds": 382.695481300354,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster",
+			"live_swap_zero_reset_contract":
+			{
+				"tested": true,
+				"pass": false,
+				"system_age_pre_seconds": 0.99999970197677612,
+				"system_age_post_seconds": 1.0166664123535156,
+				"system_age_monotonic_zero_reset": true,
+				"expected_surviving_particles": 1560603,
+				"matched_surviving_particles": 707130,
+				"continuity_ratio": 0.45311331581446401,
+				"median_trajectory_error_cm": 5.3711831549061397
+			},
+			"pure_black_zero_lift_contract":
+			{
+				"tested": false,
+				"pass": true,
+				"note": "Pass color_or_texture_parameter or black_test_parameters to verify pure-black (0,0,0) zero-lift preservation."
+			},
+			"package_dirty_preserved": true
+		},
+		"isError": false
+	}
+}

@@ -1,0 +1,657 @@
+{
+  "success": true,
+  "asset_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial",
+  "asset_name": "DefaultSpriteMaterial",
+  "asset_class": "Material",
+  "graph_source": "asset_object; unapplied editor preview changes are not included",
+  "blend_mode": "BLEND_Additive",
+  "shading_models": "MSM_Unlit",
+  "two_sided": true,
+  "used_with_niagara_sprites": true,
+  "used_with_niagara_ribbons": true,
+  "used_with_niagara_mesh_particles": false,
+  "expression_count": 11,
+  "returned_expression_count": 11,
+  "comment_count": 0,
+  "returned_comment_count": 0,
+  "max_nodes": 100,
+  "hard_max_nodes": 250,
+  "selection": "window",
+  "offset": 0,
+  "comments_included": true,
+  "comments_truncated": false,
+  "named_reroutes": [],
+  "ambiguous_handle_count": 0,
+  "expressions": [
+    {
+      "node_handle": "material-expression:5E7954F545CB8188B515AD8476FAD593",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionLinearInterpolate_0",
+      "class": "MaterialExpressionLinearInterpolate",
+      "description": "Lerp",
+      "editor_x": -224,
+      "editor_y": -64,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionLinearInterpolate_0",
+        "class": "MaterialExpressionLinearInterpolate",
+        "class_path": "/Script/Engine.MaterialExpressionLinearInterpolate",
+        "properties": {
+          "ConstA": 0,
+          "ConstB": 1,
+          "ConstAlpha": 0.5,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": [
+        {
+          "input_name": "A",
+          "upstream_node_handle": "material-expression:B83F65104B5582DE10973AB3EEE4DD4B",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        },
+        {
+          "input_name": "B",
+          "upstream_node_handle": "material-expression:7D1BADE848C5896E7636B8BA907FCAAE",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "RGB"
+        },
+        {
+          "input_name": "Alpha",
+          "upstream_node_handle": "material-expression:A5A8A8E44A6022080F40008871617BBD",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        }
+      ]
+    },
+    {
+      "node_handle": "material-expression:39C5A9CF4023EA620C3CE88A4A497B69",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionMultiply_0",
+      "class": "MaterialExpressionMultiply",
+      "description": "Multiply",
+      "editor_x": -205,
+      "editor_y": 183,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionMultiply_0",
+        "class": "MaterialExpressionMultiply",
+        "class_path": "/Script/Engine.MaterialExpressionMultiply",
+        "properties": {
+          "ConstA": 0,
+          "ConstB": 1,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": [
+        {
+          "input_name": "A",
+          "upstream_node_handle": "material-expression:7D1BADE848C5896E7636B8BA907FCAAE",
+          "upstream_handle_is_stable": true,
+          "output_index": 4,
+          "output_name": "A"
+        },
+        {
+          "input_name": "B",
+          "upstream_node_handle": "material-expression:67DB8A29400CE643D04C8C894661370F",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        }
+      ]
+    },
+    {
+      "node_handle": "material-expression:7D1BADE848C5896E7636B8BA907FCAAE",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionParticleColor_0",
+      "class": "MaterialExpressionParticleColor",
+      "description": "Particle Color",
+      "editor_x": -608,
+      "editor_y": 48,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionParticleColor_0",
+        "class": "MaterialExpressionParticleColor",
+        "class_path": "/Script/Engine.MaterialExpressionParticleColor",
+        "properties": {
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": []
+    },
+    {
+      "node_handle": "material-expression:67DB8A29400CE643D04C8C894661370F",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionSphereMask_0",
+      "class": "MaterialExpressionSphereMask",
+      "description": "SphereMask",
+      "editor_x": -479,
+      "editor_y": 335,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionSphereMask_0",
+        "class": "MaterialExpressionSphereMask",
+        "class_path": "/Script/Engine.MaterialExpressionSphereMask",
+        "properties": {
+          "AttenuationRadius": 256,
+          "HardnessPercent": 100,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": [
+        {
+          "input_name": "A",
+          "upstream_node_handle": "material-expression:57FB19CA452F1644213D428739FFA071",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        },
+        {
+          "input_name": "B",
+          "upstream_node_handle": "material-expression:AE552BF34B1EE6119BE392A24C652DC1",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        },
+        {
+          "input_name": "Radius",
+          "upstream_node_handle": "material-expression:20F0F5A94421827488A4E7AEB2376314",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        },
+        {
+          "input_name": "Hardness",
+          "upstream_node_handle": "material-expression:E11D90C748997648DC6890BBB71519E1",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        }
+      ]
+    },
+    {
+      "node_handle": "material-expression:57FB19CA452F1644213D428739FFA071",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionTextureCoordinate_0",
+      "class": "MaterialExpressionTextureCoordinate",
+      "description": "TexCoord[0]",
+      "editor_x": -665,
+      "editor_y": 297,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionTextureCoordinate_0",
+        "class": "MaterialExpressionTextureCoordinate",
+        "class_path": "/Script/Engine.MaterialExpressionTextureCoordinate",
+        "properties": {
+          "CoordinateIndex": 0,
+          "UTiling": 1,
+          "VTiling": 1,
+          "UnMirrorU": false,
+          "UnMirrorV": false,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": []
+    },
+    {
+      "node_handle": "material-expression:AE552BF34B1EE6119BE392A24C652DC1",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionConstant_0",
+      "class": "MaterialExpressionConstant",
+      "description": "Constant (0.5)",
+      "editor_x": -661,
+      "editor_y": 410,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionConstant_0",
+        "class": "MaterialExpressionConstant",
+        "class_path": "/Script/Engine.MaterialExpressionConstant",
+        "properties": {
+          "R": 0.5,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": []
+    },
+    {
+      "node_handle": "material-expression:20F0F5A94421827488A4E7AEB2376314",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionScalarParameter_0",
+      "class": "MaterialExpressionScalarParameter",
+      "description": "Param (0.5) 'Radius'",
+      "editor_x": -655,
+      "editor_y": 489,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionScalarParameter_0",
+        "class": "MaterialExpressionScalarParameter",
+        "class_path": "/Script/Engine.MaterialExpressionScalarParameter",
+        "properties": {
+          "DefaultValue": 0.5,
+          "ControlType": {
+            "name": "Numeric",
+            "value": 0
+          },
+          "SliderMin": 0,
+          "SliderMax": 0,
+          "Enumeration": null,
+          "EnumerationIndex": 0,
+          "bUseCustomPrimitiveData": false,
+          "PrimitiveDataIndex": 0,
+          "ParameterName": "Radius",
+          "Group": "None",
+          "SortPriority": 32,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "parameter_name": "Radius",
+      "input_connections": []
+    },
+    {
+      "node_handle": "material-expression:E11D90C748997648DC6890BBB71519E1",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionScalarParameter_1",
+      "class": "MaterialExpressionScalarParameter",
+      "description": "Param (0.5) 'Hardness'",
+      "editor_x": -655,
+      "editor_y": 569,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionScalarParameter_1",
+        "class": "MaterialExpressionScalarParameter",
+        "class_path": "/Script/Engine.MaterialExpressionScalarParameter",
+        "properties": {
+          "DefaultValue": 0.5,
+          "ControlType": {
+            "name": "Numeric",
+            "value": 0
+          },
+          "SliderMin": 0,
+          "SliderMax": 0,
+          "Enumeration": null,
+          "EnumerationIndex": 0,
+          "bUseCustomPrimitiveData": false,
+          "PrimitiveDataIndex": 0,
+          "ParameterName": "Hardness",
+          "Group": "None",
+          "SortPriority": 32,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "parameter_name": "Hardness",
+      "input_connections": []
+    },
+    {
+      "node_handle": "material-expression:43EC4CDC416D1514A5EAC795E0CAF9DD",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionTwoSidedSign_2",
+      "class": "MaterialExpressionTwoSidedSign",
+      "description": "TwoSidedSign",
+      "editor_x": -800,
+      "editor_y": -80,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionTwoSidedSign_2",
+        "class": "MaterialExpressionTwoSidedSign",
+        "class_path": "/Script/Engine.MaterialExpressionTwoSidedSign",
+        "properties": {
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": []
+    },
+    {
+      "node_handle": "material-expression:A5A8A8E44A6022080F40008871617BBD",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionClamp_0",
+      "class": "MaterialExpressionClamp",
+      "description": "Clamp",
+      "editor_x": -608,
+      "editor_y": -80,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionClamp_0",
+        "class": "MaterialExpressionClamp",
+        "class_path": "/Script/Engine.MaterialExpressionClamp",
+        "properties": {
+          "ClampMode": {
+            "name": "CMODE_Clamp",
+            "value": 0
+          },
+          "MinDefault": 0,
+          "MaxDefault": 1,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": [
+        {
+          "input_name": "Input",
+          "upstream_node_handle": "material-expression:43EC4CDC416D1514A5EAC795E0CAF9DD",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "None"
+        }
+      ]
+    },
+    {
+      "node_handle": "material-expression:B83F65104B5582DE10973AB3EEE4DD4B",
+      "handle_is_stable": true,
+      "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionMultiply_2",
+      "class": "MaterialExpressionMultiply",
+      "description": "Multiply",
+      "editor_x": -384,
+      "editor_y": 64,
+      "recipe_properties": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:MaterialExpressionMultiply_2",
+        "class": "MaterialExpressionMultiply",
+        "class_path": "/Script/Engine.MaterialExpressionMultiply",
+        "properties": {
+          "ConstA": 0,
+          "ConstB": 0.15000000596046448,
+          "Desc": "",
+          "Precision": {
+            "name": "Default",
+            "value": 0
+          }
+        }
+      },
+      "input_connections": [
+        {
+          "input_name": "A",
+          "upstream_node_handle": "material-expression:7D1BADE848C5896E7636B8BA907FCAAE",
+          "upstream_handle_is_stable": true,
+          "output_index": 0,
+          "output_name": "RGB"
+        }
+      ]
+    }
+  ],
+  "comments": [],
+  "material_recipe_properties": {
+    "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial",
+    "class": "Material",
+    "class_path": "/Script/Engine.Material",
+    "properties": {
+      "PhysMaterial": null,
+      "PhysMaterialMask": null,
+      "PhysicalMaterialMap": null,
+      "MaterialDomain": {
+        "name": "MD_Surface",
+        "value": 0
+      },
+      "BlendMode": {
+        "name": "BLEND_Additive",
+        "value": 3
+      },
+      "MaterialDecalResponse": {
+        "name": "MDR_ColorNormalRoughness",
+        "value": 1
+      },
+      "NaniteOverrideMaterial": {
+        "struct_type": "MaterialOverrideNanite",
+        "fields": {
+          "OverrideMaterialEditor": null
+        }
+      },
+      "DisplacementScaling": {
+        "struct_type": "DisplacementScaling",
+        "fields": {
+          "Magnitude": 4,
+          "Center": 0.5
+        }
+      },
+      "DisplacementFadeRange": {
+        "struct_type": "DisplacementFadeRange",
+        "fields": {
+          "StartSizePixels": 4,
+          "EndSizePixels": 1
+        }
+      },
+      "ShadingModel": {
+        "name": "MSM_Unlit",
+        "value": 0
+      },
+      "bCastDynamicShadowAsMasked": false,
+      "OpacityMaskClipValue": 0.029999999329447746,
+      "bEnableResponsiveAA": true,
+      "bScreenSpaceReflections": false,
+      "bContactShadows": false,
+      "TwoSided": true,
+      "bIsThinSurface": false,
+      "DitheredLODTransition": false,
+      "DitherOpacityMask": false,
+      "bAllowNegativeEmissiveColor": false,
+      "bHasPixelAnimation": false,
+      "bEnableTessellation": false,
+      "bEnableDisplacementFade": false,
+      "TranslucencyPass": {
+        "name": "MTP_AfterDOF",
+        "value": 1
+      },
+      "TranslucencyLightingMode": {
+        "name": "TLM_VolumetricNonDirectional",
+        "value": 0
+      },
+      "bEnableMobileSeparateTranslucency": false,
+      "NumCustomizedUVs": 0,
+      "TranslucencyDirectionalLightingIntensity": 1,
+      "TranslucentShadowDensityScale": 0.5,
+      "TranslucentSelfShadowDensityScale": 2,
+      "TranslucentSelfShadowSecondDensityScale": 10,
+      "TranslucentSelfShadowSecondOpacity": 0,
+      "TranslucentBackscatteringExponent": 30,
+      "TranslucentMultipleScatteringExtinction": {
+        "struct_type": "LinearColor",
+        "fields": {
+          "R": 1,
+          "G": 0.8330000042915344,
+          "B": 0.5879999995231628,
+          "A": 1
+        }
+      },
+      "TranslucentShadowStartOffset": 100,
+      "bDisableDepthTest": false,
+      "bWriteOnlyAlpha": false,
+      "bGenerateSphericalParticleNormals": false,
+      "bTangentSpaceNormal": true,
+      "bUseEmissiveForDynamicAreaLighting": false,
+      "bSubstrateRoughnessTracking": true,
+      "bUsedWithSkeletalMesh": false,
+      "bUsedWithMeshDeformer": false,
+      "bUsedWithEditorCompositing": false,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": false,
+      "bUsedWithMeshParticles": false,
+      "bUsedWithNiagaraSprites": true,
+      "bUsedWithNiagaraRibbons": true,
+      "bUsedWithNiagaraMeshParticles": false,
+      "bUsedWithGeometryCache": false,
+      "bUsedWithStaticLighting": false,
+      "bUsedWithMorphTargets": false,
+      "bUsedWithSplineMeshes": false,
+      "bUsedWithInstancedStaticMeshes": false,
+      "bUsedWithGeometryCollections": false,
+      "bUsedWithClothing": false,
+      "bUsedWithWater": false,
+      "bUsedWithHairStrands": false,
+      "bUsedWithLidarPointCloud": false,
+      "bUsedWithVirtualHeightfieldMesh": false,
+      "bUsedWithNanite": false,
+      "bUsedWithVoxels": false,
+      "bUsedWithCurves": false,
+      "bUsedWithNaniteAssemblies": false,
+      "bUsedWithVolumetricCloud": false,
+      "bUsedWithHeterogeneousVolumes": false,
+      "bUsedWithInstancedSkinnedMesh": false,
+      "bUsedWithStaticMesh": true,
+      "bForceCompatibleWithLightFunctionAtlas": false,
+      "bAutomaticallySetUsageInEditor": true,
+      "bFullyRough": false,
+      "FloatPrecisionMode": {
+        "name": "MFPM_Default",
+        "value": 0
+      },
+      "bUseLightmapDirectionality": true,
+      "bUseAlphaToCoverage": false,
+      "bForwardRenderUsePreintegratedGFForSimpleIBL": false,
+      "bUseHQForwardReflections": false,
+      "bForwardBlendsSkyLightCubemaps": false,
+      "bUsePlanarForwardReflections": false,
+      "bNormalCurvatureToRoughness": false,
+      "AllowTranslucentCustomDepthWrites": false,
+      "bAllowFrontLayerTranslucency": true,
+      "bCompatibleWithLumenCardSharing": false,
+      "Wireframe": false,
+      "bAllowTranslucentLocalLightShadow": false,
+      "TranslucentLocalLightShadowQuality": 0,
+      "TranslucentDirectionalLightShadowQuality": 0,
+      "ShadingRate": {
+        "name": "MSR_1x1",
+        "value": 0
+      },
+      "bAllowVariableRateShading": true,
+      "bUseMaterialAttributes": false,
+      "bEnableNewHLSLGenerator": false,
+      "bEnableNewHLSLGeneratorOverridden": false,
+      "bMaterialTranslatorProfileOverridden": false,
+      "MaterialTranslatorProfile": {
+        "name": "Compatibility",
+        "value": 0
+      },
+      "bCastRayTracedShadows": true,
+      "bUseTranslucencyVertexFog": true,
+      "bApplyCloudFogging": false,
+      "bIsSky": false,
+      "bComputeFogPerPixel": false,
+      "bOutputTranslucentVelocity": true,
+      "bIsTranslucencyVelocityFromDepth": false,
+      "bRelaxRuntimeVirtualTextureRestrictions": false,
+      "BlendableLocation": {
+        "name": "BL_SceneColorAfterTonemapping",
+        "value": 0
+      },
+      "BlendableOutputAlpha": false,
+      "UserSceneTexture": "None",
+      "UserTextureDivisor": {
+        "struct_type": "IntPoint",
+        "fields": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      "ResolutionRelativeToInput": "None",
+      "bDisablePreExposureScale": false,
+      "bUsedWithNeuralNetworks": false,
+      "bEnableStencilTest": false,
+      "StencilCompare": {
+        "name": "MSC_Less",
+        "value": 0
+      },
+      "StencilRefValue": 0,
+      "NeuralProfileId": -1,
+      "RefractionMethod": {
+        "name": "RM_None",
+        "value": 3
+      },
+      "RefractionCoverageMode": {
+        "name": "RCM_CoverageAccountedFor",
+        "value": 1
+      },
+      "PixelDepthOffsetMode": {
+        "name": "PDOM_Legacy",
+        "value": 0
+      },
+      "BlendablePriority": 0,
+      "bIsBlendable": true,
+      "PreshaderGap": 0,
+      "RefractionDepthBias": 0,
+      "MaxWorldPositionOffsetDisplacement": 0,
+      "bAlwaysEvaluateWorldPositionOffset": false,
+      "EditorOnlyData": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:DefaultSpriteMaterialEditorOnlyData",
+        "class": "MaterialEditorOnlyData",
+        "class_path": "/Script/Engine.MaterialEditorOnlyData"
+      },
+      "SubsurfaceProfile": null,
+      "NeuralProfile": null,
+      "LightmassSettings": {
+        "struct_type": "LightmassMaterialInterfaceSettings",
+        "fields": {
+          "DiffuseBoost": 1,
+          "ExportResolutionScale": 1,
+          "bCastShadowAsMasked": false
+        }
+      },
+      "AssetUserData": [],
+      "PreviewMesh": {
+        "struct_type": "SoftObjectPath",
+        "fields": {}
+      },
+      "ThumbnailInfo": {
+        "object_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial:SceneThumbnailInfoWithPrimitive_0",
+        "class": "SceneThumbnailInfoWithPrimitive",
+        "class_path": "/Script/UnrealEd.SceneThumbnailInfoWithPrimitive"
+      },
+      "AssetImportData": null
+    }
+  },
+  "recipe_snapshot_stats": {
+    "properties_visited": 206,
+    "properties_serialized": 206,
+    "export_text_fallbacks": 0,
+    "truncated_values": 0,
+    "fallback_types": [],
+    "complete": true
+  },
+  "material_output_connections": [
+    {
+      "material_input": "EmissiveColor",
+      "upstream_node_handle": "material-expression:5E7954F545CB8188B515AD8476FAD593",
+      "upstream_handle_is_stable": true,
+      "output_index": 0,
+      "output_name": "None"
+    },
+    {
+      "material_input": "Opacity",
+      "upstream_node_handle": "material-expression:39C5A9CF4023EA620C3CE88A4A497B69",
+      "upstream_handle_is_stable": true,
+      "output_index": 0,
+      "output_name": "None"
+    }
+  ],
+  "recipe_properties_omitted": false,
+  "truncated": false
+}

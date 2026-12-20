@@ -1,0 +1,36 @@
+{
+  "toolset_name": "Niagara",
+  "tool_name": "set_niagara_scratch_pad_custom_hlsl",
+  "arguments": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13",
+    "module_name": "GroundCarrierSpawnV13",
+    "node_name": "GroundCarrierSpawnV13HLSL",
+    "hlsl_code": "float idf=(float)UID;\nfloat u=frac(idf*0.7548776662);\nfloat v=frac(idf*0.5698402910);\nfloat w=frac(idf*0.4382892750);\nfloat d=frac(idf*0.3183098862);\nfloat hero=saturate((u-0.78)*100000.0);\nfloat t=saturate((u-0.78)*4.5454545);\nfloat x=(v-0.5)*330.0;\nfloat y=(w-0.5)*250.0;\nfloat z=3.0+12.0*sin(x*0.025+w*5.0)+8.0*cos(y*0.031+v*7.0)+(d-0.5)*26.0;\nfloat ang=-0.35+3.15*t;\nfloat cx=-125.0+250.0*t;\nfloat cy=-50.0+105.0*sin(ang);\nfloat cz=25.0+105.0*sin(3.14159265*t);\nfloat rad=30.0-15.0*t;\nfloat phi=6.2831853*v;\nfloat rho=sqrt(w)*rad;\nfloat hx=cx+(w-0.5)*rad*0.55;\nfloat hy=cy+cos(phi)*rho;\nfloat hz=cz+sin(phi)*rho;\nfloat tip=saturate((t-0.80)*5.0);\nhx+=55.0*tip;\nhy+=28.0*tip;\nhz+=20.0*tip;\nOutPosition=lerp(float3(x,y,z),float3(hx,hy,hz),hero);\nfloat sz=lerp(2.2+1.2*frac(idf*0.2718281828),2.4+1.5*(1.0-t),hero);\nOutSpriteSize=float2(sz,sz);\nOutColor=lerp(float4(0.52,0.60,0.68,1.0),float4(0.86,0.64,0.40,1.0),hero);",
+    "inputs": [
+      {
+        "name": "UID",
+        "type": "int",
+        "source_parameter": "Particles.UniqueID"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "OutPosition",
+        "type": "position",
+        "target_parameter": "Particles.Position"
+      },
+      {
+        "name": "OutSpriteSize",
+        "type": "vec2",
+        "target_parameter": "Particles.SpriteSize"
+      },
+      {
+        "name": "OutColor",
+        "type": "color",
+        "target_parameter": "Particles.Color"
+      }
+    ],
+    "save_asset": false,
+    "analysis_id": "analysis-E3BCF60846A1D0C1E58D45940D3F94DD"
+  }
+}

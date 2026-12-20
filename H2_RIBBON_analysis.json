@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"KNOWLEDGE_REFERENCE_NOT_FOUND\",\r\n\t\"error_message\": \"knowledge_refs contains an unknown source_id: E:/FX Art Insane/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json\"\r\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": false,
+      "error_code": "KNOWLEDGE_REFERENCE_NOT_FOUND",
+      "error_message": "knowledge_refs contains an unknown source_id: E:/FX Art Insane/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json"
+    },
+    "isError": true
+  }
+}

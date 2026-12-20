@@ -1,0 +1,28 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"physics_lint_pass\": true,\r\n\t\"elapsed_seconds\": 0.20530319958925247,\r\n\t\"inspected_snippet_count\": 9,\r\n\t\"error_count\": 0,\r\n\t\"warning_count\": 0,\r\n\t\"findings\": [],\r\n\t\"numeric_physics_audit\":\r\n\t{\r\n\t\t\"simplex_kernel\": \"simplex_0p5_c3\"\r\n\t}\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"physics_lint_pass": true,
+			"elapsed_seconds": 0.20530319958925247,
+			"inspected_snippet_count": 9,
+			"error_count": 0,
+			"warning_count": 0,
+			"findings": [],
+			"numeric_physics_audit":
+			{
+				"simplex_kernel": "simplex_0p5_c3"
+			}
+		},
+		"isError": false
+	}
+}

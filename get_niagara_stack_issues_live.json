@@ -1,0 +1,68 @@
+{
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: VFXReview.get_niagara_stack_issues. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"analyze_niagara_bounds\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"apply_niagara_preview_preset\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"audit_vfx_budget\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"begin_niagara_preview_tuning\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"begin_vfx_review_session\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"cancel_vfx_review_sweep\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"capture_niagara_editor_preview\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"capture_niagara_editor_preview_sequence\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"capture_vfx_frame\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\t\"tool_name\": \"capture_vfx_review_sequence\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"describe_toolset\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"VFXReview\",\r\n\t\t\"tool_name\": \"get_niagara_stack_issues\"\r\n\t}\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "TOOL_NOT_FOUND",
+			"error_message": "Tool not found: VFXReview.get_niagara_stack_issues. Select an identifier from the registered candidates.",
+			"valid_candidates": [
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "analyze_niagara_bounds"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "apply_niagara_preview_preset"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "audit_vfx_budget"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "begin_niagara_preview_tuning"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "begin_vfx_review_session"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "cancel_vfx_review_sweep"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "capture_niagara_editor_preview"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "capture_niagara_editor_preview_sequence"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "capture_vfx_frame"
+				},
+				{
+					"toolset_name": "VFXReview",
+					"tool_name": "capture_vfx_review_sequence"
+				}
+			],
+			"suggested_next_tool": "describe_toolset",
+			"object_context":
+			{
+				"toolset_name": "VFXReview",
+				"tool_name": "get_niagara_stack_issues"
+			}
+		},
+		"isError": true
+	}
+}

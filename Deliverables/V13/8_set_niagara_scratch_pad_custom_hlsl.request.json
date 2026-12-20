@@ -1,0 +1,41 @@
+{
+  "toolset_name": "Niagara",
+  "tool_name": "set_niagara_scratch_pad_custom_hlsl",
+  "arguments": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13",
+    "module_name": "GroundCarrierSpawnV13",
+    "node_name": "GroundCarrierSpawnV13HLSL",
+    "hlsl_code": "float idf=(float)UID;\nfloat u=frac(idf*0.7548776662);\nfloat v=frac(idf*0.5698402910);\nfloat w=frac(idf*0.4382892750);\nfloat d=frac(idf*0.3183098862);\nfloat x=(v-0.5)*330.0;\nfloat y=(w-0.5)*250.0;\nfloat z=3.0+12.0*sin(x*0.025+w*5.0)+8.0*cos(y*0.031+v*7.0)+(d-0.5)*26.0;\nfloat hero=step(0.78,u);\nif(hero<0.5)\n{\n    OutPosition=float3(x,y,z);\n    float s=2.2+1.2*frac(idf*0.2718281828);\n    OutSpriteSize=float2(s,s);\n    OutColor=float4(0.52,0.60,0.68,1.0);\n}\nelse\n{\n    float t=saturate((u-0.78)/0.22);\n    float ang=-0.35+3.15*t;\n    float cx=-125.0+250.0*t;\n    float cy=-50.0+105.0*sin(ang);\n    float cz=25.0+105.0*sin(3.14159265*t);\n    float rad=30.0-15.0*t;\n    float phi=6.2831853*v;\n    float rho=sqrt(w)*rad;\n    float px=cx+(w-0.5)*rad*0.55;\n    float py=cy+cos(phi)*rho;\n    float pz=cz+sin(phi)*rho;\n    float tip=saturate((t-0.80)/0.20);\n    px+=55.0*tip;\n    py+=28.0*tip;\n    pz+=20.0*tip;\n    OutPosition=float3(px,py,pz);\n    float s=2.4+1.5*(1.0-t);\n    OutSpriteSize=float2(s,s);\n    OutColor=float4(0.86,0.64,0.40,1.0);\n}\n\nOutLife=1.01;",
+    "inputs": [
+      {
+        "name": "UID",
+        "type": "int",
+        "source_parameter": "Particles.UniqueID"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "OutPosition",
+        "type": "position",
+        "target_parameter": "Particles.Position"
+      },
+      {
+        "name": "OutSpriteSize",
+        "type": "vec2",
+        "target_parameter": "Particles.SpriteSize"
+      },
+      {
+        "name": "OutColor",
+        "type": "color",
+        "target_parameter": "Particles.Color"
+      },
+      {
+        "name": "OutLife",
+        "type": "float",
+        "target_parameter": "Particles.Lifetime"
+      }
+    ],
+    "save_asset": false,
+    "analysis_id": "analysis-E3BCF60846A1D0C1E58D45940D3F94DD"
+  }
+}

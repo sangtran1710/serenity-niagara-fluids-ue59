@@ -1,0 +1,97 @@
+{
+	"jsonrpc": "2.0",
+	"id": 8,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"COMPILE_ERRORS\",\r\n\t\"error_message\": \"Niagara compilation failed after editing Scratch Pad CustomHlsl GroundCarrierSpawnV13HLSL (/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.SpawnScript_1_0); rollback succeeded.\",\r\n\t\"compile_diagnostics\":\r\n\t{\r\n\t\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13\",\r\n\t\t\"outstanding_compilation\": false,\r\n\t\t\"scripts\": [\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemSpawnScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::SystemSpawnScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemUpdateScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::SystemUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.SpawnScript_1_0\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleSpawnScriptInterpolated\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_Error\",\r\n\t\t\t\t\"message_count\": 1,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 1,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"severity\": \"error\",\r\n\t\t\t\t\t\t\"message\": \"The Vector VM compile failed.  Errors:\\nShader debug info dumped to: \\\"E:\\\\FX Art Insane\\\\serenity-niagara-fluids-ue59\\\\SerenityFlowUE59\\\\Saved\\\\ShaderDebugInfo\\\\VM\\\\NS_DenseGroundCarrier_HeroCurlScratchV13\\\\GroundCarrierCPU\\\\ParticleSpawnScriptInterpolated\\\"\\n\\nC:\\\\Users\\\\sang.tran\\\\Epic Games\\\\UE_5.9\\\\Engine\\\\Plugins\\\\FX\\\\Niagara\\\\Shaders\\\\Private\\\\NiagaraEmitterInstanceShader.usf(0): Shader FNiagaraShader, Permutation 0, VF None:\\n\\t/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component z of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component z of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\\n\",\r\n\t\t\t\t\t\t\"short_description\": \"\",\r\n\t\t\t\t\t\t\"node_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\t\t\"pin_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\t\t\"callstack_guids\": [],\r\n\t\t\t\t\t\t\"native_source\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"GroundCarrierCPU\",\r\n\t\t\t\t\"emitter_handle_id\": \"6C7F1EDF-4B7D-1C15-888F-899268797F49\",\r\n\t\t\t\t\"emitter_version_guid\": \"E594FC17-03C8-E621-DCC9-58CCF94B27DF\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.UpdateScript_1_0\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"GroundCarrierCPU\",\r\n\t\t\t\t\"emitter_handle_id\": \"6C7F1EDF-4B7D-1C15-888F-899268797F49\",\r\n\t\t\t\t\"emitter_version_guid\": \"E594FC17-03C8-E621-DCC9-58CCF94B27DF\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"capture_phase\": \"failed_candidate_before_rollback\"\r\n\t},\r\n\t\"rollback_succeeded\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "COMPILE_ERRORS",
+			"error_message": "Niagara compilation failed after editing Scratch Pad CustomHlsl GroundCarrierSpawnV13HLSL (/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.SpawnScript_1_0); rollback succeeded.",
+			"compile_diagnostics":
+			{
+				"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13",
+				"outstanding_compilation": false,
+				"scripts": [
+					{
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemSpawnScript",
+						"usage": "ENiagaraScriptUsage::SystemSpawnScript",
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+						"message_count": 0,
+						"messages_truncated": false,
+						"compilation_pending": false,
+						"error_message_count": 0,
+						"warning_message_count": 0,
+						"messages": [],
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+					},
+					{
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemUpdateScript",
+						"usage": "ENiagaraScriptUsage::SystemUpdateScript",
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+						"message_count": 0,
+						"messages_truncated": false,
+						"compilation_pending": false,
+						"error_message_count": 0,
+						"warning_message_count": 0,
+						"messages": [],
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+					},
+					{
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.SpawnScript_1_0",
+						"usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+						"message_count": 1,
+						"messages_truncated": false,
+						"compilation_pending": false,
+						"error_message_count": 1,
+						"warning_message_count": 0,
+						"messages": [
+							{
+								"severity": "error",
+								"message": "The Vector VM compile failed.  Errors:\nShader debug info dumped to: \"E:\\FX Art Insane\\serenity-niagara-fluids-ue59\\SerenityFlowUE59\\Saved\\ShaderDebugInfo\\VM\\NS_DenseGroundCarrier_HeroCurlScratchV13\\GroundCarrierCPU\\ParticleSpawnScriptInterpolated\"\n\nC:\\Users\\sang.tran\\Epic Games\\UE_5.9\\Engine\\Plugins\\FX\\Niagara\\Shaders\\Private\\NiagaraEmitterInstanceShader.usf(0): Shader FNiagaraShader, Permutation 0, VF None:\n\t/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component z of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component z of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component x of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: Component y of variable vec_ctor has no valid offset. Possibly uninitialized data being used.\n",
+								"short_description": "",
+								"node_guid": "00000000-0000-0000-0000-000000000000",
+								"pin_guid": "00000000-0000-0000-0000-000000000000",
+								"callstack_guids": [],
+								"native_source": 0
+							}
+						],
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+						"emitter_name": "GroundCarrierCPU",
+						"emitter_handle_id": "6C7F1EDF-4B7D-1C15-888F-899268797F49",
+						"emitter_version_guid": "E594FC17-03C8-E621-DCC9-58CCF94B27DF"
+					},
+					{
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.UpdateScript_1_0",
+						"usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+						"message_count": 0,
+						"messages_truncated": false,
+						"compilation_pending": false,
+						"error_message_count": 0,
+						"warning_message_count": 0,
+						"messages": [],
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+						"emitter_name": "GroundCarrierCPU",
+						"emitter_handle_id": "6C7F1EDF-4B7D-1C15-888F-899268797F49",
+						"emitter_version_guid": "E594FC17-03C8-E621-DCC9-58CCF94B27DF"
+					}
+				],
+				"capture_phase": "failed_candidate_before_rollback"
+			},
+			"rollback_succeeded": true
+		},
+		"isError": true
+	}
+}

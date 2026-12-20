@@ -1,0 +1,66 @@
+{
+	"schema": "vfx_capture_manifest/v1.0",
+	"asset_path": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster",
+	"seed": 0,
+	"width": 1080,
+	"height": 1440,
+	"dt": 0.0166667,
+	"warmup_ticks": 30,
+	"all_assets_fully_resident": true,
+	"asset_residency": [
+		{
+			"asset_name": "Good64x64TilingNoiseHighFreq",
+			"asset_path": "/Engine/EngineMaterials/Good64x64TilingNoiseHighFreq.Good64x64TilingNoiseHighFreq",
+			"asset_class": "Texture2D",
+			"supports_streaming": false,
+			"resident_levels": 1,
+			"total_levels": 1,
+			"fully_resident": true
+		},
+		{
+			"asset_name": "T_SonatFlow_SerenityMasterPalette_V17",
+			"asset_path": "/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V17.T_SonatFlow_SerenityMasterPalette_V17",
+			"asset_class": "Texture2D",
+			"supports_streaming": true,
+			"resident_levels": 12,
+			"total_levels": 12,
+			"fully_resident": true
+		}
+	],
+	"camera":
+	{
+		"source": "camera_actor",
+		"camera_actor": "/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.CineCameraActor_0",
+		"manual_exposure_ev100": 0,
+		"tonemap_mode": "aces_tonemapped",
+		"location": "X=0.000 Y=460.000 Z=265.000",
+		"rotation": "P=-27.500000 Y=-90.000000 R=-0.000000",
+		"fov_degrees": 44.498043060302734
+	},
+	"frames": [
+		{
+			"frame_index": 0,
+			"sim_tick": 30,
+			"sim_time_seconds": 0.50000100000000003,
+			"mean_luma": 0.032944686994002687,
+			"p95_luma": 0.24437927663734116,
+			"p99_rgb": 0.60410557184750735,
+			"max_rgb": 0.97998046875,
+			"active_coverage": 0.16073816872427985,
+			"edge_top_touch_ratio": 0,
+			"edge_bottom_touch_ratio": 0,
+			"edge_left_touch_ratio": 0,
+			"edge_right_touch_ratio": 0,
+			"max_edge_touch_ratio": 0,
+			"centroid_u": 0.4844901692415497,
+			"centroid_v": 0.51775027961629227,
+			"mean_abs_frame_delta": 0,
+			"optical_speed_p50_px_per_sec": 0,
+			"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/UE59_Baseline_Capture_3x4_3Quarter/frame_0000.png",
+			"sha256": "b0dc45ce429d9e0867966757b3d3c53617f11dc8dc143434c05545aa457d88e9",
+			"file_size_bytes": 837177,
+			"world_time_seconds": 0.50000100000000003,
+			"timestamp_s": 0.50000100000000003
+		}
+	]
+}

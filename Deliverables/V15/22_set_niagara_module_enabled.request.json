@@ -1,0 +1,14 @@
+{
+  "toolset_name": "Niagara",
+  "tool_name": "set_niagara_module_enabled",
+  "arguments": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15",
+    "emitter_name": "GroundCarrierCPU",
+    "stage": "ParticleUpdate",
+    "module_index": 1,
+    "expected_module_script_path": "/Niagara/Modules/Update/Color/Color.Color",
+    "enabled": false,
+    "save_asset": false,
+    "analysis_id": "analysis-E3BCF60846A1D0C1E58D45940D3F94DD"
+  }
+}

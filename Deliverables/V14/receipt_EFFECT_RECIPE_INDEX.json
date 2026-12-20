@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-03",
+  "purpose": "Single-read routing index for /vfx-all before Material/Niagara graph construction. Match by effect_family or symptom, then read at most 1-2 listed recipe/concept files.",
+  "construction_patterns_ref": "C:/Users/ADMIN/.gemini/config/skills/vfx-forge-technique/references/construction-patterns.md",
+  "verified_techniques_ref": "C:/Users/ADMIN/.gemini/config/skills/vfx-reference-art-qc/knowledge/verified-techniques.json",
+  "effect_families": [
+    {
+      "id": "caustic_volumetric_flow",
+      "title": "Caustic & Volumetric Energy Flow",
+      "keywords": ["caustic", "energy_flow", "volumetric_mist", "obsidian", "radial_flow", "curl_warp", "fibrous", "năng lượng", "sóng khúc xạ"],
+      "status": "recipe",
+      "priority": "p0",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/12. Procedural Caustic and Volumetric Energy Flow Material.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/83. Procedural Prismatic Caustic Tunnel - Duong Ham Khuc Xa Lang Kinh va Song Caustic Dong Tam.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/77. Flow Mapping và Advection Texture - Giả Lập Dòng Chảy Nước và Dung Nham.md"
+      ],
+      "construction_patterns": ["2_anchored_mapping_and_deformation", "3_two_phase_advection", "7_clean_stream_carrier_and_bounded_internal_ripple"],
+      "verified_tech_ids": ["TECH_SHADER_0009", "TECH_SHADER_0010"],
+      "next_lab_target": "In-progress v4 iteration: remove independent blurry blue smoke mist, add slithering high-res electric filigree filaments + tight electric corona halo."
+    },
+    {
+      "id": "sword_slash_arc",
+      "title": "Sword Slash & Weapon Arc Trail",
+      "keywords": ["slash", "arc", "swipe", "melee", "sword_trail", "crescent", "ribbon", "mesh_arc", "chém", "đao quang", "vệt kiếm"],
+      "status": "recipe",
+      "priority": "p0",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/15. Sword Slash and Weapon Arc Trail VFX.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/09. Build Gameplay Trail Ribbon VFX.md",
+        "03. Unreal Engine A-Z Reference/04. VFX & Simulation/13_Niagara_Ribbon_Construction.md"
+      ],
+      "construction_patterns": ["1_threshold_erosion", "5_stable_distribution_and_distance_emission"],
+      "verified_tech_ids": ["TECH_UE5_NIAGARA_0002"],
+      "next_lab_target": "Build SM_SlashArc_220deg + M_Slash_FlowPacked prototype on a VFX_TechLab_58 slot and capture an 8-frame swing sequence to promote to runtime_verified."
+    },
+    {
+      "id": "projectile",
+      "title": "Gameplay Projectile",
+      "keywords": ["projectile", "missile", "fireball", "arrow", "orb", "bolt", "đạn", "cầu lửa", "phi tiêu"],
+      "status": "recipe",
+      "priority": "p0",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/05. Build Gameplay Projectile VFX.md"
+      ],
+      "construction_patterns": ["5_stable_distribution_and_distance_emission", "6_initial_state_envelope_and_ownership"],
+      "verified_tech_ids": ["TECH_NIAGARA_0006"],
+      "next_lab_target": "Build & verify Core+Body+Ribbon projectile with clean deactivation tail and Impact handoff in VFX_TechLab_58."
+    },
+    {
+      "id": "hit_impact",
+      "title": "Hit Impact & Directional Sparks",
+      "keywords": ["impact", "hit", "spark", "burst", "shockwave", "flash", "knockback", "va chạm", "tia lửa", "nổ trúng đích"],
+      "status": "recipe",
+      "priority": "p0",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/06. Build Gameplay Impact VFX.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/02. Visual Physics/17. Impact, Impulse và Hit Response.md"
+      ],
+      "construction_patterns": ["5_stable_distribution_and_distance_emission"],
+      "verified_tech_ids": ["TECH_NIAGARA_0008"],
+      "next_lab_target": "Validate oriented hit-normal burst, radial shockwave, lingering sparks, and surface decal tiering in VFX_TechLab_58."
+    },
+    {
+      "id": "explosion",
+      "title": "Explosion & Blast Hierarchy",
+      "keywords": ["explosion", "blast", "detonation", "mushroom", "shockwave", "debris", "vụ nổ", "bom"],
+      "status": "recipe",
+      "priority": "p1",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/08. Build Gameplay Explosion VFX.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/Houdini Explosion TOP Karma AOV Flipbook Pipeline.md"
+      ],
+      "construction_patterns": ["4_explicit_playback_contract", "6_initial_state_envelope_and_ownership"],
+      "verified_tech_ids": ["TECH_EMBERGEN_0001", "TECH_UE5_SHADER_0003", "TECH_OPTIMIZATION_0005"],
+      "next_lab_target": "Verify 6-point / motion-vector 2K flipbook explosion with layered flash -> fireball -> debris -> residual smoke in VFX_TechLab_58."
+    },
+    {
+      "id": "fire_smoke_stream",
+      "title": "Fire, Smoke & Weapon Streams",
+      "keywords": ["fire", "flame", "smoke", "flamethrower", "muzzle", "stream", "breath", "lửa", "khói", "súng phun lửa"],
+      "status": "curated",
+      "priority": "p0",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/07. Build Gameplay Muzzle Flash VFX.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/02. Visual Physics/09. Heat, Fire và Smoke- Physics Core cho Shader.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/Houdini Pyro Flipbook & Optical Flow Pipeline.md"
+      ],
+      "construction_patterns": ["4_explicit_playback_contract", "6_initial_state_envelope_and_ownership"],
+      "verified_tech_ids": ["TECH_EMBERGEN_0001", "TECH_UE5_NIAGARA_0002", "TECH_UE5_SHADER_0003", "TECH_EMBERGEN_UE5_0004", "TECH_OPTIMIZATION_0005", "TECH_NIAGARA_0006", "TECH_SHADER_0007"],
+      "next_lab_target": "Distill a dedicated Fire/Smoke Flipbook & Stream Recipe Card capturing isotropic 2K limits, Local-Nozzle/World-Plume split, and AlphaComposite 1P occlusion rules."
+    },
+    {
+      "id": "lightning_beam",
+      "title": "Lightning Arc & Sustained Beam",
+      "keywords": ["lightning", "thunder", "beam", "laser", "electric", "arc", "ray", "sét", "tia điện", "laser"],
+      "status": "recipe",
+      "priority": "p0",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/13. Niagara Lightning Arc and Sustained Beam VFX.md",
+        "03. Unreal Engine A-Z Reference/04. VFX & Simulation/13_Niagara_Ribbon_Construction.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/09. Build Gameplay Trail Ribbon VFX.md"
+      ],
+      "construction_patterns": ["2_anchored_mapping_and_deformation", "5_stable_distribution_and_distance_emission"],
+      "verified_tech_ids": ["TECH_SHADER_0007", "TECH_NIAGARA_0008"],
+      "next_lab_target": "Build & verify NS_LightningBeam (Update Beam above Jitter Position, Jitter Delay -0.01, 3/4 + 1P views) in VFX_TechLab_58 to promote to runtime_verified."
+    },
+    {
+      "id": "energy_shield_barrier",
+      "title": "Energy Shield, Dome & Forcefield",
+      "keywords": ["shield", "barrier", "forcefield", "dome", "hex", "fresnel", "intersection", "khiên", "vòng bảo vệ"],
+      "status": "recipe",
+      "priority": "p1",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/14. Energy Shield Dome and Hit-Ripple Barrier Material.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/72. Inverted DepthFade và Scene Depth Intersection Glow.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/04. Renderer Contract/12. DepthFade và Soft Particles.md"
+      ],
+      "construction_patterns": ["1_threshold_erosion", "2_anchored_mapping_and_deformation"],
+      "verified_tech_ids": [],
+      "next_lab_target": "Build & verify M_Shield_HexBarrier with CustomPrimitiveData 3D Hit Ripple and 1 - DepthFade contact rim in VFX_TechLab_58 to promote to runtime_verified."
+    },
+    {
+      "id": "ground_crack_decal",
+      "title": "Ground Crack, Crater & AOI Decal",
+      "keywords": ["ground", "crack", "crater", "decal", "aoe", "telegraph", "pom", "parallax", "nứt đất", "vùng ảnh hưởng"],
+      "status": "curated",
+      "priority": "p1",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/70. Vertex Color Channel Masking cho Ground Target Decal.md",
+        "03. Unreal Engine A-Z Reference/04. VFX & Simulation/07_Niagara_Decal_Dynamic_Parameters.md"
+      ],
+      "construction_patterns": ["1_threshold_erosion"],
+      "verified_tech_ids": [],
+      "next_lab_target": "Author Ground Crack POM + Emissive Cavity + DBuffer Decal Recipe Card with distance fading and verify on uneven terrain in VFX_TechLab_58."
+    },
+    {
+      "id": "dissolve_erosion_aura",
+      "title": "Dissolve, Erosion & Character Aura",
+      "keywords": ["dissolve", "erosion", "burn", "aura", "buff", "status", "overlay", "tan biến", "hào quang"],
+      "status": "recipe",
+      "priority": "p0",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/10. Build State Driven VFX.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/04. Renderer Contract/05. Mask, UV và Motion- Ba Lane Dễ Sửa Nhầm.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/71. Flood Fill Grayscale ID cho Mesh Island và Texture Flicker.md"
+      ],
+      "construction_patterns": ["1_threshold_erosion", "6_initial_state_envelope_and_ownership"],
+      "verified_tech_ids": ["TECH_NIAGARA_0008"],
+      "next_lab_target": "Distill a focused Dissolve + Overlay Material Recipe Card (extended smoothstep edge + glowing ember band + FloodFill mesh island pop) and verify on Skeletal Mesh."
+    },
+    {
+      "id": "portal_vortex_ribbon",
+      "title": "Portal, Vortex & Spiral Airflow",
+      "keywords": ["portal", "vortex", "blackhole", "swirl", "spiral", "polar", "cổng dịch chuyển", "lốc xoáy"],
+      "status": "curated",
+      "priority": "p2",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/76. Polar Coordinate Remapping - Biến Texture Thẳng Thành Hố Đen và Lốc Xoáy.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/82. Procedural Spiral Airflow - Toan Hoc Xoan Oc va 3D Noise Khong Seam.md"
+      ],
+      "construction_patterns": ["2_anchored_mapping_and_deformation"],
+      "verified_tech_ids": ["TECH_SHADER_0009"],
+      "next_lab_target": "Author Polar UV Seam-Free Vortex Recipe Card (mip gradient fix / ddx-ddy handling at polar wrap seam) and test in VFX_TechLab_58."
+    },
+    {
+      "id": "water_foam_splash",
+      "title": "Water, Foam & Liquid Splash",
+      "keywords": ["water", "foam", "splash", "refraction", "liquid", "lava", "nước", "bọt", "dung nham"],
+      "status": "curated",
+      "priority": "p2",
+      "recipe_paths": [
+        "02. VFX Field Guide & Masterclass/Field Guide/02. Visual Physics/13. Water, Foam và Refraction- Surface Physics cho VFX.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/02. Visual Physics/15. Foam Interaction Zone.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/Houdini Radial Shockwave & FLIP Particle Splash Pipeline.md"
+      ],
+      "construction_patterns": ["3_two_phase_advection", "4_explicit_playback_contract"],
+      "verified_tech_ids": [],
+      "next_lab_target": "Crawl stylized water/foam shader + packed splash flipbook breakdown and distill into a bounded Water/Splash Recipe Card."
+    }
+  ],
+  "symptom_router": [
+    {
+      "symptom": "rubber_warped_outer_edges",
+      "description": "Outward streams twist/stretch oddly near upper/outer edges or crawl slowly at 60fps despite good-looking stills",
+      "verified_tech_ids": ["TECH_SHADER_0010"],
+      "notes": ["02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/12. Procedural Caustic and Volumetric Energy Flow Material.md"]
+    },
+    {
+      "symptom": "liquid_metal_bands",
+      "description": "1 - Abs(Perlin - k) iso-contour creates shiny chrome/liquid-metal blobs instead of crisp caustics",
+      "verified_tech_ids": ["TECH_SHADER_0009"],
+      "notes": ["02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/12. Procedural Caustic and Volumetric Energy Flow Material.md"]
+    },
+    {
+      "symptom": "muzzle_detaches_strafing",
+      "description": "Weapon or character stream separates from muzzle during lateral WASD movement or swings rigidly on yaw",
+      "verified_tech_ids": ["TECH_NIAGARA_0006", "TECH_UE5_NIAGARA_0002"],
+      "notes": ["02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/07. Build Gameplay Muzzle Flash VFX.md"]
+    },
+    {
+      "symptom": "fps_short_ball_occlusion",
+      "description": "Long jet collapses into short opaque ball in 1P view or tapered 3D core cone vanishes at grazing angle",
+      "verified_tech_ids": ["TECH_SHADER_0007"],
+      "notes": ["02. VFX Field Guide & Masterclass/Field Guide/04. Renderer Contract/09. Blend, Emissive và Depth- Material Gặp Renderer.md"]
+    },
+    {
+      "symptom": "cotton_blob_fire",
+      "description": "Flipbook fire looks like solid opaque cotton balls or powdery beige dust",
+      "verified_tech_ids": ["TECH_EMBERGEN_0001", "TECH_UE5_SHADER_0003", "TECH_EMBERGEN_UE5_0004"],
+      "notes": ["02. VFX Field Guide & Masterclass/Field Guide/02. Visual Physics/09. Heat, Fire và Smoke- Physics Core cho Shader.md"]
+    },
+    {
+      "symptom": "ribbon_kink",
+      "description": "Ribbon trails pinch, twist, or leave blocky steps during sharp camera turns or high velocity",
+      "verified_tech_ids": ["TECH_UE5_NIAGARA_0002"],
+      "notes": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/09. Build Gameplay Trail Ribbon VFX.md",
+        "03. Unreal Engine A-Z Reference/04. VFX & Simulation/13_Niagara_Ribbon_Construction.md"
+      ]
+    },
+    {
+      "symptom": "uniform_fade_dissolve",
+      "description": "Effect fades out uniformly instead of eroding cleanly with spatial breakup and hot edge",
+      "verified_tech_ids": [],
+      "notes": ["02. VFX Field Guide & Masterclass/Field Guide/04. Renderer Contract/05. Mask, UV và Motion- Ba Lane Dễ Sửa Nhầm.md"]
+    },
+    {
+      "symptom": "missing_impact_embers",
+      "description": "Burst embers fail to re-trigger on upgraded active hits or ignore User.ImpactDirection in AddVelocity In Cone",
+      "verified_tech_ids": ["TECH_NIAGARA_0008"],
+      "notes": ["02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/06. Build Gameplay Impact VFX.md"]
+    },
+    {
+      "symptom": "sprite_clipping_or_cutout",
+      "description": "Sprite bounds clip cell edges, waste black overdraw margins, or burn 4K VRAM unnecessarily",
+      "verified_tech_ids": ["TECH_OPTIMIZATION_0005"],
+      "notes": [
+        "02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/01. Debug Niagara Mesh Renderer SubUV.md",
+        "02. VFX Field Guide & Masterclass/Field Guide/UE5 Overdraw, Shader Permutations & GPU Budget for VFX.md"
+      ]
+    }
+  ]
+}

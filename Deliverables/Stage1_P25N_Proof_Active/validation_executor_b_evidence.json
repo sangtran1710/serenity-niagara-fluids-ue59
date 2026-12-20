@@ -1,0 +1,49 @@
+{
+  "Baseline_3x4/CaptureManifest.json": {
+    "sha256": "61dce3f013b56c71a2ee86898bcfda37dd722899dc9fcd3b9373869e607d04ee",
+    "resolution": [
+      1080,
+      1440
+    ],
+    "dt": 0.016666666666666666,
+    "warmup_ticks": 60,
+    "seed": 42,
+    "frame_count": 8,
+    "duration_seconds": 0.1166666666666667,
+    "edge_max_max": 0,
+    "coverage_min": 0.08539416152263374,
+    "coverage_max": 0.08551826131687243,
+    "optical_speed_p50_median": 76.92525764862961
+  },
+  "Stage1_P25N_Proof_Active/CaptureManifest.json": {
+    "sha256": "01b544a46e59706d2d1faeef93f45f32b628a569e62b4779f43f446a2eb9290f",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "dt": 0.016666666666666666,
+    "warmup_ticks": 60,
+    "seed": 42,
+    "frame_count": 30,
+    "duration_seconds": 0.4833333333333334,
+    "edge_max_max": 0,
+    "coverage_min": 0.2024315200617284,
+    "coverage_max": 0.2034302662037037,
+    "optical_speed_p50_median": 73.47778934554952
+  },
+  "pass_fail_matrix": {
+    "physics_lint": "PASS",
+    "compile_diagnostics": "PASS compile healthy, 0 errors, 24 non-compile warnings",
+    "runtime_contracts": "PASS",
+    "simcache_probe": "FAIL probe contract, cavitation/seam/aperture warnings present",
+    "standalone_60s_1080p": "MISSING harness output",
+    "post_restart_unattributed_scratch_emitters": "MISSING explicit inventory artifact",
+    "1_to_1_edge_coverage": "PASS based on available manifest only",
+    "3_to_4_edge_coverage": "PASS based on available manifest only"
+  },
+  "missing_metrics": [
+    "60-second standalone 1080p benchmark CSV",
+    "explicit post-restart scratch-emitter inventory",
+    "1:1 capture manifest"
+  ]
+}

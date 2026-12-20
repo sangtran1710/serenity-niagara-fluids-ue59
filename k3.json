@@ -1,0 +1,21 @@
+{
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"query\": \"Build Gameplay Trail Ribbon VFX\",\r\n\t\"indexed_document_count\": 3,\r\n\t\"results\": []\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"query": "Build Gameplay Trail Ribbon VFX",
+			"indexed_document_count": 3,
+			"results": []
+		},
+		"isError": false
+	}
+}

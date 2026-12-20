@@ -1,0 +1,23 @@
+{
+	"jsonrpc": "2.0",
+	"id": 4,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":{\"numErrors\":0,\"numWarnings\":0,\"numInfos\":0,\"issues\":[]}}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue":
+			{
+				"numErrors": 0,
+				"numWarnings": 0,
+				"numInfos": 0,
+				"issues": []
+			}
+		}
+	}
+}

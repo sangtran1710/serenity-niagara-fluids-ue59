@@ -1,0 +1,28 @@
+{
+	"jsonrpc": "2.0",
+	"id": 6,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13\",\r\n\t\"emitter_name\": \"GroundCarrierCPU\",\r\n\t\"stage\": \"ParticleSpawn\",\r\n\t\"scratch_pad_script_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierSpawnV13\",\r\n\t\"module_name\": \"GroundCarrierSpawnV13\",\r\n\t\"module_index\": 3,\r\n\t\"compile_status\": \"compiled\",\r\n\t\"sample_add_graph_created\": false,\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13",
+			"emitter_name": "GroundCarrierCPU",
+			"stage": "ParticleSpawn",
+			"scratch_pad_script_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierSpawnV13",
+			"module_name": "GroundCarrierSpawnV13",
+			"module_index": 3,
+			"compile_status": "compiled",
+			"sample_add_graph_created": false,
+			"saved": false,
+			"package_dirty": true
+		},
+		"isError": false
+	}
+}

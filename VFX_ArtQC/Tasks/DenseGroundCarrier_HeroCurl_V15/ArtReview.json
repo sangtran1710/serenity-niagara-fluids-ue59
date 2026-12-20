@@ -1,0 +1,20 @@
+{
+  "execution_mode": "REVIEW_ONLY",
+  "technical_qc": "PASS",
+  "technical_scope": "V15 compile, stack and framed PNG edges only",
+  "art_qc": "FAIL",
+  "final_approval": "PENDING",
+  "evidence": "Deliverables/Stage_DenseGroundCarrier_HeroCurl_Status.md",
+  "critical_anchors": {
+    "continuity": 1,
+    "filled_section": 1,
+    "crevice_occlusion": 0,
+    "pulled_tip": 1,
+    "spacing": 1
+  },
+  "motion": "UNPROVEN",
+  "scalar_tuning": "STOPPED",
+  "comparison": "Deliverables/V15/Compare_Ref_vs_Render.png",
+  "detail": "Deliverables/V15/Compare_Detail_1to1.png",
+  "reason": "The grey view shows the same porous arc as the color view. Single offset per ridge cell and additive blending do not establish solid occupancy or shadow."
+}

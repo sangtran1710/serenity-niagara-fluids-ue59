@@ -1,0 +1,58 @@
+{
+  "tool": "Niagara.niagara_deterministic_capture",
+  "capture_mode": "active_editor_world",
+  "captures": [
+    {
+      "name": "Fresh_1x1_Active",
+      "manifest": "Deliverables/Carrier_Validation/Fresh_1x1_Active/CaptureManifest.json",
+      "manifest_sha256": "d45181b32981cf98b49302578ef104a92510bb91bd296fa34ed2b42a1f515dbc",
+      "resolution": [
+        1080,
+        1080
+      ],
+      "dt": 0.016666666666666666,
+      "warmup_ticks": 60,
+      "frame_count": 12,
+      "duration_seconds": 0.18333333333333335,
+      "seed": 42,
+      "coverage_start": 0.11393775720164609,
+      "coverage_end": 0.11369255829903978,
+      "edge_max": 0,
+      "median_optical_speed": 79.38774820377175,
+      "mean_luma_start": 0.0752751908036646,
+      "mean_luma_end": 0.07510190599450117,
+      "fade_inference": "unproven, only .1833s"
+    },
+    {
+      "name": "Fresh_3x4_Active",
+      "manifest": "Deliverables/Carrier_Validation/Fresh_3x4_Active/CaptureManifest.json",
+      "manifest_sha256": "78ffd950b9b001ce672082626bb428b611c5387c4b6118242c18ba4897082740",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "dt": 0.016666666666666666,
+      "warmup_ticks": 60,
+      "frame_count": 12,
+      "duration_seconds": 0.18333333333333335,
+      "seed": 42,
+      "coverage_start": 0.0854494598765432,
+      "coverage_end": 0.08526877572016461,
+      "edge_max": 0,
+      "median_optical_speed": 78.47033676359291,
+      "mean_luma_start": 0.056608880493821664,
+      "mean_luma_end": 0.05651968000040273,
+      "fade_inference": "unproven, only .1833s"
+    }
+  ],
+  "gate_matrix": {
+    "fresh_1x1": "PASS_EVIDENCE_ONLY",
+    "fresh_3x4": "PASS_EVIDENCE_ONLY",
+    "edge_clean": "PASS",
+    "motion_duration_over_0.5s": "FAIL",
+    "fade_curve": "UNPROVEN",
+    "simcache": "UNPROVEN",
+    "standalone_60s_1080p": "UNPROVEN",
+    "overall": "FAIL"
+  }
+}

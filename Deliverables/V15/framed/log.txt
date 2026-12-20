@@ -1,0 +1,28 @@
+9 set_niagara_scratch_pad_custom_hlsl {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+40 compile_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+41 get_niagara_stack_issues {'success': True, 'read_only': True, 'source_unchanged': True, 'complete': True, 'compiled': False, 'saved': False, 'asset_path': 
+warnings 0
+42 inspect_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+43 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.34548480063676834, 'asset_path': '/Game/VFX/SonatFlow/Research
+44 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.17122850194573402, 'asset_path': '/Game/VFX/SonatFlow/Research
+9 set_niagara_scratch_pad_custom_hlsl {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+40 compile_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+41 get_niagara_stack_issues {'success': True, 'read_only': True, 'source_unchanged': True, 'complete': True, 'compiled': False, 'saved': False, 'asset_path': 
+warnings 0
+42 inspect_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+43 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.2792106010019779, 'asset_path': '/Game/VFX/SonatFlow/Research/
+44 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.15501880273222923, 'asset_path': '/Game/VFX/SonatFlow/Research
+9 set_niagara_scratch_pad_custom_hlsl {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+40 compile_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+41 get_niagara_stack_issues {'success': True, 'read_only': True, 'source_unchanged': True, 'complete': True, 'compiled': False, 'saved': False, 'asset_path': 
+warnings 0
+42 inspect_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+43 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.3747313991189003, 'asset_path': '/Game/VFX/SonatFlow/Research/
+44 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.16626949980854988, 'asset_path': '/Game/VFX/SonatFlow/Research
+9 set_niagara_scratch_pad_custom_hlsl {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+40 compile_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+41 get_niagara_stack_issues {'success': True, 'read_only': True, 'source_unchanged': True, 'complete': True, 'compiled': False, 'saved': False, 'asset_path': 
+warnings 0
+42 inspect_niagara_system {'success': True, 'asset_path': '/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroC
+43 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.29570920020341873, 'asset_path': '/Game/VFX/SonatFlow/Research
+44 niagara_deterministic_capture {'success': True, 'editor_restart_seconds': 0, 'elapsed_seconds': 0.13972220197319984, 'asset_path': '/Game/VFX/SonatFlow/Research

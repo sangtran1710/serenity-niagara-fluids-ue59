@@ -1,0 +1,9 @@
+{
+  "toolset_name": "Niagara",
+  "tool_name": "inspect_niagara_system",
+  "arguments": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV14",
+    "max_emitters": 4,
+    "max_modules": 100
+  }
+}

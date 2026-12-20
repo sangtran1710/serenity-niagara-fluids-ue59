@@ -1,0 +1,9 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"error":
+	{
+		"code": -32602,
+		"message": "call_tool requires non-empty toolset_name, tool_name, and object arguments."
+	}
+}

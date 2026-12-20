@@ -1,0 +1,1684 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster:SP_P23_CurlVeilUpdate\",\r\n\t\"script_name\": \"SP_P23_CurlVeilUpdate\",\r\n\t\"usage\": \"Module\",\r\n\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\"last_compile_status\": \"NCS_Unknown\",\r\n\t\"vm_executable_valid\": false,\r\n\t\"graph_fingerprint_md5\": \"284b68744406280e16dac2ffd0fc4df3\",\r\n\t\"node_count\": 5,\r\n\t\"returned_node_count\": 5,\r\n\t\"returned_pin_total\": 85,\r\n\t\"custom_hlsl_node_count\": 1,\r\n\t\"max_nodes\": 1000,\r\n\t\"max_pins_per_node\": 100,\r\n\t\"nodes_truncated\": false,\r\n\t\"called_scripts\": [],\r\n\t\"nodes\": [\r\n\t\t{\r\n\t\t\t\"index\": 0,\r\n\t\t\t\"node_guid\": \"B70EDAEE475EAECA72637F85602F3DCC\",\r\n\t\t\t\"class\": \"NiagaraNodeOutput\",\r\n\t\t\t\"title\": \"Output Module\",\r\n\t\t\t\"editor_x\": 240,\r\n\t\t\t\"editor_y\": -96,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"output_usage\": \"Module\",\r\n\t\t\t\"output_usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\"pin_count\": 1,\r\n\t\t\t\"returned_pin_count\": 1,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"56EE0A53416C847EB072009C7845031E\",\r\n\t\t\t\t\t\"name\": \"OutputMap\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"93589F764AAAC02BADCB47A77EC614B8\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Dest\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 1,\r\n\t\t\t\"node_guid\": \"2B45B5F243A8A69A63BBD0B999312CF7\",\r\n\t\t\t\"class\": \"NiagaraNodeInput\",\r\n\t\t\t\"title\": \"InputMap\",\r\n\t\t\t\"editor_x\": -624,\r\n\t\t\t\"editor_y\": -96,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"input_variable_name\": \"InputMap\",\r\n\t\t\t\"input_variable_type\": \"NiagaraParameterMap\",\r\n\t\t\t\"pin_count\": 1,\r\n\t\t\t\"returned_pin_count\": 1,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"34D05B1C45BB4050FF95298311BA0501\",\r\n\t\t\t\t\t\"name\": \"Input\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"C6443FCE4E3CD34338CBB3B470F90056\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Source\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"F3921B7A4404E1D75DA04A861CA45D7E\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Source\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 2,\r\n\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\"class\": \"NiagaraNodeParameterMapGet\",\r\n\t\t\t\"title\": \"Map Get\",\r\n\t\t\t\"editor_x\": -448,\r\n\t\t\t\"editor_y\": 0,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"pin_count\": 42,\r\n\t\t\t\"returned_pin_count\": 42,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"C6443FCE4E3CD34338CBB3B470F90056\",\r\n\t\t\t\t\t\"name\": \"Source\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"2B45B5F243A8A69A63BBD0B999312CF7\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"34D05B1C45BB4050FF95298311BA0501\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Input\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 1,\r\n\t\t\t\t\t\"pin_id\": \"9C687F5049B515F7BA5F3CADC1551DC0\",\r\n\t\t\t\t\t\"name\": \"Engine.DeltaTime\",\r\n\t\t\t\t\t\"friendly_name\": \"Engine.DeltaTime\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"1B71911548B92558BA3E66BA3D96116C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"DeltaTime\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 2,\r\n\t\t\t\t\t\"pin_id\": \"482EDEB04C141D79E0D62B93BD263A77\",\r\n\t\t\t\t\t\"name\": \"System.Age\",\r\n\t\t\t\t\t\"friendly_name\": \"System.Age\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"9EB6BB4241A0F184B32043B7553525D1\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"SystemAge\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 3,\r\n\t\t\t\t\t\"pin_id\": \"2B9EDD5E42EEA7F15173B59837E4485C\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 4,\r\n\t\t\t\t\t\"pin_id\": \"CE690496433F1A5DB1F868B4EBC2DBEC\",\r\n\t\t\t\t\t\"name\": \"Engine.Owner.Position\",\r\n\t\t\t\t\t\"friendly_name\": \"Engine.Owner.Position\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"A91E928C4D1554FA7A709F9FA7B3F035\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OwnerPos\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 5,\r\n\t\t\t\t\t\"pin_id\": \"73FDE2D8443D90CD8554CF8FD54487F6\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 6,\r\n\t\t\t\t\t\"pin_id\": \"623C5B214FE151E68DC6DBBB9BCC0C9C\",\r\n\t\t\t\t\t\"name\": \"Particles.Position\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Position\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"1F55AD6F4B21BCC6DB74E5A27DCC4DC3\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"PosIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 7,\r\n\t\t\t\t\t\"pin_id\": \"2EE4BD1F425C72900E429B9A2AC251D7\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 8,\r\n\t\t\t\t\t\"pin_id\": \"0F32A4CB4C138C06DE778B966447B42D\",\r\n\t\t\t\t\t\"name\": \"Particles.Velocity\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Velocity\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector3f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"9E39F31346ABFE92C74E4AB948AFCFC8\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"VelIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 9,\r\n\t\t\t\t\t\"pin_id\": \"FB788B454E63E4120A74B7BFD1F8F11C\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 10,\r\n\t\t\t\t\t\"pin_id\": \"7C52654847C21EE4B990AEA4F1EF337C\",\r\n\t\t\t\t\t\"name\": \"Particles.SpawnUV\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.SpawnUV\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"23169F50401E046572CC06A89F71EB0A\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"UVIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 11,\r\n\t\t\t\t\t\"pin_id\": \"C689A8E74CF5B3739489D1A1AF26EDD6\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector3f\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 12,\r\n\t\t\t\t\t\"pin_id\": \"875DAEC243BB10D5DFE5FCB4E849D7CD\",\r\n\t\t\t\t\t\"name\": \"Particles.Age\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Age\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"1C12EB0F4A45FEA8492CEDA06A958D44\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"AgeIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 13,\r\n\t\t\t\t\t\"pin_id\": \"19EBA86947BB85EF221726972013A2E5\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"(X=0.000, Y=0.000)\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 14,\r\n\t\t\t\t\t\"pin_id\": \"5D73ADD44992CE4957F22EBD7EF8C399\",\r\n\t\t\t\t\t\"name\": \"Particles.Lifetime\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Lifetime\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"4226036A4C54C6603142F7894A39FFB5\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"LifetimeIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 15,\r\n\t\t\t\t\t\"pin_id\": \"27CFEC6A4B22ACC88D62FF8C32FBAA56\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 16,\r\n\t\t\t\t\t\"pin_id\": \"8ED0FB634C262DF3B7D82FB76A05A47D\",\r\n\t\t\t\t\t\"name\": \"Particles.PhaseLife\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.PhaseLife\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"56EBDED44BD50F2F7144499D1A91FCCD\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"PhaseLifeIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 17,\r\n\t\t\t\t\t\"pin_id\": \"21F99A65419D685C85B4EABC658C4FF2\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 18,\r\n\t\t\t\t\t\"pin_id\": \"4F0503D542E3FB8B80A70C9D039ED365\",\r\n\t\t\t\t\t\"name\": \"Particles.P23VeilData\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.P23VeilData\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector4f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"003B25F64FC5EF8AD4D861998E1C4054\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"VeilDataIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 19,\r\n\t\t\t\t\t\"pin_id\": \"DD915817487DAD70DBC6F7A034F06D2E\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 20,\r\n\t\t\t\t\t\"pin_id\": \"A5531E6A4CB500CA6C9E53B3E3A077FB\",\r\n\t\t\t\t\t\"name\": \"DataInstance.Alive\",\r\n\t\t\t\t\t\"friendly_name\": \"DataInstance.Alive\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraBool\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"42F27FE741D98DB7E28FCAB6AD057AA1\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"AliveIn\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 21,\r\n\t\t\t\t\t\"pin_id\": \"BDF6D59243234AE0752B2A9CF04D62EC\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector4f\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 22,\r\n\t\t\t\t\t\"pin_id\": \"30E9C99A4AC88E4F7FA6E38C70FA87AC\",\r\n\t\t\t\t\t\"name\": \"User.FloorZ\",\r\n\t\t\t\t\t\"friendly_name\": \"User.FloorZ\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"A8FEE8834CCDC8A0FD1915B5D2DA45C2\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"FloorZ\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 23,\r\n\t\t\t\t\t\"pin_id\": \"1B15C25042E546319E737699ADD6BAA1\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraBool\",\r\n\t\t\t\t\t\"default_value\": \"false\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 24,\r\n\t\t\t\t\t\"pin_id\": \"CA5ACCB84973A9382900039FA8BF1F99\",\r\n\t\t\t\t\t\"name\": \"User.ColorMode\",\r\n\t\t\t\t\t\"friendly_name\": \"User.ColorMode\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"2B6726084ACF14E18321CD89E7F0F3C9\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"ColorMode\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 25,\r\n\t\t\t\t\t\"pin_id\": \"51584BB64FB9CC8F68C4F69DFB1A313A\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 26,\r\n\t\t\t\t\t\"pin_id\": \"198ACC594D4A2E44DB2F9B940EF87FF6\",\r\n\t\t\t\t\t\"name\": \"User.CurtainThinness\",\r\n\t\t\t\t\t\"friendly_name\": \"User.CurtainThinness\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"8078187142E02C64E3E4E48FEF5D12FE\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"VeilScale\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 27,\r\n\t\t\t\t\t\"pin_id\": \"3D87F04448FC2ED027C638B64AC84E03\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 28,\r\n\t\t\t\t\t\"pin_id\": \"5A32D05F494CC375C0D6948AA7935604\",\r\n\t\t\t\t\t\"name\": \"User.MineralGrainContrast\",\r\n\t\t\t\t\t\"friendly_name\": \"User.MineralGrainContrast\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"AA9D45D6413F3D2B10EBE588B4531BFA\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"MineralGrainContrast\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 29,\r\n\t\t\t\t\t\"pin_id\": \"987FB9564F7FFE18B2D005A6665925DE\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 30,\r\n\t\t\t\t\t\"pin_id\": \"4E5A38214387D9709C309E92E74E457C\",\r\n\t\t\t\t\t\"name\": \"User.GrainSize\",\r\n\t\t\t\t\t\"friendly_name\": \"User.GrainSize\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"9A4A90D34CF825FA600F2C836D0CAAB7\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"GrainSize\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 31,\r\n\t\t\t\t\t\"pin_id\": \"75CE9C5A49EF3C26518D68888CFB8EF2\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 32,\r\n\t\t\t\t\t\"pin_id\": \"915A21DC4EAD5302FCBF7ABC6D0F449C\",\r\n\t\t\t\t\t\"name\": \"User.BoxHalfExtentX\",\r\n\t\t\t\t\t\"friendly_name\": \"User.BoxHalfExtentX\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"CEFD132041E3E6ED18DCEE91EBA3360B\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"BoxHalfExtentX\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 33,\r\n\t\t\t\t\t\"pin_id\": \"CEB40A1341A9956D78A7AC8DF3243B1A\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 34,\r\n\t\t\t\t\t\"pin_id\": \"FB005E6F4E30C2A002FDBAA39DD0F692\",\r\n\t\t\t\t\t\"name\": \"User.BoxHalfExtentY\",\r\n\t\t\t\t\t\"friendly_name\": \"User.BoxHalfExtentY\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"2479D2224282EE7EEEBEACB028EA8576\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"BoxHalfExtentY\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 35,\r\n\t\t\t\t\t\"pin_id\": \"B65617D34F2A226BFB84A78EEAAC285F\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 36,\r\n\t\t\t\t\t\"pin_id\": \"312D22F540BA88A56C8DE59CD9F37888\",\r\n\t\t\t\t\t\"name\": \"User.HeroFormationScale\",\r\n\t\t\t\t\t\"friendly_name\": \"User.HeroFormationScale\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"590C63F14881A41DD40605950783ABB4\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"HeroFormationScale\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 37,\r\n\t\t\t\t\t\"pin_id\": \"7144DC894F6CED43E2AC1383A02E346D\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 38,\r\n\t\t\t\t\t\"pin_id\": \"6F7F72C54C899DB0156EEA94BC30A71C\",\r\n\t\t\t\t\t\"name\": \"User.GroundDepthWave\",\r\n\t\t\t\t\t\"friendly_name\": \"User.GroundDepthWave\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"57D8F5D0485EA452E7CB9C8EE9FB41F7\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"GroundDepthWave\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 39,\r\n\t\t\t\t\t\"pin_id\": \"CCFB35D147BC39A835BF67BD1CFCAB45\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 40,\r\n\t\t\t\t\t\"pin_id\": \"CA9F1BD34727D85D477275854BFE2C0F\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 41,\r\n\t\t\t\t\t\"pin_id\": \"1D89D820420F487890A2539CD5D5F092\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 3,\r\n\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\"class\": \"NiagaraNodeParameterMapSet\",\r\n\t\t\t\"title\": \"Map Set\",\r\n\t\t\t\"editor_x\": 64,\r\n\t\t\t\"editor_y\": -96,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"pin_count\": 11,\r\n\t\t\t\"returned_pin_count\": 11,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"F3921B7A4404E1D75DA04A861CA45D7E\",\r\n\t\t\t\t\t\"name\": \"Source\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"2B45B5F243A8A69A63BBD0B999312CF7\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"34D05B1C45BB4050FF95298311BA0501\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Input\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 1,\r\n\t\t\t\t\t\"pin_id\": \"93589F764AAAC02BADCB47A77EC614B8\",\r\n\t\t\t\t\t\"name\": \"Dest\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B70EDAEE475EAECA72637F85602F3DCC\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"56EE0A53416C847EB072009C7845031E\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutputMap\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 2,\r\n\t\t\t\t\t\"pin_id\": \"048C24054C6346E0666245AAA941A0FA\",\r\n\t\t\t\t\t\"name\": \"Particles.Position\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Position\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"E87297C342AD82CD2B3D99AC91C136C5\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutPos\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 3,\r\n\t\t\t\t\t\"pin_id\": \"96B7BF3D4C29A2A64A4E919B14AF384B\",\r\n\t\t\t\t\t\"name\": \"Particles.Previous.Position\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Previous.Position\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"4A9A9BB84E9421C7A0383588D3585674\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutPrevPos\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 4,\r\n\t\t\t\t\t\"pin_id\": \"EAC66A2A4DA0536F9CF1A6B04983547C\",\r\n\t\t\t\t\t\"name\": \"Particles.Velocity\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Velocity\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector3f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"B249543043DA8FB750DCD99DC4E79E3B\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutVel\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 5,\r\n\t\t\t\t\t\"pin_id\": \"46A1D3B14839223889420FA0E6C47D2F\",\r\n\t\t\t\t\t\"name\": \"Particles.SpawnUV\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.SpawnUV\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"836BF36B467B9A4A79376282F77DDA35\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutSpawnUV\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 6,\r\n\t\t\t\t\t\"pin_id\": \"C4764FE845A53F521BD4D18E2AB909CB\",\r\n\t\t\t\t\t\"name\": \"SampleTexture.UV\",\r\n\t\t\t\t\t\"friendly_name\": \"SampleTexture.UV\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"C3108AB64DC89FC26645AE8AD673B9E9\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutSampleUV\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 7,\r\n\t\t\t\t\t\"pin_id\": \"220C960D4DB40CCBB7E0CE8BE0D050D6\",\r\n\t\t\t\t\t\"name\": \"Particles.SpriteSize\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.SpriteSize\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"EE17704A4AAB5ADF6A6D29A2E20DAB51\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutSpriteSize\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 8,\r\n\t\t\t\t\t\"pin_id\": \"8B7B89484CFF3D7AE915E899CF164175\",\r\n\t\t\t\t\t\"name\": \"Particles.P23VeilData\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.P23VeilData\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector4f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"A0F323B440E84F8AA22A888525EF9CFE\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutVeilData\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 9,\r\n\t\t\t\t\t\"pin_id\": \"06C007F44A0EAAE1F0A7B38AC13F164B\",\r\n\t\t\t\t\t\"name\": \"DataInstance.Alive\",\r\n\t\t\t\t\t\"friendly_name\": \"DataInstance.Alive\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraBool\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"83A522484447BC41378784B1A9E1148F\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutAlive\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 10,\r\n\t\t\t\t\t\"pin_id\": \"68C72EEC491FE9EE3E2D19AFF5DF28BB\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 4,\r\n\t\t\t\"node_guid\": \"9279CF0D4EF1288E94CEECB3C6914E78\",\r\n\t\t\t\"class\": \"NiagaraNodeCustomHlsl\",\r\n\t\t\t\"title\": \"P23Curl Veil Update\",\r\n\t\t\t\"editor_x\": -192,\r\n\t\t\t\"editor_y\": 180,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"function_name\": \"P23CurlVeilUpdate\",\r\n\t\t\t\"custom_hlsl\": \"\\n#define HASH3_UINT_FROM_F(FIN, H1, H2, H3) \\\\\\n{ \\\\\\n    uint _hu = asuint((FIN)) * 747796405u + 2891336453u; \\\\\\n    _hu = ((_hu >> ((_hu >> 28u) + 4u)) ^ _hu) * 277803737u; \\\\\\n    _hu ^= (_hu >> 22u); \\\\\\n    H1 = (float)_hu * 2.3283064365386963e-10; \\\\\\n    _hu = _hu * 747796405u + 2891336453u; \\\\\\n    uint _w2 = ((_hu >> ((_hu >> 28u) + 4u)) ^ _hu) * 277803737u; \\\\\\n    _w2 ^= (_w2 >> 22u); \\\\\\n    H2 = (float)_w2 * 2.3283064365386963e-10; \\\\\\n    _hu = _hu * 747796405u + 2891336453u; \\\\\\n    uint _w3 = ((_hu >> ((_hu >> 28u) + 4u)) ^ _hu) * 277803737u; \\\\\\n    _w3 ^= (_w3 >> 22u); \\\\\\n    H3 = (float)_w3 * 2.3283064365386963e-10; \\\\\\n}\\n\\n#define SNOISE3_GRAD(PIN, OUT_VAL, OUT_GRAD) \\\\\\n{ \\\\\\n    float3 _v = (PIN); \\\\\\n    const float2 _C = float2(1.0 / 6.0, 1.0 / 3.0); \\\\\\n    float3 _i  = floor(_v + dot(_v, _C.yyy)); \\\\\\n    float3 _x0 = _v - _i + dot(_i, _C.xxx); \\\\\\n    float3 _g  = step(_x0.yzx, _x0.xyz); \\\\\\n    float3 _l  = 1.0 - _g; \\\\\\n    float3 _i1 = min(_g.xyz, _l.zxy); \\\\\\n    float3 _i2 = max(_g.xyz, _l.zxy); \\\\\\n    float3 _x1 = _x0 - _i1 + _C.xxx; \\\\\\n    float3 _x2 = _x0 - _i2 + _C.yyy; \\\\\\n    float3 _x3 = _x0 - 0.5; \\\\\\n    float3 _im = _i - floor(_i * (1.0 / 289.0)) * 289.0; \\\\\\n    float4 _pz = _im.z + float4(0.0, _i1.z, _i2.z, 1.0); \\\\\\n    _pz = (_pz * 34.0 + 1.0) * _pz; _pz = _pz - floor(_pz * (1.0 / 289.0)) * 289.0; \\\\\\n    float4 _py = _pz + _im.y + float4(0.0, _i1.y, _i2.y, 1.0); \\\\\\n    _py = (_py * 34.0 + 1.0) * _py; _py = _py - floor(_py * (1.0 / 289.0)) * 289.0; \\\\\\n    float4 _p  = _py + _im.x + float4(0.0, _i1.x, _i2.x, 1.0); \\\\\\n    _p  = (_p  * 34.0 + 1.0) * _p;  _p  = _p  - floor(_p  * (1.0 / 289.0)) * 289.0; \\\\\\n    float4 _j  = _p - 49.0 * floor(_p * (1.0 / 49.0)); \\\\\\n    float4 _gx = floor(_j * (1.0 / 7.0)); \\\\\\n    float4 _gy = floor(_j - 7.0 * _gx); \\\\\\n    float4 _x_ = (_gx * 2.0 + 1.0) * (1.0 / 7.0) - 1.0; \\\\\\n    float4 _y_ = (_gy * 2.0 + 1.0) * (1.0 / 7.0) - 1.0; \\\\\\n    float4 _h  = 1.0 - abs(_x_) - abs(_y_); \\\\\\n    float4 _b0 = float4(_x_.xy, _y_.xy); \\\\\\n    float4 _b1 = float4(_x_.zw, _y_.zw); \\\\\\n    float4 _s0 = floor(_b0) * 2.0 + 1.0; \\\\\\n    float4 _s1 = floor(_b1) * 2.0 + 1.0; \\\\\\n    float4 _sh = -step(_h, float4(0.0, 0.0, 0.0, 0.0)); \\\\\\n    float4 _a0 = _b0.xzyw + _s0.xzyw * _sh.xxyy; \\\\\\n    float4 _a1 = _b1.xzyw + _s1.xzyw * _sh.zzww; \\\\\\n    float3 _p0 = float3(_a0.xy, _h.x); \\\\\\n    float3 _p1 = float3(_a0.zw, _h.y); \\\\\\n    float3 _p2 = float3(_a1.xy, _h.z); \\\\\\n    float3 _p3 = float3(_a1.zw, _h.w); \\\\\\n    float4 _norm = rsqrt(float4(dot(_p0, _p0), dot(_p1, _p1), dot(_p2, _p2), dot(_p3, _p3))); \\\\\\n    _p0 *= _norm.x; _p1 *= _norm.y; _p2 *= _norm.z; _p3 *= _norm.w; \\\\\\n    float4 _m  = max(0.6 - float4(dot(_x0, _x0), dot(_x1, _x1), dot(_x2, _x2), dot(_x3, _x3)), 0.0); \\\\\\n    float4 _m2 = _m * _m; \\\\\\n    float4 _m3 = _m2 * _m; \\\\\\n    float4 _m4 = _m2 * _m2; \\\\\\n    float4 _px = float4(dot(_p0, _x0), dot(_p1, _x1), dot(_p2, _x2), dot(_p3, _x3)); \\\\\\n    OUT_VAL = 42.0 * dot(_m4, _px); \\\\\\n    float4 _temp = -8.0 * _m3 * _px; \\\\\\n    OUT_GRAD = 42.0 * (_m4.x * _p0 + _m4.y * _p1 + _m4.z * _p2 + _m4.w * _p3 \\\\\\n                     + _temp.x * _x0 + _temp.y * _x1 + _temp.z * _x2 + _temp.w * _x3); \\\\\\n}\\n\\n#define CURL2_SIMPLEX(QX, QY, TZ, OUT_C2) \\\\\\n{ \\\\\\n    float _vn; float3 _gn; \\\\\\n    SNOISE3_GRAD(float3((QX), (QY), (TZ)), _vn, _gn); \\\\\\n    OUT_C2 = float2(_gn.y, -_gn.x); \\\\\\n}\\n\\n#define CURL3_ANISO(PIN, AZ, BXY, OUT_CURL) \\\\\\n{ \\\\\\n    float _v1, _v2, _v3; float3 _g1, _g2, _g3; float3 _cp = (PIN); \\\\\\n    SNOISE3_GRAD(_cp, _v1, _g1); \\\\\\n    SNOISE3_GRAD(_cp + float3(31.4159, -47.9213, 12.8371), _v2, _g2); \\\\\\n    SNOISE3_GRAD(_cp + float3(-23.1731, -11.4289, -18.5317), _v3, _g3); \\\\\\n    OUT_CURL = float3((BXY) * _g3.y - (AZ) * _g2.z, (AZ) * _g1.z - (BXY) * _g3.x, (AZ) * (_g2.x - _g1.y)); \\\\\\n}\\n\\n#define CURL3_2POT(PIN, AZ, BXY, OUT_CURL) \\\\\\n{ \\\\\\n    float _v1, _v2; float3 _g1, _g2; float3 _cp = (PIN); \\\\\\n    SNOISE3_GRAD(_cp, _v1, _g1); \\\\\\n    SNOISE3_GRAD(_cp + float3(19.731, -37.193, 23.417), _v2, _g2); \\\\\\n    OUT_CURL = float3((BXY) * _g2.y + (AZ) * _g1.z, (AZ) * _g1.z - (BXY) * _g2.x, -(AZ) * (_g1.x + _g1.y)); \\\\\\n}\\n\\n// Smooth 0.00%-folding broad Suminagashi Color Warp (3.20/0.35 @ 148/76cm, tap=40cm + wandering orbital meander 0.42*orb @ ot=72cm)\\n#define EVAL_P25N_COLOR_WARP(_QX, _QY, _QZREL, _QT, _QISSER, _HX, _HY, ev_D, ev_qa, ev_uv) \\\\\\n{ \\\\\\n    float _wpx = clamp((_QX), -((_HX) - 1.0), (_HX) - 1.0); \\\\\\n    float _wpy = clamp((_QY), -((_HY) - 1.0), (_HY) - 1.0); \\\\\\n    float _wdw = min((_HX) - abs(_wpx), (_HY) - abs(_wpy)); \\\\\\n    float _wwtap = smoothstep(0.0, 40.0, _wdw - 1.5); \\\\\\n    float _otap  = smoothstep(0.0, 72.0, _wdw - 1.5); \\\\\\n    float2 _orb  = float2(28.0 * sin(0.17 * (_QT)), 26.0 * cos(0.14 * (_QT) - 0.5)); \\\\\\n    float2 _vd1, _vd2; \\\\\\n    CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 148.0 - 11.2, (_wpy - 0.50 * _orb.y) / 148.0 + 5.7, 0.165 * (_QT) + 1.7, _vd1); \\\\\\n    CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 76.0  + 4.9,  (_wpy - 0.50 * _orb.y) / 76.0  - 8.3, 0.245 * (_QT) + 5.1, _vd2); \\\\\\n    ev_D = (_vd1 * 1.90 + _vd2 * 0.20) * _wwtap + (0.22 * _otap) * _orb; \\\\\\n    float _wzstr = clamp((_QZREL), 0.0, 30.0); \\\\\\n    float _wwstr = (1.0 - smoothstep(1.5, 7.0, _wdw)) * (1.0 - smoothstep(24.0, 34.0, (_QZREL))) * (_QISSER); \\\\\\n    float _wsdx  = ((_wzstr - 11.0) * 0.55 + 2.4 * sin(_wzstr * 0.22 + _wpy * 0.028)) * _wwstr; \\\\\\n    float _wsdy  = ((_wzstr - 11.0) * 0.45 + 2.4 * cos(_wzstr * 0.20 - _wpx * 0.028)) * _wwstr; \\\\\\n    ev_qa = float2(_wpx + _wsdx, _wpy + _wsdy) - ev_D * (_QISSER); \\\\\\n    ev_uv = clamp((ev_qa + float2(_HX, _HY)) / float2(2.0 * (_HX), 2.0 * (_HY)), float2(0.015, 0.015), float2(0.985, 0.985)); \\\\\\n}\\n\\n// Smooth 0.00%-folding geometric warp (2.40/0.22 @ 132/68cm, tap=36cm)\\n#define EVAL_P25N_GEO_WARP(_QX, _QY, _QT, _HX, _HY, ev_D_geo, ev_qa_geo) \\\\\\n{ \\\\\\n    float _wpx = clamp((_QX), -((_HX) - 1.0), (_HX) - 1.0); \\\\\\n    float _wpy = clamp((_QY), -((_HY) - 1.0), (_HY) - 1.0); \\\\\\n    float _wdw = min((_HX) - abs(_wpx), (_HY) - abs(_wpy)); \\\\\\n    float _wwtap = smoothstep(0.0, 36.0, _wdw - 1.5); \\\\\\n    float2 _vdg1, _vdg2; \\\\\\n    CURL2_SIMPLEX(_wpx / 132.0 - 11.2, _wpy / 132.0 + 5.7, 0.185 * (_QT) + 1.7, _vdg1); \\\\\\n    CURL2_SIMPLEX(_wpx / 68.0  + 4.9,  _wpy / 68.0  - 8.3, 0.260 * (_QT) + 5.1, _vdg2); \\\\\\n    ev_D_geo = (_vdg1 * 2.40 + _vdg2 * 0.22) * _wwtap; \\\\\\n    ev_qa_geo = float2(_wpx, _wpy) - ev_D_geo; \\\\\\n}\\n\\n// Moving Hero Spotlight W_hero(x, y, t) -> makes 1 formation ~1.6x larger while keeping companions compact\\n#define EVAL_P25N_HERO_SPOT(_QA_GEO, _QT, _HX, _HY, _HSCALE, out_wHero) \\\\\\n{ \\\\\\n    float2 _hctr = float2(0.38 * (_HX) * sin(0.11 * (_QT) + 0.5), 0.38 * (_HY) * cos(0.09 * (_QT) - 0.7)); \\\\\\n    float2 _hd = (_QA_GEO) - _hctr; \\\\\\n    out_wHero = exp(-0.5 * dot(_hd, _hd) / (52.0 * 52.0)) * max((_HSCALE), 0.0); \\\\\\n}\\n\\n// Broad traveling & rotating macro ridge field (148cm + 230cm) with orbital + curl meander\\n#define EVAL_P25N_RIDGE_FIELD(_QA_GEO, _QT, out_phi, out_gmag, out_nDir, out_tDir, out_act, out_spire) \\\\\\n{ \\\\\\n    float2 _r_orb = float2(38.0 * sin(0.165 * (_QT) + 0.3), 36.0 * cos(0.135 * (_QT) - 0.6)); \\\\\\n    float2 _r_meand; \\\\\\n    CURL2_SIMPLEX((_QA_GEO).x / 195.0 + 3.1, (_QA_GEO).y / 195.0 - 4.7, 0.115 * (_QT), _r_meand); \\\\\\n    float2 _rq = (_QA_GEO) - _r_orb - _r_meand * 18.0; \\\\\\n    float _rf1 = 0.0, _rf2 = 0.0; float3 _grf1 = float3(0.0, 0.0, 0.0), _grf2 = float3(0.0, 0.0, 0.0); \\\\\\n    SNOISE3_GRAD(float3(_rq.x / 148.0, _rq.y / 148.0, 0.105 * (_QT)), _rf1, _grf1); \\\\\\n    SNOISE3_GRAD(float3(_rq.x / 230.0 + 5.3, _rq.y / 230.0 - 3.7, 0.075 * (_QT) + 2.1), _rf2, _grf2); \\\\\\n    out_phi = _rf1 + 0.36 * _rf2; \\\\\\n    float2 _gphi = _grf1.xy / 148.0 + (0.36 / 230.0) * _grf2.xy; \\\\\\n    out_gmag = max(length(_gphi), 0.0045); \\\\\\n    out_nDir = _gphi / out_gmag; \\\\\\n    out_tDir = float2(-out_nDir.y, out_nDir.x); \\\\\\n    float _na = 0.0; float3 _gna = float3(0.0, 0.0, 0.0); \\\\\\n    SNOISE3_GRAD(float3(_rq.x / 160.0 - 7.1, _rq.y / 160.0 + 9.4, 0.125 * (_QT) + 4.3), _na, _gna); \\\\\\n    out_act = _na; \\\\\\n    out_spire = smoothstep(0.32, 0.76, 0.5 + 0.5 * _na); \\\\\\n}\\n\\n// 2 broad non-crossing S-fold level sets (-0.16, +0.38; 68/32%), wider mound support (14.5cm), tight rootSync (5.4cm)\\n#define EVAL_P25N_BANDS(_QA_GEO, _PX, _PY, _QT, _HX, _HY, out_s0, out_s1, out_s2, out_nDir, out_tDir, out_act, out_spire, out_wRim, out_bandAll, out_moundAll, out_rootSync) \\\\\\n{ \\\\\\n    float _b_phi, _b_gmag; \\\\\\n    EVAL_P25N_RIDGE_FIELD((_QA_GEO), (_QT), _b_phi, _b_gmag, out_nDir, out_tDir, out_act, out_spire); \\\\\\n    out_s0 = (_b_phi + 0.16) / _b_gmag; \\\\\\n    out_s1 = (_b_phi - 0.38) / _b_gmag; \\\\\\n    out_s2 = out_s1; \\\\\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\\\\n    out_wRim = smoothstep(2.0, 22.0, _dw); \\\\\\n    float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.8 * 2.8)) * out_wRim; \\\\\\n    float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.6 * 2.6)) * out_wRim; \\\\\\n    out_bandAll = max(_b0, 0.90 * _b1); \\\\\\n    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (23.0 * 23.0)) * out_wRim; \\\\\\n    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (13.5 * 13.5)) * out_wRim; \\\\\\n    out_moundAll = max(_m0, 0.90 * _m1); \\\\\\n    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (8.5 * 8.5)) * out_wRim; \\\\\\n    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (8.5 * 8.5)) * out_wRim; \\\\\\n    out_rootSync = max(_sy0, _sy1); \\\\\\n}\\n\\n// Higher Volumetric Wave Pedestal H_target (7.0..34.5cm rising solidly into the belly of every wave!)\\n#define EVAL_P25N_GROUND_HTARGET(_PX, _PY, _QT, _HX, _HY, _moundAll, _wHero, _gDepthWave, out_Htarget) \\\\\\n{ \\\\\\n    float _nb1, _nb2; float3 _gnb1, _gnb2; \\\\\\n    SNOISE3_GRAD(float3((_PX) / 86.0 + 17.3, (_PY) / 86.0 - 9.1,  0.240 * (_QT)),       _nb1, _gnb1); \\\\\\n    SNOISE3_GRAD(float3((_PX) / 38.0 - 8.4,  (_PY) / 38.0 + 13.7, 0.360 * (_QT) + 2.5), _nb2, _gnb2); \\\\\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\\\\n    float _w_edge = smoothstep(1.0, 14.0, _dw); \\\\\\n    float _dune_macro  = (22.0 * _nb1 + 6.4 * _nb2) * max((_gDepthWave), 0.0); \\\\\\n    float _mound_swell = (16.5 + 4.5 * (_wHero)) * ((_moundAll) - 0.28); \\\\\\n    out_Htarget = clamp(17.50 + (_dune_macro + _mound_swell) * _w_edge, 7.0, 34.5); \\\\\\n}\\n\\n// Gentle incompressible mound convergence (<= 4.6 cm/s, sigma 18cm)\\n#define EVAL_P25N_GENTLE_FEED(_PX, _PY, _HX, _HY, _s0, _s1, _s2, _nDir, _wRim, out_vfeed) \\\\\\n{ \\\\\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\\\\n    float _w_keep = smoothstep(12.0, 34.0, _dw) * (_wRim); \\\\\\n    float2 _vf0 = (-(_nDir)) * (4.4 * _w_keep * clamp((_s0) / 16.0, -1.0, 1.0) * exp(-0.5 * ((_s0) * (_s0)) / (18.0 * 18.0))); \\\\\\n    float2 _vf1 = (-(_nDir)) * (4.0 * _w_keep * clamp((_s1) / 16.0, -1.0, 1.0) * exp(-0.5 * ((_s1) * (_s1)) / (18.0 * 18.0))); \\\\\\n    float2 _vf_raw = _vf0 + _vf1; \\\\\\n    float _vfm = length(_vf_raw); \\\\\\n    out_vfeed = _vf_raw * (4.6 * tanh(_vfm / 4.6) / max(_vfm, 1e-4)); \\\\\\n}\\n\\n// Purely divergence-free ground swirl boosted (17.80/5.20 @ 82/38cm, tanh <= 33.5 cm/s) + C1 two-way wall brake\\n#define EVAL_P25N_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \\\\\\n{ \\\\\\n    float2 _vc1, _vc2; \\\\\\n    CURL2_SIMPLEX((_PX) / 76.0,        (_PY) / 76.0,        0.220 * (_QT),       _vc1); \\\\\\n    CURL2_SIMPLEX((_PX) / 46.0 + 7.3,  (_PY) / 46.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \\\\\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\\\\n    float _w_swirl_rim = 1.0 - 0.42 * (1.0 - smoothstep(2.5, 16.0, _dw)); \\\\\\n    float _sw_ramp = smoothstep(0.0, 0.85, (_QT)); \\\\\\n    float2 _vsw = (_vc1 * 17.80 + _vc2 * 5.20) * _w_swirl_rim * _sw_ramp; \\\\\\n    float _vsm  = length(_vsw); \\\\\\n    _vsw *= (33.5 * tanh(_vsm / 33.5) / max(_vsm, 1e-4)); \\\\\\n    out_vg = _vsw + (_vfeed); \\\\\\n    float _wox_out = smoothstep((_HX) - 9.5, (_HX) - 2.0, abs(_PX)); \\\\\\n    float _woy_out = smoothstep((_HY) - 9.5, (_HY) - 2.0, abs(_PY)); \\\\\\n    float _wox_in  = smoothstep((_HX) - 14.0, (_HX) - 2.5, abs(_PX)); \\\\\\n    float _woy_in  = smoothstep((_HY) - 14.0, (_HY) - 2.5, abs(_PY)); \\\\\\n    float _dirx = smoothstep(-0.5, 0.5, (_PX) * out_vg.x); \\\\\\n    float _diry = smoothstep(-0.5, 0.5, (_PY) * out_vg.y); \\\\\\n    out_vg.x *= lerp(1.0 - 0.65 * _wox_in, 1.0 - _wox_out, _dirx); \\\\\\n    out_vg.y *= lerp(1.0 - 0.65 * _woy_in, 1.0 - _woy_out, _diry); \\\\\\n    float _sx_c1 = (_PX) * rsqrt((_PX) * (_PX) + 1.0); \\\\\\n    float _sy_c1 = (_PY) * rsqrt((_PY) * (_PY) + 1.0); \\\\\\n    out_vg.x += _sx_c1 * (1.20 * smoothstep((_HX) - 16.0, (_HX) - 7.0, abs(_PX)) * (1.0 - smoothstep((_HX) - 5.0, (_HX) - 2.0, abs(_PX)))); \\\\\\n    out_vg.y += _sy_c1 * (1.20 * smoothstep((_HY) - 16.0, (_HY) - 7.0, abs(_PY)) * (1.0 - smoothstep((_HY) - 5.0, (_HY) - 2.0, abs(_PY)))); \\\\\\n}\\n\\n// Emitter 2 CurlVeilUpdate (Phase 25N — 68% sweeping outer curling mantle + 32% volumetric leeward under-buttress closing Side View tunnels, shared sweeping lateral/tangential glide 0.55*ev_vg + tDir*4.2*act, subducting crest dissolve w_die holding >=90% bead size over first 62% of fade window, dynamic Hx/Hy 4-edge cone cushion)\\nfloat dt = clamp(DeltaTime, 0.0, 0.0333333);\\nfloat t = SystemAge;\\nfloat Hx = max(BoxHalfExtentX, 40.0);\\nfloat Hy = max(BoxHalfExtentY, 40.0);\\nfloat is_serenity = saturate((ColorMode - 1.5) * 2.0);\\nfloat startup_ramp = smoothstep(0.0, 0.85, t);\\n\\nfloat life = max(LifetimeIn, 0.1);\\nfloat nAge = saturate(AgeIn / life);\\n\\nfloat3 loc = PosIn - OwnerPos;\\nfloat px = loc.x;\\nfloat py = loc.y;\\nfloat z_rel = max(loc.z - FloorZ, 0.0);\\nfloat zr = max(z_rel - 17.50, 0.0);\\n\\nfloat die_start   = clamp(VeilDataIn.x, 0.40, 0.88);\\nfloat h_sz        = VeilDataIn.y;\\nfloat role_branch = VeilDataIn.z;\\nint   role_packed = (int)floor(role_branch + 1e-4);\\nint   role_i      = role_packed - 2 * (role_packed / 2);\\nbool  is_butt     = (role_packed >= 2);\\nfloat is_tall     = clamp(frac(role_branch), 0.0, 1.0);\\nfloat u_b         = is_butt ? saturate((is_tall - 0.05) / 0.35) : 1.0;\\nfloat max_zr      = VeilDataIn.w;\\n\\nfloat _pxc = clamp(px, -(Hx - 1.0), Hx - 1.0);\\nfloat _pyc = clamp(py, -(Hy - 1.0), Hy - 1.0);\\n\\nfloat2 ev_D_geo, qa_geo_full;\\nEVAL_P25N_GEO_WARP(_pxc, _pyc, t, Hx, Hy, ev_D_geo, qa_geo_full);\\nfloat2 qa_geo = float2(_pxc, _pyc) - ev_D_geo * (1.0 - smoothstep(26.0, 56.0, zr));\\n\\nfloat w_hero;\\nEVAL_P25N_HERO_SPOT(qa_geo, t, Hx, Hy, HeroFormationScale, w_hero);\\nfloat w_h = smoothstep(0.24, 0.72, w_hero);\\n\\nfloat s0, s1, s2, act_r, spire_r, w_rim, band_all, mound_all, root_sync;\\nfloat2 nDir, tDir;\\nEVAL_P25N_BANDS(qa_geo, _pxc, _pyc, t, Hx, Hy, s0, s1, s2, nDir, tDir, act_r, spire_r, w_rim, band_all, mound_all, root_sync);\\nfloat s_act = (role_i == 0) ? s0 : s1;\\n\\n// Evaluate ground swirl field for shared sweeping lateral & tangential glide so curls ride the traveling S-fold!\\nfloat2 v_feed_u, ev_vg_u;\\nEVAL_P25N_GENTLE_FEED(_pxc, _pyc, Hx, Hy, s0, s1, s2, nDir, w_rim, v_feed_u);\\nEVAL_P25N_SWIRL_AND_VG(_pxc, _pyc, t, Hx, Hy, v_feed_u, ev_vg_u);\\n\\n// Moderate graceful overhang (<= 9-10cm lip) + sheet cohesion aligned to mantle (s=0) or leeward buttress column (s=0.5..6.8)\\nfloat s_ln, c_ln; sincos(0.18 * act_r, s_ln, c_ln);\\nfloat2 lean_dir = float2(c_ln * nDir.x - s_ln * nDir.y, s_ln * nDir.x + c_ln * nDir.y);\\nfloat butt_lean_fac = is_butt ? lerp(0.25, 0.85, u_b) : 1.0;\\nfloat2 v_lean = lean_dir * ((1.8 + 1.4 * w_h) * butt_lean_fac * smoothstep(2.0, 18.0, zr) * (1.0 - 0.55 * smoothstep(38.0, 86.0, zr)));\\nfloat s_col_tgt = is_butt ? lerp(0.22, 13.5, pow(1.0 - u_b, 1.15)) : 0.0;\\nfloat s_col_err = s_act - s_col_tgt;\\nfloat w_root_col = (1.0 - 0.62 * smoothstep(16.0, 50.0, zr)) * (1.0 - smoothstep(46.0, 62.0, zr)) * exp(-0.5 * (s_col_err * s_col_err) / (11.5 * 11.5));\\nfloat2 v_collar = (-nDir) * (clamp(s_col_err, -4.5, 4.5) * 0.82 * w_root_col);\\n\\n// Arched spire ceiling (NEVER flat-topped!) + leeward under-buttress rising solidly to 0.32..0.72 * h_local_ceil\\nfloat sp_arch = pow(saturate(spire_r), 1.30);\\nfloat h_local_ceil = lerp(14.0 + 40.0 * sp_arch, 48.0 + 42.0 * sp_arch, w_h);\\nfloat h_ceil_taper = 1.0 - 0.52 * smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr);\\nfloat age_arch = 1.0 - 0.52 * smoothstep(0.36, 0.86, nAge);\\nfloat uz_mantle = (10.5 + 15.0 * w_h) * (0.60 + 0.40 * spire_r) * age_arch * h_ceil_taper;\\n\\nfloat h_butt_ceil = lerp(0.34, 0.94, pow(u_b, 0.72)) * h_local_ceil;\\nfloat b_taper = 1.0 - 0.92 * smoothstep(h_butt_ceil - 9.0, h_butt_ceil + 2.0, zr);\\nfloat butt_ret_arc = 1.0 - 2.15 * smoothstep(0.42, 0.78, nAge);\\nfloat uz_butt_up = (10.8 + 8.5 * w_h) * (0.62 + 0.38 * u_b) * b_taper;\\nfloat uz_butt_dn = -7.8 - 2.4 * smoothstep(0.62, 0.92, nAge);\\nfloat uz_butt = lerp(uz_butt_dn, uz_butt_up, smoothstep(-0.15, 0.22, butt_ret_arc));\\nfloat wL = is_butt ? uz_butt : uz_mantle;\\n\\n// Bounded-strain 2-octave anisotropic 3D Curl (cohesive velvety curtains)\\nfloat3 c1, c2;\\nCURL3_ANISO(float3(px, py, zr - 5.2 * t) / 225.0 + float3(0.0, 0.0, 0.088 * t), 0.38, 1.24, c1);\\nCURL3_2POT (float3(px, py, zr - 7.0 * t) / 114.0 + float3(5.2, 0.0, 0.148 * t), 0.34, 1.12, c2);\\nfloat curl_boost = 1.0 + 0.26 * w_h;\\nfloat3 v_curl_raw = (c1 * 2.45 + c2 * 0.46) * curl_boost;\\nfloat  c_spd = length(v_curl_raw);\\nfloat3 v_curl = v_curl_raw * (6.2 * tanh(c_spd / 6.2) / max(c_spd, 1e-4)) * startup_ramp;\\nv_curl.z *= (is_butt ? b_taper : lerp(1.0, 0.48, smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr)));\\n\\n// Shared sweeping lateral & tangential glide (0.55*ev_vg + tDir*4.2*act_r)\\nfloat glide_w = smoothstep(0.0, 0.85, t) * lerp(1.0, 0.52, smoothstep(46.0, 86.0, zr));\\nfloat2 v_glide = (0.44 * ev_vg_u + tDir * (3.4 * act_r)) * glide_w;\\n\\nfloat aC = lerp(0.24, 0.85, smoothstep(2.5, 16.0, zr));\\nfloat stretch_comp = is_butt ? 1.0 : (1.0 + 0.18 * smoothstep(0.18, 0.65, nAge));\\nfloat3 u = float3(v_lean.x + v_collar.x + v_glide.x, v_lean.y + v_collar.y + v_glide.y, wL * stretch_comp) + aC * v_curl;\\n\\n// Prevent active rising mantle from collapsing into high bulbs (0.0% active core high bulb return!)\\nfloat pull_guard = is_butt ? 0.0 : smoothstep(0.50, 0.72, is_tall);\\nu.z = lerp(u.z, clamp(u.z, 0.7 * h_ceil_taper, max(h_local_ceil - zr + 4.0, 1.5) * 1.15), pull_guard);\\nfloat hi_guard = is_butt ? 0.0 : smoothstep(34.0, 42.0, zr);\\nu.z = lerp(u.z, max(u.z, 0.5 * h_ceil_taper), hi_guard);\\n\\n// Seamless 1-continuum velocity handoff directly off the undulating 34.5cm wave pedestal H_target\\nfloat end_taper_r = smoothstep(0.16, 0.42, spire_r);\\nif (z_rel < 38.0 && nAge < 0.48)\\n{\\n    float ev_Htarget;\\n    EVAL_P25N_GROUND_HTARGET(_pxc, _pyc, t, Hx, Hy, mound_all, w_hero, GroundDepthWave, ev_Htarget);\\n    float beta = smoothstep(-0.5, 6.5, z_rel - ev_Htarget);\\n    float uz_apron = (lerp(7.2 + 4.0 * u_b, 11.2 + 10.2 * w_h, is_butt ? 0.0 : 1.0) + 3.0 * band_all) * end_taper_r;\\n    float w_launch = 1.0 - smoothstep(0.32, 0.46, nAge);\\n    u = lerp(u, lerp(float3(ev_vg_u.x, ev_vg_u.y, uz_apron), u, beta), w_launch);\\n}\\n\\nfloat g_h1, g_h2, g_h3;\\nHASH3_UINT_FROM_F(PhaseLifeIn, g_h1, g_h2, g_h3);\\n\\n// Upgrade 4: Cohesive subducting crest dissolve — fold & descend onto the colored sand slope / under-buttress!\\nfloat u_die  = saturate((nAge - die_start) / max(1.0 - die_start, 0.05));\\nfloat u_fade = smoothstep(0.0, 1.0, u_die);\\nif (u_die > 0.001)\\n{\\n    float sub_pow = pow(max(u_fade, 1e-6), 1.25);\\n    u *= (1.0 - 0.26 * u_fade);\\n    u.z -= (7.8 + 3.6 * w_h) * sub_pow;\\n    u.xy += (-nDir) * (1.8 * u_fade);\\n}\\n\\n// Perspective-compensated 4-edge cone cushion (supports 1:1, 3:4, any Hx/Hy)\\nfloat zr_cl = clamp(zr, 0.0, 96.0);\\nfloat lim_x = max(Hx - 8.0 - 0.38 * zr_cl, 20.0);\\nfloat lim_y = max(Hy - 8.0 - 0.38 * zr_cl, 20.0);\\nfloat wx_u = smoothstep(lim_x - 16.0, lim_x, abs(px));\\nfloat wy_u = smoothstep(lim_y - 16.0, lim_y, abs(py));\\nfloat out_ux = smoothstep(-0.5, 0.5, px * u.x);\\nfloat out_uy = smoothstep(-0.5, 0.5, py * u.y);\\nu.x *= (1.0 - lerp(0.25, 0.94, out_ux) * wx_u);\\nu.y *= (1.0 - lerp(0.25, 0.94, out_uy) * wy_u);\\n\\nfloat3 vel_new = lerp(VelIn, u, 1.0 - exp(-7.8 * dt));\\nfloat out_vx = smoothstep(-0.5, 0.5, px * vel_new.x);\\nfloat out_vy = smoothstep(-0.5, 0.5, py * vel_new.y);\\nvel_new.x *= pow(max(1.0 - lerp(0.18, 0.72, out_vx) * wx_u, 0.02), dt * 60.0);\\nvel_new.y *= pow(max(1.0 - lerp(0.18, 0.72, out_vy) * wy_u, 0.02), dt * 60.0);\\n\\nfloat3 pos_new = PosIn + vel_new * dt;\\nfloat3 loc_new = pos_new - OwnerPos;\\nfloat z_rel_new = max(loc_new.z - FloorZ, 0.0);\\nfloat zr_new = max(z_rel_new - 17.50, 0.0);\\nfloat max_zr_new = max(max_zr, zr_new);\\n\\nfloat zr_ncl = clamp(zr_new, 0.0, 96.0);\\nfloat lim_sup_x = max(Hx - 5.0 - 0.36 * zr_ncl, 22.0);\\nfloat lim_sup_y = max(Hy - 5.0 - 0.36 * zr_ncl, 22.0);\\nfloat2 p4 = float2(abs(loc_new.x) / lim_sup_x, abs(loc_new.y) / lim_sup_y);\\nfloat r_norm = pow(p4.x * p4.x * p4.x * p4.x + p4.y * p4.y * p4.y * p4.y + 1e-8, 0.25);\\nfloat rim_feather  = 1.0 - smoothstep(0.84, 1.00, r_norm);\\nfloat ceil_feather = 1.0 - smoothstep(86.0, 96.0, zr_new);\\n\\n// Softly nest descending buttress & dying mantle tips into local H_target + 2.5cm!\\nfloat H_nest = 17.50;\\nif (z_rel_new < 38.0)\\n{\\n    EVAL_P25N_GROUND_HTARGET(clamp(loc_new.x, -(Hx - 1.0), Hx - 1.0), clamp(loc_new.y, -(Hy - 1.0), Hy - 1.0), t, Hx, Hy, mound_all, w_hero, GroundDepthWave, H_nest);\\n}\\nfloat w_ret_f = smoothstep(-0.2, -1.2, vel_new.z) * smoothstep(0.38, 0.48, nAge);\\nfloat return_feather = lerp(1.0, smoothstep(H_nest - 2.0, H_nest + 2.5, z_rel_new), w_ret_f);\\nfloat root_emerge = smoothstep(5.5, 10.5, z_rel_new);\\n\\n// Hold bead diameter >= 90% full size across first 62% of fade window (1 - u_die^4.8) -> ZERO polka-dot gaps!\\nfloat w_in  = smoothstep(0.0, 0.06, nAge);\\nfloat w_die = pow(max(1.0 - pow(max(u_die, 1e-6), 4.8), 0.0), 1.15);\\nfloat sz_var = lerp(0.95, 1.06, pow(max(h_sz, 1e-6), 1.25));\\nfloat hero_dom = (role_i == 0) ? 1.0 : 0.80;\\nfloat butt_sz = is_butt ? 1.04 : 1.00;\\nfloat sz = GrainSize * lerp(1.20, 1.26, hero_dom) * butt_sz * sz_var * root_emerge * w_in * w_die * rim_feather * ceil_feather * return_feather * saturate(VeilScale);\\n\\nbool alive = AliveIn && (VeilDataIn.w < 500.0);\\nfloat lim_kill_x = lim_sup_x + 1.5;\\nfloat lim_kill_y = lim_sup_y + 1.5;\\nif (!alive || abs(loc_new.x) > lim_kill_x || abs(loc_new.y) > lim_kill_y || zr_new > 97.5 || (w_ret_f > 0.5 && z_rel_new < (H_nest - 2.0)))\\n{\\n    alive = false;\\n    sz = 0.0;\\n    loc_new.xy = clamp(loc_new.xy, float2(-lim_kill_x, -lim_kill_y), float2(lim_kill_x, lim_kill_y));\\n    pos_new = OwnerPos + loc_new;\\n}\\n\\nfloat asp = lerp(0.95, 1.05, g_h2);\\nfloat mgc_gate = smoothstep(0.001, 0.05, MineralGrainContrast) * is_serenity;\\nfloat jit_amp = (g_h3 > 0.88) ? 0.0040 : 0.0013;\\nfloat2 grain_uv_jit = (float2(g_h1, g_h2) - 0.5) * (2.0 * jit_amp * mgc_gate);\\n\\nOutPos = pos_new;\\nOutPrevPos = PosIn;\\nOutVel = vel_new;\\nOutSpawnUV = UVIn;\\nOutSampleUV = clamp(UVIn + grain_uv_jit, float2(0.004, 0.004), float2(0.996, 0.996));\\nOutSpriteSize = float2(0.82 * sz * asp, 0.82 * sz / asp);\\nOutVeilData = float4(die_start, h_sz, role_branch, max_zr_new);\\nOutAlive = alive;\\n\\n#undef EVAL_P25N_SWIRL_AND_VG\\n#undef EVAL_P25N_GENTLE_FEED\\n#undef EVAL_P25N_GROUND_HTARGET\\n#undef EVAL_P25N_BANDS\\n#undef EVAL_P25N_RIDGE_FIELD\\n#undef EVAL_P25N_HERO_SPOT\\n#undef EVAL_P25N_GEO_WARP\\n#undef EVAL_P25N_COLOR_WARP\\n#undef CURL3_2POT\\n#undef CURL3_ANISO\\n#undef CURL2_SIMPLEX\\n#undef SNOISE3_GRAD\\n#undef HASH3_UINT_FROM_F\\n\",\r\n\t\t\t\"custom_hlsl_md5\": \"656f1589475ece718a12dbba461508e0\",\r\n\t\t\t\"script_usage\": \"Function\",\r\n\t\t\t\"pin_count\": 30,\r\n\t\t\t\"returned_pin_count\": 30,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"1B71911548B92558BA3E66BA3D96116C\",\r\n\t\t\t\t\t\"name\": \"DeltaTime\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"9C687F5049B515F7BA5F3CADC1551DC0\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Engine.DeltaTime\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 1,\r\n\t\t\t\t\t\"pin_id\": \"9EB6BB4241A0F184B32043B7553525D1\",\r\n\t\t\t\t\t\"name\": \"SystemAge\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"482EDEB04C141D79E0D62B93BD263A77\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"System.Age\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 2,\r\n\t\t\t\t\t\"pin_id\": \"A91E928C4D1554FA7A709F9FA7B3F035\",\r\n\t\t\t\t\t\"name\": \"OwnerPos\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"CE690496433F1A5DB1F868B4EBC2DBEC\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Engine.Owner.Position\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 3,\r\n\t\t\t\t\t\"pin_id\": \"1F55AD6F4B21BCC6DB74E5A27DCC4DC3\",\r\n\t\t\t\t\t\"name\": \"PosIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"623C5B214FE151E68DC6DBBB9BCC0C9C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Position\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 4,\r\n\t\t\t\t\t\"pin_id\": \"9E39F31346ABFE92C74E4AB948AFCFC8\",\r\n\t\t\t\t\t\"name\": \"VelIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector3f\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"0F32A4CB4C138C06DE778B966447B42D\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Velocity\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 5,\r\n\t\t\t\t\t\"pin_id\": \"23169F50401E046572CC06A89F71EB0A\",\r\n\t\t\t\t\t\"name\": \"UVIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"(X=0.000, Y=0.000)\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"7C52654847C21EE4B990AEA4F1EF337C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.SpawnUV\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 6,\r\n\t\t\t\t\t\"pin_id\": \"1C12EB0F4A45FEA8492CEDA06A958D44\",\r\n\t\t\t\t\t\"name\": \"AgeIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"875DAEC243BB10D5DFE5FCB4E849D7CD\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Age\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 7,\r\n\t\t\t\t\t\"pin_id\": \"4226036A4C54C6603142F7894A39FFB5\",\r\n\t\t\t\t\t\"name\": \"LifetimeIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"5D73ADD44992CE4957F22EBD7EF8C399\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Lifetime\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 8,\r\n\t\t\t\t\t\"pin_id\": \"56EBDED44BD50F2F7144499D1A91FCCD\",\r\n\t\t\t\t\t\"name\": \"PhaseLifeIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"8ED0FB634C262DF3B7D82FB76A05A47D\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.PhaseLife\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 9,\r\n\t\t\t\t\t\"pin_id\": \"003B25F64FC5EF8AD4D861998E1C4054\",\r\n\t\t\t\t\t\"name\": \"VeilDataIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector4f\",\r\n\t\t\t\t\t\"default_value\": \"0.000,0.000,0.000,0.000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"4F0503D542E3FB8B80A70C9D039ED365\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.P23VeilData\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 10,\r\n\t\t\t\t\t\"pin_id\": \"42F27FE741D98DB7E28FCAB6AD057AA1\",\r\n\t\t\t\t\t\"name\": \"AliveIn\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraBool\",\r\n\t\t\t\t\t\"default_value\": \"false\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"A5531E6A4CB500CA6C9E53B3E3A077FB\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"DataInstance.Alive\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 11,\r\n\t\t\t\t\t\"pin_id\": \"A8FEE8834CCDC8A0FD1915B5D2DA45C2\",\r\n\t\t\t\t\t\"name\": \"FloorZ\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"30E9C99A4AC88E4F7FA6E38C70FA87AC\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.FloorZ\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 12,\r\n\t\t\t\t\t\"pin_id\": \"2B6726084ACF14E18321CD89E7F0F3C9\",\r\n\t\t\t\t\t\"name\": \"ColorMode\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"CA5ACCB84973A9382900039FA8BF1F99\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.ColorMode\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 13,\r\n\t\t\t\t\t\"pin_id\": \"8078187142E02C64E3E4E48FEF5D12FE\",\r\n\t\t\t\t\t\"name\": \"VeilScale\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"198ACC594D4A2E44DB2F9B940EF87FF6\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.CurtainThinness\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 14,\r\n\t\t\t\t\t\"pin_id\": \"AA9D45D6413F3D2B10EBE588B4531BFA\",\r\n\t\t\t\t\t\"name\": \"MineralGrainContrast\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"5A32D05F494CC375C0D6948AA7935604\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.MineralGrainContrast\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 15,\r\n\t\t\t\t\t\"pin_id\": \"9A4A90D34CF825FA600F2C836D0CAAB7\",\r\n\t\t\t\t\t\"name\": \"GrainSize\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"4E5A38214387D9709C309E92E74E457C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.GrainSize\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 16,\r\n\t\t\t\t\t\"pin_id\": \"CEFD132041E3E6ED18DCEE91EBA3360B\",\r\n\t\t\t\t\t\"name\": \"BoxHalfExtentX\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"915A21DC4EAD5302FCBF7ABC6D0F449C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.BoxHalfExtentX\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 17,\r\n\t\t\t\t\t\"pin_id\": \"2479D2224282EE7EEEBEACB028EA8576\",\r\n\t\t\t\t\t\"name\": \"BoxHalfExtentY\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"FB005E6F4E30C2A002FDBAA39DD0F692\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.BoxHalfExtentY\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 18,\r\n\t\t\t\t\t\"pin_id\": \"590C63F14881A41DD40605950783ABB4\",\r\n\t\t\t\t\t\"name\": \"HeroFormationScale\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"312D22F540BA88A56C8DE59CD9F37888\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.HeroFormationScale\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 19,\r\n\t\t\t\t\t\"pin_id\": \"57D8F5D0485EA452E7CB9C8EE9FB41F7\",\r\n\t\t\t\t\t\"name\": \"GroundDepthWave\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"6F7F72C54C899DB0156EEA94BC30A71C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"User.GroundDepthWave\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 20,\r\n\t\t\t\t\t\"pin_id\": \"E87297C342AD82CD2B3D99AC91C136C5\",\r\n\t\t\t\t\t\"name\": \"OutPos\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"048C24054C6346E0666245AAA941A0FA\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Position\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 21,\r\n\t\t\t\t\t\"pin_id\": \"4A9A9BB84E9421C7A0383588D3585674\",\r\n\t\t\t\t\t\"name\": \"OutPrevPos\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"96B7BF3D4C29A2A64A4E919B14AF384B\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Previous.Position\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 22,\r\n\t\t\t\t\t\"pin_id\": \"B249543043DA8FB750DCD99DC4E79E3B\",\r\n\t\t\t\t\t\"name\": \"OutVel\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector3f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"EAC66A2A4DA0536F9CF1A6B04983547C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Velocity\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 23,\r\n\t\t\t\t\t\"pin_id\": \"836BF36B467B9A4A79376282F77DDA35\",\r\n\t\t\t\t\t\"name\": \"OutSpawnUV\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"46A1D3B14839223889420FA0E6C47D2F\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.SpawnUV\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 24,\r\n\t\t\t\t\t\"pin_id\": \"C3108AB64DC89FC26645AE8AD673B9E9\",\r\n\t\t\t\t\t\"name\": \"OutSampleUV\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"C4764FE845A53F521BD4D18E2AB909CB\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"SampleTexture.UV\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 25,\r\n\t\t\t\t\t\"pin_id\": \"EE17704A4AAB5ADF6A6D29A2E20DAB51\",\r\n\t\t\t\t\t\"name\": \"OutSpriteSize\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"220C960D4DB40CCBB7E0CE8BE0D050D6\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.SpriteSize\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 26,\r\n\t\t\t\t\t\"pin_id\": \"A0F323B440E84F8AA22A888525EF9CFE\",\r\n\t\t\t\t\t\"name\": \"OutVeilData\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector4f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"8B7B89484CFF3D7AE915E899CF164175\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.P23VeilData\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 27,\r\n\t\t\t\t\t\"pin_id\": \"83A522484447BC41378784B1A9E1148F\",\r\n\t\t\t\t\t\"name\": \"OutAlive\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraBool\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"06C007F44A0EAAE1F0A7B38AC13F164B\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"DataInstance.Alive\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 28,\r\n\t\t\t\t\t\"pin_id\": \"973354DD4141F36681844E843A331AC5\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 29,\r\n\t\t\t\t\t\"pin_id\": \"A9C7EAEC4EAFB7F8495430B05613CCFE\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"script_path": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster:SP_P23_CurlVeilUpdate",
+			"script_name": "SP_P23_CurlVeilUpdate",
+			"usage": "Module",
+			"usage_id": "00000000000000000000000000000000",
+			"last_compile_status": "NCS_Unknown",
+			"vm_executable_valid": false,
+			"graph_fingerprint_md5": "284b68744406280e16dac2ffd0fc4df3",
+			"node_count": 5,
+			"returned_node_count": 5,
+			"returned_pin_total": 85,
+			"custom_hlsl_node_count": 1,
+			"max_nodes": 1000,
+			"max_pins_per_node": 100,
+			"nodes_truncated": false,
+			"called_scripts": [],
+			"nodes": [
+				{
+					"index": 0,
+					"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+					"class": "NiagaraNodeOutput",
+					"title": "Output Module",
+					"editor_x": 240,
+					"editor_y": -96,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"output_usage": "Module",
+					"output_usage_id": "00000000000000000000000000000000",
+					"pin_count": 1,
+					"returned_pin_count": 1,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "56EE0A53416C847EB072009C7845031E",
+							"name": "OutputMap",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "93589F764AAAC02BADCB47A77EC614B8",
+									"pin_name": "Dest"
+								}
+							]
+						}
+					]
+				},
+				{
+					"index": 1,
+					"node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+					"class": "NiagaraNodeInput",
+					"title": "InputMap",
+					"editor_x": -624,
+					"editor_y": -96,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"input_variable_name": "InputMap",
+					"input_variable_type": "NiagaraParameterMap",
+					"pin_count": 1,
+					"returned_pin_count": 1,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "34D05B1C45BB4050FF95298311BA0501",
+							"name": "Input",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+									"pin_name": "Source"
+								},
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "F3921B7A4404E1D75DA04A861CA45D7E",
+									"pin_name": "Source"
+								}
+							]
+						}
+					]
+				},
+				{
+					"index": 2,
+					"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+					"class": "NiagaraNodeParameterMapGet",
+					"title": "Map Get",
+					"editor_x": -448,
+					"editor_y": 0,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"pin_count": 42,
+					"returned_pin_count": 42,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+							"name": "Source",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+									"pin_id": "34D05B1C45BB4050FF95298311BA0501",
+									"pin_name": "Input"
+								}
+							]
+						},
+						{
+							"index": 1,
+							"pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+							"name": "Engine.DeltaTime",
+							"friendly_name": "Engine.DeltaTime",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "1B71911548B92558BA3E66BA3D96116C",
+									"pin_name": "DeltaTime"
+								}
+							]
+						},
+						{
+							"index": 2,
+							"pin_id": "482EDEB04C141D79E0D62B93BD263A77",
+							"name": "System.Age",
+							"friendly_name": "System.Age",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "9EB6BB4241A0F184B32043B7553525D1",
+									"pin_name": "SystemAge"
+								}
+							]
+						},
+						{
+							"index": 3,
+							"pin_id": "2B9EDD5E42EEA7F15173B59837E4485C",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 4,
+							"pin_id": "CE690496433F1A5DB1F868B4EBC2DBEC",
+							"name": "Engine.Owner.Position",
+							"friendly_name": "Engine.Owner.Position",
+							"direction": "output",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "A91E928C4D1554FA7A709F9FA7B3F035",
+									"pin_name": "OwnerPos"
+								}
+							]
+						},
+						{
+							"index": 5,
+							"pin_id": "73FDE2D8443D90CD8554CF8FD54487F6",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 6,
+							"pin_id": "623C5B214FE151E68DC6DBBB9BCC0C9C",
+							"name": "Particles.Position",
+							"friendly_name": "Particles.Position",
+							"direction": "output",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "1F55AD6F4B21BCC6DB74E5A27DCC4DC3",
+									"pin_name": "PosIn"
+								}
+							]
+						},
+						{
+							"index": 7,
+							"pin_id": "2EE4BD1F425C72900E429B9A2AC251D7",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 8,
+							"pin_id": "0F32A4CB4C138C06DE778B966447B42D",
+							"name": "Particles.Velocity",
+							"friendly_name": "Particles.Velocity",
+							"direction": "output",
+							"niagara_type": "Vector3f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "9E39F31346ABFE92C74E4AB948AFCFC8",
+									"pin_name": "VelIn"
+								}
+							]
+						},
+						{
+							"index": 9,
+							"pin_id": "FB788B454E63E4120A74B7BFD1F8F11C",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 10,
+							"pin_id": "7C52654847C21EE4B990AEA4F1EF337C",
+							"name": "Particles.SpawnUV",
+							"friendly_name": "Particles.SpawnUV",
+							"direction": "output",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "23169F50401E046572CC06A89F71EB0A",
+									"pin_name": "UVIn"
+								}
+							]
+						},
+						{
+							"index": 11,
+							"pin_id": "C689A8E74CF5B3739489D1A1AF26EDD6",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "Vector3f",
+							"default_value": "0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 12,
+							"pin_id": "875DAEC243BB10D5DFE5FCB4E849D7CD",
+							"name": "Particles.Age",
+							"friendly_name": "Particles.Age",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "1C12EB0F4A45FEA8492CEDA06A958D44",
+									"pin_name": "AgeIn"
+								}
+							]
+						},
+						{
+							"index": 13,
+							"pin_id": "19EBA86947BB85EF221726972013A2E5",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "Vector2f",
+							"default_value": "(X=0.000, Y=0.000)",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 14,
+							"pin_id": "5D73ADD44992CE4957F22EBD7EF8C399",
+							"name": "Particles.Lifetime",
+							"friendly_name": "Particles.Lifetime",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "4226036A4C54C6603142F7894A39FFB5",
+									"pin_name": "LifetimeIn"
+								}
+							]
+						},
+						{
+							"index": 15,
+							"pin_id": "27CFEC6A4B22ACC88D62FF8C32FBAA56",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 16,
+							"pin_id": "8ED0FB634C262DF3B7D82FB76A05A47D",
+							"name": "Particles.PhaseLife",
+							"friendly_name": "Particles.PhaseLife",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "56EBDED44BD50F2F7144499D1A91FCCD",
+									"pin_name": "PhaseLifeIn"
+								}
+							]
+						},
+						{
+							"index": 17,
+							"pin_id": "21F99A65419D685C85B4EABC658C4FF2",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 18,
+							"pin_id": "4F0503D542E3FB8B80A70C9D039ED365",
+							"name": "Particles.P23VeilData",
+							"friendly_name": "Particles.P23VeilData",
+							"direction": "output",
+							"niagara_type": "Vector4f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "003B25F64FC5EF8AD4D861998E1C4054",
+									"pin_name": "VeilDataIn"
+								}
+							]
+						},
+						{
+							"index": 19,
+							"pin_id": "DD915817487DAD70DBC6F7A034F06D2E",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 20,
+							"pin_id": "A5531E6A4CB500CA6C9E53B3E3A077FB",
+							"name": "DataInstance.Alive",
+							"friendly_name": "DataInstance.Alive",
+							"direction": "output",
+							"niagara_type": "NiagaraBool",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "42F27FE741D98DB7E28FCAB6AD057AA1",
+									"pin_name": "AliveIn"
+								}
+							]
+						},
+						{
+							"index": 21,
+							"pin_id": "BDF6D59243234AE0752B2A9CF04D62EC",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "Vector4f",
+							"default_value": "0.000,0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 22,
+							"pin_id": "30E9C99A4AC88E4F7FA6E38C70FA87AC",
+							"name": "User.FloorZ",
+							"friendly_name": "User.FloorZ",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "A8FEE8834CCDC8A0FD1915B5D2DA45C2",
+									"pin_name": "FloorZ"
+								}
+							]
+						},
+						{
+							"index": 23,
+							"pin_id": "1B15C25042E546319E737699ADD6BAA1",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraBool",
+							"default_value": "false",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 24,
+							"pin_id": "CA5ACCB84973A9382900039FA8BF1F99",
+							"name": "User.ColorMode",
+							"friendly_name": "User.ColorMode",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "2B6726084ACF14E18321CD89E7F0F3C9",
+									"pin_name": "ColorMode"
+								}
+							]
+						},
+						{
+							"index": 25,
+							"pin_id": "51584BB64FB9CC8F68C4F69DFB1A313A",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 26,
+							"pin_id": "198ACC594D4A2E44DB2F9B940EF87FF6",
+							"name": "User.CurtainThinness",
+							"friendly_name": "User.CurtainThinness",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "8078187142E02C64E3E4E48FEF5D12FE",
+									"pin_name": "VeilScale"
+								}
+							]
+						},
+						{
+							"index": 27,
+							"pin_id": "3D87F04448FC2ED027C638B64AC84E03",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 28,
+							"pin_id": "5A32D05F494CC375C0D6948AA7935604",
+							"name": "User.MineralGrainContrast",
+							"friendly_name": "User.MineralGrainContrast",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "AA9D45D6413F3D2B10EBE588B4531BFA",
+									"pin_name": "MineralGrainContrast"
+								}
+							]
+						},
+						{
+							"index": 29,
+							"pin_id": "987FB9564F7FFE18B2D005A6665925DE",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 30,
+							"pin_id": "4E5A38214387D9709C309E92E74E457C",
+							"name": "User.GrainSize",
+							"friendly_name": "User.GrainSize",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "9A4A90D34CF825FA600F2C836D0CAAB7",
+									"pin_name": "GrainSize"
+								}
+							]
+						},
+						{
+							"index": 31,
+							"pin_id": "75CE9C5A49EF3C26518D68888CFB8EF2",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 32,
+							"pin_id": "915A21DC4EAD5302FCBF7ABC6D0F449C",
+							"name": "User.BoxHalfExtentX",
+							"friendly_name": "User.BoxHalfExtentX",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "CEFD132041E3E6ED18DCEE91EBA3360B",
+									"pin_name": "BoxHalfExtentX"
+								}
+							]
+						},
+						{
+							"index": 33,
+							"pin_id": "CEB40A1341A9956D78A7AC8DF3243B1A",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 34,
+							"pin_id": "FB005E6F4E30C2A002FDBAA39DD0F692",
+							"name": "User.BoxHalfExtentY",
+							"friendly_name": "User.BoxHalfExtentY",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "2479D2224282EE7EEEBEACB028EA8576",
+									"pin_name": "BoxHalfExtentY"
+								}
+							]
+						},
+						{
+							"index": 35,
+							"pin_id": "B65617D34F2A226BFB84A78EEAAC285F",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 36,
+							"pin_id": "312D22F540BA88A56C8DE59CD9F37888",
+							"name": "User.HeroFormationScale",
+							"friendly_name": "User.HeroFormationScale",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "590C63F14881A41DD40605950783ABB4",
+									"pin_name": "HeroFormationScale"
+								}
+							]
+						},
+						{
+							"index": 37,
+							"pin_id": "7144DC894F6CED43E2AC1383A02E346D",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 38,
+							"pin_id": "6F7F72C54C899DB0156EEA94BC30A71C",
+							"name": "User.GroundDepthWave",
+							"friendly_name": "User.GroundDepthWave",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "57D8F5D0485EA452E7CB9C8EE9FB41F7",
+									"pin_name": "GroundDepthWave"
+								}
+							]
+						},
+						{
+							"index": 39,
+							"pin_id": "CCFB35D147BC39A835BF67BD1CFCAB45",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 40,
+							"pin_id": "CA9F1BD34727D85D477275854BFE2C0F",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						},
+						{
+							"index": 41,
+							"pin_id": "1D89D820420F487890A2539CD5D5F092",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						}
+					]
+				},
+				{
+					"index": 3,
+					"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+					"class": "NiagaraNodeParameterMapSet",
+					"title": "Map Set",
+					"editor_x": 64,
+					"editor_y": -96,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"pin_count": 11,
+					"returned_pin_count": 11,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "F3921B7A4404E1D75DA04A861CA45D7E",
+							"name": "Source",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+									"pin_id": "34D05B1C45BB4050FF95298311BA0501",
+									"pin_name": "Input"
+								}
+							]
+						},
+						{
+							"index": 1,
+							"pin_id": "93589F764AAAC02BADCB47A77EC614B8",
+							"name": "Dest",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+									"pin_id": "56EE0A53416C847EB072009C7845031E",
+									"pin_name": "OutputMap"
+								}
+							]
+						},
+						{
+							"index": 2,
+							"pin_id": "048C24054C6346E0666245AAA941A0FA",
+							"name": "Particles.Position",
+							"friendly_name": "Particles.Position",
+							"direction": "input",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "E87297C342AD82CD2B3D99AC91C136C5",
+									"pin_name": "OutPos"
+								}
+							]
+						},
+						{
+							"index": 3,
+							"pin_id": "96B7BF3D4C29A2A64A4E919B14AF384B",
+							"name": "Particles.Previous.Position",
+							"friendly_name": "Particles.Previous.Position",
+							"direction": "input",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "4A9A9BB84E9421C7A0383588D3585674",
+									"pin_name": "OutPrevPos"
+								}
+							]
+						},
+						{
+							"index": 4,
+							"pin_id": "EAC66A2A4DA0536F9CF1A6B04983547C",
+							"name": "Particles.Velocity",
+							"friendly_name": "Particles.Velocity",
+							"direction": "input",
+							"niagara_type": "Vector3f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "B249543043DA8FB750DCD99DC4E79E3B",
+									"pin_name": "OutVel"
+								}
+							]
+						},
+						{
+							"index": 5,
+							"pin_id": "46A1D3B14839223889420FA0E6C47D2F",
+							"name": "Particles.SpawnUV",
+							"friendly_name": "Particles.SpawnUV",
+							"direction": "input",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "836BF36B467B9A4A79376282F77DDA35",
+									"pin_name": "OutSpawnUV"
+								}
+							]
+						},
+						{
+							"index": 6,
+							"pin_id": "C4764FE845A53F521BD4D18E2AB909CB",
+							"name": "SampleTexture.UV",
+							"friendly_name": "SampleTexture.UV",
+							"direction": "input",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "C3108AB64DC89FC26645AE8AD673B9E9",
+									"pin_name": "OutSampleUV"
+								}
+							]
+						},
+						{
+							"index": 7,
+							"pin_id": "220C960D4DB40CCBB7E0CE8BE0D050D6",
+							"name": "Particles.SpriteSize",
+							"friendly_name": "Particles.SpriteSize",
+							"direction": "input",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "EE17704A4AAB5ADF6A6D29A2E20DAB51",
+									"pin_name": "OutSpriteSize"
+								}
+							]
+						},
+						{
+							"index": 8,
+							"pin_id": "8B7B89484CFF3D7AE915E899CF164175",
+							"name": "Particles.P23VeilData",
+							"friendly_name": "Particles.P23VeilData",
+							"direction": "input",
+							"niagara_type": "Vector4f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "A0F323B440E84F8AA22A888525EF9CFE",
+									"pin_name": "OutVeilData"
+								}
+							]
+						},
+						{
+							"index": 9,
+							"pin_id": "06C007F44A0EAAE1F0A7B38AC13F164B",
+							"name": "DataInstance.Alive",
+							"friendly_name": "DataInstance.Alive",
+							"direction": "input",
+							"niagara_type": "NiagaraBool",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+									"pin_id": "83A522484447BC41378784B1A9E1148F",
+									"pin_name": "OutAlive"
+								}
+							]
+						},
+						{
+							"index": 10,
+							"pin_id": "68C72EEC491FE9EE3E2D19AFF5DF28BB",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						}
+					]
+				},
+				{
+					"index": 4,
+					"node_guid": "9279CF0D4EF1288E94CEECB3C6914E78",
+					"class": "NiagaraNodeCustomHlsl",
+					"title": "P23Curl Veil Update",
+					"editor_x": -192,
+					"editor_y": 180,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"function_name": "P23CurlVeilUpdate",
+					"custom_hlsl": "\n#define HASH3_UINT_FROM_F(FIN, H1, H2, H3) \\\n{ \\\n    uint _hu = asuint((FIN)) * 747796405u + 2891336453u; \\\n    _hu = ((_hu >> ((_hu >> 28u) + 4u)) ^ _hu) * 277803737u; \\\n    _hu ^= (_hu >> 22u); \\\n    H1 = (float)_hu * 2.3283064365386963e-10; \\\n    _hu = _hu * 747796405u + 2891336453u; \\\n    uint _w2 = ((_hu >> ((_hu >> 28u) + 4u)) ^ _hu) * 277803737u; \\\n    _w2 ^= (_w2 >> 22u); \\\n    H2 = (float)_w2 * 2.3283064365386963e-10; \\\n    _hu = _hu * 747796405u + 2891336453u; \\\n    uint _w3 = ((_hu >> ((_hu >> 28u) + 4u)) ^ _hu) * 277803737u; \\\n    _w3 ^= (_w3 >> 22u); \\\n    H3 = (float)_w3 * 2.3283064365386963e-10; \\\n}\n\n#define SNOISE3_GRAD(PIN, OUT_VAL, OUT_GRAD) \\\n{ \\\n    float3 _v = (PIN); \\\n    const float2 _C = float2(1.0 / 6.0, 1.0 / 3.0); \\\n    float3 _i  = floor(_v + dot(_v, _C.yyy)); \\\n    float3 _x0 = _v - _i + dot(_i, _C.xxx); \\\n    float3 _g  = step(_x0.yzx, _x0.xyz); \\\n    float3 _l  = 1.0 - _g; \\\n    float3 _i1 = min(_g.xyz, _l.zxy); \\\n    float3 _i2 = max(_g.xyz, _l.zxy); \\\n    float3 _x1 = _x0 - _i1 + _C.xxx; \\\n    float3 _x2 = _x0 - _i2 + _C.yyy; \\\n    float3 _x3 = _x0 - 0.5; \\\n    float3 _im = _i - floor(_i * (1.0 / 289.0)) * 289.0; \\\n    float4 _pz = _im.z + float4(0.0, _i1.z, _i2.z, 1.0); \\\n    _pz = (_pz * 34.0 + 1.0) * _pz; _pz = _pz - floor(_pz * (1.0 / 289.0)) * 289.0; \\\n    float4 _py = _pz + _im.y + float4(0.0, _i1.y, _i2.y, 1.0); \\\n    _py = (_py * 34.0 + 1.0) * _py; _py = _py - floor(_py * (1.0 / 289.0)) * 289.0; \\\n    float4 _p  = _py + _im.x + float4(0.0, _i1.x, _i2.x, 1.0); \\\n    _p  = (_p  * 34.0 + 1.0) * _p;  _p  = _p  - floor(_p  * (1.0 / 289.0)) * 289.0; \\\n    float4 _j  = _p - 49.0 * floor(_p * (1.0 / 49.0)); \\\n    float4 _gx = floor(_j * (1.0 / 7.0)); \\\n    float4 _gy = floor(_j - 7.0 * _gx); \\\n    float4 _x_ = (_gx * 2.0 + 1.0) * (1.0 / 7.0) - 1.0; \\\n    float4 _y_ = (_gy * 2.0 + 1.0) * (1.0 / 7.0) - 1.0; \\\n    float4 _h  = 1.0 - abs(_x_) - abs(_y_); \\\n    float4 _b0 = float4(_x_.xy, _y_.xy); \\\n    float4 _b1 = float4(_x_.zw, _y_.zw); \\\n    float4 _s0 = floor(_b0) * 2.0 + 1.0; \\\n    float4 _s1 = floor(_b1) * 2.0 + 1.0; \\\n    float4 _sh = -step(_h, float4(0.0, 0.0, 0.0, 0.0)); \\\n    float4 _a0 = _b0.xzyw + _s0.xzyw * _sh.xxyy; \\\n    float4 _a1 = _b1.xzyw + _s1.xzyw * _sh.zzww; \\\n    float3 _p0 = float3(_a0.xy, _h.x); \\\n    float3 _p1 = float3(_a0.zw, _h.y); \\\n    float3 _p2 = float3(_a1.xy, _h.z); \\\n    float3 _p3 = float3(_a1.zw, _h.w); \\\n    float4 _norm = rsqrt(float4(dot(_p0, _p0), dot(_p1, _p1), dot(_p2, _p2), dot(_p3, _p3))); \\\n    _p0 *= _norm.x; _p1 *= _norm.y; _p2 *= _norm.z; _p3 *= _norm.w; \\\n    float4 _m  = max(0.6 - float4(dot(_x0, _x0), dot(_x1, _x1), dot(_x2, _x2), dot(_x3, _x3)), 0.0); \\\n    float4 _m2 = _m * _m; \\\n    float4 _m3 = _m2 * _m; \\\n    float4 _m4 = _m2 * _m2; \\\n    float4 _px = float4(dot(_p0, _x0), dot(_p1, _x1), dot(_p2, _x2), dot(_p3, _x3)); \\\n    OUT_VAL = 42.0 * dot(_m4, _px); \\\n    float4 _temp = -8.0 * _m3 * _px; \\\n    OUT_GRAD = 42.0 * (_m4.x * _p0 + _m4.y * _p1 + _m4.z * _p2 + _m4.w * _p3 \\\n                     + _temp.x * _x0 + _temp.y * _x1 + _temp.z * _x2 + _temp.w * _x3); \\\n}\n\n#define CURL2_SIMPLEX(QX, QY, TZ, OUT_C2) \\\n{ \\\n    float _vn; float3 _gn; \\\n    SNOISE3_GRAD(float3((QX), (QY), (TZ)), _vn, _gn); \\\n    OUT_C2 = float2(_gn.y, -_gn.x); \\\n}\n\n#define CURL3_ANISO(PIN, AZ, BXY, OUT_CURL) \\\n{ \\\n    float _v1, _v2, _v3; float3 _g1, _g2, _g3; float3 _cp = (PIN); \\\n    SNOISE3_GRAD(_cp, _v1, _g1); \\\n    SNOISE3_GRAD(_cp + float3(31.4159, -47.9213, 12.8371), _v2, _g2); \\\n    SNOISE3_GRAD(_cp + float3(-23.1731, -11.4289, -18.5317), _v3, _g3); \\\n    OUT_CURL = float3((BXY) * _g3.y - (AZ) * _g2.z, (AZ) * _g1.z - (BXY) * _g3.x, (AZ) * (_g2.x - _g1.y)); \\\n}\n\n#define CURL3_2POT(PIN, AZ, BXY, OUT_CURL) \\\n{ \\\n    float _v1, _v2; float3 _g1, _g2; float3 _cp = (PIN); \\\n    SNOISE3_GRAD(_cp, _v1, _g1); \\\n    SNOISE3_GRAD(_cp + float3(19.731, -37.193, 23.417), _v2, _g2); \\\n    OUT_CURL = float3((BXY) * _g2.y + (AZ) * _g1.z, (AZ) * _g1.z - (BXY) * _g2.x, -(AZ) * (_g1.x + _g1.y)); \\\n}\n\n// Smooth 0.00%-folding broad Suminagashi Color Warp (3.20/0.35 @ 148/76cm, tap=40cm + wandering orbital meander 0.42*orb @ ot=72cm)\n#define EVAL_P25N_COLOR_WARP(_QX, _QY, _QZREL, _QT, _QISSER, _HX, _HY, ev_D, ev_qa, ev_uv) \\\n{ \\\n    float _wpx = clamp((_QX), -((_HX) - 1.0), (_HX) - 1.0); \\\n    float _wpy = clamp((_QY), -((_HY) - 1.0), (_HY) - 1.0); \\\n    float _wdw = min((_HX) - abs(_wpx), (_HY) - abs(_wpy)); \\\n    float _wwtap = smoothstep(0.0, 40.0, _wdw - 1.5); \\\n    float _otap  = smoothstep(0.0, 72.0, _wdw - 1.5); \\\n    float2 _orb  = float2(28.0 * sin(0.17 * (_QT)), 26.0 * cos(0.14 * (_QT) - 0.5)); \\\n    float2 _vd1, _vd2; \\\n    CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 148.0 - 11.2, (_wpy - 0.50 * _orb.y) / 148.0 + 5.7, 0.165 * (_QT) + 1.7, _vd1); \\\n    CURL2_SIMPLEX((_wpx - 0.50 * _orb.x) / 76.0  + 4.9,  (_wpy - 0.50 * _orb.y) / 76.0  - 8.3, 0.245 * (_QT) + 5.1, _vd2); \\\n    ev_D = (_vd1 * 1.90 + _vd2 * 0.20) * _wwtap + (0.22 * _otap) * _orb; \\\n    float _wzstr = clamp((_QZREL), 0.0, 30.0); \\\n    float _wwstr = (1.0 - smoothstep(1.5, 7.0, _wdw)) * (1.0 - smoothstep(24.0, 34.0, (_QZREL))) * (_QISSER); \\\n    float _wsdx  = ((_wzstr - 11.0) * 0.55 + 2.4 * sin(_wzstr * 0.22 + _wpy * 0.028)) * _wwstr; \\\n    float _wsdy  = ((_wzstr - 11.0) * 0.45 + 2.4 * cos(_wzstr * 0.20 - _wpx * 0.028)) * _wwstr; \\\n    ev_qa = float2(_wpx + _wsdx, _wpy + _wsdy) - ev_D * (_QISSER); \\\n    ev_uv = clamp((ev_qa + float2(_HX, _HY)) / float2(2.0 * (_HX), 2.0 * (_HY)), float2(0.015, 0.015), float2(0.985, 0.985)); \\\n}\n\n// Smooth 0.00%-folding geometric warp (2.40/0.22 @ 132/68cm, tap=36cm)\n#define EVAL_P25N_GEO_WARP(_QX, _QY, _QT, _HX, _HY, ev_D_geo, ev_qa_geo) \\\n{ \\\n    float _wpx = clamp((_QX), -((_HX) - 1.0), (_HX) - 1.0); \\\n    float _wpy = clamp((_QY), -((_HY) - 1.0), (_HY) - 1.0); \\\n    float _wdw = min((_HX) - abs(_wpx), (_HY) - abs(_wpy)); \\\n    float _wwtap = smoothstep(0.0, 36.0, _wdw - 1.5); \\\n    float2 _vdg1, _vdg2; \\\n    CURL2_SIMPLEX(_wpx / 132.0 - 11.2, _wpy / 132.0 + 5.7, 0.185 * (_QT) + 1.7, _vdg1); \\\n    CURL2_SIMPLEX(_wpx / 68.0  + 4.9,  _wpy / 68.0  - 8.3, 0.260 * (_QT) + 5.1, _vdg2); \\\n    ev_D_geo = (_vdg1 * 2.40 + _vdg2 * 0.22) * _wwtap; \\\n    ev_qa_geo = float2(_wpx, _wpy) - ev_D_geo; \\\n}\n\n// Moving Hero Spotlight W_hero(x, y, t) -> makes 1 formation ~1.6x larger while keeping companions compact\n#define EVAL_P25N_HERO_SPOT(_QA_GEO, _QT, _HX, _HY, _HSCALE, out_wHero) \\\n{ \\\n    float2 _hctr = float2(0.38 * (_HX) * sin(0.11 * (_QT) + 0.5), 0.38 * (_HY) * cos(0.09 * (_QT) - 0.7)); \\\n    float2 _hd = (_QA_GEO) - _hctr; \\\n    out_wHero = exp(-0.5 * dot(_hd, _hd) / (52.0 * 52.0)) * max((_HSCALE), 0.0); \\\n}\n\n// Broad traveling & rotating macro ridge field (148cm + 230cm) with orbital + curl meander\n#define EVAL_P25N_RIDGE_FIELD(_QA_GEO, _QT, out_phi, out_gmag, out_nDir, out_tDir, out_act, out_spire) \\\n{ \\\n    float2 _r_orb = float2(38.0 * sin(0.165 * (_QT) + 0.3), 36.0 * cos(0.135 * (_QT) - 0.6)); \\\n    float2 _r_meand; \\\n    CURL2_SIMPLEX((_QA_GEO).x / 195.0 + 3.1, (_QA_GEO).y / 195.0 - 4.7, 0.115 * (_QT), _r_meand); \\\n    float2 _rq = (_QA_GEO) - _r_orb - _r_meand * 18.0; \\\n    float _rf1 = 0.0, _rf2 = 0.0; float3 _grf1 = float3(0.0, 0.0, 0.0), _grf2 = float3(0.0, 0.0, 0.0); \\\n    SNOISE3_GRAD(float3(_rq.x / 148.0, _rq.y / 148.0, 0.105 * (_QT)), _rf1, _grf1); \\\n    SNOISE3_GRAD(float3(_rq.x / 230.0 + 5.3, _rq.y / 230.0 - 3.7, 0.075 * (_QT) + 2.1), _rf2, _grf2); \\\n    out_phi = _rf1 + 0.36 * _rf2; \\\n    float2 _gphi = _grf1.xy / 148.0 + (0.36 / 230.0) * _grf2.xy; \\\n    out_gmag = max(length(_gphi), 0.0045); \\\n    out_nDir = _gphi / out_gmag; \\\n    out_tDir = float2(-out_nDir.y, out_nDir.x); \\\n    float _na = 0.0; float3 _gna = float3(0.0, 0.0, 0.0); \\\n    SNOISE3_GRAD(float3(_rq.x / 160.0 - 7.1, _rq.y / 160.0 + 9.4, 0.125 * (_QT) + 4.3), _na, _gna); \\\n    out_act = _na; \\\n    out_spire = smoothstep(0.32, 0.76, 0.5 + 0.5 * _na); \\\n}\n\n// 2 broad non-crossing S-fold level sets (-0.16, +0.38; 68/32%), wider mound support (14.5cm), tight rootSync (5.4cm)\n#define EVAL_P25N_BANDS(_QA_GEO, _PX, _PY, _QT, _HX, _HY, out_s0, out_s1, out_s2, out_nDir, out_tDir, out_act, out_spire, out_wRim, out_bandAll, out_moundAll, out_rootSync) \\\n{ \\\n    float _b_phi, _b_gmag; \\\n    EVAL_P25N_RIDGE_FIELD((_QA_GEO), (_QT), _b_phi, _b_gmag, out_nDir, out_tDir, out_act, out_spire); \\\n    out_s0 = (_b_phi + 0.16) / _b_gmag; \\\n    out_s1 = (_b_phi - 0.38) / _b_gmag; \\\n    out_s2 = out_s1; \\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\n    out_wRim = smoothstep(2.0, 22.0, _dw); \\\n    float _b0 = exp(-0.5 * (out_s0 * out_s0) / (2.8 * 2.8)) * out_wRim; \\\n    float _b1 = exp(-0.5 * (out_s1 * out_s1) / (2.6 * 2.6)) * out_wRim; \\\n    out_bandAll = max(_b0, 0.90 * _b1); \\\n    float _m0 = exp(-0.5 * (out_s0 * out_s0) / (23.0 * 23.0)) * out_wRim; \\\n    float _m1 = exp(-0.5 * (out_s1 * out_s1) / (13.5 * 13.5)) * out_wRim; \\\n    out_moundAll = max(_m0, 0.90 * _m1); \\\n    float _sy0 = exp(-0.5 * (out_s0 * out_s0) / (8.5 * 8.5)) * out_wRim; \\\n    float _sy1 = exp(-0.5 * (out_s1 * out_s1) / (8.5 * 8.5)) * out_wRim; \\\n    out_rootSync = max(_sy0, _sy1); \\\n}\n\n// Higher Volumetric Wave Pedestal H_target (7.0..34.5cm rising solidly into the belly of every wave!)\n#define EVAL_P25N_GROUND_HTARGET(_PX, _PY, _QT, _HX, _HY, _moundAll, _wHero, _gDepthWave, out_Htarget) \\\n{ \\\n    float _nb1, _nb2; float3 _gnb1, _gnb2; \\\n    SNOISE3_GRAD(float3((_PX) / 86.0 + 17.3, (_PY) / 86.0 - 9.1,  0.240 * (_QT)),       _nb1, _gnb1); \\\n    SNOISE3_GRAD(float3((_PX) / 38.0 - 8.4,  (_PY) / 38.0 + 13.7, 0.360 * (_QT) + 2.5), _nb2, _gnb2); \\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\n    float _w_edge = smoothstep(1.0, 14.0, _dw); \\\n    float _dune_macro  = (22.0 * _nb1 + 6.4 * _nb2) * max((_gDepthWave), 0.0); \\\n    float _mound_swell = (16.5 + 4.5 * (_wHero)) * ((_moundAll) - 0.28); \\\n    out_Htarget = clamp(17.50 + (_dune_macro + _mound_swell) * _w_edge, 7.0, 34.5); \\\n}\n\n// Gentle incompressible mound convergence (<= 4.6 cm/s, sigma 18cm)\n#define EVAL_P25N_GENTLE_FEED(_PX, _PY, _HX, _HY, _s0, _s1, _s2, _nDir, _wRim, out_vfeed) \\\n{ \\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\n    float _w_keep = smoothstep(12.0, 34.0, _dw) * (_wRim); \\\n    float2 _vf0 = (-(_nDir)) * (4.4 * _w_keep * clamp((_s0) / 16.0, -1.0, 1.0) * exp(-0.5 * ((_s0) * (_s0)) / (18.0 * 18.0))); \\\n    float2 _vf1 = (-(_nDir)) * (4.0 * _w_keep * clamp((_s1) / 16.0, -1.0, 1.0) * exp(-0.5 * ((_s1) * (_s1)) / (18.0 * 18.0))); \\\n    float2 _vf_raw = _vf0 + _vf1; \\\n    float _vfm = length(_vf_raw); \\\n    out_vfeed = _vf_raw * (4.6 * tanh(_vfm / 4.6) / max(_vfm, 1e-4)); \\\n}\n\n// Purely divergence-free ground swirl boosted (17.80/5.20 @ 82/38cm, tanh <= 33.5 cm/s) + C1 two-way wall brake\n#define EVAL_P25N_SWIRL_AND_VG(_PX, _PY, _QT, _HX, _HY, _vfeed, out_vg) \\\n{ \\\n    float2 _vc1, _vc2; \\\n    CURL2_SIMPLEX((_PX) / 76.0,        (_PY) / 76.0,        0.220 * (_QT),       _vc1); \\\n    CURL2_SIMPLEX((_PX) / 46.0 + 7.3,  (_PY) / 46.0 - 4.1,  0.355 * (_QT) + 3.3, _vc2); \\\n    float _dw = min((_HX) - abs(_PX), (_HY) - abs(_PY)); \\\n    float _w_swirl_rim = 1.0 - 0.42 * (1.0 - smoothstep(2.5, 16.0, _dw)); \\\n    float _sw_ramp = smoothstep(0.0, 0.85, (_QT)); \\\n    float2 _vsw = (_vc1 * 17.80 + _vc2 * 5.20) * _w_swirl_rim * _sw_ramp; \\\n    float _vsm  = length(_vsw); \\\n    _vsw *= (33.5 * tanh(_vsm / 33.5) / max(_vsm, 1e-4)); \\\n    out_vg = _vsw + (_vfeed); \\\n    float _wox_out = smoothstep((_HX) - 9.5, (_HX) - 2.0, abs(_PX)); \\\n    float _woy_out = smoothstep((_HY) - 9.5, (_HY) - 2.0, abs(_PY)); \\\n    float _wox_in  = smoothstep((_HX) - 14.0, (_HX) - 2.5, abs(_PX)); \\\n    float _woy_in  = smoothstep((_HY) - 14.0, (_HY) - 2.5, abs(_PY)); \\\n    float _dirx = smoothstep(-0.5, 0.5, (_PX) * out_vg.x); \\\n    float _diry = smoothstep(-0.5, 0.5, (_PY) * out_vg.y); \\\n    out_vg.x *= lerp(1.0 - 0.65 * _wox_in, 1.0 - _wox_out, _dirx); \\\n    out_vg.y *= lerp(1.0 - 0.65 * _woy_in, 1.0 - _woy_out, _diry); \\\n    float _sx_c1 = (_PX) * rsqrt((_PX) * (_PX) + 1.0); \\\n    float _sy_c1 = (_PY) * rsqrt((_PY) * (_PY) + 1.0); \\\n    out_vg.x += _sx_c1 * (1.20 * smoothstep((_HX) - 16.0, (_HX) - 7.0, abs(_PX)) * (1.0 - smoothstep((_HX) - 5.0, (_HX) - 2.0, abs(_PX)))); \\\n    out_vg.y += _sy_c1 * (1.20 * smoothstep((_HY) - 16.0, (_HY) - 7.0, abs(_PY)) * (1.0 - smoothstep((_HY) - 5.0, (_HY) - 2.0, abs(_PY)))); \\\n}\n\n// Emitter 2 CurlVeilUpdate (Phase 25N — 68% sweeping outer curling mantle + 32% volumetric leeward under-buttress closing Side View tunnels, shared sweeping lateral/tangential glide 0.55*ev_vg + tDir*4.2*act, subducting crest dissolve w_die holding >=90% bead size over first 62% of fade window, dynamic Hx/Hy 4-edge cone cushion)\nfloat dt = clamp(DeltaTime, 0.0, 0.0333333);\nfloat t = SystemAge;\nfloat Hx = max(BoxHalfExtentX, 40.0);\nfloat Hy = max(BoxHalfExtentY, 40.0);\nfloat is_serenity = saturate((ColorMode - 1.5) * 2.0);\nfloat startup_ramp = smoothstep(0.0, 0.85, t);\n\nfloat life = max(LifetimeIn, 0.1);\nfloat nAge = saturate(AgeIn / life);\n\nfloat3 loc = PosIn - OwnerPos;\nfloat px = loc.x;\nfloat py = loc.y;\nfloat z_rel = max(loc.z - FloorZ, 0.0);\nfloat zr = max(z_rel - 17.50, 0.0);\n\nfloat die_start   = clamp(VeilDataIn.x, 0.40, 0.88);\nfloat h_sz        = VeilDataIn.y;\nfloat role_branch = VeilDataIn.z;\nint   role_packed = (int)floor(role_branch + 1e-4);\nint   role_i      = role_packed - 2 * (role_packed / 2);\nbool  is_butt     = (role_packed >= 2);\nfloat is_tall     = clamp(frac(role_branch), 0.0, 1.0);\nfloat u_b         = is_butt ? saturate((is_tall - 0.05) / 0.35) : 1.0;\nfloat max_zr      = VeilDataIn.w;\n\nfloat _pxc = clamp(px, -(Hx - 1.0), Hx - 1.0);\nfloat _pyc = clamp(py, -(Hy - 1.0), Hy - 1.0);\n\nfloat2 ev_D_geo, qa_geo_full;\nEVAL_P25N_GEO_WARP(_pxc, _pyc, t, Hx, Hy, ev_D_geo, qa_geo_full);\nfloat2 qa_geo = float2(_pxc, _pyc) - ev_D_geo * (1.0 - smoothstep(26.0, 56.0, zr));\n\nfloat w_hero;\nEVAL_P25N_HERO_SPOT(qa_geo, t, Hx, Hy, HeroFormationScale, w_hero);\nfloat w_h = smoothstep(0.24, 0.72, w_hero);\n\nfloat s0, s1, s2, act_r, spire_r, w_rim, band_all, mound_all, root_sync;\nfloat2 nDir, tDir;\nEVAL_P25N_BANDS(qa_geo, _pxc, _pyc, t, Hx, Hy, s0, s1, s2, nDir, tDir, act_r, spire_r, w_rim, band_all, mound_all, root_sync);\nfloat s_act = (role_i == 0) ? s0 : s1;\n\n// Evaluate ground swirl field for shared sweeping lateral & tangential glide so curls ride the traveling S-fold!\nfloat2 v_feed_u, ev_vg_u;\nEVAL_P25N_GENTLE_FEED(_pxc, _pyc, Hx, Hy, s0, s1, s2, nDir, w_rim, v_feed_u);\nEVAL_P25N_SWIRL_AND_VG(_pxc, _pyc, t, Hx, Hy, v_feed_u, ev_vg_u);\n\n// Moderate graceful overhang (<= 9-10cm lip) + sheet cohesion aligned to mantle (s=0) or leeward buttress column (s=0.5..6.8)\nfloat s_ln, c_ln; sincos(0.18 * act_r, s_ln, c_ln);\nfloat2 lean_dir = float2(c_ln * nDir.x - s_ln * nDir.y, s_ln * nDir.x + c_ln * nDir.y);\nfloat butt_lean_fac = is_butt ? lerp(0.25, 0.85, u_b) : 1.0;\nfloat2 v_lean = lean_dir * ((1.8 + 1.4 * w_h) * butt_lean_fac * smoothstep(2.0, 18.0, zr) * (1.0 - 0.55 * smoothstep(38.0, 86.0, zr)));\nfloat s_col_tgt = is_butt ? lerp(0.22, 13.5, pow(1.0 - u_b, 1.15)) : 0.0;\nfloat s_col_err = s_act - s_col_tgt;\nfloat w_root_col = (1.0 - 0.62 * smoothstep(16.0, 50.0, zr)) * (1.0 - smoothstep(46.0, 62.0, zr)) * exp(-0.5 * (s_col_err * s_col_err) / (11.5 * 11.5));\nfloat2 v_collar = (-nDir) * (clamp(s_col_err, -4.5, 4.5) * 0.82 * w_root_col);\n\n// Arched spire ceiling (NEVER flat-topped!) + leeward under-buttress rising solidly to 0.32..0.72 * h_local_ceil\nfloat sp_arch = pow(saturate(spire_r), 1.30);\nfloat h_local_ceil = lerp(14.0 + 40.0 * sp_arch, 48.0 + 42.0 * sp_arch, w_h);\nfloat h_ceil_taper = 1.0 - 0.52 * smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr);\nfloat age_arch = 1.0 - 0.52 * smoothstep(0.36, 0.86, nAge);\nfloat uz_mantle = (10.5 + 15.0 * w_h) * (0.60 + 0.40 * spire_r) * age_arch * h_ceil_taper;\n\nfloat h_butt_ceil = lerp(0.34, 0.94, pow(u_b, 0.72)) * h_local_ceil;\nfloat b_taper = 1.0 - 0.92 * smoothstep(h_butt_ceil - 9.0, h_butt_ceil + 2.0, zr);\nfloat butt_ret_arc = 1.0 - 2.15 * smoothstep(0.42, 0.78, nAge);\nfloat uz_butt_up = (10.8 + 8.5 * w_h) * (0.62 + 0.38 * u_b) * b_taper;\nfloat uz_butt_dn = -7.8 - 2.4 * smoothstep(0.62, 0.92, nAge);\nfloat uz_butt = lerp(uz_butt_dn, uz_butt_up, smoothstep(-0.15, 0.22, butt_ret_arc));\nfloat wL = is_butt ? uz_butt : uz_mantle;\n\n// Bounded-strain 2-octave anisotropic 3D Curl (cohesive velvety curtains)\nfloat3 c1, c2;\nCURL3_ANISO(float3(px, py, zr - 5.2 * t) / 225.0 + float3(0.0, 0.0, 0.088 * t), 0.38, 1.24, c1);\nCURL3_2POT (float3(px, py, zr - 7.0 * t) / 114.0 + float3(5.2, 0.0, 0.148 * t), 0.34, 1.12, c2);\nfloat curl_boost = 1.0 + 0.26 * w_h;\nfloat3 v_curl_raw = (c1 * 2.45 + c2 * 0.46) * curl_boost;\nfloat  c_spd = length(v_curl_raw);\nfloat3 v_curl = v_curl_raw * (6.2 * tanh(c_spd / 6.2) / max(c_spd, 1e-4)) * startup_ramp;\nv_curl.z *= (is_butt ? b_taper : lerp(1.0, 0.48, smoothstep(h_local_ceil - 16.0, h_local_ceil + 4.0, zr)));\n\n// Shared sweeping lateral & tangential glide (0.55*ev_vg + tDir*4.2*act_r)\nfloat glide_w = smoothstep(0.0, 0.85, t) * lerp(1.0, 0.52, smoothstep(46.0, 86.0, zr));\nfloat2 v_glide = (0.44 * ev_vg_u + tDir * (3.4 * act_r)) * glide_w;\n\nfloat aC = lerp(0.24, 0.85, smoothstep(2.5, 16.0, zr));\nfloat stretch_comp = is_butt ? 1.0 : (1.0 + 0.18 * smoothstep(0.18, 0.65, nAge));\nfloat3 u = float3(v_lean.x + v_collar.x + v_glide.x, v_lean.y + v_collar.y + v_glide.y, wL * stretch_comp) + aC * v_curl;\n\n// Prevent active rising mantle from collapsing into high bulbs (0.0% active core high bulb return!)\nfloat pull_guard = is_butt ? 0.0 : smoothstep(0.50, 0.72, is_tall);\nu.z = lerp(u.z, clamp(u.z, 0.7 * h_ceil_taper, max(h_local_ceil - zr + 4.0, 1.5) * 1.15), pull_guard);\nfloat hi_guard = is_butt ? 0.0 : smoothstep(34.0, 42.0, zr);\nu.z = lerp(u.z, max(u.z, 0.5 * h_ceil_taper), hi_guard);\n\n// Seamless 1-continuum velocity handoff directly off the undulating 34.5cm wave pedestal H_target\nfloat end_taper_r = smoothstep(0.16, 0.42, spire_r);\nif (z_rel < 38.0 && nAge < 0.48)\n{\n    float ev_Htarget;\n    EVAL_P25N_GROUND_HTARGET(_pxc, _pyc, t, Hx, Hy, mound_all, w_hero, GroundDepthWave, ev_Htarget);\n    float beta = smoothstep(-0.5, 6.5, z_rel - ev_Htarget);\n    float uz_apron = (lerp(7.2 + 4.0 * u_b, 11.2 + 10.2 * w_h, is_butt ? 0.0 : 1.0) + 3.0 * band_all) * end_taper_r;\n    float w_launch = 1.0 - smoothstep(0.32, 0.46, nAge);\n    u = lerp(u, lerp(float3(ev_vg_u.x, ev_vg_u.y, uz_apron), u, beta), w_launch);\n}\n\nfloat g_h1, g_h2, g_h3;\nHASH3_UINT_FROM_F(PhaseLifeIn, g_h1, g_h2, g_h3);\n\n// Upgrade 4: Cohesive subducting crest dissolve — fold & descend onto the colored sand slope / under-buttress!\nfloat u_die  = saturate((nAge - die_start) / max(1.0 - die_start, 0.05));\nfloat u_fade = smoothstep(0.0, 1.0, u_die);\nif (u_die > 0.001)\n{\n    float sub_pow = pow(max(u_fade, 1e-6), 1.25);\n    u *= (1.0 - 0.26 * u_fade);\n    u.z -= (7.8 + 3.6 * w_h) * sub_pow;\n    u.xy += (-nDir) * (1.8 * u_fade);\n}\n\n// Perspective-compensated 4-edge cone cushion (supports 1:1, 3:4, any Hx/Hy)\nfloat zr_cl = clamp(zr, 0.0, 96.0);\nfloat lim_x = max(Hx - 8.0 - 0.38 * zr_cl, 20.0);\nfloat lim_y = max(Hy - 8.0 - 0.38 * zr_cl, 20.0);\nfloat wx_u = smoothstep(lim_x - 16.0, lim_x, abs(px));\nfloat wy_u = smoothstep(lim_y - 16.0, lim_y, abs(py));\nfloat out_ux = smoothstep(-0.5, 0.5, px * u.x);\nfloat out_uy = smoothstep(-0.5, 0.5, py * u.y);\nu.x *= (1.0 - lerp(0.25, 0.94, out_ux) * wx_u);\nu.y *= (1.0 - lerp(0.25, 0.94, out_uy) * wy_u);\n\nfloat3 vel_new = lerp(VelIn, u, 1.0 - exp(-7.8 * dt));\nfloat out_vx = smoothstep(-0.5, 0.5, px * vel_new.x);\nfloat out_vy = smoothstep(-0.5, 0.5, py * vel_new.y);\nvel_new.x *= pow(max(1.0 - lerp(0.18, 0.72, out_vx) * wx_u, 0.02), dt * 60.0);\nvel_new.y *= pow(max(1.0 - lerp(0.18, 0.72, out_vy) * wy_u, 0.02), dt * 60.0);\n\nfloat3 pos_new = PosIn + vel_new * dt;\nfloat3 loc_new = pos_new - OwnerPos;\nfloat z_rel_new = max(loc_new.z - FloorZ, 0.0);\nfloat zr_new = max(z_rel_new - 17.50, 0.0);\nfloat max_zr_new = max(max_zr, zr_new);\n\nfloat zr_ncl = clamp(zr_new, 0.0, 96.0);\nfloat lim_sup_x = max(Hx - 5.0 - 0.36 * zr_ncl, 22.0);\nfloat lim_sup_y = max(Hy - 5.0 - 0.36 * zr_ncl, 22.0);\nfloat2 p4 = float2(abs(loc_new.x) / lim_sup_x, abs(loc_new.y) / lim_sup_y);\nfloat r_norm = pow(p4.x * p4.x * p4.x * p4.x + p4.y * p4.y * p4.y * p4.y + 1e-8, 0.25);\nfloat rim_feather  = 1.0 - smoothstep(0.84, 1.00, r_norm);\nfloat ceil_feather = 1.0 - smoothstep(86.0, 96.0, zr_new);\n\n// Softly nest descending buttress & dying mantle tips into local H_target + 2.5cm!\nfloat H_nest = 17.50;\nif (z_rel_new < 38.0)\n{\n    EVAL_P25N_GROUND_HTARGET(clamp(loc_new.x, -(Hx - 1.0), Hx - 1.0), clamp(loc_new.y, -(Hy - 1.0), Hy - 1.0), t, Hx, Hy, mound_all, w_hero, GroundDepthWave, H_nest);\n}\nfloat w_ret_f = smoothstep(-0.2, -1.2, vel_new.z) * smoothstep(0.38, 0.48, nAge);\nfloat return_feather = lerp(1.0, smoothstep(H_nest - 2.0, H_nest + 2.5, z_rel_new), w_ret_f);\nfloat root_emerge = smoothstep(5.5, 10.5, z_rel_new);\n\n// Hold bead diameter >= 90% full size across first 62% of fade window (1 - u_die^4.8) -> ZERO polka-dot gaps!\nfloat w_in  = smoothstep(0.0, 0.06, nAge);\nfloat w_die = pow(max(1.0 - pow(max(u_die, 1e-6), 4.8), 0.0), 1.15);\nfloat sz_var = lerp(0.95, 1.06, pow(max(h_sz, 1e-6), 1.25));\nfloat hero_dom = (role_i == 0) ? 1.0 : 0.80;\nfloat butt_sz = is_butt ? 1.04 : 1.00;\nfloat sz = GrainSize * lerp(1.20, 1.26, hero_dom) * butt_sz * sz_var * root_emerge * w_in * w_die * rim_feather * ceil_feather * return_feather * saturate(VeilScale);\n\nbool alive = AliveIn && (VeilDataIn.w < 500.0);\nfloat lim_kill_x = lim_sup_x + 1.5;\nfloat lim_kill_y = lim_sup_y + 1.5;\nif (!alive || abs(loc_new.x) > lim_kill_x || abs(loc_new.y) > lim_kill_y || zr_new > 97.5 || (w_ret_f > 0.5 && z_rel_new < (H_nest - 2.0)))\n{\n    alive = false;\n    sz = 0.0;\n    loc_new.xy = clamp(loc_new.xy, float2(-lim_kill_x, -lim_kill_y), float2(lim_kill_x, lim_kill_y));\n    pos_new = OwnerPos + loc_new;\n}\n\nfloat asp = lerp(0.95, 1.05, g_h2);\nfloat mgc_gate = smoothstep(0.001, 0.05, MineralGrainContrast) * is_serenity;\nfloat jit_amp = (g_h3 > 0.88) ? 0.0040 : 0.0013;\nfloat2 grain_uv_jit = (float2(g_h1, g_h2) - 0.5) * (2.0 * jit_amp * mgc_gate);\n\nOutPos = pos_new;\nOutPrevPos = PosIn;\nOutVel = vel_new;\nOutSpawnUV = UVIn;\nOutSampleUV = clamp(UVIn + grain_uv_jit, float2(0.004, 0.004), float2(0.996, 0.996));\nOutSpriteSize = float2(0.82 * sz * asp, 0.82 * sz / asp);\nOutVeilData = float4(die_start, h_sz, role_branch, max_zr_new);\nOutAlive = alive;\n\n#undef EVAL_P25N_SWIRL_AND_VG\n#undef EVAL_P25N_GENTLE_FEED\n#undef EVAL_P25N_GROUND_HTARGET\n#undef EVAL_P25N_BANDS\n#undef EVAL_P25N_RIDGE_FIELD\n#undef EVAL_P25N_HERO_SPOT\n#undef EVAL_P25N_GEO_WARP\n#undef EVAL_P25N_COLOR_WARP\n#undef CURL3_2POT\n#undef CURL3_ANISO\n#undef CURL2_SIMPLEX\n#undef SNOISE3_GRAD\n#undef HASH3_UINT_FROM_F\n",
+					"custom_hlsl_md5": "656f1589475ece718a12dbba461508e0",
+					"script_usage": "Function",
+					"pin_count": 30,
+					"returned_pin_count": 30,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "1B71911548B92558BA3E66BA3D96116C",
+							"name": "DeltaTime",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+									"pin_name": "Engine.DeltaTime"
+								}
+							]
+						},
+						{
+							"index": 1,
+							"pin_id": "9EB6BB4241A0F184B32043B7553525D1",
+							"name": "SystemAge",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "482EDEB04C141D79E0D62B93BD263A77",
+									"pin_name": "System.Age"
+								}
+							]
+						},
+						{
+							"index": 2,
+							"pin_id": "A91E928C4D1554FA7A709F9FA7B3F035",
+							"name": "OwnerPos",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "CE690496433F1A5DB1F868B4EBC2DBEC",
+									"pin_name": "Engine.Owner.Position"
+								}
+							]
+						},
+						{
+							"index": 3,
+							"pin_id": "1F55AD6F4B21BCC6DB74E5A27DCC4DC3",
+							"name": "PosIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "623C5B214FE151E68DC6DBBB9BCC0C9C",
+									"pin_name": "Particles.Position"
+								}
+							]
+						},
+						{
+							"index": 4,
+							"pin_id": "9E39F31346ABFE92C74E4AB948AFCFC8",
+							"name": "VelIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "Vector3f",
+							"default_value": "0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "0F32A4CB4C138C06DE778B966447B42D",
+									"pin_name": "Particles.Velocity"
+								}
+							]
+						},
+						{
+							"index": 5,
+							"pin_id": "23169F50401E046572CC06A89F71EB0A",
+							"name": "UVIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "Vector2f",
+							"default_value": "(X=0.000, Y=0.000)",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "7C52654847C21EE4B990AEA4F1EF337C",
+									"pin_name": "Particles.SpawnUV"
+								}
+							]
+						},
+						{
+							"index": 6,
+							"pin_id": "1C12EB0F4A45FEA8492CEDA06A958D44",
+							"name": "AgeIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "875DAEC243BB10D5DFE5FCB4E849D7CD",
+									"pin_name": "Particles.Age"
+								}
+							]
+						},
+						{
+							"index": 7,
+							"pin_id": "4226036A4C54C6603142F7894A39FFB5",
+							"name": "LifetimeIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "5D73ADD44992CE4957F22EBD7EF8C399",
+									"pin_name": "Particles.Lifetime"
+								}
+							]
+						},
+						{
+							"index": 8,
+							"pin_id": "56EBDED44BD50F2F7144499D1A91FCCD",
+							"name": "PhaseLifeIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "8ED0FB634C262DF3B7D82FB76A05A47D",
+									"pin_name": "Particles.PhaseLife"
+								}
+							]
+						},
+						{
+							"index": 9,
+							"pin_id": "003B25F64FC5EF8AD4D861998E1C4054",
+							"name": "VeilDataIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "Vector4f",
+							"default_value": "0.000,0.000,0.000,0.000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "4F0503D542E3FB8B80A70C9D039ED365",
+									"pin_name": "Particles.P23VeilData"
+								}
+							]
+						},
+						{
+							"index": 10,
+							"pin_id": "42F27FE741D98DB7E28FCAB6AD057AA1",
+							"name": "AliveIn",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraBool",
+							"default_value": "false",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "A5531E6A4CB500CA6C9E53B3E3A077FB",
+									"pin_name": "DataInstance.Alive"
+								}
+							]
+						},
+						{
+							"index": 11,
+							"pin_id": "A8FEE8834CCDC8A0FD1915B5D2DA45C2",
+							"name": "FloorZ",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "30E9C99A4AC88E4F7FA6E38C70FA87AC",
+									"pin_name": "User.FloorZ"
+								}
+							]
+						},
+						{
+							"index": 12,
+							"pin_id": "2B6726084ACF14E18321CD89E7F0F3C9",
+							"name": "ColorMode",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "CA5ACCB84973A9382900039FA8BF1F99",
+									"pin_name": "User.ColorMode"
+								}
+							]
+						},
+						{
+							"index": 13,
+							"pin_id": "8078187142E02C64E3E4E48FEF5D12FE",
+							"name": "VeilScale",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "198ACC594D4A2E44DB2F9B940EF87FF6",
+									"pin_name": "User.CurtainThinness"
+								}
+							]
+						},
+						{
+							"index": 14,
+							"pin_id": "AA9D45D6413F3D2B10EBE588B4531BFA",
+							"name": "MineralGrainContrast",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "5A32D05F494CC375C0D6948AA7935604",
+									"pin_name": "User.MineralGrainContrast"
+								}
+							]
+						},
+						{
+							"index": 15,
+							"pin_id": "9A4A90D34CF825FA600F2C836D0CAAB7",
+							"name": "GrainSize",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "4E5A38214387D9709C309E92E74E457C",
+									"pin_name": "User.GrainSize"
+								}
+							]
+						},
+						{
+							"index": 16,
+							"pin_id": "CEFD132041E3E6ED18DCEE91EBA3360B",
+							"name": "BoxHalfExtentX",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "915A21DC4EAD5302FCBF7ABC6D0F449C",
+									"pin_name": "User.BoxHalfExtentX"
+								}
+							]
+						},
+						{
+							"index": 17,
+							"pin_id": "2479D2224282EE7EEEBEACB028EA8576",
+							"name": "BoxHalfExtentY",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "FB005E6F4E30C2A002FDBAA39DD0F692",
+									"pin_name": "User.BoxHalfExtentY"
+								}
+							]
+						},
+						{
+							"index": 18,
+							"pin_id": "590C63F14881A41DD40605950783ABB4",
+							"name": "HeroFormationScale",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "312D22F540BA88A56C8DE59CD9F37888",
+									"pin_name": "User.HeroFormationScale"
+								}
+							]
+						},
+						{
+							"index": 19,
+							"pin_id": "57D8F5D0485EA452E7CB9C8EE9FB41F7",
+							"name": "GroundDepthWave",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "6F7F72C54C899DB0156EEA94BC30A71C",
+									"pin_name": "User.GroundDepthWave"
+								}
+							]
+						},
+						{
+							"index": 20,
+							"pin_id": "E87297C342AD82CD2B3D99AC91C136C5",
+							"name": "OutPos",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "048C24054C6346E0666245AAA941A0FA",
+									"pin_name": "Particles.Position"
+								}
+							]
+						},
+						{
+							"index": 21,
+							"pin_id": "4A9A9BB84E9421C7A0383588D3585674",
+							"name": "OutPrevPos",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "96B7BF3D4C29A2A64A4E919B14AF384B",
+									"pin_name": "Particles.Previous.Position"
+								}
+							]
+						},
+						{
+							"index": 22,
+							"pin_id": "B249543043DA8FB750DCD99DC4E79E3B",
+							"name": "OutVel",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "Vector3f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "EAC66A2A4DA0536F9CF1A6B04983547C",
+									"pin_name": "Particles.Velocity"
+								}
+							]
+						},
+						{
+							"index": 23,
+							"pin_id": "836BF36B467B9A4A79376282F77DDA35",
+							"name": "OutSpawnUV",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "46A1D3B14839223889420FA0E6C47D2F",
+									"pin_name": "Particles.SpawnUV"
+								}
+							]
+						},
+						{
+							"index": 24,
+							"pin_id": "C3108AB64DC89FC26645AE8AD673B9E9",
+							"name": "OutSampleUV",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "C4764FE845A53F521BD4D18E2AB909CB",
+									"pin_name": "SampleTexture.UV"
+								}
+							]
+						},
+						{
+							"index": 25,
+							"pin_id": "EE17704A4AAB5ADF6A6D29A2E20DAB51",
+							"name": "OutSpriteSize",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "220C960D4DB40CCBB7E0CE8BE0D050D6",
+									"pin_name": "Particles.SpriteSize"
+								}
+							]
+						},
+						{
+							"index": 26,
+							"pin_id": "A0F323B440E84F8AA22A888525EF9CFE",
+							"name": "OutVeilData",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "Vector4f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "8B7B89484CFF3D7AE915E899CF164175",
+									"pin_name": "Particles.P23VeilData"
+								}
+							]
+						},
+						{
+							"index": 27,
+							"pin_id": "83A522484447BC41378784B1A9E1148F",
+							"name": "OutAlive",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraBool",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "06C007F44A0EAAE1F0A7B38AC13F164B",
+									"pin_name": "DataInstance.Alive"
+								}
+							]
+						},
+						{
+							"index": 28,
+							"pin_id": "973354DD4141F36681844E843A331AC5",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						},
+						{
+							"index": 29,
+							"pin_id": "A9C7EAEC4EAFB7F8495430B05613CCFE",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						}
+					]
+				}
+			]
+		},
+		"isError": false
+	}
+}

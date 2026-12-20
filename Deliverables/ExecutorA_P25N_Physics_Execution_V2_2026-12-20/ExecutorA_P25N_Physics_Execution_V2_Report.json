@@ -1,0 +1,69 @@
+{
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch",
+  "emitters": [
+    "CurlVolumeGPU",
+    "GroundBridgeGPU"
+  ],
+  "simulation_stage": "CurlRelaxationStage",
+  "save_asset": false,
+  "master_touched": false,
+  "visual_verdict": "FAIL",
+  "visual_axes": {
+    "root_ground_continuity": "PARTIAL: bridge now visibly intersects lower curl cluster, but it is a separate luminous slab rather than one granular bed",
+    "wire_detached_droplets": "FAIL: airborne side strands and detached dots remain",
+    "scale_hierarchy": "PASS/PARTIAL: hero, medium and small bands remain distinguishable",
+    "tips_depth": "PASS/PARTIAL: pointed hero crest and side depth persist",
+    "fade": "PARTIAL: alpha is gradual in HLSL, not art-certified",
+    "3x4_framing": "FAIL: object remains small with excessive black margins"
+  },
+  "captures": {
+    "front": {
+      "manifest": "Deliverables/ExecutorA_P25N_Physics_Execution_V2_2026-12-20/front/CaptureManifest.json",
+      "sha256": "cfbfd13aeb36ba7c94d038751305066c506be132f896d674502b631b2d2aea5f",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frame_count": 31,
+      "mean_active_coverage": 0.055149218438868976,
+      "median_optical_speed_px_per_sec": 43.38913954198331,
+      "max_edge_touch_ratio": 0
+    },
+    "side": {
+      "manifest": "Deliverables/ExecutorA_P25N_Physics_Execution_V2_2026-12-20/side/CaptureManifest.json",
+      "sha256": "972820b47197928bba8cd4972ab1dfb3c161d3e529d44945b235981816220be9",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frame_count": 31,
+      "mean_active_coverage": 0.07611941830943847,
+      "median_optical_speed_px_per_sec": 35.19629419969768,
+      "max_edge_touch_ratio": 0
+    },
+    "vertical_3x4": {
+      "manifest": "Deliverables/ExecutorA_P25N_Physics_Execution_V2_2026-12-20/vertical_3x4/CaptureManifest.json",
+      "sha256": "11f72afcc629049856780e8d204f5a11141b0dc63dc356cbbdff549f147ac9df",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "frame_count": 31,
+      "mean_active_coverage": 0.018642369407938404,
+      "median_optical_speed_px_per_sec": 19.40681079363497,
+      "max_edge_touch_ratio": 0
+    },
+    "square_1x1": {
+      "manifest": "Deliverables/ExecutorA_P25N_Physics_Execution_V2_2026-12-20/square_1x1/CaptureManifest.json",
+      "sha256": "dd4d4040025e0be4524dd49a877ca01466fb490555da4eb6acb7a33c0fa21c1e",
+      "resolution": [
+        1080,
+        1080
+      ],
+      "frame_count": 31,
+      "mean_active_coverage": 0.03117491371299615,
+      "median_optical_speed_px_per_sec": 23.593643617712964,
+      "max_edge_touch_ratio": 0
+    }
+  }
+}

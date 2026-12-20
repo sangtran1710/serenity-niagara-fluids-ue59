@@ -1,0 +1,12 @@
+{
+  "V8": {
+    "corr": -0.9990002588128604,
+    "near_diagonal": 5999,
+    "occupied_bins": 123
+  },
+  "V13": {
+    "corr": 0.0028015380670757726,
+    "near_diagonal": 16,
+    "occupied_bins": 3101
+  }
+}

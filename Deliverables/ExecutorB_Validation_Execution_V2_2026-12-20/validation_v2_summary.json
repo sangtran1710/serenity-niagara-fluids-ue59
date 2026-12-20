@@ -1,0 +1,78 @@
+{
+  "schema": "executor_b_validation_v2/v1",
+  "generated_at": "2026-12-20T18:36:44.9571451+07:00",
+  "candidate": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch",
+  "source_evidence": "E:\\FX Art Insane\\serenity-niagara-fluids-ue59\\Deliverables\\ExecutorB_Validation_Execution_2026-12-20",
+  "simcache": {
+    "simcache_probe_pass": false,
+    "total_alive_particles": 11801,
+    "occupancy_fraction": 0.53125,
+    "interior_cavitation_hole_bins": 3,
+    "cavitation_tearing_detected": true,
+    "max_observed_hollow_gap_cm": 68.45387744903564,
+    "single_valued_heightfield_collapse_warning": true
+  },
+  "compile": {
+    "compile_healthy": true,
+    "outstanding_compilation": false,
+    "errors": null,
+    "warnings": null
+  },
+  "stack": {
+    "issue_count": 0,
+    "warning_count": 0,
+    "error_count": 0
+  },
+  "post_restart_inventory": {
+    "handle_count": null,
+    "returned_emitter_count": 1,
+    "owned_emitter_objects": null,
+    "handle_instance_emitter_count": 1,
+    "unattributed_emitter_paths": [],
+    "exposed_user_parameter_count": null
+  },
+  "fresh_1to1": {
+    "manifest": "E:\\FX Art Insane\\serenity-niagara-fluids-ue59\\Deliverables\\ExecutorB_Validation_Execution_V2_2026-12-20\\fresh_1to1\\CaptureManifest.json",
+    "width": 1080,
+    "height": 1080,
+    "frame_count": 60,
+    "duration_seconds": 0.9833333333,
+    "edge_max": 0,
+    "median_optical_speed_px_per_sec": 45.01932105,
+    "all_assets_fully_resident": true
+  },
+  "fresh_3to4": {
+    "source_manifest": "E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/ExecutorA_P25N_Scratch_2026-12-20/vertical_3x4/CaptureManifest.json",
+    "width": 1080,
+    "height": 1440,
+    "frame_count": 31,
+    "duration_seconds": 1,
+    "edge_max": 0,
+    "coverage_min": 0.0098611111,
+    "coverage_max": 0.0117682613,
+    "result": "technical edge-clean capture, product viability failed due sparse coverage"
+  },
+  "benchmark_60s": {
+    "harness": "E:/FX Art Insane/serenity-niagara-fluids-ue59/Codex_UE59_Harness/Tools/run_standalone_csv_benchmark.py",
+    "available": true,
+    "status": "blocked",
+    "reason": "active UnrealEditor.exe causes GPU contention and no fresh 60-second CSV was produced",
+    "contract": {
+      "success": true,
+      "runtime_contracts_pass": true,
+      "elapsed_seconds": 0.128534197807312,
+      "asset_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch",
+      "live_swap_zero_reset_contract": {
+        "tested": false,
+        "pass": true,
+        "note": "No User.* parameters exposed or provided for LiveSwap test."
+      },
+      "pure_black_zero_lift_contract": {
+        "tested": false,
+        "pass": true,
+        "note": "Pass color_or_texture_parameter or black_test_parameters to verify pure-black (0,0,0) zero-lift preservation."
+      },
+      "package_dirty_preserved": true
+    }
+  }
+}

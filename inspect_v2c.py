@@ -1,0 +1,4 @@
+import requests,json
+u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'ins','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
+for i,n,a in [(2,'inspect_niagara_system',{'asset_path':'/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Field_V2C','max_emitters':10,'max_modules':500}),(3,'get_niagara_renderer_properties',{'asset_path':'/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Field_V2C','max_properties_per_renderer':512})]:
+ r=s.post(u,json={'jsonrpc':'2.0','id':i,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':n,'arguments':a}}}); open(f'ins_{i}.json','w').write(r.text); print(n,r.text[:3000])

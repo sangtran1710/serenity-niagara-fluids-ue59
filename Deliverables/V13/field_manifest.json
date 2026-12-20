@@ -1,0 +1,5 @@
+{
+  "source": "Deliverables/V13/field_vm.hlsl",
+  "sha256": "6798cd7a4fd9efde883730e0f95b9d645192683d69e4a730278b3f1260a3bf89",
+  "scope": "VM source template. See per-run HLSL requests for actual applied parameters."
+}

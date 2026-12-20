@@ -1,0 +1,932 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":{\"systemName\":\"NS_DenseGroundCarrier_HeroCurlScratchV3\",\"userVariables\":[{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":120}},\"description\":\"\",\"name\":\"User.BoxHalfExtentX\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":120}},\"description\":\"\",\"name\":\"User.BoxHalfExtentY\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface\"},\"value\":{\"dataInterfaceClass\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery\"},\"dataInterface\":{\"refPath\":\"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceRigidMeshCollisionQuery_1\"}}},\"description\":\"\",\"name\":\"User.Collide_Meshes\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.Collision Velocity Mult\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":0.10000000149011612}},\"description\":\"\",\"name\":\"User.ColorBrightnessNorm\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":2}},\"description\":\"\",\"name\":\"User.ColorMode\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface\"},\"value\":{\"dataInterfaceClass\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfaceTexture\"},\"dataInterface\":{\"refPath\":\"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceTexture_0\"}}},\"description\":\"\",\"name\":\"User.ColorTexture\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfaceTexture\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.CurtainThinness\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":-230}},\"description\":\"\",\"name\":\"User.EffectiveGravityZ\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.EnableBrightnessNorm\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.FadeOutDurationScale\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":6.3000001907348633}},\"description\":\"\",\"name\":\"User.FloorZ\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface\"},\"value\":{\"dataInterfaceClass\":{\"refPath\":\"/Script/ChaosNiagara.NiagaraDataInterfaceGeometryCollection\"},\"dataInterface\":{\"refPath\":\"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceGeometryCollection_0\"}}},\"description\":\"\",\"name\":\"User.GeometryCollectionCollisions\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/ChaosNiagara.NiagaraDataInterfaceGeometryCollection\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1.0299999713897705}},\"description\":\"\",\"name\":\"User.GrainSize\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1.1499999761581421}},\"description\":\"\",\"name\":\"User.GroundDepthWave\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.HeroFormationScale\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface\"},\"value\":{\"dataInterfaceClass\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfaceLandscape\"},\"dataInterface\":{\"refPath\":\"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceLandscape_0\"}}},\"description\":\"\",\"name\":\"User.LandscapeCollisions\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfaceLandscape\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":11}},\"description\":\"\",\"name\":\"User.LifecycleMaxSeconds\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":9}},\"description\":\"\",\"name\":\"User.LifecycleMinSeconds\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.MesoCurlStrength\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":0.36000001430511475}},\"description\":\"\",\"name\":\"User.MineralGrainContrast\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraInt32\"},\"value\":{\"value\":80}},\"description\":\"\",\"name\":\"User.Num Cells Max Axis\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraInt32\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.OverhangCurl\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":0}},\"description\":\"\",\"name\":\"User.PaletteMip\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraInt32\"},\"value\":{\"value\":9}},\"description\":\"\",\"name\":\"User.Particles Per Cell\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraInt32\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraBool\"},\"value\":{\"value\":-1}},\"description\":\"\",\"name\":\"User.PBDCollides\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraBool\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":0.56000000238418579}},\"description\":\"\",\"name\":\"User.PBDCollisionRadius\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":0.75}},\"description\":\"\",\"name\":\"User.PBDRelaxation\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface\"},\"value\":{\"dataInterfaceClass\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfacePhysicsAsset\"},\"dataInterface\":{\"refPath\":\"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfacePhysicsAsset_0\"}}},\"description\":\"\",\"name\":\"User.PhysicsCollisions\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraDataInterfacePhysicsAsset\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":0.30000001192092896}},\"description\":\"\",\"name\":\"User.PicFlipRatio\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.PlumeForceScale\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraInt32\"},\"value\":{\"value\":14}},\"description\":\"\",\"name\":\"User.Pressure Iterations\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraInt32\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraBool\"},\"value\":{\"value\":0}},\"description\":\"\",\"name\":\"User.Show Bounds\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraBool\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":0.72000002861022949}},\"description\":\"\",\"name\":\"User.TipTaperStrength\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":1}},\"description\":\"\",\"name\":\"User.UndertowCarve\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":25}},\"description\":\"\",\"name\":\"User.Water Height\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"bIsStatic\":false}},{\"defaultValue\":{\"struct\":{\"refPath\":\"/Script/CoreUObject.Vector3f\"},\"value\":{\"x\":252,\"y\":252,\"z\":114}},\"description\":\"\",\"name\":\"User.World Grid Extents\",\"type\":{\"classStructOrEnum\":{\"refPath\":\"/Script/CoreUObject.Vector3f\"},\"bIsStatic\":false}}],\"emitters\":[{\"emitterName\":\"Grid3D_FLIP_FluidControl_Emitter\",\"bEnabled\":true,\"simTarget\":\"GPUComputeSim\",\"rendererClasses\":[{\"refPath\":\"/Script/Niagara.NiagaraSpriteRendererProperties\"}]},{\"emitterName\":\"Serenity_CurlVeils\",\"bEnabled\":true,\"simTarget\":\"GPUComputeSim\",\"rendererClasses\":[{\"refPath\":\"/Script/Niagara.NiagaraSpriteRendererProperties\"}]}]}}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue":
+			{
+				"systemName": "NS_DenseGroundCarrier_HeroCurlScratchV3",
+				"userVariables": [
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 120
+							}
+						},
+						"description": "",
+						"name": "User.BoxHalfExtentX",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 120
+							}
+						},
+						"description": "",
+						"name": "User.BoxHalfExtentY",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface"
+							},
+							"value":
+							{
+								"dataInterfaceClass":
+								{
+									"refPath": "/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery"
+								},
+								"dataInterface":
+								{
+									"refPath": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceRigidMeshCollisionQuery_1"
+								}
+							}
+						},
+						"description": "",
+						"name": "User.Collide_Meshes",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.Collision Velocity Mult",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 0.10000000149011612
+							}
+						},
+						"description": "",
+						"name": "User.ColorBrightnessNorm",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 2
+							}
+						},
+						"description": "",
+						"name": "User.ColorMode",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface"
+							},
+							"value":
+							{
+								"dataInterfaceClass":
+								{
+									"refPath": "/Script/Niagara.NiagaraDataInterfaceTexture"
+								},
+								"dataInterface":
+								{
+									"refPath": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceTexture_0"
+								}
+							}
+						},
+						"description": "",
+						"name": "User.ColorTexture",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraDataInterfaceTexture"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.CurtainThinness",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": -230
+							}
+						},
+						"description": "",
+						"name": "User.EffectiveGravityZ",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.EnableBrightnessNorm",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.FadeOutDurationScale",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 6.3000001907348633
+							}
+						},
+						"description": "",
+						"name": "User.FloorZ",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface"
+							},
+							"value":
+							{
+								"dataInterfaceClass":
+								{
+									"refPath": "/Script/ChaosNiagara.NiagaraDataInterfaceGeometryCollection"
+								},
+								"dataInterface":
+								{
+									"refPath": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceGeometryCollection_0"
+								}
+							}
+						},
+						"description": "",
+						"name": "User.GeometryCollectionCollisions",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/ChaosNiagara.NiagaraDataInterfaceGeometryCollection"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1.0299999713897705
+							}
+						},
+						"description": "",
+						"name": "User.GrainSize",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1.1499999761581421
+							}
+						},
+						"description": "",
+						"name": "User.GroundDepthWave",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.HeroFormationScale",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface"
+							},
+							"value":
+							{
+								"dataInterfaceClass":
+								{
+									"refPath": "/Script/Niagara.NiagaraDataInterfaceLandscape"
+								},
+								"dataInterface":
+								{
+									"refPath": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfaceLandscape_0"
+								}
+							}
+						},
+						"description": "",
+						"name": "User.LandscapeCollisions",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraDataInterfaceLandscape"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 11
+							}
+						},
+						"description": "",
+						"name": "User.LifecycleMaxSeconds",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 9
+							}
+						},
+						"description": "",
+						"name": "User.LifecycleMinSeconds",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.MesoCurlStrength",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 0.36000001430511475
+							}
+						},
+						"description": "",
+						"name": "User.MineralGrainContrast",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraInt32"
+							},
+							"value":
+							{
+								"value": 80
+							}
+						},
+						"description": "",
+						"name": "User.Num Cells Max Axis",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraInt32"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.OverhangCurl",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 0
+							}
+						},
+						"description": "",
+						"name": "User.PaletteMip",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraInt32"
+							},
+							"value":
+							{
+								"value": 9
+							}
+						},
+						"description": "",
+						"name": "User.Particles Per Cell",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraInt32"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraBool"
+							},
+							"value":
+							{
+								"value": -1
+							}
+						},
+						"description": "",
+						"name": "User.PBDCollides",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraBool"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 0.56000000238418579
+							}
+						},
+						"description": "",
+						"name": "User.PBDCollisionRadius",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 0.75
+							}
+						},
+						"description": "",
+						"name": "User.PBDRelaxation",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/NiagaraEditor.NiagaraExt_VariableValue_DataInterface"
+							},
+							"value":
+							{
+								"dataInterfaceClass":
+								{
+									"refPath": "/Script/Niagara.NiagaraDataInterfacePhysicsAsset"
+								},
+								"dataInterface":
+								{
+									"refPath": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV3.NS_DenseGroundCarrier_HeroCurlScratchV3:NiagaraDataInterfacePhysicsAsset_0"
+								}
+							}
+						},
+						"description": "",
+						"name": "User.PhysicsCollisions",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraDataInterfacePhysicsAsset"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 0.30000001192092896
+							}
+						},
+						"description": "",
+						"name": "User.PicFlipRatio",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.PlumeForceScale",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraInt32"
+							},
+							"value":
+							{
+								"value": 14
+							}
+						},
+						"description": "",
+						"name": "User.Pressure Iterations",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraInt32"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraBool"
+							},
+							"value":
+							{
+								"value": 0
+							}
+						},
+						"description": "",
+						"name": "User.Show Bounds",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraBool"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 0.72000002861022949
+							}
+						},
+						"description": "",
+						"name": "User.TipTaperStrength",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 1
+							}
+						},
+						"description": "",
+						"name": "User.UndertowCarve",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"value":
+							{
+								"value": 25
+							}
+						},
+						"description": "",
+						"name": "User.Water Height",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/Niagara.NiagaraFloat"
+							},
+							"bIsStatic": false
+						}
+					},
+					{
+						"defaultValue":
+						{
+							"struct":
+							{
+								"refPath": "/Script/CoreUObject.Vector3f"
+							},
+							"value":
+							{
+								"x": 252,
+								"y": 252,
+								"z": 114
+							}
+						},
+						"description": "",
+						"name": "User.World Grid Extents",
+						"type":
+						{
+							"classStructOrEnum":
+							{
+								"refPath": "/Script/CoreUObject.Vector3f"
+							},
+							"bIsStatic": false
+						}
+					}
+				],
+				"emitters": [
+					{
+						"emitterName": "Grid3D_FLIP_FluidControl_Emitter",
+						"bEnabled": true,
+						"simTarget": "GPUComputeSim",
+						"rendererClasses": [
+							{
+								"refPath": "/Script/Niagara.NiagaraSpriteRendererProperties"
+							}
+						]
+					},
+					{
+						"emitterName": "Serenity_CurlVeils",
+						"bEnabled": true,
+						"simTarget": "GPUComputeSim",
+						"rendererClasses": [
+							{
+								"refPath": "/Script/Niagara.NiagaraSpriteRendererProperties"
+							}
+						]
+					}
+				]
+			}
+		}
+	}
+}

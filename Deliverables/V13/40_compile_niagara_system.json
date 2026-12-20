@@ -1,0 +1,43 @@
+{
+	"jsonrpc": "2.0",
+	"id": 40,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13\",\r\n\t\"compile_requested\": true,\r\n\t\"outstanding_compilation\": false,\r\n\t\"compile_healthy\": true,\r\n\t\"validation_scope\": \"compile_only; stack warnings and required DI bindings are not validated by this tool\",\r\n\t\"stack_validation_performed\": false,\r\n\t\"next_validation_tool\": \"VFXReview.get_niagara_compile_diagnostics\",\r\n\t\"scripts\": [\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemSpawnScript\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemUpdateScript\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.SpawnScript_1_0\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.UpdateScript_1_0\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13",
+			"compile_requested": true,
+			"outstanding_compilation": false,
+			"compile_healthy": true,
+			"validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+			"stack_validation_performed": false,
+			"next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+			"scripts": [
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemSpawnScript",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:SystemUpdateScript",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.SpawnScript_1_0",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13.NS_DenseGroundCarrier_HeroCurlScratchV13:GroundCarrierCPU_0.UpdateScript_1_0",
+					"status": "NCS_UpToDate"
+				}
+			]
+		},
+		"isError": false
+	}
+}

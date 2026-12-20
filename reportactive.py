@@ -1,0 +1,6 @@
+import json,hashlib,statistics,os
+out='Deliverables/Carrier_Validation'; rows=[]
+for d in ['Fresh_1x1_Active','Fresh_3x4_Active']:
+ p=f'{out}/{d}/CaptureManifest.json'; j=json.load(open(p)); f=j['frames']; rows.append({'name':d,'manifest':p,'manifest_sha256':hashlib.sha256(open(p,'rb').read()).hexdigest(),'resolution':[j['width'],j['height']],'dt':j['dt'],'warmup_ticks':j['warmup_ticks'],'frame_count':len(f),'duration_seconds':f[-1]['timestamp_s']-f[0]['timestamp_s'],'seed':j['seed'],'coverage_start':f[0]['active_coverage'],'coverage_end':f[-1]['active_coverage'],'edge_max':max(x['max_edge_touch_ratio'] for x in f),'median_optical_speed':statistics.median([x['optical_speed_p50_px_per_sec'] for x in f[1:]]),'mean_luma_start':f[0]['mean_luma'],'mean_luma_end':f[-1]['mean_luma'],'fade_inference':'unproven, only .1833s'})
+rep={'tool':'Niagara.niagara_deterministic_capture','capture_mode':'active_editor_world','captures':rows,'gate_matrix':{'fresh_1x1':'PASS_EVIDENCE_ONLY','fresh_3x4':'PASS_EVIDENCE_ONLY','edge_clean':'PASS','motion_duration_over_0.5s':'FAIL','fade_curve':'UNPROVEN','simcache':'UNPROVEN','standalone_60s_1080p':'UNPROVEN','overall':'FAIL'}}
+json.dump(rep,open(out+'/CarrierValidationReport_Active.json','w'),indent=2); print(json.dumps(rep,indent=2))

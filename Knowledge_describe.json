@@ -1,0 +1,344 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n\t\"success\": true,\r\n\t\"toolset_name\": \"Knowledge\",\r\n\t\"total_tools_in_toolset\": 6,\r\n\t\"matched_tool_count\": 6,\r\n\t\"tools\": [\r\n\t\t{\r\n\t\t\t\"name\": \"approve_visual_analysis\",\r\n\t\t\t\"description\": \"Approves one hypothesis after evidence and constraints are recorded. Approved analysis unlocks mutation tools.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"preview\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Opaque visual analysis ID.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"selected_hypothesis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Hypothesis ID selected after comparing evidence, cost, and constraints.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"analysis_id\",\r\n\t\t\t\t\t\"selected_hypothesis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"audit_organization_plan\",\r\n\t\t\t\"description\": \"Read-only end-of-turn plan/profile and existing asset naming audit. Never moves, renames or writes profile/assets.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Opaque visual analysis ID.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"create_visual_analysis\",\r\n\t\t\t\"description\": \"Creates a draft evidence-backed visual/task analysis. Requires read playbook sources, an effect-agnostic visual_structure, 2-3 competing hypotheses, and rejection criteria. This is the required planning gate before editor mutation.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"preview\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"domain\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Task domain: material, niagara, scene, animation, rendering, or other.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"request_summary\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"User intent in one concise sentence.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"observations\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"maxItems\": 32,\r\n\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\"description\": \"Visual or task observations grounded in the reference/input.\",\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"constraints\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"maxItems\": 32,\r\n\t\t\t\t\t\t\"description\": \"Explicit constraints such as no WPO, low instruction budget, or material-only scope.\",\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"knowledge_refs\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"maxItems\": 16,\r\n\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\"description\": \"Source IDs previously returned by read_playbook_context in this editor session.\",\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"visual_structure\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"silhouette\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Overall outline/shape family read from the reference, independent of effect type.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"topology\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\"description\": \"How the form is organised: surface, shell, volume, ribbon, sprite sheet, point cloud, and so on.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"spatial_organization\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\"description\": \"How elements are distributed in space: radial, linear, layered, scattered, hierarchical.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"motion_model\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\"description\": \"How the effect changes over time: static, panning, scrolling, pulsing, spawn/lifetime driven, simulated.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"value_structure\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Luminance structure: where the brightest core, midtones, and falloff sit.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"color_structure\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Colour relationships: ramps, gradients, hue shifts, tint sources.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"layer_decomposition\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\t\t\"maxItems\": 24,\r\n\t\t\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\t\t\"description\": \"Separable visual layers to be built independently, coarse to fine.\",\r\n\t\t\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"representation_constraints\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\t\t\"maxItems\": 24,\r\n\t\t\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\t\t\"description\": \"What the representation may not do, e.g. no world position offset, camera-facing only, no extra meshes.\",\r\n\t\t\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"performance_constraints\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\t\t\"maxItems\": 24,\r\n\t\t\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\t\t\"description\": \"Budget limits such as instruction count, overdraw, particle count, or texture memory.\",\r\n\t\t\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"required\": [\r\n\t\t\t\t\t\t\t\"silhouette\",\r\n\t\t\t\t\t\t\t\"topology\",\r\n\t\t\t\t\t\t\t\"spatial_organization\",\r\n\t\t\t\t\t\t\t\"motion_model\",\r\n\t\t\t\t\t\t\t\"value_structure\",\r\n\t\t\t\t\t\t\t\"color_structure\",\r\n\t\t\t\t\t\t\t\"layer_decomposition\",\r\n\t\t\t\t\t\t\t\"representation_constraints\",\r\n\t\t\t\t\t\t\t\"performance_constraints\"\r\n\t\t\t\t\t\t]\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"hypotheses\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"maxItems\": 3,\r\n\t\t\t\t\t\t\"minItems\": 2,\r\n\t\t\t\t\t\t\"description\": \"Exactly 2 or 3 competing implementation hypotheses with unique ids.\",\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"id\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\t\"description\": \"Unique hypothesis ID within this analysis.\"\r\n\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\"representation\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\t\"description\": \"Representation this hypothesis commits to, e.g. mesh surface, camera-facing plane, GPU sim, flipbook.\"\r\n\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\"rationale\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\t\t\t\"description\": \"Why the observed visual structure and playbook context support this representation.\"\r\n\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\"implementation_steps\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\t\t\t\"maxItems\": 32,\r\n\t\t\t\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\t\t\t\"description\": \"Ordered build steps for this hypothesis.\",\r\n\t\t\t\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\"expected_strengths\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\t\t\t\"maxItems\": 24,\r\n\t\t\t\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\t\t\t\"description\": \"What this hypothesis is expected to reproduce well.\",\r\n\t\t\t\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\"failure_risks\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\t\t\t\"maxItems\": 24,\r\n\t\t\t\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\t\t\t\"description\": \"Concrete ways this hypothesis is expected to fail or become expensive.\",\r\n\t\t\t\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"required\": [\r\n\t\t\t\t\t\t\t\t\"id\",\r\n\t\t\t\t\t\t\t\t\"representation\",\r\n\t\t\t\t\t\t\t\t\"rationale\",\r\n\t\t\t\t\t\t\t\t\"implementation_steps\",\r\n\t\t\t\t\t\t\t\t\"expected_strengths\",\r\n\t\t\t\t\t\t\t\t\"failure_risks\"\r\n\t\t\t\t\t\t\t]\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"rejection_criteria\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"maxItems\": 24,\r\n\t\t\t\t\t\t\"minItems\": 1,\r\n\t\t\t\t\t\t\"description\": \"Observable conditions that must stop implementation and return to analysis instead of endless parameter tuning.\",\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"target_asset_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional /Game/ asset path.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"layer_contract\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"description\": \"Optional v1 {schema_version:1,unlisted_light_emitters:forbid|unknown,layers:[{role_id,emitter_handle_id,renderer_type:light|sprite|mesh|ribbon|any,provenance:user_stated|inferred|unresolved,birth_trigger:onset|collision|death|continuous|unspecified,allow_light,expected,position:{space,parameter_owner,expected},evidence_refs,forbidden_changes?,protected_choices?,phase_expectations?}]}. Event layers also need source_emitter_handle_id and source_event. Caller provenance is not authenticated user approval.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"organization_plan\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"description\": \"Optional v1 effect_name/assets[{kind,path}]/emitters[{ownership,system_path,parent_path,reuse_reason}]. Owner profile Config/ForgeOrganization.json controls naming. Warn by default; see Docs/OrganizationGate.md.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"domain\",\r\n\t\t\t\t\t\"request_summary\",\r\n\t\t\t\t\t\"observations\",\r\n\t\t\t\t\t\"knowledge_refs\",\r\n\t\t\t\t\t\"visual_structure\",\r\n\t\t\t\t\t\"hypotheses\",\r\n\t\t\t\t\t\"rejection_criteria\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"get_visual_analysis\",\r\n\t\t\t\"description\": \"Reads a visual analysis and its hypotheses without modifying Unreal.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Opaque visual analysis ID.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"read_playbook_context\",\r\n\t\t\t\"description\": \"Reads bounded excerpts for selected playbook sources. Required before those sources may be cited in create_visual_analysis.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"source_ids\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"maxItems\": 8,\r\n\t\t\t\t\t\t\"description\": \"Source IDs returned by search_playbook. Only sources read here may later be cited in create_visual_analysis.\",\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"max_characters\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"integer\",\r\n\t\t\t\t\t\t\"minimum\": 1000,\r\n\t\t\t\t\t\t\"maximum\": 24000,\r\n\t\t\t\t\t\t\"description\": \"Total context character budget.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"source_ids\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"search_playbook\",\r\n\t\t\t\"description\": \"Searches the configured Unreal/VFX playbook and plugin knowledge sources without modifying Unreal.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"query\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Knowledge query. Prefer concrete Unreal/VFX terms, e.g. polar coordinates, erosion, ribbon, shader instruction budget.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"scope\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional: curated, plugin, archive, or all. Defaults to curated and plugin.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"max_results\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"integer\",\r\n\t\t\t\t\t\t\"minimum\": 1,\r\n\t\t\t\t\t\t\"maximum\": 20,\r\n\t\t\t\t\t\t\"description\": \"Maximum ranked documents to return.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"query\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t}\r\n\t]\r\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "toolset_name": "Knowledge",
+      "total_tools_in_toolset": 6,
+      "matched_tool_count": 6,
+      "tools": [
+        {
+          "name": "approve_visual_analysis",
+          "description": "Approves one hypothesis after evidence and constraints are recorded. Approved analysis unlocks mutation tools.",
+          "requires_knowledge_gate": false,
+          "side_effect": "preview",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "analysis_id": {
+                "type": "string",
+                "description": "Opaque visual analysis ID."
+              },
+              "selected_hypothesis_id": {
+                "type": "string",
+                "description": "Hypothesis ID selected after comparing evidence, cost, and constraints."
+              }
+            },
+            "required": [
+              "analysis_id",
+              "selected_hypothesis_id"
+            ]
+          }
+        },
+        {
+          "name": "audit_organization_plan",
+          "description": "Read-only end-of-turn plan/profile and existing asset naming audit. Never moves, renames or writes profile/assets.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "analysis_id": {
+                "type": "string",
+                "description": "Opaque visual analysis ID."
+              }
+            },
+            "required": [
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "create_visual_analysis",
+          "description": "Creates a draft evidence-backed visual/task analysis. Requires read playbook sources, an effect-agnostic visual_structure, 2-3 competing hypotheses, and rejection criteria. This is the required planning gate before editor mutation.",
+          "requires_knowledge_gate": false,
+          "side_effect": "preview",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "domain": {
+                "type": "string",
+                "description": "Task domain: material, niagara, scene, animation, rendering, or other."
+              },
+              "request_summary": {
+                "type": "string",
+                "description": "User intent in one concise sentence."
+              },
+              "observations": {
+                "type": "array",
+                "maxItems": 32,
+                "minItems": 1,
+                "description": "Visual or task observations grounded in the reference/input.",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "constraints": {
+                "type": "array",
+                "maxItems": 32,
+                "description": "Explicit constraints such as no WPO, low instruction budget, or material-only scope.",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "knowledge_refs": {
+                "type": "array",
+                "maxItems": 16,
+                "minItems": 1,
+                "description": "Source IDs previously returned by read_playbook_context in this editor session.",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "visual_structure": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "silhouette": {
+                    "type": "string",
+                    "description": "Overall outline/shape family read from the reference, independent of effect type."
+                  },
+                  "topology": {
+                    "type": "string",
+                    "description": "How the form is organised: surface, shell, volume, ribbon, sprite sheet, point cloud, and so on."
+                  },
+                  "spatial_organization": {
+                    "type": "string",
+                    "description": "How elements are distributed in space: radial, linear, layered, scattered, hierarchical."
+                  },
+                  "motion_model": {
+                    "type": "string",
+                    "description": "How the effect changes over time: static, panning, scrolling, pulsing, spawn/lifetime driven, simulated."
+                  },
+                  "value_structure": {
+                    "type": "string",
+                    "description": "Luminance structure: where the brightest core, midtones, and falloff sit."
+                  },
+                  "color_structure": {
+                    "type": "string",
+                    "description": "Colour relationships: ramps, gradients, hue shifts, tint sources."
+                  },
+                  "layer_decomposition": {
+                    "type": "array",
+                    "maxItems": 24,
+                    "minItems": 1,
+                    "description": "Separable visual layers to be built independently, coarse to fine.",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "representation_constraints": {
+                    "type": "array",
+                    "maxItems": 24,
+                    "minItems": 1,
+                    "description": "What the representation may not do, e.g. no world position offset, camera-facing only, no extra meshes.",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "performance_constraints": {
+                    "type": "array",
+                    "maxItems": 24,
+                    "minItems": 1,
+                    "description": "Budget limits such as instruction count, overdraw, particle count, or texture memory.",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "silhouette",
+                  "topology",
+                  "spatial_organization",
+                  "motion_model",
+                  "value_structure",
+                  "color_structure",
+                  "layer_decomposition",
+                  "representation_constraints",
+                  "performance_constraints"
+                ]
+              },
+              "hypotheses": {
+                "type": "array",
+                "maxItems": 3,
+                "minItems": 2,
+                "description": "Exactly 2 or 3 competing implementation hypotheses with unique ids.",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "description": "Unique hypothesis ID within this analysis."
+                    },
+                    "representation": {
+                      "type": "string",
+                      "description": "Representation this hypothesis commits to, e.g. mesh surface, camera-facing plane, GPU sim, flipbook."
+                    },
+                    "rationale": {
+                      "type": "string",
+                      "description": "Why the observed visual structure and playbook context support this representation."
+                    },
+                    "implementation_steps": {
+                      "type": "array",
+                      "maxItems": 32,
+                      "minItems": 1,
+                      "description": "Ordered build steps for this hypothesis.",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "expected_strengths": {
+                      "type": "array",
+                      "maxItems": 24,
+                      "minItems": 1,
+                      "description": "What this hypothesis is expected to reproduce well.",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "failure_risks": {
+                      "type": "array",
+                      "maxItems": 24,
+                      "minItems": 1,
+                      "description": "Concrete ways this hypothesis is expected to fail or become expensive.",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "representation",
+                    "rationale",
+                    "implementation_steps",
+                    "expected_strengths",
+                    "failure_risks"
+                  ]
+                }
+              },
+              "rejection_criteria": {
+                "type": "array",
+                "maxItems": 24,
+                "minItems": 1,
+                "description": "Observable conditions that must stop implementation and return to analysis instead of endless parameter tuning.",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "target_asset_path": {
+                "type": "string",
+                "description": "Optional /Game/ asset path."
+              },
+              "layer_contract": {
+                "type": "object",
+                "description": "Optional v1 {schema_version:1,unlisted_light_emitters:forbid|unknown,layers:[{role_id,emitter_handle_id,renderer_type:light|sprite|mesh|ribbon|any,provenance:user_stated|inferred|unresolved,birth_trigger:onset|collision|death|continuous|unspecified,allow_light,expected,position:{space,parameter_owner,expected},evidence_refs,forbidden_changes?,protected_choices?,phase_expectations?}]}. Event layers also need source_emitter_handle_id and source_event. Caller provenance is not authenticated user approval."
+              },
+              "organization_plan": {
+                "type": "object",
+                "description": "Optional v1 effect_name/assets[{kind,path}]/emitters[{ownership,system_path,parent_path,reuse_reason}]. Owner profile Config/ForgeOrganization.json controls naming. Warn by default; see Docs/OrganizationGate.md."
+              }
+            },
+            "required": [
+              "domain",
+              "request_summary",
+              "observations",
+              "knowledge_refs",
+              "visual_structure",
+              "hypotheses",
+              "rejection_criteria"
+            ]
+          }
+        },
+        {
+          "name": "get_visual_analysis",
+          "description": "Reads a visual analysis and its hypotheses without modifying Unreal.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "analysis_id": {
+                "type": "string",
+                "description": "Opaque visual analysis ID."
+              }
+            },
+            "required": [
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "read_playbook_context",
+          "description": "Reads bounded excerpts for selected playbook sources. Required before those sources may be cited in create_visual_analysis.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source_ids": {
+                "type": "array",
+                "maxItems": 8,
+                "description": "Source IDs returned by search_playbook. Only sources read here may later be cited in create_visual_analysis.",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "max_characters": {
+                "type": "integer",
+                "minimum": 1000,
+                "maximum": 24000,
+                "description": "Total context character budget."
+              }
+            },
+            "required": [
+              "source_ids"
+            ]
+          }
+        },
+        {
+          "name": "search_playbook",
+          "description": "Searches the configured Unreal/VFX playbook and plugin knowledge sources without modifying Unreal.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "Knowledge query. Prefer concrete Unreal/VFX terms, e.g. polar coordinates, erosion, ribbon, shader instruction budget."
+              },
+              "scope": {
+                "type": "string",
+                "description": "Optional: curated, plugin, archive, or all. Defaults to curated and plugin."
+              },
+              "max_results": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 20,
+                "description": "Maximum ranked documents to return."
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ]
+    },
+    "isError": false
+  }
+}

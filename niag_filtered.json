@@ -1,0 +1,23 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"toolset_name\": \"Niagara\",\r\n\t\"total_tools_in_toolset\": 106,\r\n\t\"matched_tool_count\": 0,\r\n\t\"filter\": \"capture|material|inspect_niagara_system|renderer|scratch\",\r\n\t\"tools\": []\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"toolset_name": "Niagara",
+			"total_tools_in_toolset": 106,
+			"matched_tool_count": 0,
+			"filter": "capture|material|inspect_niagara_system|renderer|scratch",
+			"tools": []
+		},
+		"isError": false
+	}
+}

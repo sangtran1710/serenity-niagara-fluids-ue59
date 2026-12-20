@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15",
+  "compile_requested": true,
+  "outstanding_compilation": false,
+  "compile_healthy": true,
+  "validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+  "stack_validation_performed": false,
+  "next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+  "scripts": [
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:SystemSpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:SystemUpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.SpawnScript_1_0",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV15.NS_DenseGroundCarrier_HeroCurlScratchV15:GroundCarrierCPU_0.UpdateScript_1_0",
+      "status": "NCS_UpToDate"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+	"jsonrpc": "2.0",
+	"id": 4,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13\",\r\n\t\"source_emitter_path\": \"/Game/VFX/SonatFlow/Research/NE_DenseGroundCarrier_HeroCurlScratchV13.NE_DenseGroundCarrier_HeroCurlScratchV13\",\r\n\t\"emitter_name\": \"GroundCarrierCPU\",\r\n\t\"emitter_handle_id\": \"6C7F1EDF-4B7D-1C15-888F-899268797F49\",\r\n\t\"previous_emitter_count\": 0,\r\n\t\"emitter_count\": 1,\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13",
+			"source_emitter_path": "/Game/VFX/SonatFlow/Research/NE_DenseGroundCarrier_HeroCurlScratchV13.NE_DenseGroundCarrier_HeroCurlScratchV13",
+			"emitter_name": "GroundCarrierCPU",
+			"emitter_handle_id": "6C7F1EDF-4B7D-1C15-888F-899268797F49",
+			"previous_emitter_count": 0,
+			"emitter_count": 1,
+			"compile_status": "compiled",
+			"saved": false,
+			"package_dirty": true
+		},
+		"isError": false
+	}
+}

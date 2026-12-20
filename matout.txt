@@ -1,0 +1,77 @@
+inspect_material {
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite\",\r\n\t\"asset_name\": \"M_SonatFlow_LitGrainSprite\",\r\n\t\"asset_class\": \"Material\",\r\n\t\"graph_source\": \"asset_object; unapplied editor preview changes are not included\",\r\n\t\"blend_mode\": \"BLEND_Masked\",\r\n\t\"shading_models\": \"MSM_DefaultLit\",\r\n\t\"two_sided\": false,\r\n\t\"used_with_niagara_sprites\": true,\r\n\t\"used_with_niagara_ribbons\": false,\r\n\t\"used_with_niagara_mesh_particles\": false,\r\n\t\"expression_count\": 49,\r\n\t\"returned_expression_count\": 36,\r\n\t\"comment_count\": 2,\r\n\t\"returned_comment_count\": 2,\r\n\t\"max_nodes\": 100,\r\n\t\"hard_max_nodes\": 250,\r\n\t\"selection\": \"window\",\r\n\t\"offset\": 0,\r\n\t\"comments_included\": true,\r\n\t\"comments_truncated\": false,\r\n\t\"named_reroutes\": [\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:936FFEAF42BA42E506362C9803BD4802\",\r\n\t\t\t\"name\": \"SphereZ_Out\",\r\n\t\t\t\"input_connected\": true,\r\n\t\t\t\"usage_count\": 1,\r\n\t\t\t\"usage_handles\": [\r\n\t\t\t\t\"material-expression:6BD77BC144ECAD6C99467E8A9F0D246B\"\r\n\t\t\t],\r\n\t\t\t\"handle_is_stable\": true\r\n\t\t}\r\n\t],\r\n\t\"ambiguous_handle_count\": 0,\r\n\t\"expressions\": [\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:294FDE6D49101B408FE214A56503B06E\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionMultiply_8\",\r\n\t\t\t\"class\": \"MaterialExpressionMultiply\",\r\n\t\t\t\"description\": \"Multiply\",\r\n\t\t\t\"editor_x\": 408,\r\n\t\t\t\"editor_y\": 566,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionMultiply_8\",\r\n\t\t\t\t\"class\": \"MaterialExpressionMultiply\",\r\n\t\t\t\t\"class_path\": \"/Script/Engine.MaterialExpressionMultiply\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"ConstA\": 0,\r\n\t\t\t\t\t\"ConstB\": 1,\r\n\t\t\t\t\t\"Desc\": \"\",\r\n\t\t\t\t\t\"Precision\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Default\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"input_connections\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"input_name\": \"A\",\r\n\t\t\t\t\t\"upstream_node_handle\": \"material-expression:63C2862A42EE0D98988638AA3C89BD7B\",\r\n\t\t\t\t\t\"upstream_handle_is_stable\": true,\r\n\t\t\t\t\t\"output_index\": 0,\r\n\t\t\t\t\t\"output_name\": \"RGB\"\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"input_name\": \"B\",\r\n\t\t\t\t\t\"upstream_node_handle\": \"material-expression:CCE17AFC4C9CC5330BFF56B0CDF932B6\",\r\n\t\t\t\t\t\"upstream_handle_is_stable\": true,\r\n\t\t\t\t\t\"output_index\": 0,\r\n\t\t\t\t\t\"output_name\": \"None\"\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:6B47B017424C6BAA064EBA98908167AD\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionConstant_5\",\r\n\t\t\t\"class\": \"MaterialExpressionConstant\",\r\n\t\t\t\"description\": \"Constant (0)\",\r\n\t\t\t\"editor_x\": 376,\r\n\t\t\t\"editor_y\": 726,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionConstant_5\",\r\n\t\t\t\t\"class\": \"MaterialExpressionConstant\",\r\n\t\t\t\t\"class_path\": \"/Script/Engine.MaterialExpressionConstant\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"R\": 0,\r\n\t\t\t\t\t\"Desc\": \"\",\r\n\t\t\t\t\t\"Precision\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Default\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"input_connections\": []\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:F21C80E94241400CCD045E872C2929C3\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionScalarParameter_11\",\r\n\t\t\t\"class\": \"MaterialExpressionScalarParameter\",\r\n\t\t\t\"description\": \"Param (0.3) 'Specular'\",\r\n\t\t\t\"editor_x\": 408,\r\n\t\t\t\"editor_y\": 844,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionScalarParameter_11\",\r\n\t\t\t\t\"class\": \"MaterialExpressionScalarParameter\",\r\n\t\t\t\t\"class_path\": \"/Script/Engine.MaterialExpressionScalarParameter\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"DefaultValue\": 0.30000001192092896,\r\n\t\t\t\t\t\"ControlType\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Numeric\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"SliderMin\": 0,\r\n\t\t\t\t\t\"SliderMax\": 0,\r\n\t\t\t\t\t\"Enumeration\": null,\r\n\t\t\t\t\t\"EnumerationIndex\": 0,\r\n\t\t\t\t\t\"bUseCustomPrimitiveData\": false,\r\n\t\t\t\t\t\"PrimitiveDataIndex\": 0,\r\n\t\t\t\t\t\"ParameterName\": \"Specular\",\r\n\t\t\t\t\t\"Group\": \"None\",\r\n\t\t\t\t\t\"SortPriority\": 32,\r\n\t\t\t\t\t\"Desc\": \"\",\r\n\t\t\t\t\t\"Precision\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Default\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"parameter_name\": \"Specular\",\r\n\t\t\t\"input_connections\": []\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:68D417FE4EAA6AB525BE99A24174F9BA\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionScalarParameter_10\",\r\n\t\t\t\"class\": \"MaterialExpressionScalarParameter\",\r\n\t\t\t\"description\": \"Param (0.8) 'Roughness'\",\r\n\t\t\t\"editor_x\": 400,\r\n\t\t\t\"editor_y\": 1014,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionScalarParameter_10\",\r\n\t\t\t\t\"class\": \"MaterialExpressionScalarParameter\",\r\n\t\t\t\t\"class_path\": \"/Script/Engine.MaterialExpressionScalarParameter\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"DefaultValue\": 0.80000001192092896,\r\n\t\t\t\t\t\"ControlType\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Numeric\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"SliderMin\": 0,\r\n\t\t\t\t\t\"SliderMax\": 0,\r\n\t\t\t\t\t\"Enumeration\": null,\r\n\t\t\t\t\t\"EnumerationIndex\": 0,\r\n\t\t\t\t\t\"bUseCustomPrimitiveData\": false,\r\n\t\t\t\t\t\"PrimitiveDataIndex\": 0,\r\n\t\t\t\t\t\"ParameterName\": \"Roughness\",\r\n\t\t\t\t\t\"Group\": \"None\",\r\n\t\t\t\t\t\"SortPriority\": 32,\r\n\t\t\t\t\t\"Desc\": \"\",\r\n\t\t\t\t\t\"Precision\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Default\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"parameter_name\": \"Roughness\",\r\n\t\t\t\"input_connections\": []\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:98AEA3554F228BF423E7B197AAE9D420\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionNormalize_2\",\r\n\t\t\t\"class\": \"MaterialExpressionNormalize\",\r\n\t\t\t\"description\": \"Normalize\",\r\n\t\t\t\"editor_x\": -284,\r\n\t\t\t\"editor_y\": -136,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionNormalize_2\",\r\n\t\t\t\t\"class\": \"MaterialExpressionNormalize\",\r\n\t\t\t\t\"class_path\": \"/Script/Engine.MaterialExpressionNormalize\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"Desc\": \"Procedural 3D sphere tangent-space normal for grazing light self-shading\",\r\n\t\t\t\t\t\"Precision\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Default\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"input_connections\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"input_name\": \"VectorInput\",\r\n\t\t\t\t\t\"upstream_node_handle\": \"material-expression:51FB8E36448BFB05CFA2C590BD75719B\",\r\n\t\t\t\t\t\"upstream_handle_is_stable\": true,\r\n\t\t\t\t\t\"output_index\": 0,\r\n\t\t\t\t\t\"output_name\": \"None\"\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:458CCA68412FCBA9A741A29E47CD6D8A\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionAdd_2\",\r\n\t\t\t\"class\": \"MaterialExpressionAdd\",\r\n\t\t\t\"description\": \"Add\",\r\n\t\t\t\"editor_x\": -219,\r\n\t\t\t\"editor_y\": -555,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionAdd_2\",\r\n\t\t\t\t\"class\": \"MaterialExpressionAdd\",\r\n\t\t\t\t\"class_path\": \"/Script/Engine.MaterialExpressionAdd\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"ConstA\": 0,\r\n\t\t\t\t\t\"ConstB\": 0.33329999446868896,\r\n\t\t\t\t\t\"Desc\": \"Circular disc clip aligned with OpacityMaskClipValue=0.3333 at r=1\",\r\n\t\t\t\t\t\"Precision\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Default\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"input_connections\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"input_name\": \"A\",\r\n\t\t\t\t\t\"upstream_node_handle\": \"material-expression:703562824B45AA270DF2B0A66F71150E\",\r\n\t\t\t\t\t\"upstream_handle_is_stable\": true,\r\n\t\t\t\t\t\"output_index\": 0,\r\n\t\t\t\t\t\"output_name\": \"None\"\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:8BE540C540B0C5EFBEEF0F96637101F2\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionTextureCoordinate_2\",\r\n\t\t\t\"class\": \"MaterialExpressionTextureCoordinate\",\r\n\t\t\t\"description\": \"TexCoord[0]\",\r\n\t\t\t\"editor_x\": -2212,\r\n\t\t\t\"editor_y\": -516,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionTextureCoordinate_2\",\r\n\t\t\t\t\"class\": \"MaterialExpressionTextureCoordinate\",\r\n\t\t\t\t\"class_path\": \"/Script/Engine.MaterialExpressionTextureCoordinate\",\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"CoordinateIndex\": 0,\r\n\t\t\t\t\t\"UTiling\": 1,\r\n\t\t\t\t\t\"VTiling\": 1,\r\n\t\t\t\t\t\"UnMirrorU\": false,\r\n\t\t\t\t\t\"UnMirrorV\": false,\r\n\t\t\t\t\t\"Desc\": \"\",\r\n\t\t\t\t\t\"Precision\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"name\": \"Default\",\r\n\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"input_connections\": []\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"node_handle\": \"material-expression:1C1ECCD84A39C7860855FEBBB212CD18\",\r\n\t\t\t\"handle_is_stable\": true,\r\n\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionMultiply_6\",\r\n\t\t\t\"class\": \"MaterialExpressionMultiply\",\r\n\t\t\t\"description\": \"Multiply\",\r\n\t\t\t\"editor_x\": -1964,\r\n\t\t\t\"editor_y\": -527,\r\n\t\t\t\"recipe_properties\":\r\n\t\t\t{\r\n\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite:MaterialExpressionMultiply_6\",\r\n\t\t\t\t\"class\": \"MaterialExpressionMultiply\",\r\n\t
+inspect_material_instance {
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: Material.inspect_material_instance. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"approve_extract_material_function\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"audit_material_layout\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"begin_material_edit\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"cancel_material_edit\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"commit_material_edit\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"create_material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"describe_material_function\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"get_material_edit\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"get_material_editor_context\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\",\r\n\t\t\t\"tool_name\": \"get_material_shader_stats\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"describe_toolset\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"Material\",\r\n\t\t\"tool_name\": \"inspect_material_instance\"\r\n\t}\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "TOOL_NOT_FOUND",
+			"error_message": "Tool not found: Material.inspect_material_instance. Select an identifier from the registered candidates.",
+			"valid_candidates": [
+				{
+					"toolset_name": "Material",
+					"tool_name": "approve_extract_material_function"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "audit_material_layout"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "begin_material_edit"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "cancel_material_edit"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "commit_material_edit"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "create_material"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "describe_material_function"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "get_material_edit"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "get_material_editor_context"
+				},
+				{
+					"toolset_name": "Material",
+					"tool_name": "get_material_shader_stats"
+				}
+			],
+			"suggested_next_tool": "describe_toolset",
+			"object_context":
+			{
+				"toolset_name": "Material",
+				"tool_name": "inspect_material_instance"
+			}
+		},
+		"isError": true
+	}
+}

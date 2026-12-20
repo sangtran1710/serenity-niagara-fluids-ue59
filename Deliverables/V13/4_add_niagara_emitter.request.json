@@ -1,0 +1,11 @@
+{
+  "toolset_name": "Niagara",
+  "tool_name": "add_niagara_emitter",
+  "arguments": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV13",
+    "source_emitter_path": "/Game/VFX/SonatFlow/Research/NE_DenseGroundCarrier_HeroCurlScratchV13.NE_DenseGroundCarrier_HeroCurlScratchV13",
+    "emitter_name": "GroundCarrierCPU",
+    "save_asset": false,
+    "analysis_id": "analysis-E3BCF60846A1D0C1E58D45940D3F94DD"
+  }
+}

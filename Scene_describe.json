@@ -1,0 +1,587 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n\t\"success\": true,\r\n\t\"toolset_name\": \"Scene\",\r\n\t\"total_tools_in_toolset\": 12,\r\n\t\"matched_tool_count\": 12,\r\n\t\"tools\": [\r\n\t\t{\r\n\t\t\t\"name\": \"destroy_actors\",\r\n\t\t\t\"description\": \"Destroy one or more actors by label.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Single actor label to destroy.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"labels\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"description\": \"Actor labels to destroy.\",\r\n\t\t\t\t\t\t\"maxItems\": 128,\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"string\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"find_actors\",\r\n\t\t\t\"description\": \"Find actors in the current level, optionally filtered by label or class name.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"label_contains\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional substring filter on actor label.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"class_contains\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional substring filter on class name.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": []\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"get_pie_viewport_capture_sequence\",\r\n\t\t\t\"description\": \"Poll a PIE runtime capture sequence.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"sequence_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Sequence id returned by start_realtime_viewport_capture_sequence.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"sequence_id\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"get_realtime_viewport_capture_sequence\",\r\n\t\t\t\"description\": \"Return progress and completed clean real-time viewport capture frames.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"sequence_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Sequence id returned by start_realtime_viewport_capture_sequence.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"sequence_id\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"get_transform\",\r\n\t\t\t\"description\": \"Get the world transform of an actor.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Actor label to query.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"label\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"set_actor_label\",\r\n\t\t\t\"description\": \"Rename an actor in the Outliner.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Current actor label.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"new_label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"New label to assign.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"label\",\r\n\t\t\t\t\t\"new_label\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"set_transform\",\r\n\t\t\t\"description\": \"Set world location, rotation, and/or scale of an actor.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Actor label to modify.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"location\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"x\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"X axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"y\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Y axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"z\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Z axis.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"description\": \"World location in Unreal units.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"rotation\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"pitch\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Pitch degrees.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"yaw\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Yaw degrees.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"roll\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Roll degrees.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"scale\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"x\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"X axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"y\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Y axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"z\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Z axis.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"description\": \"Scale multiplier per axis.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"label\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"set_viewport_camera\",\r\n\t\t\t\"description\": \"Set a Perspective Level Editor camera from a location plus look-at point or explicit Unreal pitch/yaw/roll, then report the applied values.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"preview\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"location\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"x\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"X axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"y\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Y axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"z\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Z axis.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"description\": \"Required camera world location.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"look_at\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"x\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"X axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"y\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Y axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"z\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Z axis.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"description\": \"World point to face. Provide this or rotation.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"rotation\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"pitch\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Pitch degrees.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"yaw\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Yaw degrees.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"roll\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Roll degrees.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"horizontal_fov_degrees\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional horizontal FOV in degrees, range 5-170.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"location\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"spawn_actor\",\r\n\t\t\t\"description\": \"Spawn an actor of a given class into the current editor level.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"class_path\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"UClass object path, e.g. /Script/Engine.PointLight or /Game/VFX/BP_MyEffect.BP_MyEffect_C\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional Outliner label for the new actor.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"location\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"x\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"X axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"y\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Y axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"z\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Z axis.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"description\": \"World location in Unreal units.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"rotation\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"pitch\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Pitch degrees.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"yaw\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Yaw degrees.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"roll\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Roll degrees.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"class_path\",\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"start_pie_viewport_capture_sequence\",\r\n\t\t\t\"description\": \"Start PIE in the selected level viewport, capture 1-240 runtime frames by editor ticks or PIE world time (NiagaraActors and Blueprint actors owning UNiagaraComponents), stop PIE and restore editor state. Optional fixed_timestep_fps drives a deterministic clip clock and bypasses background throttling for the run. Frames carry world time/delta and per-component, per-emitter particle counts and execution state; no frame is judged.\",\r\n\t\t\t\"requires_knowledge_gate\": true,\r\n\t\t\t\"side_effect\": \"mutate\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"filename_prefix\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional prefix (letters, digits, _ - .). Two-frame legacy runs write <prefix>_NN.png under Saved/VFXForge/Screenshots; longer or fixed-step runs write <prefix>_<sequence_id>/frame_NNN.png plus pie_sequence_manifest.json.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"expected_world_package\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required editor map package precondition.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"warmup_frames\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Legacy PIE editor ticks before frame 0; default 30. Ignored when capture_times_seconds or warmup_seconds/seconds_between_captures is provided.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"frames_between_captures\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Legacy PIE editor ticks between frames; default 30. With fixed_timestep_fps, 1 captures every simulated tick.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"frame_count\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Number of captures (1-240, default 2). Ignored when capture_times_seconds is provided.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"capture_times_seconds\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"array\",\r\n\t\t\t\t\t\t\"description\": \"Optional list of 1-240 PIE world times (0-120s), measured per time_reference. Without fixed_timestep_fps, editor throttling can still make frames land late; check world_delta_seconds.\",\r\n\t\t\t\t\t\t\"items\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"type\": \"number\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"warmup_seconds\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional PIE world seconds before frame 0 (0-60s). Enables world-time scheduling.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"seconds_between_captures\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional PIE world seconds between captures (0.008-30s). Enables world-time scheduling; 1/30 with fixed_timestep_fps=30 gives one frame per tick.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"time_reference\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"viewport_ready (default; seconds since the PIE viewport became stable) or world (UWorld time since PIE start, matching Blueprint timers).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"fixed_timestep_fps\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional 10-120. While the capture runs, every engine tick advances exactly 1/fps world seconds regardless of wall time or background throttling. Applies to the whole editor during the run; restored afterwards, never saved.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"disable_background_throttle\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Temporarily turn off 'Use Less CPU when in Background' for this run (in memory, restored afterwards). Defaults true when fixed_timestep_fps is set, false otherwise.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"max_duration_seconds\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional safety timeout in PIE world seconds (5-180s).\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"max_wall_seconds\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional wall-clock safety timeout (30-1500s, default 600). Captured frames are kept on timeout.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"target_actor_label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Actor label or name to inspect in PIE (NiagaraActor or any actor owning UNiagaraComponents). Each frame reports target_actor_found, so DestroyActor is visible.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"niagara_actor_label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Legacy alias for target_actor_label.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"replay_duration_seconds\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional 0.5-120 game-world seconds. Replay-only mode: start real PIE without launcher screenshots or editor viewport invalidation, then stop and restore state. The caller owns captures. Ignores warmup/spacing.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"analysis_id\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Required approved Knowledge visual analysis ID. Create and approve it before editor mutation.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": [\r\n\t\t\t\t\t\"analysis_id\"\r\n\t\t\t\t]\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"start_realtime_viewport_capture_sequence\",\r\n\t\t\t\"description\": \"Begin 2-24 clean captures (default 3) spaced by real editor frames or wall-clock seconds, optionally from a given camera; poll with get_realtime_viewport_capture_sequence. When complete, summary has a contact sheet PNG, frame-to-frame luma change with motion_detected (cropped to target_actor_label's bounds), and surface_facing, which warns when the camera is behind a single-facing mesh such as a plane.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"filename_prefix\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional PNG prefix; indexed files <prefix>_NN.png and <prefix>_sheet.png are written under Saved/VFXForge/Screenshots.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"expected_world_package\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional exact active level package required for capture.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"warmup_frames\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Real editor frames before frame 0; default 30, range 1-600.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"frames_between_captures\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Real editor frames between captures; default 30, range 1-600. Ignored after frame 0 when seconds_between_captures is given.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"frame_count\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Number of captures, 2-24; default 3. Use 8-12 to judge looping motion.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"seconds_between_captures\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\"description\": \"Optional wall-clock spacing in seconds (0.02-30). Material Time and Niagara follow real time, so this samples motion evenly regardless of frame rate. Avoid an exact multiple of the effect's period.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"camera_location\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"x\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"X axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"y\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Y axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"z\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Z axis.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"description\": \"Optional camera position for the sequence; give with camera_look_at. The previous camera is restored afterwards.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"camera_look_at\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"x\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"X axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"y\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Y axis.\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"z\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"type\": \"number\",\r\n\t\t\t\t\t\t\t\t\"description\": \"Z axis.\"\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\"description\": \"Optional point the camera looks at; give with camera_location.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"crop_to_target\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"boolean\",\r\n\t\t\t\t\t\t\"description\": \"Default true. With target_actor_label, crop the contact sheet and motion measurement to the target's projected bounds.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"niagara_actor_label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Legacy alias for target_actor_label.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"target_actor_label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional actor label; Blueprint actors owning NiagaraComponents are supported. Per frame returns particle, bounds, and frustum validity evidence.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": []\r\n\t\t\t}\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"name\": \"take_viewport_screenshot\",\r\n\t\t\t\"description\": \"Capture a clean Perspective Level Editor viewport PNG, restoring all temporary editor state before returning.\",\r\n\t\t\t\"requires_knowledge_gate\": false,\r\n\t\t\t\"side_effect\": \"read_only\",\r\n\t\t\t\"input_schema\":\r\n\t\t\t{\r\n\t\t\t\t\"type\": \"object\",\r\n\t\t\t\t\"additionalProperties\": false,\r\n\t\t\t\t\"properties\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"filename\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional output filename (PNG). Auto-generated if omitted.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"expected_world_package\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional exact active level package required for capture, for example /Game/CH05_VFX/Maps/L_CH05_VFX_Showcase.\"\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"target_actor_label\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"type\": \"string\",\r\n\t\t\t\t\t\t\"description\": \"Optional actor label for particle, bounds, and target_in_frame evidence.\"\r\n\t\t\t\t\t}\r\n\t\t\t\t},\r\n\t\t\t\t\"required\": []\r\n\t\t\t}\r\n\t\t}\r\n\t]\r\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "toolset_name": "Scene",
+      "total_tools_in_toolset": 12,
+      "matched_tool_count": 12,
+      "tools": [
+        {
+          "name": "destroy_actors",
+          "description": "Destroy one or more actors by label.",
+          "requires_knowledge_gate": true,
+          "side_effect": "mutate",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "description": "Single actor label to destroy."
+              },
+              "labels": {
+                "type": "array",
+                "description": "Actor labels to destroy.",
+                "maxItems": 128,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "analysis_id": {
+                "type": "string",
+                "description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+              }
+            },
+            "required": [
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "find_actors",
+          "description": "Find actors in the current level, optionally filtered by label or class name.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label_contains": {
+                "type": "string",
+                "description": "Optional substring filter on actor label."
+              },
+              "class_contains": {
+                "type": "string",
+                "description": "Optional substring filter on class name."
+              }
+            },
+            "required": []
+          }
+        },
+        {
+          "name": "get_pie_viewport_capture_sequence",
+          "description": "Poll a PIE runtime capture sequence.",
+          "requires_knowledge_gate": true,
+          "side_effect": "mutate",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sequence_id": {
+                "type": "string",
+                "description": "Sequence id returned by start_realtime_viewport_capture_sequence."
+              },
+              "analysis_id": {
+                "type": "string",
+                "description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+              }
+            },
+            "required": [
+              "sequence_id",
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "get_realtime_viewport_capture_sequence",
+          "description": "Return progress and completed clean real-time viewport capture frames.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sequence_id": {
+                "type": "string",
+                "description": "Sequence id returned by start_realtime_viewport_capture_sequence."
+              },
+              "analysis_id": {
+                "type": "string",
+                "description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+              }
+            },
+            "required": [
+              "sequence_id",
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "get_transform",
+          "description": "Get the world transform of an actor.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "description": "Actor label to query."
+              }
+            },
+            "required": [
+              "label"
+            ]
+          }
+        },
+        {
+          "name": "set_actor_label",
+          "description": "Rename an actor in the Outliner.",
+          "requires_knowledge_gate": true,
+          "side_effect": "mutate",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "description": "Current actor label."
+              },
+              "new_label": {
+                "type": "string",
+                "description": "New label to assign."
+              },
+              "analysis_id": {
+                "type": "string",
+                "description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+              }
+            },
+            "required": [
+              "label",
+              "new_label",
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "set_transform",
+          "description": "Set world location, rotation, and/or scale of an actor.",
+          "requires_knowledge_gate": true,
+          "side_effect": "mutate",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "description": "Actor label to modify."
+              },
+              "location": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "description": "X axis."
+                  },
+                  "y": {
+                    "type": "number",
+                    "description": "Y axis."
+                  },
+                  "z": {
+                    "type": "number",
+                    "description": "Z axis."
+                  }
+                },
+                "description": "World location in Unreal units."
+              },
+              "rotation": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "pitch": {
+                    "type": "number",
+                    "description": "Pitch degrees."
+                  },
+                  "yaw": {
+                    "type": "number",
+                    "description": "Yaw degrees."
+                  },
+                  "roll": {
+                    "type": "number",
+                    "description": "Roll degrees."
+                  }
+                }
+              },
+              "scale": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "description": "X axis."
+                  },
+                  "y": {
+                    "type": "number",
+                    "description": "Y axis."
+                  },
+                  "z": {
+                    "type": "number",
+                    "description": "Z axis."
+                  }
+                },
+                "description": "Scale multiplier per axis."
+              },
+              "analysis_id": {
+                "type": "string",
+                "description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+              }
+            },
+            "required": [
+              "label",
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "set_viewport_camera",
+          "description": "Set a Perspective Level Editor camera from a location plus look-at point or explicit Unreal pitch/yaw/roll, then report the applied values.",
+          "requires_knowledge_gate": false,
+          "side_effect": "preview",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "location": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "description": "X axis."
+                  },
+                  "y": {
+                    "type": "number",
+                    "description": "Y axis."
+                  },
+                  "z": {
+                    "type": "number",
+                    "description": "Z axis."
+                  }
+                },
+                "description": "Required camera world location."
+              },
+              "look_at": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "description": "X axis."
+                  },
+                  "y": {
+                    "type": "number",
+                    "description": "Y axis."
+                  },
+                  "z": {
+                    "type": "number",
+                    "description": "Z axis."
+                  }
+                },
+                "description": "World point to face. Provide this or rotation."
+              },
+              "rotation": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "pitch": {
+                    "type": "number",
+                    "description": "Pitch degrees."
+                  },
+                  "yaw": {
+                    "type": "number",
+                    "description": "Yaw degrees."
+                  },
+                  "roll": {
+                    "type": "number",
+                    "description": "Roll degrees."
+                  }
+                }
+              },
+              "horizontal_fov_degrees": {
+                "type": "number",
+                "description": "Optional horizontal FOV in degrees, range 5-170."
+              }
+            },
+            "required": [
+              "location"
+            ]
+          }
+        },
+        {
+          "name": "spawn_actor",
+          "description": "Spawn an actor of a given class into the current editor level.",
+          "requires_knowledge_gate": true,
+          "side_effect": "mutate",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "class_path": {
+                "type": "string",
+                "description": "UClass object path, e.g. /Script/Engine.PointLight or /Game/VFX/BP_MyEffect.BP_MyEffect_C"
+              },
+              "label": {
+                "type": "string",
+                "description": "Optional Outliner label for the new actor."
+              },
+              "location": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "description": "X axis."
+                  },
+                  "y": {
+                    "type": "number",
+                    "description": "Y axis."
+                  },
+                  "z": {
+                    "type": "number",
+                    "description": "Z axis."
+                  }
+                },
+                "description": "World location in Unreal units."
+              },
+              "rotation": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "pitch": {
+                    "type": "number",
+                    "description": "Pitch degrees."
+                  },
+                  "yaw": {
+                    "type": "number",
+                    "description": "Yaw degrees."
+                  },
+                  "roll": {
+                    "type": "number",
+                    "description": "Roll degrees."
+                  }
+                }
+              },
+              "analysis_id": {
+                "type": "string",
+                "description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+              }
+            },
+            "required": [
+              "class_path",
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "start_pie_viewport_capture_sequence",
+          "description": "Start PIE in the selected level viewport, capture 1-240 runtime frames by editor ticks or PIE world time (NiagaraActors and Blueprint actors owning UNiagaraComponents), stop PIE and restore editor state. Optional fixed_timestep_fps drives a deterministic clip clock and bypasses background throttling for the run. Frames carry world time/delta and per-component, per-emitter particle counts and execution state; no frame is judged.",
+          "requires_knowledge_gate": true,
+          "side_effect": "mutate",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "filename_prefix": {
+                "type": "string",
+                "description": "Optional prefix (letters, digits, _ - .). Two-frame legacy runs write <prefix>_NN.png under Saved/VFXForge/Screenshots; longer or fixed-step runs write <prefix>_<sequence_id>/frame_NNN.png plus pie_sequence_manifest.json."
+              },
+              "expected_world_package": {
+                "type": "string",
+                "description": "Required editor map package precondition."
+              },
+              "warmup_frames": {
+                "type": "number",
+                "description": "Legacy PIE editor ticks before frame 0; default 30. Ignored when capture_times_seconds or warmup_seconds/seconds_between_captures is provided."
+              },
+              "frames_between_captures": {
+                "type": "number",
+                "description": "Legacy PIE editor ticks between frames; default 30. With fixed_timestep_fps, 1 captures every simulated tick."
+              },
+              "frame_count": {
+                "type": "number",
+                "description": "Number of captures (1-240, default 2). Ignored when capture_times_seconds is provided."
+              },
+              "capture_times_seconds": {
+                "type": "array",
+                "description": "Optional list of 1-240 PIE world times (0-120s), measured per time_reference. Without fixed_timestep_fps, editor throttling can still make frames land late; check world_delta_seconds.",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "warmup_seconds": {
+                "type": "number",
+                "description": "Optional PIE world seconds before frame 0 (0-60s). Enables world-time scheduling."
+              },
+              "seconds_between_captures": {
+                "type": "number",
+                "description": "Optional PIE world seconds between captures (0.008-30s). Enables world-time scheduling; 1/30 with fixed_timestep_fps=30 gives one frame per tick."
+              },
+              "time_reference": {
+                "type": "string",
+                "description": "viewport_ready (default; seconds since the PIE viewport became stable) or world (UWorld time since PIE start, matching Blueprint timers)."
+              },
+              "fixed_timestep_fps": {
+                "type": "number",
+                "description": "Optional 10-120. While the capture runs, every engine tick advances exactly 1/fps world seconds regardless of wall time or background throttling. Applies to the whole editor during the run; restored afterwards, never saved."
+              },
+              "disable_background_throttle": {
+                "type": "boolean",
+                "description": "Temporarily turn off 'Use Less CPU when in Background' for this run (in memory, restored afterwards). Defaults true when fixed_timestep_fps is set, false otherwise."
+              },
+              "max_duration_seconds": {
+                "type": "number",
+                "description": "Optional safety timeout in PIE world seconds (5-180s)."
+              },
+              "max_wall_seconds": {
+                "type": "number",
+                "description": "Optional wall-clock safety timeout (30-1500s, default 600). Captured frames are kept on timeout."
+              },
+              "target_actor_label": {
+                "type": "string",
+                "description": "Actor label or name to inspect in PIE (NiagaraActor or any actor owning UNiagaraComponents). Each frame reports target_actor_found, so DestroyActor is visible."
+              },
+              "niagara_actor_label": {
+                "type": "string",
+                "description": "Legacy alias for target_actor_label."
+              },
+              "replay_duration_seconds": {
+                "type": "number",
+                "description": "Optional 0.5-120 game-world seconds. Replay-only mode: start real PIE without launcher screenshots or editor viewport invalidation, then stop and restore state. The caller owns captures. Ignores warmup/spacing."
+              },
+              "analysis_id": {
+                "type": "string",
+                "description": "Required approved Knowledge visual analysis ID. Create and approve it before editor mutation."
+              }
+            },
+            "required": [
+              "analysis_id"
+            ]
+          }
+        },
+        {
+          "name": "start_realtime_viewport_capture_sequence",
+          "description": "Begin 2-24 clean captures (default 3) spaced by real editor frames or wall-clock seconds, optionally from a given camera; poll with get_realtime_viewport_capture_sequence. When complete, summary has a contact sheet PNG, frame-to-frame luma change with motion_detected (cropped to target_actor_label's bounds), and surface_facing, which warns when the camera is behind a single-facing mesh such as a plane.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "filename_prefix": {
+                "type": "string",
+                "description": "Optional PNG prefix; indexed files <prefix>_NN.png and <prefix>_sheet.png are written under Saved/VFXForge/Screenshots."
+              },
+              "expected_world_package": {
+                "type": "string",
+                "description": "Optional exact active level package required for capture."
+              },
+              "warmup_frames": {
+                "type": "number",
+                "description": "Real editor frames before frame 0; default 30, range 1-600."
+              },
+              "frames_between_captures": {
+                "type": "number",
+                "description": "Real editor frames between captures; default 30, range 1-600. Ignored after frame 0 when seconds_between_captures is given."
+              },
+              "frame_count": {
+                "type": "number",
+                "description": "Number of captures, 2-24; default 3. Use 8-12 to judge looping motion."
+              },
+              "seconds_between_captures": {
+                "type": "number",
+                "description": "Optional wall-clock spacing in seconds (0.02-30). Material Time and Niagara follow real time, so this samples motion evenly regardless of frame rate. Avoid an exact multiple of the effect's period."
+              },
+              "camera_location": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "description": "X axis."
+                  },
+                  "y": {
+                    "type": "number",
+                    "description": "Y axis."
+                  },
+                  "z": {
+                    "type": "number",
+                    "description": "Z axis."
+                  }
+                },
+                "description": "Optional camera position for the sequence; give with camera_look_at. The previous camera is restored afterwards."
+              },
+              "camera_look_at": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "description": "X axis."
+                  },
+                  "y": {
+                    "type": "number",
+                    "description": "Y axis."
+                  },
+                  "z": {
+                    "type": "number",
+                    "description": "Z axis."
+                  }
+                },
+                "description": "Optional point the camera looks at; give with camera_location."
+              },
+              "crop_to_target": {
+                "type": "boolean",
+                "description": "Default true. With target_actor_label, crop the contact sheet and motion measurement to the target's projected bounds."
+              },
+              "niagara_actor_label": {
+                "type": "string",
+                "description": "Legacy alias for target_actor_label."
+              },
+              "target_actor_label": {
+                "type": "string",
+                "description": "Optional actor label; Blueprint actors owning NiagaraComponents are supported. Per frame returns particle, bounds, and frustum validity evidence."
+              }
+            },
+            "required": []
+          }
+        },
+        {
+          "name": "take_viewport_screenshot",
+          "description": "Capture a clean Perspective Level Editor viewport PNG, restoring all temporary editor state before returning.",
+          "requires_knowledge_gate": false,
+          "side_effect": "read_only",
+          "input_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "type": "string",
+                "description": "Optional output filename (PNG). Auto-generated if omitted."
+              },
+              "expected_world_package": {
+                "type": "string",
+                "description": "Optional exact active level package required for capture, for example /Game/CH05_VFX/Maps/L_CH05_VFX_Showcase."
+              },
+              "target_actor_label": {
+                "type": "string",
+                "description": "Optional actor label for particle, bounds, and target_in_frame evidence."
+              }
+            },
+            "required": []
+          }
+        }
+      ]
+    },
+    "isError": false
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "success": true,
+  "simcache_probe_pass": false,
+  "elapsed_seconds": 0.2595361992716789,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch",
+  "total_alive_particles": 11801,
+  "emitters": [
+    {
+      "emitter_name": "CurlVolumeGPU",
+      "alive_count": 11801,
+      "speed_p10_cms": 100,
+      "speed_p50_cms": 100,
+      "speed_p90_cms": 100,
+      "speed_p99_cms": 100,
+      "z_p10": 36.26870346069336,
+      "z_p50": 66.59300994873047,
+      "z_p90": 102.47501373291016,
+      "reverse_flow_fraction": 0,
+      "below_min_z_fraction": 0
+    }
+  ],
+  "occupancy_audit": {
+    "plane": "XY",
+    "total_bins": 256,
+    "occupied_bins": 136,
+    "empty_bins": 120,
+    "occupied_fraction": 0.53125,
+    "empty_fraction": 0.46875,
+    "interior_cavitation_hole_bins": 3,
+    "cavitation_tearing_detected": true
+  },
+  "multi_emitter_seam_cie_de2000": [],
+  "seam_color_contract": {
+    "seam_medium_mode": "continuous_single_medium",
+    "active_threshold_cie_de2000": 4.5,
+    "continuous_single_medium_threshold": 4.5,
+    "secondary_splash_foam_threshold": 10,
+    "worst_p90_cie_de2000": 0,
+    "continuous_single_medium_pass": true,
+    "secondary_splash_foam_pass": true,
+    "active_mode_pass": true,
+    "analytical_spawn_uv_lag_formula": "ev_uv - (ev_vg * tau_lag) / L_domain"
+  },
+  "worst_seam_p90_cie_de2000": 0,
+  "directional_half_space_roi": {
+    "axis_source": "simcache_mean_3d_velocity",
+    "axis": {
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    "origin": {
+      "x": -0.5543014190326493,
+      "y": 6.265237803114784,
+      "z": 67.76549077355227
+    },
+    "front_positive_half_space": {
+      "particle_count": 5631,
+      "speed_p10_cms": 100,
+      "speed_p50_cms": 100,
+      "speed_p90_cms": 100,
+      "axial_velocity_p50_cms": 100,
+      "z_p10": 70.04137420654297,
+      "z_p50": 85.61225128173828,
+      "z_p90": 111.84622955322266
+    },
+    "rear_negative_half_space": {
+      "particle_count": 6170,
+      "speed_p10_cms": 100,
+      "speed_p50_cms": 100,
+      "speed_p90_cms": 100,
+      "axial_velocity_p50_cms": 100,
+      "z_p10": 29.5962366104126,
+      "z_p50": 52.35067558288574,
+      "z_p90": 65.14971237182617
+    },
+    "front_to_rear_speed_p50_ratio": 1,
+    "trough_z_p10_delta_cm": 40.445137596130365
+  },
+  "camera_hierarchy_and_overhang_audit": {
+    "dz_hollow_cm": 13.4544140625,
+    "occupied_xy_columns": 257,
+    "hollow_two_layer_columns": 16,
+    "multi_layer_overhang_ratio": 0.0622568093385214,
+    "thick_z_span_ratio": 0.4474708171206226,
+    "max_observed_hollow_gap_cm": 68.45387744903564,
+    "top_down_projection": {
+      "occupied_cells": 350,
+      "silhouette_components": 1,
+      "ridge_core_components": 2,
+      "ray_multi_layer_overlap_ratio": 0.08285714285714285
+    },
+    "primary_camera_projection": {
+      "camera_forward_source": "default_oblique_40deg",
+      "camera_forward": {
+        "x": 0.7187791123828288,
+        "y": 0.24957608068848222,
+        "z": -0.6488978097900538
+      },
+      "occupied_cells": 362,
+      "silhouette_components": 1,
+      "ridge_core_components": 3,
+      "ray_multi_layer_overlap_ratio": 0.2900552486187845
+    },
+    "single_valued_heightfield_collapse_warning": true,
+    "diagnostic_note": "3D masses appear separated/layered along oblique camera view but flatten/merge into a single-valued heightfield ramp z=f(x,y) from Top-Down (low true hollow 2-layer overhang z_top - z_under > dz_hollow)."
+  },
+  "temporal_autocorrelation": [],
+  "mechanical_periodicity_detected": false,
+  "aperture_trap_audit": {
+    "optical_flow_measured": true,
+    "simcache_physical_speed_p50_cms": 100,
+    "simcache_physical_speed_p90_cms": 100,
+    "projected_physical_speed_p50_px_per_sec": 466.3394485831879,
+    "screen_optical_flow_p50_px_per_sec": 177.06414463202088,
+    "optical_to_physical_ratio": 0.3796893982912435,
+    "median_sprite_diameter_cm": 0.9350000619888306,
+    "estimated_particle_spacing_cm": 0.7887490208900266,
+    "sprite_overlap_ratio": 1.1854215184112353,
+    "aperture_trap_warning": false
+  },
+  "package_dirty_preserved": true
+}

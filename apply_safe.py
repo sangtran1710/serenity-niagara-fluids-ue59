@@ -1,0 +1,4 @@
+import requests,json
+u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'p23safe','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
+p=json.load(open('safe_payload.json')); asset='/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster'; args={'asset_path':asset,'module_name':'SP_P23_CurlVeilUpdate','node_name':'P23CurlVeilUpdate','hlsl_code':p['hlsl'],'inputs':p['inputs'],'outputs':p['outputs'],'save_asset':True,'analysis_id':'analysis-8D8A53134334D36BCA36238B6F48BCA7'}
+r=s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':'set_niagara_scratch_pad_custom_hlsl','arguments':args}}}); print(r.text)

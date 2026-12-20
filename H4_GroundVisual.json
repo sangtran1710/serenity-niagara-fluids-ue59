@@ -1,0 +1,566 @@
+{
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField:H4_GroundVisual\",\r\n\t\"script_name\": \"H4_GroundVisual\",\r\n\t\"usage\": \"Module\",\r\n\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\"last_compile_status\": \"NCS_Unknown\",\r\n\t\"vm_executable_valid\": false,\r\n\t\"graph_fingerprint_md5\": \"17a01539f1c245f1cf4f20a250bad5bd\",\r\n\t\"node_count\": 5,\r\n\t\"returned_node_count\": 5,\r\n\t\"returned_pin_total\": 24,\r\n\t\"custom_hlsl_node_count\": 1,\r\n\t\"max_nodes\": 200,\r\n\t\"max_pins_per_node\": 100,\r\n\t\"nodes_truncated\": false,\r\n\t\"called_scripts\": [],\r\n\t\"nodes\": [\r\n\t\t{\r\n\t\t\t\"index\": 0,\r\n\t\t\t\"node_guid\": \"B70EDAEE475EAECA72637F85602F3DCC\",\r\n\t\t\t\"class\": \"NiagaraNodeOutput\",\r\n\t\t\t\"title\": \"Output Module\",\r\n\t\t\t\"editor_x\": 240,\r\n\t\t\t\"editor_y\": -96,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"output_usage\": \"Module\",\r\n\t\t\t\"output_usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\"pin_count\": 1,\r\n\t\t\t\"returned_pin_count\": 1,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"56EE0A53416C847EB072009C7845031E\",\r\n\t\t\t\t\t\"name\": \"OutputMap\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"93589F764AAAC02BADCB47A77EC614B8\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Dest\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 1,\r\n\t\t\t\"node_guid\": \"2B45B5F243A8A69A63BBD0B999312CF7\",\r\n\t\t\t\"class\": \"NiagaraNodeInput\",\r\n\t\t\t\"title\": \"InputMap\",\r\n\t\t\t\"editor_x\": -624,\r\n\t\t\t\"editor_y\": -96,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"input_variable_name\": \"InputMap\",\r\n\t\t\t\"input_variable_type\": \"NiagaraParameterMap\",\r\n\t\t\t\"pin_count\": 1,\r\n\t\t\t\"returned_pin_count\": 1,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"34D05B1C45BB4050FF95298311BA0501\",\r\n\t\t\t\t\t\"name\": \"Input\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"C6443FCE4E3CD34338CBB3B470F90056\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Source\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"F3921B7A4404E1D75DA04A861CA45D7E\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Source\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 2,\r\n\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\"class\": \"NiagaraNodeParameterMapGet\",\r\n\t\t\t\"title\": \"Map Get\",\r\n\t\t\t\"editor_x\": -448,\r\n\t\t\t\"editor_y\": 0,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"pin_count\": 8,\r\n\t\t\t\"returned_pin_count\": 8,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"C6443FCE4E3CD34338CBB3B470F90056\",\r\n\t\t\t\t\t\"name\": \"Source\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"2B45B5F243A8A69A63BBD0B999312CF7\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"34D05B1C45BB4050FF95298311BA0501\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Input\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 1,\r\n\t\t\t\t\t\"pin_id\": \"9C687F5049B515F7BA5F3CADC1551DC0\",\r\n\t\t\t\t\t\"name\": \"Particles.UniqueID\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.UniqueID\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraInt32\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"CD19912B47A8A6E5503D9AA36886AF76\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"5C32FA0546B09ACBB7928FB1FC40E6AE\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"UID\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 2,\r\n\t\t\t\t\t\"pin_id\": \"66F5AD104B161BB75914DAA2D0E7C95B\",\r\n\t\t\t\t\t\"name\": \"Particles.Age\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Age\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"CD19912B47A8A6E5503D9AA36886AF76\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"02EFA4434C2568C9136FC7B5FFAE81ED\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Age\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 3,\r\n\t\t\t\t\t\"pin_id\": \"E0BC3A8842C98C7765AB26B47D9B5DBD\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraInt32\",\r\n\t\t\t\t\t\"default_value\": \"0\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 4,\r\n\t\t\t\t\t\"pin_id\": \"2F6AB0A74641B33ED819B0B8D80636C0\",\r\n\t\t\t\t\t\"name\": \"Particles.Lifetime\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Lifetime\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"CD19912B47A8A6E5503D9AA36886AF76\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"C5F31D4D490119257177BB9EF18AB71C\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Lifetime\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 5,\r\n\t\t\t\t\t\"pin_id\": \"AABB881449AD8393B12FD8A0E64FED63\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 6,\r\n\t\t\t\t\t\"pin_id\": \"D54D491E47B6FE752CAA1982FF369FF0\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 7,\r\n\t\t\t\t\t\"pin_id\": \"607B74CB4668A8417275C8BC4DC83DD3\",\r\n\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": true,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 3,\r\n\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\"class\": \"NiagaraNodeParameterMapSet\",\r\n\t\t\t\"title\": \"Map Set\",\r\n\t\t\t\"editor_x\": 64,\r\n\t\t\t\"editor_y\": -96,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"pin_count\": 6,\r\n\t\t\t\"returned_pin_count\": 6,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"F3921B7A4404E1D75DA04A861CA45D7E\",\r\n\t\t\t\t\t\"name\": \"Source\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"2B45B5F243A8A69A63BBD0B999312CF7\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"34D05B1C45BB4050FF95298311BA0501\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Input\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 1,\r\n\t\t\t\t\t\"pin_id\": \"93589F764AAAC02BADCB47A77EC614B8\",\r\n\t\t\t\t\t\"name\": \"Dest\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraParameterMap\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B70EDAEE475EAECA72637F85602F3DCC\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"56EE0A53416C847EB072009C7845031E\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutputMap\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 2,\r\n\t\t\t\t\t\"pin_id\": \"048C24054C6346E0666245AAA941A0FA\",\r\n\t\t\t\t\t\"name\": \"Particles.Position\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Position\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"CD19912B47A8A6E5503D9AA36886AF76\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"1BD98E46454A546F238B4E8AB7179EA1\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutPosition\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 3,\r\n\t\t\t\t\t\"pin_id\": \"C32DA6664F140961794ABE88BEE4F60E\",\r\n\t\t\t\t\t\"name\": \"Particles.SpriteSize\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.SpriteSize\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"CD19912B47A8A6E5503D9AA36886AF76\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"D42492014C8B4481B6623C8D22E9F8E8\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutSpriteSize\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 4,\r\n\t\t\t\t\t\"pin_id\": \"0E902939454E7B978CB91A8EC5142F63\",\r\n\t\t\t\t\t\"name\": \"Particles.Color\",\r\n\t\t\t\t\t\"friendly_name\": \"Particles.Color\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"LinearColor\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"CD19912B47A8A6E5503D9AA36886AF76\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"AACB024D4B3DE0D1FC5E938F4D02DD16\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"OutColor\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 5,\r\n\t\t\t\t\t\"pin_id\": \"E24299CB466F5DE54E510EB1CE25AD13\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"index\": 4,\r\n\t\t\t\"node_guid\": \"CD19912B47A8A6E5503D9AA36886AF76\",\r\n\t\t\t\"class\": \"NiagaraNodeCustomHlsl\",\r\n\t\t\t\"title\": \"H4Ground HLSL\",\r\n\t\t\t\"editor_x\": -192,\r\n\t\t\t\"editor_y\": 180,\r\n\t\t\t\"comment\": \"\",\r\n\t\t\t\"comment_bubble_visible\": false,\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"function_name\": \"H4GroundHLSL\",\r\n\t\t\t\"custom_hlsl\": \"float idf=(float)UID; float a=frac(idf*0.618); float b=frac(idf*0.382); float d=frac(idf*0.272); float q=pow(a,0.82); float x=14-122*q; float y=(b-0.5)*(115-35*q); float z=6+22*pow(1-q,0.65)+(d-0.5)*12; float ageN=saturate(Age/max(Lifetime,0.05)); float fade=1-saturate((ageN-0.80)*5.0); float sz=2.7+1.6*(1-q); OutPosition=float3(x-Age*0.8,y,z); OutSpriteSize=float2(sz*fade,sz*fade); OutColor=float4(0.82,0.91,1.0,fade);\",\r\n\t\t\t\"custom_hlsl_md5\": \"0f06831eb64a6fc5e988dcf365bdc1f7\",\r\n\t\t\t\"script_usage\": \"Function\",\r\n\t\t\t\"pin_count\": 8,\r\n\t\t\t\"returned_pin_count\": 8,\r\n\t\t\t\"pins_truncated\": false,\r\n\t\t\t\"pins\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"pin_id\": \"5C32FA0546B09ACBB7928FB1FC40E6AE\",\r\n\t\t\t\t\t\"name\": \"UID\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraInt32\",\r\n\t\t\t\t\t\"default_value\": \"0\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"9C687F5049B515F7BA5F3CADC1551DC0\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.UniqueID\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 1,\r\n\t\t\t\t\t\"pin_id\": \"02EFA4434C2568C9136FC7B5FFAE81ED\",\r\n\t\t\t\t\t\"name\": \"Age\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"66F5AD104B161BB75914DAA2D0E7C95B\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Age\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 2,\r\n\t\t\t\t\t\"pin_id\": \"C5F31D4D490119257177BB9EF18AB71C\",\r\n\t\t\t\t\t\"name\": \"Lifetime\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\t\t\t\t\"default_value\": \"0.000000\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"B47EA575449F2A202ABE6A81F7C87E33\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"2F6AB0A74641B33ED819B0B8D80636C0\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Lifetime\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 3,\r\n\t\t\t\t\t\"pin_id\": \"1BD98E46454A546F238B4E8AB7179EA1\",\r\n\t\t\t\t\t\"name\": \"OutPosition\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"NiagaraPosition\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"048C24054C6346E0666245AAA941A0FA\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Position\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 4,\r\n\t\t\t\t\t\"pin_id\": \"D42492014C8B4481B6623C8D22E9F8E8\",\r\n\t\t\t\t\t\"name\": \"OutSpriteSize\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"Vector2f\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"C32DA6664F140961794ABE88BEE4F60E\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.SpriteSize\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 5,\r\n\t\t\t\t\t\"pin_id\": \"AACB024D4B3DE0D1FC5E938F4D02DD16\",\r\n\t\t\t\t\t\"name\": \"OutColor\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"LinearColor\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"node_guid\": \"AAF4A4F34C72C0DBD9B765B862231DF0\",\r\n\t\t\t\t\t\t\t\"pin_id\": \"0E902939454E7B978CB91A8EC5142F63\",\r\n\t\t\t\t\t\t\t\"pin_name\": \"Particles.Color\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 6,\r\n\t\t\t\t\t\"pin_id\": \"DB38333D4E34E9501EB1E0B8597922FA\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"input\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 7,\r\n\t\t\t\t\t\"pin_id\": \"2E8DC87C4C91888B533E45849029EEF6\",\r\n\t\t\t\t\t\"name\": \"Add\",\r\n\t\t\t\t\t\"friendly_name\": \"\",\r\n\t\t\t\t\t\"direction\": \"output\",\r\n\t\t\t\t\t\"niagara_type\": \"\",\r\n\t\t\t\t\t\"default_value\": \"\",\r\n\t\t\t\t\t\"default_text_value\": \"\",\r\n\t\t\t\t\t\"default_object_path\": \"\",\r\n\t\t\t\t\t\"orphaned\": false,\r\n\t\t\t\t\t\"hidden\": false,\r\n\t\t\t\t\t\"links\": []\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"script_path": "/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField:H4_GroundVisual",
+			"script_name": "H4_GroundVisual",
+			"usage": "Module",
+			"usage_id": "00000000000000000000000000000000",
+			"last_compile_status": "NCS_Unknown",
+			"vm_executable_valid": false,
+			"graph_fingerprint_md5": "17a01539f1c245f1cf4f20a250bad5bd",
+			"node_count": 5,
+			"returned_node_count": 5,
+			"returned_pin_total": 24,
+			"custom_hlsl_node_count": 1,
+			"max_nodes": 200,
+			"max_pins_per_node": 100,
+			"nodes_truncated": false,
+			"called_scripts": [],
+			"nodes": [
+				{
+					"index": 0,
+					"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+					"class": "NiagaraNodeOutput",
+					"title": "Output Module",
+					"editor_x": 240,
+					"editor_y": -96,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"output_usage": "Module",
+					"output_usage_id": "00000000000000000000000000000000",
+					"pin_count": 1,
+					"returned_pin_count": 1,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "56EE0A53416C847EB072009C7845031E",
+							"name": "OutputMap",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "93589F764AAAC02BADCB47A77EC614B8",
+									"pin_name": "Dest"
+								}
+							]
+						}
+					]
+				},
+				{
+					"index": 1,
+					"node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+					"class": "NiagaraNodeInput",
+					"title": "InputMap",
+					"editor_x": -624,
+					"editor_y": -96,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"input_variable_name": "InputMap",
+					"input_variable_type": "NiagaraParameterMap",
+					"pin_count": 1,
+					"returned_pin_count": 1,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "34D05B1C45BB4050FF95298311BA0501",
+							"name": "Input",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+									"pin_name": "Source"
+								},
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "F3921B7A4404E1D75DA04A861CA45D7E",
+									"pin_name": "Source"
+								}
+							]
+						}
+					]
+				},
+				{
+					"index": 2,
+					"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+					"class": "NiagaraNodeParameterMapGet",
+					"title": "Map Get",
+					"editor_x": -448,
+					"editor_y": 0,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"pin_count": 8,
+					"returned_pin_count": 8,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+							"name": "Source",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+									"pin_id": "34D05B1C45BB4050FF95298311BA0501",
+									"pin_name": "Input"
+								}
+							]
+						},
+						{
+							"index": 1,
+							"pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+							"name": "Particles.UniqueID",
+							"friendly_name": "Particles.UniqueID",
+							"direction": "output",
+							"niagara_type": "NiagaraInt32",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "CD19912B47A8A6E5503D9AA36886AF76",
+									"pin_id": "5C32FA0546B09ACBB7928FB1FC40E6AE",
+									"pin_name": "UID"
+								}
+							]
+						},
+						{
+							"index": 2,
+							"pin_id": "66F5AD104B161BB75914DAA2D0E7C95B",
+							"name": "Particles.Age",
+							"friendly_name": "Particles.Age",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "CD19912B47A8A6E5503D9AA36886AF76",
+									"pin_id": "02EFA4434C2568C9136FC7B5FFAE81ED",
+									"pin_name": "Age"
+								}
+							]
+						},
+						{
+							"index": 3,
+							"pin_id": "E0BC3A8842C98C7765AB26B47D9B5DBD",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraInt32",
+							"default_value": "0",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 4,
+							"pin_id": "2F6AB0A74641B33ED819B0B8D80636C0",
+							"name": "Particles.Lifetime",
+							"friendly_name": "Particles.Lifetime",
+							"direction": "output",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "CD19912B47A8A6E5503D9AA36886AF76",
+									"pin_id": "C5F31D4D490119257177BB9EF18AB71C",
+									"pin_name": "Lifetime"
+								}
+							]
+						},
+						{
+							"index": 5,
+							"pin_id": "AABB881449AD8393B12FD8A0E64FED63",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						},
+						{
+							"index": 6,
+							"pin_id": "D54D491E47B6FE752CAA1982FF369FF0",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						},
+						{
+							"index": 7,
+							"pin_id": "607B74CB4668A8417275C8BC4DC83DD3",
+							"name": "None",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": true,
+							"links": []
+						}
+					]
+				},
+				{
+					"index": 3,
+					"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+					"class": "NiagaraNodeParameterMapSet",
+					"title": "Map Set",
+					"editor_x": 64,
+					"editor_y": -96,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"pin_count": 6,
+					"returned_pin_count": 6,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "F3921B7A4404E1D75DA04A861CA45D7E",
+							"name": "Source",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+									"pin_id": "34D05B1C45BB4050FF95298311BA0501",
+									"pin_name": "Input"
+								}
+							]
+						},
+						{
+							"index": 1,
+							"pin_id": "93589F764AAAC02BADCB47A77EC614B8",
+							"name": "Dest",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraParameterMap",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+									"pin_id": "56EE0A53416C847EB072009C7845031E",
+									"pin_name": "OutputMap"
+								}
+							]
+						},
+						{
+							"index": 2,
+							"pin_id": "048C24054C6346E0666245AAA941A0FA",
+							"name": "Particles.Position",
+							"friendly_name": "Particles.Position",
+							"direction": "input",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "CD19912B47A8A6E5503D9AA36886AF76",
+									"pin_id": "1BD98E46454A546F238B4E8AB7179EA1",
+									"pin_name": "OutPosition"
+								}
+							]
+						},
+						{
+							"index": 3,
+							"pin_id": "C32DA6664F140961794ABE88BEE4F60E",
+							"name": "Particles.SpriteSize",
+							"friendly_name": "Particles.SpriteSize",
+							"direction": "input",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "CD19912B47A8A6E5503D9AA36886AF76",
+									"pin_id": "D42492014C8B4481B6623C8D22E9F8E8",
+									"pin_name": "OutSpriteSize"
+								}
+							]
+						},
+						{
+							"index": 4,
+							"pin_id": "0E902939454E7B978CB91A8EC5142F63",
+							"name": "Particles.Color",
+							"friendly_name": "Particles.Color",
+							"direction": "input",
+							"niagara_type": "LinearColor",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "CD19912B47A8A6E5503D9AA36886AF76",
+									"pin_id": "AACB024D4B3DE0D1FC5E938F4D02DD16",
+									"pin_name": "OutColor"
+								}
+							]
+						},
+						{
+							"index": 5,
+							"pin_id": "E24299CB466F5DE54E510EB1CE25AD13",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						}
+					]
+				},
+				{
+					"index": 4,
+					"node_guid": "CD19912B47A8A6E5503D9AA36886AF76",
+					"class": "NiagaraNodeCustomHlsl",
+					"title": "H4Ground HLSL",
+					"editor_x": -192,
+					"editor_y": 180,
+					"comment": "",
+					"comment_bubble_visible": false,
+					"enabled": true,
+					"function_name": "H4GroundHLSL",
+					"custom_hlsl": "float idf=(float)UID; float a=frac(idf*0.618); float b=frac(idf*0.382); float d=frac(idf*0.272); float q=pow(a,0.82); float x=14-122*q; float y=(b-0.5)*(115-35*q); float z=6+22*pow(1-q,0.65)+(d-0.5)*12; float ageN=saturate(Age/max(Lifetime,0.05)); float fade=1-saturate((ageN-0.80)*5.0); float sz=2.7+1.6*(1-q); OutPosition=float3(x-Age*0.8,y,z); OutSpriteSize=float2(sz*fade,sz*fade); OutColor=float4(0.82,0.91,1.0,fade);",
+					"custom_hlsl_md5": "0f06831eb64a6fc5e988dcf365bdc1f7",
+					"script_usage": "Function",
+					"pin_count": 8,
+					"returned_pin_count": 8,
+					"pins_truncated": false,
+					"pins": [
+						{
+							"index": 0,
+							"pin_id": "5C32FA0546B09ACBB7928FB1FC40E6AE",
+							"name": "UID",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraInt32",
+							"default_value": "0",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+									"pin_name": "Particles.UniqueID"
+								}
+							]
+						},
+						{
+							"index": 1,
+							"pin_id": "02EFA4434C2568C9136FC7B5FFAE81ED",
+							"name": "Age",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "66F5AD104B161BB75914DAA2D0E7C95B",
+									"pin_name": "Particles.Age"
+								}
+							]
+						},
+						{
+							"index": 2,
+							"pin_id": "C5F31D4D490119257177BB9EF18AB71C",
+							"name": "Lifetime",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "NiagaraFloat",
+							"default_value": "0.000000",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+									"pin_id": "2F6AB0A74641B33ED819B0B8D80636C0",
+									"pin_name": "Particles.Lifetime"
+								}
+							]
+						},
+						{
+							"index": 3,
+							"pin_id": "1BD98E46454A546F238B4E8AB7179EA1",
+							"name": "OutPosition",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "NiagaraPosition",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "048C24054C6346E0666245AAA941A0FA",
+									"pin_name": "Particles.Position"
+								}
+							]
+						},
+						{
+							"index": 4,
+							"pin_id": "D42492014C8B4481B6623C8D22E9F8E8",
+							"name": "OutSpriteSize",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "Vector2f",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "C32DA6664F140961794ABE88BEE4F60E",
+									"pin_name": "Particles.SpriteSize"
+								}
+							]
+						},
+						{
+							"index": 5,
+							"pin_id": "AACB024D4B3DE0D1FC5E938F4D02DD16",
+							"name": "OutColor",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "LinearColor",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": [
+								{
+									"node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+									"pin_id": "0E902939454E7B978CB91A8EC5142F63",
+									"pin_name": "Particles.Color"
+								}
+							]
+						},
+						{
+							"index": 6,
+							"pin_id": "DB38333D4E34E9501EB1E0B8597922FA",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "input",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						},
+						{
+							"index": 7,
+							"pin_id": "2E8DC87C4C91888B533E45849029EEF6",
+							"name": "Add",
+							"friendly_name": "",
+							"direction": "output",
+							"niagara_type": "",
+							"default_value": "",
+							"default_text_value": "",
+							"default_object_path": "",
+							"orphaned": false,
+							"hidden": false,
+							"links": []
+						}
+					]
+				}
+			]
+		},
+		"isError": false
+	}
+}

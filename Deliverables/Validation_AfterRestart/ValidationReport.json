@@ -1,0 +1,79 @@
+{
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster",
+  "validation_time_note": "after editor restart",
+  "artifacts": {
+    "get_niagara_compile_diagnostics.json": "e9ee7a9b210cbabd9c74de9560b13f61ad16f2676acc5178ad87af42bad65325",
+    "get_niagara_stack_issues.json": "1eeb996eadf4c5be48744e1b5e1eb79bb2b3e0bd0685d83ab387b3d5028f478a",
+    "inspect_niagara_system.json": "5ea35aa0062341f78a128c9985db3ac6f1fd403c914a9ac5000465baeb2436ab",
+    "framing_checks.json": "5c43c297377d158e2d4cf6449f1be6b503307f674d8ad0ea98f7ce8efc39f09e",
+    "1x1_center.png": "aafeb9896dca5c5e636a164b63c2164b1458f8cf22f8bf3032ee50558f34d7bb",
+    "3x4_center.png": "1223a1d0db9cfab0ebd97cb8283cf58c4de001e3cc360ab12eab86efbb7dd5f5"
+  },
+  "compile": {
+    "status": "pass",
+    "compile_healthy": true,
+    "errors": 0,
+    "warnings": 0,
+    "tool": "VFXReview.get_niagara_compile_diagnostics"
+  },
+  "stack": {
+    "status": "fail",
+    "tool": "Niagara.get_niagara_stack_issues",
+    "complete": true,
+    "compiled": false,
+    "error_count": 0,
+    "warning_count": 24,
+    "issue_count": 24,
+    "reason": "24 native stack/data-interface warnings, including Zero attributes defined on grid"
+  },
+  "ownership": {
+    "status": "pass",
+    "unattributed_emitter_paths": [],
+    "owned_emitter_object_count": 2,
+    "handle_instance_emitter_count": 2,
+    "modules_truncated": false,
+    "tool": "Niagara.inspect_niagara_system"
+  },
+  "motion_capture": {
+    "status": "evidence_only",
+    "manifest": "Deliverables/Stage1_P25N_Proof_Active/CaptureManifest.json",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "dt": 0.016666666666666666,
+    "warmup_ticks": 60,
+    "frame_count": 30,
+    "duration_seconds": 0.4833333333333334,
+    "seed": 42,
+    "coverage_start": 0.2034302662037037,
+    "coverage_end": 0.2024315200617284,
+    "median_optical_speed_px_per_sec": 73.63409353489058,
+    "edge_max": 0,
+    "missing": [
+      "SimCache trajectory",
+      "fade curve over lifespan"
+    ]
+  },
+  "framing": {
+    "status": "fail_unproven",
+    "artifact": "framing_checks.json",
+    "one_to_one": "derived crop only, no fresh capture",
+    "three_to_four": "derived crop only, no fresh capture"
+  },
+  "benchmark_60s": {
+    "status": "missing",
+    "reason": "No standalone 60s 1080p benchmark available and runtime tool call exceeded bounded wait"
+  },
+  "pass_fail_matrix": {
+    "compile": "PASS",
+    "stack_warnings": "FAIL",
+    "no_unattributed_scratch": "PASS",
+    "motion_visibility": "PASS_EVIDENCE_ONLY",
+    "fade": "FAIL_UNPROVEN",
+    "1:1": "FAIL_UNPROVEN",
+    "3:4": "FAIL_UNPROVEN",
+    "60fps": "FAIL_MISSING",
+    "overall": "FAIL"
+  }
+}

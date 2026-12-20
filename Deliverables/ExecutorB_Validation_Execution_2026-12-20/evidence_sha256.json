@@ -1,0 +1,10 @@
+{
+  "scratch_manifest_summary.json": "250700b45d7029db28027f3c7a2645c6f4beb810613611cb4542175ba78ccf35",
+  "fresh_1to1_capture.raw.json": "a02fb89665ec1b383b70c669207de68f7d42fe098b32ab8cee61b1df31054644",
+  "fresh_1to1/CaptureManifest.json": "7f5430a374e5e8429c5fb575bc16a236d6a9692678a0e0d9c674185fb5aa7180",
+  "get_niagara_compile_diagnostics.raw.json": "f57b9cca344c09ee08e26abec010d0e28d7aa32b4fc3b442af2f408e58fc79b4",
+  "get_niagara_stack_issues.raw.json": "7e5a98a30b9800a7c37dfe774705b7b55e227234fbe80dc9198d80e39b54bf0d",
+  "inspect_niagara_system.raw.json": "aa81711a8215369a710b1989ee09c62f404b506bb60cb30ceed63d6983551878",
+  "probe_niagara_simcache.raw.json": "46112b3e477d32a89d3142999af7430f81721a6ddfa7dac4b045cec839ad7bd6",
+  "verify_niagara_runtime_contracts.raw.json": "dc27731a9707fa59a6932e94e9cf723c8ad9b871b05880f573f1b47e3e718d62"
+}

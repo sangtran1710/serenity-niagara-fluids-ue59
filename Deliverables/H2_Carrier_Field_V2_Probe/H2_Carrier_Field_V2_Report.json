@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-12-20T04:20:21.652666Z",
+  "analysis_id": "analysis-E88D125740FF34BC7B6D28B5FB01339E",
+  "asset": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Field_V2",
+  "save_asset": false,
+  "topology": "4 emitters present including unexpected Carrier0; Carrier_Hero/Medium/Small added; RibbonRenderer default material",
+  "compile": {
+    "path": "Deliverables/H2_Carrier_Field_V2_Probe/get_niagara_compile_diagnostics.json",
+    "healthy": true,
+    "errors": 0,
+    "warnings": 0
+  },
+  "stack": {
+    "path": "Deliverables/H2_Carrier_Field_V2_Probe/get_niagara_stack_issues.json",
+    "issues": 0
+  },
+  "captures": [
+    {
+      "path": "Deliverables/H2_Carrier_Field_V2_Probe/front/CaptureManifest.json",
+      "sha256": "aedb08de762718e4939794b88d29242b84579d866520480b89b03b9f68bf278e",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dt": 0.016666666666666666,
+      "warmup_ticks": 60,
+      "seed": 42,
+      "summary": {
+        "mean_luma": 0.0002872456081608266,
+        "coverage": 0.0008773791152263373,
+        "max_edge": 0,
+        "optical_speed": 0
+      }
+    },
+    {
+      "path": "Deliverables/H2_Carrier_Field_V2_Probe/vertical_3x4/CaptureManifest.json",
+      "sha256": "55a99230fc368bc677efe46e4567af61d5ed89b85b8e2a4179ff2459fe5341ed",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "dt": 0.016666666666666666,
+      "warmup_ticks": 60,
+      "seed": 42,
+      "summary": {
+        "mean_luma": 0.015608567480367796,
+        "coverage": 0.019480827760631005,
+        "max_edge": 0,
+        "optical_speed": 295.27037553525463
+      }
+    }
+  ],
+  "verdict": "FAIL",
+  "fail_matrix": {
+    "camera_ward_tip": "fail",
+    "scale_hierarchy": "fail",
+    "ground_curl_continuity": "fail",
+    "slow_fade": "unproven",
+    "1x1": "fail",
+    "3x4": "fail",
+    "60fps": "unproven"
+  }
+}

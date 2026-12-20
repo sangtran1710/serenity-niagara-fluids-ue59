@@ -1,0 +1,25 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV14.NS_DenseGroundCarrier_HeroCurlScratchV14\",\r\n\t\"asset_type\": \"NiagaraSystem\",\r\n\t\"emitter_count\": 0,\r\n\t\"compile_status\": \"compiled\",\r\n\t\"default_system_nodes\": true,\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV14.NS_DenseGroundCarrier_HeroCurlScratchV14",
+			"asset_type": "NiagaraSystem",
+			"emitter_count": 0,
+			"compile_status": "compiled",
+			"default_system_nodes": true,
+			"saved": false,
+			"package_dirty": true
+		},
+		"isError": false
+	}
+}

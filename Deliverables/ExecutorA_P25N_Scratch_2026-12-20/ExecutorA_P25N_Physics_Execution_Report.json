@@ -1,0 +1,49 @@
+{
+  "analysis_id": "analysis-B315BFC443F5D600BB1DBDBB24CD9AA8",
+  "approved_hypothesis": "H1_CENTERLINE_VOLUME",
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch",
+  "emitter_name": "CurlVolumeGPU",
+  "simulation_stage": "CurlRelaxationStage",
+  "sim_target": "GPUComputeSim",
+  "save_asset": false,
+  "master_touched": false,
+  "visual_verdict": "FAIL",
+  "captures": {
+    "front": {
+      "manifest": "Deliverables/ExecutorA_P25N_Scratch_2026-12-20/front/CaptureManifest.json",
+      "sha256": "85bdc2a5f9182e365517067bc1450027966a96dddc703dcbe44f1548a7525ab8",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frame_count": 31,
+      "mean_active_coverage": 0.029503917139585823,
+      "median_optical_speed_px_per_sec": 52.468475063555566,
+      "max_edge_touch_ratio": 0
+    },
+    "side": {
+      "manifest": "Deliverables/ExecutorA_P25N_Scratch_2026-12-20/side/CaptureManifest.json",
+      "sha256": "e57bca5cb1221089234294df8466a1205eaf933d4aab85ad06a62eb77a530e2b",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frame_count": 31,
+      "mean_active_coverage": 0.036519455022899244,
+      "median_optical_speed_px_per_sec": 47.48046640305165,
+      "max_edge_touch_ratio": 0
+    },
+    "vertical_3x4": {
+      "manifest": "Deliverables/ExecutorA_P25N_Scratch_2026-12-20/vertical_3x4/CaptureManifest.json",
+      "sha256": "94d0fc4f34170dcb7774a4f1a225c602aeb1c4511da5a1230b0590eb8d6619ce",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "frame_count": 31,
+      "mean_active_coverage": 0.010845301506703837,
+      "median_optical_speed_px_per_sec": 22.95971967706558,
+      "max_edge_touch_ratio": 0
+    }
+  }
+}

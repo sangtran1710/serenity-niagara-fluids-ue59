@@ -1,0 +1,588 @@
+{
+	"jsonrpc": "2.0",
+	"id": 4,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch\",\r\n\t\"asset_name\": \"NS_P25N_OrganicCurlScratch\",\r\n\t\"system_fixed_bounds_enabled\": false,\r\n\t\"system_fixed_bounds\": \"IsValid=true, Min=(X=-100.000 Y=-100.000 Z=-100.000), Max=(X=100.000 Y=100.000 Z=100.000)\",\r\n\t\"compile_outstanding\": false,\r\n\t\"emitter_handle_count\": 1,\r\n\t\"returned_emitter_count\": 1,\r\n\t\"max_emitters\": 32,\r\n\t\"hard_max_emitters\": 64,\r\n\t\"emitters_truncated\": false,\r\n\t\"emitters\": [\r\n\t\t{\r\n\t\t\t\"name\": \"CurlVolumeGPU\",\r\n\t\t\t\"handle_id\": \"D580932047E6F0072FECC99F491FEC75\",\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"emitter_mode\": \"Standard\",\r\n\t\t\t\"instance_resolved\": true,\r\n\t\t\t\"unique_emitter_name\": \"CurlVolumeGPU\",\r\n\t\t\t\"instance_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0\",\r\n\t\t\t\"local_space\": false,\r\n\t\t\t\"emitter_version_guid\": \"64C1400D-2E64-E860-D11A-961B35DA1A4A\",\r\n\t\t\t\"requires_persistent_ids\": false,\r\n\t\t\t\"determinism\": false,\r\n\t\t\t\"random_seed\": 0,\r\n\t\t\t\"sim_target\": \"GPUComputeSim\",\r\n\t\t\t\"interpolated_spawn_mode\": \"Interpolation\",\r\n\t\t\t\"calculate_bounds_mode\": \"Fixed\",\r\n\t\t\t\"parent_path\": \"/Game/VFX/SonatFlow/Research/NE_P25N_OrganicCurlScratch.NE_P25N_OrganicCurlScratch\",\r\n\t\t\t\"parent_at_last_merge_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NE_P25N_OrganicCurlScratch\",\r\n\t\t\t\"script_compile_statuses\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"EmitterSpawn\",\r\n\t\t\t\t\t\"script_resolved\": true,\r\n\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.EmitterSpawnScript_1_0\",\r\n\t\t\t\t\t\"usage\": \"EmitterSpawnScript\",\r\n\t\t\t\t\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\t\t\"last_compile_status\": \"NCS_Unknown\",\r\n\t\t\t\t\t\"vm_executable_valid\": false\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"EmitterUpdate\",\r\n\t\t\t\t\t\"script_resolved\": true,\r\n\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.EmitterUpdateScript_1_0\",\r\n\t\t\t\t\t\"usage\": \"EmitterUpdateScript\",\r\n\t\t\t\t\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\t\t\"last_compile_status\": \"NCS_Unknown\",\r\n\t\t\t\t\t\"vm_executable_valid\": false\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"ParticleSpawn\",\r\n\t\t\t\t\t\"script_resolved\": true,\r\n\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.SpawnScript_1_0\",\r\n\t\t\t\t\t\"usage\": \"ParticleSpawnScriptInterpolated\",\r\n\t\t\t\t\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\t\t\"last_compile_status\": \"NCS_UpToDate\",\r\n\t\t\t\t\t\"vm_executable_valid\": true\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"ParticleUpdate\",\r\n\t\t\t\t\t\"script_resolved\": true,\r\n\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.UpdateScript_1_0\",\r\n\t\t\t\t\t\"usage\": \"ParticleUpdateScript\",\r\n\t\t\t\t\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\t\t\"last_compile_status\": \"NCS_UpToDate\",\r\n\t\t\t\t\t\"vm_executable_valid\": true\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"SimulationStage[CurlRelaxationStage]\",\r\n\t\t\t\t\t\"script_resolved\": true,\r\n\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraScript_0\",\r\n\t\t\t\t\t\"usage\": \"ParticleSimulationStageScript\",\r\n\t\t\t\t\t\"usage_id\": \"AF2733364038EB7D9A51B489FB25F6D5\",\r\n\t\t\t\t\t\"last_compile_status\": \"NCS_UpToDate\",\r\n\t\t\t\t\t\"vm_executable_valid\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"renderers\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"class\": \"NiagaraSpriteRendererProperties\",\r\n\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\"active\": true,\r\n\t\t\t\t\t\"sort_order_hint\": 0,\r\n\t\t\t\t\t\"source_mode\": \"Particles\",\r\n\t\t\t\t\t\"resolved_materials\": [\r\n\t\t\t\t\t\t\"/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial\"\r\n\t\t\t\t\t],\r\n\t\t\t\t\t\"material_path\": \"/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial\",\r\n\t\t\t\t\t\"alignment\": \"Automatic\",\r\n\t\t\t\t\t\"facing_mode\": \"Automatic\",\r\n\t\t\t\t\t\"sub_image_size\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"x\": 1,\r\n\t\t\t\t\t\t\"y\": 1\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cached_update_event_generators\": [],\r\n\t\t\t\"event_handler_count\": 0,\r\n\t\t\t\"event_handlers\": [],\r\n\t\t\t\"simulation_stage_count\": 1,\r\n\t\t\t\"simulation_stages\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"index\": 0,\r\n\t\t\t\t\t\"stage_name\": \"CurlRelaxationStage\",\r\n\t\t\t\t\t\"usage_id\": \"AF2733364038EB7D9A51B489FB25F6D5\",\r\n\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\"recipe_properties\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraSimulationStageGeneric_0\",\r\n\t\t\t\t\t\t\"class\": \"NiagaraSimulationStageGeneric\",\r\n\t\t\t\t\t\t\"class_path\": \"/Script/Niagara.NiagaraSimulationStageGeneric\",\r\n\t\t\t\t\t\t\"properties\":\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"EnabledBinding\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraVariableAttributeBinding\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"RootName\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\"ParamMapVariable\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraBool\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"DataSetName\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\"BoundVariable\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"Vector4f\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"CachedDisplayName\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\"BindingSourceMode\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"ImplicitFromSource\",\r\n\t\t\t\t\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"bBindingExistsOnSource\": false,\r\n\t\t\t\t\t\t\t\t\t\"bIsCachedParticleValue\": false\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"IterationSource\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"name\": \"Particles\",\r\n\t\t\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"NumIterations\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraParameterBindingWithValue\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"DefaultValue\": [\r\n\t\t\t\t\t\t\t\t\t\t1,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0\r\n\t\t\t\t\t\t\t\t\t],\r\n\t\t\t\t\t\t\t\t\t\"ResolvedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"AliasedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"ExecuteBehavior\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"name\": \"Always\",\r\n\t\t\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"bDisablePartialParticleUpdate\": false,\r\n\t\t\t\t\t\t\t\"DataInterface\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraVariableDataInterfaceBinding\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"BoundVariable\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"Vector4f\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"bParticleIterationStateEnabled\": false,\r\n\t\t\t\t\t\t\t\"ParticleIterationStateBinding\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraVariableAttributeBinding\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"RootName\": \"StateIndex\",\r\n\t\t\t\t\t\t\t\t\t\"ParamMapVariable\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"Particles.StateIndex\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"DataSetName\": \"StateIndex\",\r\n\t\t\t\t\t\t\t\t\t\"BoundVariable\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"Vector4f\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"CachedDisplayName\": \"Particles.StateIndex\",\r\n\t\t\t\t\t\t\t\t\t\"BindingSourceMode\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"ImplicitFromSource\",\r\n\t\t\t\t\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"bBindingExistsOnSource\": false,\r\n\t\t\t\t\t\t\t\t\t\"bIsCachedParticleValue\": true\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"ParticleIterationStateRange\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"IntPoint\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"X\": 0,\r\n\t\t\t\t\t\t\t\t\t\"Y\": 0\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"bGpuDispatchForceLinear\": false,\r\n\t\t\t\t\t\t\t\"bOverrideGpuDispatchNumThreads\": false,\r\n\t\t\t\t\t\t\t\"OverrideGpuDispatchNumThreadsX\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraParameterBindingWithValue\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"DefaultValue\": [\r\n\t\t\t\t\t\t\t\t\t\t64,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0\r\n\t\t\t\t\t\t\t\t\t],\r\n\t\t\t\t\t\t\t\t\t\"ResolvedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"AliasedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"OverrideGpuDispatchNumThreadsY\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraParameterBindingWithValue\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"DefaultValue\": [\r\n\t\t\t\t\t\t\t\t\t\t1,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0\r\n\t\t\t\t\t\t\t\t\t],\r\n\t\t\t\t\t\t\t\t\t\"ResolvedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"AliasedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"OverrideGpuDispatchNumThreadsZ\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraParameterBindingWithValue\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"DefaultValue\": [\r\n\t\t\t\t\t\t\t\t\t\t1,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0\r\n\t\t\t\t\t\t\t\t\t],\r\n\t\t\t\t\t\t\t\t\t\"ResolvedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"AliasedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"DirectDispatchType\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"name\": \"OneD\",\r\n\t\t\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"DirectDispatchElementType\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"name\": \"NumThreads\",\r\n\t\t\t\t\t\t\t\t\"value\": 0\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"ElementCountX\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraParameterBindingWithValue\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"DefaultValue\": [\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0\r\n\t\t\t\t\t\t\t\t\t],\r\n\t\t\t\t\t\t\t\t\t\"ResolvedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"AliasedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"ElementCountY\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraParameterBindingWithValue\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"DefaultValue\": [\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0\r\n\t\t\t\t\t\t\t\t\t],\r\n\t\t\t\t\t\t\t\t\t\"ResolvedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"AliasedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"ElementCountZ\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"NiagaraParameterBindingWithValue\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"DefaultValue\": [\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0,\r\n\t\t\t\t\t\t\t\t\t\t0\r\n\t\t\t\t\t\t\t\t\t],\r\n\t\t\t\t\t\t\t\t\t\"ResolvedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\t\t\"AliasedParameter\":\r\n\t\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\t\"name\": \"None\",\r\n\t\t\t\t\t\t\t\t\t\t\"type\": \"NiagaraInt32\"\r\n\t\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"Script\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"object_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraScript_0\",\r\n\t\t\t\t\t\t\t\t\"class\": \"NiagaraScript\",\r\n\t\t\t\t\t\t\t\t\"class_path\": \"/Script/Niagara.NiagaraScript\"\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"SimulationStageName\": \"CurlRelaxationStage\",\r\n\t\t\t\t\t\t\t\"bEnabled\": true,\r\n\t\t\t\t\t\t\t\"OuterEmitterVersion\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"Guid\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"A\": 1690386445,\r\n\t\t\t\t\t\t\t\t\t\"B\": 778365024,\r\n\t\t\t\t\t\t\t\t\t\"C\": -786786789,\r\n\t\t\t\t\t\t\t\t\t\"D\": 903486026\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t},\r\n\t\t\t\t\t\t\t\"MergeId\":\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\"struct_type\": \"Guid\",\r\n\t\t\t\t\t\t\t\t\"fields\":\r\n\t\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t\t\"A\": -1606326312,\r\n\t\t\t\t\t\t\t\t\t\"B\": 1125288305,\r\n\t\t\t\t\t\t\t\t\t\"C\": 231073412,\r\n\t\t\t\t\t\t\t\t\t\"D\": 857015078\r\n\t\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"recipe_snapshot_stats\":\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"properties_visited\": 72,\r\n\t\t\t\t\t\t\"properties_serialized\": 72,\r\n\t\t\t\t\t\t\"export_text_fallbacks\": 0,\r\n\t\t\t\t\t\t\"truncated_values\": 0,\r\n\t\t\t\t\t\t\"fallback_types\": [],\r\n\t\t\t\t\t\t\"complete\": true\r\n\t\t\t\t\t},\r\n\t\t\t\t\t\"iteration_source\": \"Particles\",\r\n\t\t\t\t\t\"execute_behavior\": \"Always\",\r\n\t\t\t\t\t\"num_iterations\": 1,\r\n\t\t\t\t\t\"data_interface_parameter\": \"None\",\r\n\t\t\t\t\t\"data_interface_type\": \"Vector4f\"\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"stages\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"EmitterSpawn\",\r\n\t\t\t\t\t\"usage\": \"EmitterSpawnScript\",\r\n\t\t\t\t\t\"module_count\": 0,\r\n\t\t\t\t\t\"returned_module_count\": 0,\r\n\t\t\t\t\t\"modules\": []\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"EmitterUpdate\",\r\n\t\t\t\t\t\"usage\": \"EmitterUpdateScript\",\r\n\t\t\t\t\t\"module_count\": 2,\r\n\t\t\t\t\t\"returned_module_count\": 2,\r\n\t\t\t\t\t\"modules\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"EmitterState\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Emitter/EmitterState.EmitterState\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"SpawnRate\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Emitter/SpawnRate.SpawnRate\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"ParticleSpawn\",\r\n\t\t\t\t\t\"usage\": \"ParticleSpawnScript\",\r\n\t\t\t\t\t\"module_count\": 4,\r\n\t\t\t\t\t\"returned_module_count\": 4,\r\n\t\t\t\t\t\"modules\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"SystemLocation\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Spawn/Location/SystemLocation.SystemLocation\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"AddVelocity\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"CurlCenterlineSpawn\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlCenterlineSpawn\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"SetVariables_E57554A74D94024A1DA62FBCC141B210\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraScriptSource_0.NiagaraGraph_0.NiagaraNodeAssignment_0.SetVariables_E57554A74D94024A1DA62FBCC141B210\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"ParticleUpdate\",\r\n\t\t\t\t\t\"usage\": \"ParticleUpdateScript\",\r\n\t\t\t\t\t\"module_count\": 4,\r\n\t\t\t\t\t\"returned_module_count\": 4,\r\n\t\t\t\t\t\"modules\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"ParticleState\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"Color\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Update/Color/Color.Color\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"SolveForcesAndVelocity\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity\"\r\n\t\t\t\t\t\t},\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"CurlCenterlineUpdate\",\r\n\t\t\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlCenterlineUpdate\"\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t},\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"SimulationStage[CurlRelaxationStage]\",\r\n\t\t\t\t\t\"usage\": \"ParticleSimulationStageScript\",\r\n\t\t\t\t\t\"module_count\": 0,\r\n\t\t\t\t\t\"returned_module_count\": 0,\r\n\t\t\t\t\t\"modules\": []\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"system_stages\": [\r\n\t\t{\r\n\t\t\t\"stage\": \"SystemSpawn\",\r\n\t\t\t\"usage\": \"SystemSpawnScript\",\r\n\t\t\t\"module_count\": 0,\r\n\t\t\t\"returned_module_count\": 0,\r\n\t\t\t\"modules\": []\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"stage\": \"SystemUpdate\",\r\n\t\t\t\"usage\": \"SystemUpdateScript\",\r\n\t\t\t\"module_count\": 1,\r\n\t\t\t\"returned_module_count\": 1,\r\n\t\t\t\"modules\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"function_name\": \"SystemState\",\r\n\t\t\t\t\t\"enabled\": true,\r\n\t\t\t\t\t\"script_path\": \"/Niagara/Modules/System/SystemState.SystemState\"\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"returned_module_total\": 11,\r\n\t\"max_modules\": 500,\r\n\t\"hard_max_modules\": 500,\r\n\t\"modules_truncated\": false,\r\n\t\"exposed_parameter_count\": 0,\r\n\t\"exposed_parameters\": [],\r\n\t\"system_script_compile_statuses\": [\r\n\t\t{\r\n\t\t\t\"stage\": \"SystemSpawn\",\r\n\t\t\t\"script_resolved\": true,\r\n\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:SystemSpawnScript\",\r\n\t\t\t\"usage\": \"SystemSpawnScript\",\r\n\t\t\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\"last_compile_status\": \"NCS_UpToDate\",\r\n\t\t\t\"vm_executable_valid\": true\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"stage\": \"SystemUpdate\",\r\n\t\t\t\"script_resolved\": true,\r\n\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:SystemUpdateScript\",\r\n\t\t\t\"usage\": \"SystemUpdateScript\",\r\n\t\t\t\"usage_id\": \"00000000000000000000000000000000\",\r\n\t\t\t\"last_compile_status\": \"NCS_UpToDate\",\r\n\t\t\t\"vm_executable_valid\": true\r\n\t\t}\r\n\t],\r\n\t\"has_editor_data\": true,\r\n\t\"has_overview_graph\": true,\r\n\t\"overview_system_nodes\": 1,\r\n\t\"overview_emitter_nodes\": 1,\r\n\t\"overview_nodes_without_handle\": [],\r\n\t\"owned_emitter_object_count\": 2,\r\n\t\"handle_instance_emitter_count\": 1,\r\n\t\"merge_snapshot_emitter_count\": 1,\r\n\t\"unattributed_emitter_paths\": []\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch",
+			"asset_name": "NS_P25N_OrganicCurlScratch",
+			"system_fixed_bounds_enabled": false,
+			"system_fixed_bounds": "IsValid=true, Min=(X=-100.000 Y=-100.000 Z=-100.000), Max=(X=100.000 Y=100.000 Z=100.000)",
+			"compile_outstanding": false,
+			"emitter_handle_count": 1,
+			"returned_emitter_count": 1,
+			"max_emitters": 32,
+			"hard_max_emitters": 64,
+			"emitters_truncated": false,
+			"emitters": [
+				{
+					"name": "CurlVolumeGPU",
+					"handle_id": "D580932047E6F0072FECC99F491FEC75",
+					"enabled": true,
+					"emitter_mode": "Standard",
+					"instance_resolved": true,
+					"unique_emitter_name": "CurlVolumeGPU",
+					"instance_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0",
+					"local_space": false,
+					"emitter_version_guid": "64C1400D-2E64-E860-D11A-961B35DA1A4A",
+					"requires_persistent_ids": false,
+					"determinism": false,
+					"random_seed": 0,
+					"sim_target": "GPUComputeSim",
+					"interpolated_spawn_mode": "Interpolation",
+					"calculate_bounds_mode": "Fixed",
+					"parent_path": "/Game/VFX/SonatFlow/Research/NE_P25N_OrganicCurlScratch.NE_P25N_OrganicCurlScratch",
+					"parent_at_last_merge_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NE_P25N_OrganicCurlScratch",
+					"script_compile_statuses": [
+						{
+							"stage": "EmitterSpawn",
+							"script_resolved": true,
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.EmitterSpawnScript_1_0",
+							"usage": "EmitterSpawnScript",
+							"usage_id": "00000000000000000000000000000000",
+							"last_compile_status": "NCS_Unknown",
+							"vm_executable_valid": false
+						},
+						{
+							"stage": "EmitterUpdate",
+							"script_resolved": true,
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.EmitterUpdateScript_1_0",
+							"usage": "EmitterUpdateScript",
+							"usage_id": "00000000000000000000000000000000",
+							"last_compile_status": "NCS_Unknown",
+							"vm_executable_valid": false
+						},
+						{
+							"stage": "ParticleSpawn",
+							"script_resolved": true,
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.SpawnScript_1_0",
+							"usage": "ParticleSpawnScriptInterpolated",
+							"usage_id": "00000000000000000000000000000000",
+							"last_compile_status": "NCS_UpToDate",
+							"vm_executable_valid": true
+						},
+						{
+							"stage": "ParticleUpdate",
+							"script_resolved": true,
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.UpdateScript_1_0",
+							"usage": "ParticleUpdateScript",
+							"usage_id": "00000000000000000000000000000000",
+							"last_compile_status": "NCS_UpToDate",
+							"vm_executable_valid": true
+						},
+						{
+							"stage": "SimulationStage[CurlRelaxationStage]",
+							"script_resolved": true,
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraScript_0",
+							"usage": "ParticleSimulationStageScript",
+							"usage_id": "AF2733364038EB7D9A51B489FB25F6D5",
+							"last_compile_status": "NCS_UpToDate",
+							"vm_executable_valid": true
+						}
+					],
+					"renderers": [
+						{
+							"class": "NiagaraSpriteRendererProperties",
+							"enabled": true,
+							"active": true,
+							"sort_order_hint": 0,
+							"source_mode": "Particles",
+							"resolved_materials": [
+								"/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial"
+							],
+							"material_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial",
+							"alignment": "Automatic",
+							"facing_mode": "Automatic",
+							"sub_image_size":
+							{
+								"x": 1,
+								"y": 1
+							}
+						}
+					],
+					"cached_update_event_generators": [],
+					"event_handler_count": 0,
+					"event_handlers": [],
+					"simulation_stage_count": 1,
+					"simulation_stages": [
+						{
+							"index": 0,
+							"stage_name": "CurlRelaxationStage",
+							"usage_id": "AF2733364038EB7D9A51B489FB25F6D5",
+							"enabled": true,
+							"recipe_properties":
+							{
+								"object_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraSimulationStageGeneric_0",
+								"class": "NiagaraSimulationStageGeneric",
+								"class_path": "/Script/Niagara.NiagaraSimulationStageGeneric",
+								"properties":
+								{
+									"EnabledBinding":
+									{
+										"struct_type": "NiagaraVariableAttributeBinding",
+										"fields":
+										{
+											"RootName": "None",
+											"ParamMapVariable":
+											{
+												"name": "None",
+												"type": "NiagaraBool"
+											},
+											"DataSetName": "None",
+											"BoundVariable":
+											{
+												"name": "None",
+												"type": "Vector4f"
+											},
+											"CachedDisplayName": "None",
+											"BindingSourceMode":
+											{
+												"name": "ImplicitFromSource",
+												"value": 0
+											},
+											"bBindingExistsOnSource": false,
+											"bIsCachedParticleValue": false
+										}
+									},
+									"IterationSource":
+									{
+										"name": "Particles",
+										"value": 0
+									},
+									"NumIterations":
+									{
+										"struct_type": "NiagaraParameterBindingWithValue",
+										"fields":
+										{
+											"DefaultValue": [
+												1,
+												0,
+												0,
+												0
+											],
+											"ResolvedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											},
+											"AliasedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											}
+										}
+									},
+									"ExecuteBehavior":
+									{
+										"name": "Always",
+										"value": 0
+									},
+									"bDisablePartialParticleUpdate": false,
+									"DataInterface":
+									{
+										"struct_type": "NiagaraVariableDataInterfaceBinding",
+										"fields":
+										{
+											"BoundVariable":
+											{
+												"name": "None",
+												"type": "Vector4f"
+											}
+										}
+									},
+									"bParticleIterationStateEnabled": false,
+									"ParticleIterationStateBinding":
+									{
+										"struct_type": "NiagaraVariableAttributeBinding",
+										"fields":
+										{
+											"RootName": "StateIndex",
+											"ParamMapVariable":
+											{
+												"name": "Particles.StateIndex",
+												"type": "NiagaraInt32"
+											},
+											"DataSetName": "StateIndex",
+											"BoundVariable":
+											{
+												"name": "None",
+												"type": "Vector4f"
+											},
+											"CachedDisplayName": "Particles.StateIndex",
+											"BindingSourceMode":
+											{
+												"name": "ImplicitFromSource",
+												"value": 0
+											},
+											"bBindingExistsOnSource": false,
+											"bIsCachedParticleValue": true
+										}
+									},
+									"ParticleIterationStateRange":
+									{
+										"struct_type": "IntPoint",
+										"fields":
+										{
+											"X": 0,
+											"Y": 0
+										}
+									},
+									"bGpuDispatchForceLinear": false,
+									"bOverrideGpuDispatchNumThreads": false,
+									"OverrideGpuDispatchNumThreadsX":
+									{
+										"struct_type": "NiagaraParameterBindingWithValue",
+										"fields":
+										{
+											"DefaultValue": [
+												64,
+												0,
+												0,
+												0
+											],
+											"ResolvedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											},
+											"AliasedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											}
+										}
+									},
+									"OverrideGpuDispatchNumThreadsY":
+									{
+										"struct_type": "NiagaraParameterBindingWithValue",
+										"fields":
+										{
+											"DefaultValue": [
+												1,
+												0,
+												0,
+												0
+											],
+											"ResolvedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											},
+											"AliasedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											}
+										}
+									},
+									"OverrideGpuDispatchNumThreadsZ":
+									{
+										"struct_type": "NiagaraParameterBindingWithValue",
+										"fields":
+										{
+											"DefaultValue": [
+												1,
+												0,
+												0,
+												0
+											],
+											"ResolvedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											},
+											"AliasedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											}
+										}
+									},
+									"DirectDispatchType":
+									{
+										"name": "OneD",
+										"value": 0
+									},
+									"DirectDispatchElementType":
+									{
+										"name": "NumThreads",
+										"value": 0
+									},
+									"ElementCountX":
+									{
+										"struct_type": "NiagaraParameterBindingWithValue",
+										"fields":
+										{
+											"DefaultValue": [
+												0,
+												0,
+												0,
+												0
+											],
+											"ResolvedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											},
+											"AliasedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											}
+										}
+									},
+									"ElementCountY":
+									{
+										"struct_type": "NiagaraParameterBindingWithValue",
+										"fields":
+										{
+											"DefaultValue": [
+												0,
+												0,
+												0,
+												0
+											],
+											"ResolvedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											},
+											"AliasedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											}
+										}
+									},
+									"ElementCountZ":
+									{
+										"struct_type": "NiagaraParameterBindingWithValue",
+										"fields":
+										{
+											"DefaultValue": [
+												0,
+												0,
+												0,
+												0
+											],
+											"ResolvedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											},
+											"AliasedParameter":
+											{
+												"name": "None",
+												"type": "NiagaraInt32"
+											}
+										}
+									},
+									"Script":
+									{
+										"object_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraScript_0",
+										"class": "NiagaraScript",
+										"class_path": "/Script/Niagara.NiagaraScript"
+									},
+									"SimulationStageName": "CurlRelaxationStage",
+									"bEnabled": true,
+									"OuterEmitterVersion":
+									{
+										"struct_type": "Guid",
+										"fields":
+										{
+											"A": 1690386445,
+											"B": 778365024,
+											"C": -786786789,
+											"D": 903486026
+										}
+									},
+									"MergeId":
+									{
+										"struct_type": "Guid",
+										"fields":
+										{
+											"A": -1606326312,
+											"B": 1125288305,
+											"C": 231073412,
+											"D": 857015078
+										}
+									}
+								}
+							},
+							"recipe_snapshot_stats":
+							{
+								"properties_visited": 72,
+								"properties_serialized": 72,
+								"export_text_fallbacks": 0,
+								"truncated_values": 0,
+								"fallback_types": [],
+								"complete": true
+							},
+							"iteration_source": "Particles",
+							"execute_behavior": "Always",
+							"num_iterations": 1,
+							"data_interface_parameter": "None",
+							"data_interface_type": "Vector4f"
+						}
+					],
+					"stages": [
+						{
+							"stage": "EmitterSpawn",
+							"usage": "EmitterSpawnScript",
+							"module_count": 0,
+							"returned_module_count": 0,
+							"modules": []
+						},
+						{
+							"stage": "EmitterUpdate",
+							"usage": "EmitterUpdateScript",
+							"module_count": 2,
+							"returned_module_count": 2,
+							"modules": [
+								{
+									"function_name": "EmitterState",
+									"enabled": true,
+									"script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+								},
+								{
+									"function_name": "SpawnRate",
+									"enabled": true,
+									"script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
+								}
+							]
+						},
+						{
+							"stage": "ParticleSpawn",
+							"usage": "ParticleSpawnScript",
+							"module_count": 4,
+							"returned_module_count": 4,
+							"modules": [
+								{
+									"function_name": "SystemLocation",
+									"enabled": true,
+									"script_path": "/Niagara/Modules/Spawn/Location/SystemLocation.SystemLocation"
+								},
+								{
+									"function_name": "AddVelocity",
+									"enabled": true,
+									"script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity"
+								},
+								{
+									"function_name": "CurlCenterlineSpawn",
+									"enabled": true,
+									"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlCenterlineSpawn"
+								},
+								{
+									"function_name": "SetVariables_E57554A74D94024A1DA62FBCC141B210",
+									"enabled": true,
+									"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlVolumeGPU_0.NiagaraScriptSource_0.NiagaraGraph_0.NiagaraNodeAssignment_0.SetVariables_E57554A74D94024A1DA62FBCC141B210"
+								}
+							]
+						},
+						{
+							"stage": "ParticleUpdate",
+							"usage": "ParticleUpdateScript",
+							"module_count": 4,
+							"returned_module_count": 4,
+							"modules": [
+								{
+									"function_name": "ParticleState",
+									"enabled": true,
+									"script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+								},
+								{
+									"function_name": "Color",
+									"enabled": true,
+									"script_path": "/Niagara/Modules/Update/Color/Color.Color"
+								},
+								{
+									"function_name": "SolveForcesAndVelocity",
+									"enabled": true,
+									"script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
+								},
+								{
+									"function_name": "CurlCenterlineUpdate",
+									"enabled": true,
+									"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:CurlCenterlineUpdate"
+								}
+							]
+						},
+						{
+							"stage": "SimulationStage[CurlRelaxationStage]",
+							"usage": "ParticleSimulationStageScript",
+							"module_count": 0,
+							"returned_module_count": 0,
+							"modules": []
+						}
+					]
+				}
+			],
+			"system_stages": [
+				{
+					"stage": "SystemSpawn",
+					"usage": "SystemSpawnScript",
+					"module_count": 0,
+					"returned_module_count": 0,
+					"modules": []
+				},
+				{
+					"stage": "SystemUpdate",
+					"usage": "SystemUpdateScript",
+					"module_count": 1,
+					"returned_module_count": 1,
+					"modules": [
+						{
+							"function_name": "SystemState",
+							"enabled": true,
+							"script_path": "/Niagara/Modules/System/SystemState.SystemState"
+						}
+					]
+				}
+			],
+			"returned_module_total": 11,
+			"max_modules": 500,
+			"hard_max_modules": 500,
+			"modules_truncated": false,
+			"exposed_parameter_count": 0,
+			"exposed_parameters": [],
+			"system_script_compile_statuses": [
+				{
+					"stage": "SystemSpawn",
+					"script_resolved": true,
+					"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:SystemSpawnScript",
+					"usage": "SystemSpawnScript",
+					"usage_id": "00000000000000000000000000000000",
+					"last_compile_status": "NCS_UpToDate",
+					"vm_executable_valid": true
+				},
+				{
+					"stage": "SystemUpdate",
+					"script_resolved": true,
+					"script_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch:SystemUpdateScript",
+					"usage": "SystemUpdateScript",
+					"usage_id": "00000000000000000000000000000000",
+					"last_compile_status": "NCS_UpToDate",
+					"vm_executable_valid": true
+				}
+			],
+			"has_editor_data": true,
+			"has_overview_graph": true,
+			"overview_system_nodes": 1,
+			"overview_emitter_nodes": 1,
+			"overview_nodes_without_handle": [],
+			"owned_emitter_object_count": 2,
+			"handle_instance_emitter_count": 1,
+			"merge_snapshot_emitter_count": 1,
+			"unattributed_emitter_paths": []
+		},
+		"isError": false
+	}
+}

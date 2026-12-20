@@ -1,0 +1,68 @@
+{
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":{\"aggregateStatus\":\"UpToDate\",\"bIsCompiling\":false,\"bIsStale\":false,\"bHasErrors\":false,\"bHasWarnings\":false,\"scripts\":[{\"emitterName\":\"None\",\"scriptName\":\"ENiagaraScriptUsage::SystemSpawnScript\",\"lastCompileStatus\":\"UpToDate\",\"errorSummary\":\"\",\"compileEvents\":[]},{\"emitterName\":\"None\",\"scriptName\":\"ENiagaraScriptUsage::SystemUpdateScript\",\"lastCompileStatus\":\"UpToDate\",\"errorSummary\":\"\",\"compileEvents\":[]},{\"emitterName\":\"CurlFieldCPU\",\"scriptName\":\"ENiagaraScriptUsage::ParticleSpawnScriptInterpolated\",\"lastCompileStatus\":\"UpToDate\",\"errorSummary\":\"\",\"compileEvents\":[]},{\"emitterName\":\"CurlFieldCPU\",\"scriptName\":\"ENiagaraScriptUsage::ParticleUpdateScript\",\"lastCompileStatus\":\"UpToDate\",\"errorSummary\":\"\",\"compileEvents\":[]},{\"emitterName\":\"GroundFieldCPU\",\"scriptName\":\"ENiagaraScriptUsage::ParticleSpawnScriptInterpolated\",\"lastCompileStatus\":\"UpToDate\",\"errorSummary\":\"\",\"compileEvents\":[]},{\"emitterName\":\"GroundFieldCPU\",\"scriptName\":\"ENiagaraScriptUsage::ParticleUpdateScript\",\"lastCompileStatus\":\"UpToDate\",\"errorSummary\":\"\",\"compileEvents\":[]}]}}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue":
+			{
+				"aggregateStatus": "UpToDate",
+				"bIsCompiling": false,
+				"bIsStale": false,
+				"bHasErrors": false,
+				"bHasWarnings": false,
+				"scripts": [
+					{
+						"emitterName": "None",
+						"scriptName": "ENiagaraScriptUsage::SystemSpawnScript",
+						"lastCompileStatus": "UpToDate",
+						"errorSummary": "",
+						"compileEvents": []
+					},
+					{
+						"emitterName": "None",
+						"scriptName": "ENiagaraScriptUsage::SystemUpdateScript",
+						"lastCompileStatus": "UpToDate",
+						"errorSummary": "",
+						"compileEvents": []
+					},
+					{
+						"emitterName": "CurlFieldCPU",
+						"scriptName": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+						"lastCompileStatus": "UpToDate",
+						"errorSummary": "",
+						"compileEvents": []
+					},
+					{
+						"emitterName": "CurlFieldCPU",
+						"scriptName": "ENiagaraScriptUsage::ParticleUpdateScript",
+						"lastCompileStatus": "UpToDate",
+						"errorSummary": "",
+						"compileEvents": []
+					},
+					{
+						"emitterName": "GroundFieldCPU",
+						"scriptName": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+						"lastCompileStatus": "UpToDate",
+						"errorSummary": "",
+						"compileEvents": []
+					},
+					{
+						"emitterName": "GroundFieldCPU",
+						"scriptName": "ENiagaraScriptUsage::ParticleUpdateScript",
+						"lastCompileStatus": "UpToDate",
+						"errorSummary": "",
+						"compileEvents": []
+					}
+				]
+			}
+		}
+	}
+}

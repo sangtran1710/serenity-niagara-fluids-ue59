@@ -1,0 +1,7 @@
+{
+  "toolset_name": "Material",
+  "tool_name": "inspect_material",
+  "arguments": {
+    "asset_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial"
+  }
+}

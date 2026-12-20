@@ -1,0 +1,20 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"KNOWLEDGE_REFERENCE_NOT_READ\",\r\n\t\"error_message\": \"knowledge_refs cites knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md but read_playbook_context has not returned it in this editor session. search_playbook alone is not proof of reading.\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "KNOWLEDGE_REFERENCE_NOT_READ",
+			"error_message": "knowledge_refs cites knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md but read_playbook_context has not returned it in this editor session. search_playbook alone is not proof of reading."
+		},
+		"isError": true
+	}
+}

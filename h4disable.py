@@ -1,0 +1,6 @@
+import requests,json
+u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2024-11-05','capabilities':{},'clientInfo':{'name':'h4disable','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}})
+an='analysis-875783DE4D455342A11A7781396659D4';asset='/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField'
+mods=[('CurlFieldCPU','B36337A14D16DB02EC96C29B306176B0','/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField:CurlFieldCPU_0.SpawnScript',),('GroundFieldCPU','C4B9ECB14D24B83BEA3C0AA7C66136C5','/Game/VFX/SonatFlow/Research/NS_H4_CPU_CurlField.NS_H4_CPU_CurlField:GroundFieldCPU_0.SpawnScript',)]
+for i,(e,h,path) in enumerate(mods,2):
+ args={'asset_path':asset,'emitter_name':e,'stage':'ParticleSpawn','module_index':1,'expected_module_script_path':'/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity','enabled':False,'save_asset':False,'analysis_id':an}; r=s.post(u,json={'jsonrpc':'2.0','id':i,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':'set_niagara_module_enabled','arguments':args}}}); print(e,r.text[:2500])

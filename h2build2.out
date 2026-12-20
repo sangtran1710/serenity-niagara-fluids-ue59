@@ -1,0 +1,153 @@
+create_niagara_scratch_pad_module {
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"MODULE_ALREADY_EXISTS\",\r\n\t\"error_message\": \"A System-local Scratch Pad script already has this name.\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "MODULE_ALREADY_EXISTS",
+			"error_message": "A System-local Scratch Pad script already has this name."
+		},
+		"isError": true
+	}
+}
+set_niagara_scratch_pad_custom_hlsl {
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"COMPILE_ERRORS\",\r\n\t\"error_message\": \"Niagara compilation failed after editing Scratch Pad CustomHlsl RibbonCarrierHLSL (/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.SpawnScript_1_0); rollback succeeded.\",\r\n\t\"compile_diagnostics\":\r\n\t{\r\n\t\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test\",\r\n\t\t\"outstanding_compilation\": false,\r\n\t\t\"scripts\": [\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemSpawnScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::SystemSpawnScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemUpdateScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::SystemUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.SpawnScript_1_0\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleSpawnScriptInterpolated\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_Error\",\r\n\t\t\t\t\"message_count\": 1
+set_niagara_module_input {
+	"jsonrpc": "2.0",
+	"id": 4,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test\",\r\n\t\"emitter_name\": \"H2_Carrier\",\r\n\t\"unique_emitter_name\": \"H2_Carrier\",\r\n\t\"stage\": \"EmitterUpdate\",\r\n\t\"module_name\": \"SpawnRate\",\r\n\t\"input_name\": \"Module.SpawnRate\",\r\n\t\"aliased_name\": \"SpawnRate.SpawnRate\",\r\n\t\"rapid_iteration_name\": \"Constants.H2_Carrier.SpawnRate.SpawnRate\",\r\n\t\"input_type\": \"float\",\r\n\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\"previous_value\": 240,\r\n\t\"previous_value_present\": true,\r\n\t\"applied_value\": 240,\r\n\t\"value_changed\": false,\r\n\t\"created_rapid_iteration_constant\": false,\r\n\t\"written_scripts\": [\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.EmitterUpdateScript_1_0\",\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemUpdateScript\"\r\n\t],\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true,\r\n\t\"unmodified_input_guard_verified\": false\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test",
+			"emitter_name": "H2_Carrier",
+			"unique_emitter_name": "H2_Carrier",
+			"stage": "EmitterUpdate",
+			"module_name": "SpawnRate",
+			"input_name": "Module.SpawnRate",
+			"aliased_name": "SpawnRate.SpawnRate",
+			"rapid_iteration_name": "Constants.H2_Carrier.SpawnRate.SpawnRate",
+			"input_type": "float",
+			"niagara_type": "NiagaraFloat",
+			"previous_value": 240,
+			"previous_value_present": true,
+			"applied_value": 240,
+			"value_changed": false,
+			"created_rapid_iteration_constant": false,
+			"written_scripts": [
+				"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.EmitterUpdateScript_1_0",
+				"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemUpdateScript"
+			],
+			"compile_status": "compiled",
+			"saved": false,
+			"package_dirty": true,
+			"unmodified_input_guard_verified": false
+		},
+		"isError": false
+	}
+}
+set_niagara_module_input {
+	"jsonrpc": "2.0",
+	"id": 5,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test\",\r\n\t\"emitter_name\": \"H2_Carrier\",\r\n\t\"unique_emitter_name\": \"H2_Carrier\",\r\n\t\"stage\": \"ParticleSpawn\",\r\n\t\"module_name\": \"SetVariables_2F44810649D076BBFB949CBBC3204039\",\r\n\t\"input_name\": \"Module.Particles.Lifetime\",\r\n\t\"aliased_name\": \"SetVariables_2F44810649D076BBFB949CBBC3204039.Particles.Lifetime\",\r\n\t\"rapid_iteration_name\": \"Constants.H2_Carrier.SetVariables_2F44810649D076BBFB949CBBC3204039.Particles.Lifetime\",\r\n\t\"input_type\": \"float\",\r\n\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\"previous_value\": 8,\r\n\t\"previous_value_present\": true,\r\n\t\"applied_value\": 8,\r\n\t\"value_changed\": false,\r\n\t\"created_rapid_iteration_constant\": false,\r\n\t\"written_scripts\": [\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.SpawnScript_1_0\"\r\n\t],\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true,\r\n\t\"unmodified_input_guard_verified\": false\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test",
+			"emitter_name": "H2_Carrier",
+			"unique_emitter_name": "H2_Carrier",
+			"stage": "ParticleSpawn",
+			"module_name": "SetVariables_2F44810649D076BBFB949CBBC3204039",
+			"input_name": "Module.Particles.Lifetime",
+			"aliased_name": "SetVariables_2F44810649D076BBFB949CBBC3204039.Particles.Lifetime",
+			"rapid_iteration_name": "Constants.H2_Carrier.SetVariables_2F44810649D076BBFB949CBBC3204039.Particles.Lifetime",
+			"input_type": "float",
+			"niagara_type": "NiagaraFloat",
+			"previous_value": 8,
+			"previous_value_present": true,
+			"applied_value": 8,
+			"value_changed": false,
+			"created_rapid_iteration_constant": false,
+			"written_scripts": [
+				"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.SpawnScript_1_0"
+			],
+			"compile_status": "compiled",
+			"saved": false,
+			"package_dirty": true,
+			"unmodified_input_guard_verified": false
+		},
+		"isError": false
+	}
+}
+compile_niagara_system {
+	"jsonrpc": "2.0",
+	"id": 6,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test\",\r\n\t\"compile_requested\": true,\r\n\t\"outstanding_compilation\": false,\r\n\t\"compile_healthy\": true,\r\n\t\"validation_scope\": \"compile_only; stack warnings and required DI bindings are not validated by this tool\",\r\n\t\"stack_validation_performed\": false,\r\n\t\"next_validation_tool\": \"VFXReview.get_niagara_compile_diagnostics\",\r\n\t\"scripts\": [\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemSpawnScript\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemUpdateScript\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.SpawnScript_1_0\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.UpdateScript_1_0\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test",
+			"compile_requested": true,
+			"outstanding_compilation": false,
+			"compile_healthy": true,
+			"validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+			"stack_validation_performed": false,
+			"next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+			"scripts": [
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemSpawnScript",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:SystemUpdateScript",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.SpawnScript_1_0",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_H2_Carrier_Test.NS_H2_Carrier_Test:H2_Carrier_0.UpdateScript_1_0",
+					"status": "NCS_UpToDate"
+				}
+			]
+		},
+		"isError": false
+	}
+}

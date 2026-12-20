@@ -1,0 +1,23 @@
+{
+	"jsonrpc": "2.0",
+	"id": 3,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"COMPILE_NOT_READY\",\r\n\t\"error_message\": \"GPU shader is not NCS_UpToDate, runnable, and ready with no pending compile. This sampler does not wait.\",\r\n\t\"saved\": false,\r\n\t\"gpu_dispatch\": false,\r\n\t\"flush_interruptible\": false\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "COMPILE_NOT_READY",
+			"error_message": "GPU shader is not NCS_UpToDate, runnable, and ready with no pending compile. This sampler does not wait.",
+			"saved": false,
+			"gpu_dispatch": false,
+			"flush_interruptible": false
+		},
+		"isError": true
+	}
+}

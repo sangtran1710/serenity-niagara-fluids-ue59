@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "runtime_contracts_pass": true,
+  "elapsed_seconds": 0.128534197807312,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_P25N_OrganicCurlScratch.NS_P25N_OrganicCurlScratch",
+  "live_swap_zero_reset_contract": {
+    "tested": false,
+    "pass": true,
+    "note": "No User.* parameters exposed or provided for LiveSwap test."
+  },
+  "pure_black_zero_lift_contract": {
+    "tested": false,
+    "pass": true,
+    "note": "Pass color_or_texture_parameter or black_test_parameters to verify pure-black (0,0,0) zero-lift preservation."
+  },
+  "package_dirty_preserved": true
+}

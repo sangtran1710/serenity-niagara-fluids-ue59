@@ -1,0 +1,364 @@
+[
+  {
+    "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+    "path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+    "title": "01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics",
+    "scope": "plugin",
+    "score": 21,
+    "matched_terms": [
+      "niagara",
+      "granular",
+      "fluid",
+      "curl",
+      "flip",
+      "particles"
+    ],
+    "excerpt": "# Niagara Fluids Grid3D FLIP & Scratch Pad HLSL Physics Contracts (UE 5.8 - 5.9)\r\n\r\n## 1. Divergence-Free Closed-Box Advection & Grid3D FLIP Column Compatibility\r\n- In a closed granular/fluid tank (`Grid3D_FLIP_FluidControl_Emitter`), every tick executes `Rasterize Particles -> Compute Divergence -> Solve Pressure -> Project Pressure`.\r\n- **Anti-Pattern (Uniform Linear Wind & Convergent Sinks):** Adding a uniform horizontal translation vector (`+v_wind`) or strong convergent horizontal sink (`div(v_xy) < 0`) drains upwind walls and evacuates `4 cm` spatial floor bins.\r\n- **Anti-Pattern (Vertical Shear Against FLIP Grid):** Pinning a basal sub-layer to `0.0 cm/s` while driving upper layers at `> 22 cm/s` introduces sharp vertical shear across FLIP grid cells, causing pressure projection to cavitate `15-40` floor bins.\r\n- **Verified Technique (`TECH_NIAGARA_HLSL_0012`):** Drive horizontal tank transport via strictly divergence-free 2D curl (`CURL2_SIMPLEX`: `float2(dPsi/dy, -dPsi/dx)`, `div == 0`) applied uniformly across the vertical FLIP column (`w_feed_z = 0.0`) with smooth C1 two-way wall tapering (`smoothstep`) and `tanh` speed soft-clipping (`<= 32.5-35.0 cm/s` at `76/46 cm` scales). Move macro wave formations via orbital + curl phase meandering of the ridge level-set field rather than draining tank mass.\r\n\r\n## 2. Smooth Non-Folding Domain Warping (Jacobian Gate)\r\n- Any 2D spatial or UV domain warp `q(x) = x - D(x, t)` must satisfy `det(I - J_D) > 0.10` (`0.00%` Jacobian folding) across the entire tank.\r\n- High-frequency (`<= 36 cm`) or excessive-amplitude warps fold sp"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/Senior_VFX_Video_Study_Guide.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/Senior_VFX_Video_Study_Guide.md",
+    "title": "Senior_VFX_Video_Study_Guide",
+    "scope": "curated",
+    "score": 14,
+    "matched_terms": [
+      "niagara",
+      "curl",
+      "noise",
+      "flip",
+      "particles",
+      "depth",
+      "axis"
+    ],
+    "excerpt": "ideo Cho Senior VFX Technical Artist\r\n\r\nTài liệu này phân tích chi tiết **30 video masterclass có thật 100%** trên YouTube, bóc tách chính xác:\r\n1. **Kiến thức cốt lõi cần nắm vững** (Core mechanics, GPU/CPU pipeline, Shader math, Niagara architecture).\r\n2. **Những câu hỏi phỏng vấn & bài toán production đảm bảo trả lời được** sau khi học kỹ.\r\n3. **Điểm ăn tiền kỹ thuật (Senior Answer Key)** để trả lời tự tin, gãy gọn, đúng bản chất trước Art Director và Lead Technical Artist.\r\n\r\n---\r\n\r\n## PHẦN 1: GDC MASTER TALKS (AAA PRODUCTION & ART DIRECTION)\r\n\r\n### 01. The Subtle Art of Not Making VFX\r\n- **Diễn giả / Kênh:** Mandy Morland (The Coalition) | GDC\r\n- **Kiến thức cốt lõi cần nắm:**\r\n  - Nguyên lý *Subtractive Design* (thiết kế theo lối loại trừ): Hiệu ứng đỉnh cao không phải là nhồi nhét nhiều hạt nhất, mà là truyền tải đúng thông tin gameplay với ít hạt và ít overdraw nhất.\r\n  - Kỹ năng Scoping: Bóc tách một task VFX phức tạp thành 4 mốc chuẩn: Greybox -> Prototype -> Polish -> Optimization.\r\n  - Quản lý xung đột thị giác giữa Art Direction và Performance Budget.\r\n- **Câu hỏi phỏng vấn & bài toán production giải quyết được:**\r\n  - *Khi Art Director muốn một effect cực kỳ hoành tráng nhưng performance budget đã chạm trần, bạn sẽ xử lý và thương lượng ra sao?*\r\n  - *Quy trình scoping và phân bổ thời gian cho một Hero Ability từ lúc nhận concept đến lúc giao Gold Master?*\r\n  - *Làm thế nào để đo lường và quyết định xem một hiệu ứng phụ có thực sự cần thiết hay nên loại bỏ để nhường chỗ cho gameplay readability?*\r\n- **Điểm ăn tiền kỹ thuật:**\r\n  - Nhấn mạnh nguyên tắc: *\"Nếu m"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/VFX_TECH_ART_CHEATSHEET.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/VFX_TECH_ART_CHEATSHEET.md",
+    "title": "VFX_TECH_ART_CHEATSHEET",
+    "scope": "curated",
+    "score": 14,
+    "matched_terms": [
+      "niagara",
+      "noise",
+      "pbd",
+      "flip",
+      "particles",
+      "depth",
+      "axis"
+    ],
+    "excerpt": "hực tế:* Đối với rừng cây lá masked dày đặc trong Unreal, luôn bật lượt **Depth Prepass** để ghi trước bản đồ độ sâu của tán cây.\r\n* *Kiểm chứng:* Dùng `stat GPU` so sánh thời gian pass `Translucency` khi bật và tắt tùy chọn Sort trong Niagara Renderer; hoặc kiểm tra số fragment bị loại tại giai đoạn `Z-Cull` trong Nsight.\r\n\r\n---\r\n\r\n## PHẦN 2: TOÁN ĐỒ HỌA, VECTOR & ĐẠO HÀM SHADER\r\n\r\n### 1. Nội Suy Tuyến Tính (LERP) & Lọc Song Tuyến Tính (Bilinear trong TMU)\r\n* **LERP (Nội suy tuyến tính):**\r\n  $$\\text{lerp}(A, B, T) = A + T \\times (B - A)$$\r\n  * Phép tính bao gồm 1 phép trừ $(B - A)$, 1 phép nhân với $T$, và 1 phép cộng với $A$.\r\n  * Lệnh FMA gộp nhân-cộng trong 1 chu kỳ, nhưng bước tính hiệu số $(B - A)$ vẫn chạy độc lập. Bản chất hình học: tìm một giá trị nằm giữa hai điểm A và B theo tỉ lệ phần trăm T từ 0.0 đến 1.0.\r\n* **Bilinear Filtering trong TMU:**\r\n  * Khi phóng to texture, để tránh vỡ hạt caro (Nearest), GPU lấy 4 texel lân cận và pha trộn trơn tru: 2 phép lerp theo trục ngang U, sau đó 1 phép lerp theo trục dọc V trên kết quả vừa có (tổng cộng 3 phép lerp cho mỗi kênh màu).\r\n  * *Bản chất phần cứng:* Thao tác này do khối phần cứng chuyên trách **TMU (Texture Mapping Unit)** đảm nhiệm hoàn toàn bằng mạch cố định (Fixed-Function), không tiêu tốn chu kỳ ALU của shader.\r\n  * Tuy nhiên lọc texture **có tiêu tốn thông lượng TMU**: 8-bit UNORM thường chạy full-rate, nhưng FP32, Trilinear, hoặc Anisotropic cao cấp sẽ làm giảm rate của TMU.\r\n  * *Giới hạn độ chính xác:* Trọng số nội suy phần cứng thường là 8-bit phần lẻ (256 bước lượng tử). Phóng to texture nhỏ quá mức sẽ"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/24. Case Study - Epic Games UE 5.7 Niagara Examples Pack.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/24. Case Study - Epic Games UE 5.7 Niagara Examples Pack.md",
+    "title": "24. Case Study - Epic Games UE 5.7 Niagara Examples Pack",
+    "scope": "curated",
+    "score": 13,
+    "matched_terms": [
+      "niagara",
+      "curl",
+      "noise",
+      "flip",
+      "particles"
+    ],
+    "excerpt": "# Case Study: Phân Tích Kiến Trúc VFX Chuẩn AAA từ Epic Games Niagara Examples Pack (UE 5.7+)\r\n\r\n## Ý chính\r\n\r\nBộ **Niagara Examples Pack** (do Epic Games phát hành trên Fab cho UE 5.7+) là bộ chuẩn mực sản xuất (production benchmark) chính thức thay thế các tư duy VFX cũ từ thời UE4. Qua phân tích trực tiếp asset `NS_Explosion` (`Content/NiagaraExamples/FX_Explosions/NS_Explosion.uasset`), bài học lớn nhất là kiến trúc phân tầng đa nhiệm: tách bạch giữa các lớp mô phỏng GPU hàng ngàn hạt (Debris, Shockwave) và lớp kích hoạt thành phần Game Thread đơn lẻ (CPU Hook `NE_PostProcess` chứa `PostProcessComponent` và `CameraShakeSourceComponent`).\r\n\r\n## Khi nào dùng\r\n\r\n- Khi thiết kế các hiệu ứng nổ (Explosion), kỹ năng tối thượng (Ultimate), hoặc cú va chạm diện rộng cần đồng bộ cả hình ảnh, ánh sáng môi trường, rung camera và hậu kỳ lóe sáng.\r\n- Cần tạo các System mẫu có tính tái sử dụng cao qua cơ chế kế thừa Emitter (Emitter Inheritance).\r\n- Cần đóng gói 100% hiệu ứng vào một asset duy nhất mà không cần yêu cầu Technical Designer phải gắn thêm PostProcessComponent hay CameraShake vào Blueprint nhân vật.\r\n\r\n## Khi không nên dùng\r\n\r\n- Hiệu ứng môi trường nhẹ liên tục (như bụi li ti bay, lá rơi, khói mỏng) không cần rung camera hay post-process bùng nổ.\r\n- Các hiệu ứng lặp vô hạn (Looping ambient) không nên spawn PostProcessComponent liên tục vì gây lãng phí bộ nhớ Game Thread.\r\n\r\n## Cách làm trong Unreal/Niagara/Material\r\n\r\n### 1. Phân tách tầng Emitter chuyên biệt (Multi-Emitter Hierarchy)\r\nTrong một effect nổ chuẩn AAA, Epic phân chia các trách nhiệm rõ ràng như sau:\r\n\r\n| Emi"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/00_Master_Guide_VFX_Niagara.md",
+    "path": "E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/00_Master_Guide_VFX_Niagara.md",
+    "title": "00_Master_Guide_VFX_Niagara",
+    "scope": "curated",
+    "score": 13,
+    "matched_terms": [
+      "niagara",
+      "fluid",
+      "flip",
+      "particles",
+      "depth"
+    ],
+    "excerpt": "---\r\ntitle: \"Master Guide: VFX & Simulation (Niagara) trong Unreal Engine 5\"\r\ntags: [unreal-engine, vfx, niagara, particles, simulation, fluids, master-guide]\r\ntype: master-guide\r\n---\r\n\r\n# Master Guide: VFX & Simulation (Niagara) trong Unreal Engine 5\r\n\r\n**Niagara** là hệ thống tạo hiệu ứng hình ảnh (VFX) thế hệ mới của Unreal Engine, thay thế cho hệ thống Cascade cũ. Nó hỗ trợ mô phỏng hệ thống hạt (particles), bầy đàn (flocking), chất lỏng (fluids), và lập trình logic phức tạp thông qua giao diện Node-based tương đồng với Material Editor.\r\n\r\nTài liệu này [Curated Learning Note] được tổng hợp từ tài liệu kỹ thuật cốt lõi của Epic Games, nhằm cung cấp cái nhìn tổng quan về kiến trúc của Niagara. Nội dung gốc chi tiết có thể tra cứu tại `04. Archives & Source Libraries/Offline Source/01. Epic Unreal Docs`.\r\n\r\n---\r\n\r\n## 1. Hệ Sinh Thái Của Niagara (Cấu Trúc Phân Tầng)\r\n\r\nKiến trúc của Niagara được tổ chức theo cấu trúc phân tầng (từ nhỏ nhất đến lớn nhất):\r\n\r\n### A. Niagara Module (Khối chức năng cơ bản)\r\nModule là đơn vị logic nền tảng. Mỗi Module thực hiện một phép toán hoặc tác vụ cụ thể (ví dụ: `Add Velocity` để nội suy vận tốc, `Color` để gán màu sắc, `Gravity Force` để giả lập trọng lực).\r\n- Có thể sử dụng các module tiêu chuẩn của Epic, hoặc tạo Custom Module thông qua Node-based hoặc viết trực tiếp bằng mã HLSL.\r\n\r\n### B. Niagara Emitter (Bộ phát hạt)\r\nMột Emitter đóng gói nhiều Modules để định nghĩa hành vi của một loại hiệu ứng (ví dụ: Emitter lửa, Emitter tia lửa).\r\n- Emitter có thể được lưu trữ độc lập dưới dạng tài nguyên (Asset) để kế thừa và tái sử dụng trong n"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/.agents/AGENTS.md",
+    "path": "E:/VFXForge-Suite/playbook/.agents/AGENTS.md",
+    "title": "AGENTS",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "fluid",
+      "curl",
+      "flip",
+      "particles",
+      "axis"
+    ],
+    "excerpt": "** Raw crawled data, long synthesized texts, offline PDFs, and unorganized references. Do NOT use this as the primary learning path.\r\n- **tools:** Crawler and automation code. Do not scan it for general VFX knowledge.\r\n\r\nDefault scope is Unreal Engine, Niagara, Material/HLSL, real-time VFX, VFX profiling/debugging, and VFXForge automation. Ignore English/career, Unity, standalone Houdini, and offline/cinematic VFX unless the user explicitly requests them.\r\n\r\n## 2. Mandatory Markdown Template\r\nWhenever you create a new curated note in this Vault (especially in Field Guide), you MUST structure your markdown exactly like this:\r\n\r\n```markdown\r\n# [Concept Name]\r\n\r\n## Ý chính\r\n[Explain in 3-5 short sentences what this is used for.]\r\n\r\n## Khi nào dùng\r\n- [Use case 1]\r\n- [Use case 2]\r\n\r\n## Khi không nên dùng\r\n- [Cases that cause bugs or performance costs]\r\n\r\n## Cách làm trong Unreal/Niagara/Material\r\n[Specific, actionable steps with bullet points]\r\n\r\n## Lỗi thường gặp\r\n- **Triệu chứng:** [Symptom]\r\n- **Nguyên nhân:** [Cause]\r\n- **Cách debug:** [Debug method]\r\n\r\n## Ví dụ production\r\n[Short, practical example used in real projects]\r\n\r\n## Liên kết liên quan\r\n- [[Related Note]]\r\n- Source: [URL if applicable]\r\n```\r\n\r\n## 3. Style Guidelines\r\n- **Be concise.** Bullet points are better than paragraphs.\r\n- **No fiction.** Do NOT write \"Nhật Ký Lâm Trận\", stories about characters (e.g., \"Minh\"), or use melodramatic/exaggerated adjectives (\"Tuyệt đỉnh\", \"Bách khoa toàn thư\", \"Bí kíp tối thượng\").\r\n- **Be practical.** Focus on: When to use it, how to use it, what causes errors, how to debug.\r\n"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/03. Defensive Shader/VFX_and_Env_Master_Workbook.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/03. Defensive Shader/VFX_and_Env_Master_Workbook.md",
+    "title": "VFX_and_Env_Master_Workbook",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "fluid",
+      "noise",
+      "flip",
+      "particles",
+      "depth"
+    ],
+    "excerpt": "# GIÁO TRÌNH KỸ THUẬT ĐỒ HỌA REAL-TIME: MATERIAL, NIAGARA & VFX ARCHITECTURE (LEVEL 1)\r\n> **Sách Giáo Khoa Kiến Trúc Toàn Diện & Sổ Tay Thực Hành Từ Con Số 0 (All-in-One Master Coursebook • Level 1 - Technical Authority Edition)**  \r\n> **Tác giả:** Principal Technical Artist & Senior Real-Time VFX Director  \r\n> **Tiêu chuẩn:** Hệ thống đào tạo 3 Cấp độ • Chuẩn kiến trúc GPU/RHI AAA • Không phím tắt công nghệ\r\n\r\n---\r\n\r\n## MỤC LỤC TỔNG QUAN 11 CHƯƠNG CHUYÊN KHẢO & 11 BÀI LAB TÍCH LŨY\r\n\r\n- **QUYỂN I — NỘI CÔNG: VẬT LIỆU VFX, TOÁN PROCEDURAL & DEFENSIVE SHADER**\r\n  - [[#CHƯƠNG 0: VẬT LIỆU TRONG SUỐT (TRANSLUCENCY), NGHỊCH LÝ G-BUFFER & KHỦNG HOẢNG OVERDRAW|CHƯƠNG 0: Vật Liệu Trong Suốt, Nghịch Lý G-Buffer & Khủng Hoảng Overdraw (Lab 0)]]\r\n  - [[#CHƯƠNG 1: KHÔNG GIAN TỌA ĐỘ HẠT NIAGARA: LOCAL VS. WORLD SPACE & LWC|CHƯƠNG 1: Không Gian Tọa Độ Hạt Niagara: Local vs. World Space & LWC (Lab 1)]]\r\n  - [[#CHƯƠNG 2: TOÁN MẶT NẠ PROCEDURAL CHO VFX: QUAD 2X2 & THƯỚC ĐO BIÊN ĐỘ FWIDTH|CHƯƠNG 2: Toán Mặt Nạ Procedural Cho VFX: Quad 2x2 & fwidth (Lab 2)]]\r\n  - [[#CHƯƠNG 3: VẬT LIỆU VFX PBR, EMISSIVE HDR & CUSTOM PRIMITIVE DATA (CPD)|CHƯƠNG 3: Vật Liệu VFX PBR, Emissive HDR & CPD (Lab 3)]]\r\n  - [[#CHƯƠNG 4: TRỘN MÀU KHÓI LỬA: DEPTH-TEST, ALPHACOMPOSITE & SOFT PARTICLES|CHƯƠNG 4: Trộn Màu Khói Lửa: Depth-Test, AlphaComposite & Soft Particles (Lab 4)]]\r\n  - [[#CHƯƠNG 5: DEFENSIVE HLSL CHO VFX: TOÁN TỌA ĐỘ CỰC POLAR UV & CHỐNG SẬP SHADER|CHƯƠNG 5: Defensive HLSL Cho VFX: Toán Tọa Độ Cực Polar UV & Chống Sập (Lab 5)]]\r\n- **QUYỂN II — NGOẠI CÔNG: MÔ PHỎNG NIAGARA, COMBAT VFX & TỐI ƯU HỆ THỐNG**\r\n"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json",
+    "path": "E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json",
+    "title": "EFFECT_RECIPE_INDEX",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "curl",
+      "noise",
+      "flip",
+      "particles",
+      "depth"
+    ],
+    "excerpt": "{\r\n  \"schema_version\": 1,\r\n  \"updated_at\": \"2026-12-03\",\r\n  \"purpose\": \"Single-read routing index for /vfx-all before Material/Niagara graph construction. Match by effect_family or symptom, then read at most 1-2 listed recipe/concept files.\",\r\n  \"construction_patterns_ref\": \"C:/Users/ADMIN/.gemini/config/skills/vfx-forge-technique/references/construction-patterns.md\",\r\n  \"verified_techniques_ref\": \"C:/Users/ADMIN/.gemini/config/skills/vfx-reference-art-qc/knowledge/verified-techniques.json\",\r\n  \"effect_families\": [\r\n    {\r\n      \"id\": \"caustic_volumetric_flow\",\r\n      \"title\": \"Caustic & Volumetric Energy Flow\",\r\n      \"keywords\": [\"caustic\", \"energy_flow\", \"volumetric_mist\", \"obsidian\", \"radial_flow\", \"curl_warp\", \"fibrous\", \"năng lượng\", \"sóng khúc xạ\"],\r\n      \"status\": \"recipe\",\r\n      \"priority\": \"p0\",\r\n      \"recipe_paths\": [\r\n        \"02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/12. Procedural Caustic and Volumetric Energy Flow Material.md\",\r\n        \"02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/83. Procedural Prismatic Caustic Tunnel - Duong Ham Khuc Xa Lang Kinh va Song Caustic Dong Tam.md\",\r\n        \"02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/77. Flow Mapping và Advection Texture - Giả Lập Dòng Chảy Nước và Dung Nham.md\"\r\n      ],\r\n      \"construction_patterns\": [\"2_anchored_mapping_and_deformation\", \"3_two_phase_advection\", \"7_clean_stream_carrier_and_bounded_internal_ripple\"],\r\n      \"verified_tech_ids\": [\"TECH_SHADER_0009\", \"TECH_SHADER_0010\"],\r\n      \"next_lab_target\": \"In-progress v4 iteration: "
+  },
+  {
+    "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md",
+    "path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting.md",
+    "title": "02_Volumetric_Curl_Veils_Buttress_and_Gallery_Lighting",
+    "scope": "plugin",
+    "score": 13,
+    "matched_terms": [
+      "particle",
+      "gap",
+      "curl",
+      "fade",
+      "lifetime"
+    ],
+    "excerpt": "izontal Glass-Ceiling Clamping):** Setting a high uniform floor on `h_local_ceil` (e.g., `38 + 12 * spire_r`) while clamping `u.z -> 0` and multiplying `v_curl.z *= h_ceil_taper -> 0` parks rising curtain particles along an invisible horizontal plane for `> 1.5s` (`~40%` of lifetime), extruding rectangular flat-topped \"toaster/mesa\" blocks overhanging hollow dark caves in `Side View`.\r\n- **Verified Technique:** Modulate `h_local_ceil` organically along the ridge via `sp_arch = pow(saturate(spire_r), 1.30)` (e.g., `lerp(14.0 + 40.0 * sp_arch, 48.0 + 42.0 * sp_arch, w_h)`) so ridge tails taper smoothly down into `~32 cm` sand dunes while companion and hero spires arch into rounded Calla-lily crests. Preserve `>= 48%` of `v_curl.z` at the crest (`lerp(1.0, 0.48, smoothstep(...))`) so crests keep lush 3D curvature.\r\n\r\n## 2. Closing Leeward Overhang Tunnels (Asymmetric Mound + Volumetric Under-Buttress)\r\n- Thin `1 cm` outer curling mantles leaning `+8..14 cm` along `+nDir` create hollow dark railway tunnels underneath when viewed from a low-angle horizontal `Side View` camera (`CineCamera_SideView` at `[-455, 0, 62]`, `pitch = -2.2`, `focal_length = 45 mm`).\r\n- **Two-Part Continuum Fill:**\r\n  1. Widen the `E1` sand pedestal asymmetrically on the leeward `+nDir` side (`sigma_pos = 23.0 cm` vs `sigma_neg = 13.5 cm`, swelling `H_target` up to `33.5 cm` under active curls).\r\n  2. Split `E2` finite-lifetime spawn (`~454k - 460k/s`, `~1.88M` total live grains) into `~63%` crisp outer curling mantle (`s in [-0.30, +0.30 cm]`) and `~37%` continuous leeward under-buttress (`s_spawn = ler"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/24. Case Study - Epic Games UE 5.7 Niagara Examples Pack.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/24. Case Study - Epic Games UE 5.7 Niagara Examples Pack.md",
+    "title": "24. Case Study - Epic Games UE 5.7 Niagara Examples Pack",
+    "scope": "curated",
+    "score": 13,
+    "matched_terms": [
+      "niagara",
+      "particle",
+      "curl",
+      "fade",
+      "lifetime"
+    ],
+    "excerpt": "# Case Study: Phân Tích Kiến Trúc VFX Chuẩn AAA từ Epic Games Niagara Examples Pack (UE 5.7+)\r\n\r\n## Ý chính\r\n\r\nBộ **Niagara Examples Pack** (do Epic Games phát hành trên Fab cho UE 5.7+) là bộ chuẩn mực sản xuất (production benchmark) chính thức thay thế các tư duy VFX cũ từ thời UE4. Qua phân tích trực tiếp asset `NS_Explosion` (`Content/NiagaraExamples/FX_Explosions/NS_Explosion.uasset`), bài học lớn nhất là kiến trúc phân tầng đa nhiệm: tách bạch giữa các lớp mô phỏng GPU hàng ngàn hạt (Debris, Shockwave) và lớp kích hoạt thành phần Game Thread đơn lẻ (CPU Hook `NE_PostProcess` chứa `PostProcessComponent` và `CameraShakeSourceComponent`).\r\n\r\n## Khi nào dùng\r\n\r\n- Khi thiết kế các hiệu ứng nổ (Explosion), kỹ năng tối thượng (Ultimate), hoặc cú va chạm diện rộng cần đồng bộ cả hình ảnh, ánh sáng môi trường, rung camera và hậu kỳ lóe sáng.\r\n- Cần tạo các System mẫu có tính tái sử dụng cao qua cơ chế kế thừa Emitter (Emitter Inheritance).\r\n- Cần đóng gói 100% hiệu ứng vào một asset duy nhất mà không cần yêu cầu Technical Designer phải gắn thêm PostProcessComponent hay CameraShake vào Blueprint nhân vật.\r\n\r\n## Khi không nên dùng\r\n\r\n- Hiệu ứng môi trường nhẹ liên tục (như bụi li ti bay, lá rơi, khói mỏng) không cần rung camera hay post-process bùng nổ.\r\n- Các hiệu ứng lặp vô hạn (Looping ambient) không nên spawn PostProcessComponent liên tục vì gây lãng phí bộ nhớ Game Thread.\r\n\r\n## Cách làm trong Unreal/Niagara/Material\r\n\r\n### 1. Phân tách tầng Emitter chuyên biệt (Multi-Emitter Hierarchy)\r\nTrong một effect nổ chuẩn AAA, Epic phân chia các trách nhiệm rõ ràng như sau:\r\n\r\n| Emi"
+  },
+  {
+    "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+    "path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+    "title": "01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics",
+    "scope": "plugin",
+    "score": 13,
+    "matched_terms": [
+      "niagara",
+      "particle",
+      "ground",
+      "free",
+      "curl"
+    ],
+    "excerpt": "# Niagara Fluids Grid3D FLIP & Scratch Pad HLSL Physics Contracts (UE 5.8 - 5.9)\r\n\r\n## 1. Divergence-Free Closed-Box Advection & Grid3D FLIP Column Compatibility\r\n- In a closed granular/fluid tank (`Grid3D_FLIP_FluidControl_Emitter`), every tick executes `Rasterize Particles -> Compute Divergence -> Solve Pressure -> Project Pressure`.\r\n- **Anti-Pattern (Uniform Linear Wind & Convergent Sinks):** Adding a uniform horizontal translation vector (`+v_wind`) or strong convergent horizontal sink (`div(v_xy) < 0`) drains upwind walls and evacuates `4 cm` spatial floor bins.\r\n- **Anti-Pattern (Vertical Shear Against FLIP Grid):** Pinning a basal sub-layer to `0.0 cm/s` while driving upper layers at `> 22 cm/s` introduces sharp vertical shear across FLIP grid cells, causing pressure projection to cavitate `15-40` floor bins.\r\n- **Verified Technique (`TECH_NIAGARA_HLSL_0012`):** Drive horizontal tank transport via strictly divergence-free 2D curl (`CURL2_SIMPLEX`: `float2(dPsi/dy, -dPsi/dx)`, `div == 0`) applied uniformly across the vertical FLIP column (`w_feed_z = 0.0`) with smooth C1 two-way wall tapering (`smoothstep`) and `tanh` speed soft-clipping (`<= 32.5-35.0 cm/s` at `76/46 cm` scales). Move macro wave formations via orbital + curl phase meandering of the ridge level-set field rather than draining tank mass.\r\n\r\n## 2. Smooth Non-Folding Domain Warping (Jacobian Gate)\r\n- Any 2D spatial or UV domain warp `q(x) = x - D(x, t)` must satisfy `det(I - J_D) > 0.10` (`0.00%` Jacobian folding) across the entire tank.\r\n- High-frequency (`<= 36 cm`) or excessive-amplitude warps fold sp"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/04. Renderer Contract/12. DepthFade và Soft Particles.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/04. Renderer Contract/12. DepthFade và Soft Particles.md",
+    "title": "12. DepthFade và Soft Particles",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "particle",
+      "ground",
+      "fade"
+    ],
+    "excerpt": "---\r\ntitle: \"DepthFade và Soft Particles\"\r\nslug: \"depthfade-va-soft-particles\"\r\nchapter: \"04-renderer-contract\"\r\nsource_pages: \"42\"\r\ntoc_level: 1\r\ntoc_order: 106\r\norder: 12\r\nparent: \"Renderer Contract: Graph, Lanes, Blend and Depth\"\r\nstatus: \"polished\"\r\npolished_at: \"2026-05-06\"\r\nimages: [\"images/t_depth.png\"]\r\nhero_image: \"images/t_depth.png\"\r\n\r\n---\r\n\r\n![DepthFade – soft particle blending](_assets/images/t_depth.png)\r\n\r\nDepthFade giải quyết một lỗi rất cụ thể: translucent card cắt thẳng vào Geometry. Smoke, fire, splash, dust và magic cloud thường cần nó. Khi không có DepthFade, giao tuyến với sàn hoặc tường nhìn như một mặt phẳng bị lộ. Khi có DepthFade, opacity giảm dần gần Geometry, tạo cảm giác mềm hơn. Nhưng DepthFade không phải thuốc chữa mọi thứ. Nếu card quá lớn, alpha quá rộng, sorting sai hoặc smoke texture không có shape tốt, DepthFade chỉ che được một phần. Nó cÅ©ng có cost và phụ thuộc depth buffer. Bạn cần test nó với camera gần, xa, góc thấp và scene có nhiều Geometry. Một lỗi production phổ biến là để fade distance quá lớn. Smoke bắt đầu biến mất trước khi chạm sàn, làm effect bị mỏng. Fade distance quá nhỏ thì giao tuyến vẫn cứng. Giá trị đúng phụ thuộc scale scene, kích thước card và mục tiêu thị giác. Production Risk. Đừng tăng emissive để sửa mọi feedback. Nhiều khi vấn đề nằm ở mask, Hierarchy, Blend Mode hoặc background contrast.\r\n\r\n## Production Diagnostic\r\n\r\nMột Flare Additive đẹp trên nền đen có thể biến mất trên nền trời sáng. Nếu bạn chỉ tăng Intensity, nó sáng hơn trong một số cảnh nhưng vẫn thiếu shape ở cảnh khác. Vấn đề không phải chỉ là lượn"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/03_Niagara_Namespace_Scope_and_Lifetime.md",
+    "path": "E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/03_Niagara_Namespace_Scope_and_Lifetime.md",
+    "title": "03_Niagara_Namespace_Scope_and_Lifetime",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "particle",
+      "lifetime"
+    ],
+    "excerpt": "---\r\ntitle: \"Niagara Namespace: Scope và Lifetime của biến\"\r\nbrain_core_id: \"niagara-namespace\"\r\ntrust_level: \"community_crosschecked\"\r\nsource_grade: \"A+C\"\r\nengine_versions: [\"UE5\"]\r\nmutation_policy: \"approval_inspect_checkpoint\"\r\nreviewed: true\r\neditor_verified: false\r\nlast_reviewed: \"2026-07-31\"\r\nofficial_source: \"https://dev.epicgames.com/documentation/unreal-engine/key-concepts-in-niagara-effects-for-unreal-engine\"\r\n---\r\n\r\n# Niagara Namespace: Scope và Lifetime của biến\r\n\r\n## Ý chính\r\n\r\nNamespace trong Niagara không chỉ dùng để tránh trùng tên; nó quyết định nơi biến tồn tại, stage nào được phép ghi và dữ liệu có được giữ qua frame hay không. `Particles` lưu dữ liệu riêng cho từng particle và có thể tồn tại qua nhiều frame. `Transient` chỉ dùng trong lần thực thi hiện tại, còn `Local` tạo vùng dữ liệu riêng cho từng module instance. Chọn sai namespace có thể gây mất dữ liệu, ghi đè giữa module hoặc compile error.\r\n\r\n## Khi nào dùng\r\n\r\n- Dùng `Particles.*` cho trạng thái cần nhớ qua frame: age tùy chỉnh, phase, accumulated distance.\r\n- Dùng `Transient.*` để truyền kết quả tạm giữa các module trong cùng stage.\r\n- Dùng `Local.*` cho biến trung gian nội bộ, không muốn module khác nhìn thấy.\r\n- Dùng `Emitter.*` cho trạng thái cấp emitter và chỉ ghi tại emitter stage phù hợp.\r\n\r\n## Khi không nên dùng\r\n\r\n- Không lưu mọi giá trị trung gian vào `Particles.*`; dữ liệu persistent làm tăng payload của particle.\r\n- Không dùng `Transient.*` khi logic cần đọc lại giá trị ở frame sau.\r\n- Không dùng `Local.*` để giao tiếp giữa hai module instance.\r\n- Không ghi `Emitter.*` từ particle st"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/02. Visual Physics/04. Động năng và Xung lực (Kinetic Energy & Impact).md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/02. Visual Physics/04. Động năng và Xung lực (Kinetic Energy & Impact).md",
+    "title": "04. Động năng và Xung lực (Kinetic Energy & Impact)",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "particle",
+      "spacing",
+      "ground",
+      "free",
+      "fade"
+    ],
+    "excerpt": "ộng lượng (bay theo quỹ đạo nhát chém).\r\n- Không lạm dụng Camera Shake cho các đòn đánh thường (Basic Attack), nó sẽ làm người chơi buồn nôn (Motion Sickness) và mất phương hướng.\r\n\r\n## Cách làm trong Unreal/Niagara/Material\r\n- **Hit Flash (Material):** Cài đặt biến `HitFlash` (Dạng Vector/Color) trong Material của nhân vật. Khi bị đánh trúng, Blueprint gửi tham số bật sáng toàn bộ Fresnel và Emissive lên màu trắng chói, sau đó Fade về 0 trong 0.1s bằng Timeline.\r\n- **Directional Burst (Niagara):** Sử dụng Emitter kế thừa thông số Rotation/Vector của Blueprint. Khi sinh ra hạt Impact, dùng `Cone` hoặc `Sphere` mask nhưng giới hạn Vận tốc (Velocity) chỉ văng ra về phía trước và hai bên của góc chém.\r\n- **Hit Stop (Time Dilation):** Trong Blueprint, khi xảy ra sát thương lớn, gọi lệnh `Set Global Time Dilation` = 0.01 trong 0.05 giây, sau đó trả về 1.0. (Tuyệt đối phải giữ Input không bị khóa để không mất Control).\r\n\r\n## Lỗi thường gặp\r\n- **Triệu chứng:** Game hành động nhưng đánh cảm giác \"như chém vào bùn\", không có lực.\r\n- **Nguyên nhân:** Hit Particle xuất hiện nhưng model kẻ địch không phản ứng (Không có Hit Animation, không có Hit Flash), hoặc tia chớp/hạt máu bắn ra sai hướng (chém ngang nhưng hạt bắn ngược lên trời).\r\n- **Cách debug:** Đảm bảo Hit particle xoay trục khớp với Normal của bề mặt bị chém. Bắt buộc phải có Hit Flash kết hợp với Âm thanh (Audio Impact) giòn giã.\r\n\r\n## Ví dụ production\r\nKhi búa khổng lồ đập xuống đất (Ground Smash):\r\n- **Impact (0.0s):** Búa chạm đất. Hit Stop (Freeze game) 0.05 giây. Camera giật cực mạnh xuống dưới trục Z.\r\n- **Energy Trans"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json",
+    "path": "E:/VFXForge-Suite/playbook/00. Meta/EFFECT_RECIPE_INDEX.json",
+    "title": "EFFECT_RECIPE_INDEX",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "particle",
+      "ground",
+      "free",
+      "curl",
+      "fade"
+    ],
+    "excerpt": "{\r\n  \"schema_version\": 1,\r\n  \"updated_at\": \"2026-12-03\",\r\n  \"purpose\": \"Single-read routing index for /vfx-all before Material/Niagara graph construction. Match by effect_family or symptom, then read at most 1-2 listed recipe/concept files.\",\r\n  \"construction_patterns_ref\": \"C:/Users/ADMIN/.gemini/config/skills/vfx-forge-technique/references/construction-patterns.md\",\r\n  \"verified_techniques_ref\": \"C:/Users/ADMIN/.gemini/config/skills/vfx-reference-art-qc/knowledge/verified-techniques.json\",\r\n  \"effect_families\": [\r\n    {\r\n      \"id\": \"caustic_volumetric_flow\",\r\n      \"title\": \"Caustic & Volumetric Energy Flow\",\r\n      \"keywords\": [\"caustic\", \"energy_flow\", \"volumetric_mist\", \"obsidian\", \"radial_flow\", \"curl_warp\", \"fibrous\", \"năng lượng\", \"sóng khúc xạ\"],\r\n      \"status\": \"recipe\",\r\n      \"priority\": \"p0\",\r\n      \"recipe_paths\": [\r\n        \"02. VFX Field Guide & Masterclass/Field Guide/09. Agent Recipes/12. Procedural Caustic and Volumetric Energy Flow Material.md\",\r\n        \"02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/83. Procedural Prismatic Caustic Tunnel - Duong Ham Khuc Xa Lang Kinh va Song Caustic Dong Tam.md\",\r\n        \"02. VFX Field Guide & Masterclass/Field Guide/06. Applied Concepts/77. Flow Mapping và Advection Texture - Giả Lập Dòng Chảy Nước và Dung Nham.md\"\r\n      ],\r\n      \"construction_patterns\": [\"2_anchored_mapping_and_deformation\", \"3_two_phase_advection\", \"7_clean_stream_carrier_and_bounded_internal_ripple\"],\r\n      \"verified_tech_ids\": [\"TECH_SHADER_0009\", \"TECH_SHADER_0010\"],\r\n      \"next_lab_target\": \"In-progress v4 iteration: "
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/13_Niagara_Ribbon_Construction.md",
+    "path": "E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/13_Niagara_Ribbon_Construction.md",
+    "title": "13_Niagara_Ribbon_Construction",
+    "scope": "curated",
+    "score": 11,
+    "matched_terms": [
+      "niagara",
+      "particle",
+      "gap",
+      "lifetime"
+    ],
+    "excerpt": "---\r\ntitle: \"Niagara Ribbon Construction\"\r\nbrain_core_id: \"niagara-ribbon-construction\"\r\ntype: concept\r\ntrust_level: \"version_sensitive\"\r\nsource_grade: \"A\"\r\nengine_versions: [\"UE5\"]\r\nmutation_policy: \"approval_inspect_version_checkpoint\"\r\nintents: [\"niagara\", \"ribbon\", \"trail\", \"topology\", \"uv\", \"facing\"]\r\nreviewed: true\r\neditor_verified: false\r\nlast_reviewed: \"2026-08-01\"\r\nofficial_source: \"https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine\"\r\n---\r\n\r\n# Niagara Ribbon Construction\r\n\r\n## Ý chính\r\n\r\nRibbon Renderer dựng dải geometry từ các particle points có thứ tự; chất lượng phụ thuộc sampling, identity/order, facing, width, UV và lifecycle cùng lúc. Spawn nhiều point hơn không tự động tạo trail tốt hơn: nó tăng geometry/simulation và vẫn có thể gap khi source teleport hoặc order sai. Renderer API UE5 có bindings cho Ribbon ID, link order, facing, width, twist và UV distance, nhưng tên/default UI cần inspect trên target version. Ribbon là visual history, không phải gameplay path hay collision authority.\r\n\r\n## Khi nào dùng\r\n\r\n- Projectile trail, weapon slash, smoke/vapor streak, beam history hoặc path cần continuity giữa các samples.\r\n- Cần width/twist/color thay đổi dọc trail và material chạy theo chiều dài.\r\n- Cần nhiều ribbon strands được phân tách bằng identity rõ ràng.\r\n\r\n## Khi không nên dùng\r\n\r\n- Không dùng ribbon để xác định hit volume, melee trace hay projectile trajectory gameplay.\r\n- Không dùng khi chỉ cần một stretched sprite/mesh ngắn và rẻ hơn, đặc biệt ở distance thấp.\r\n- Không tăng tessellatio"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/22. Niagara CPU-GPU Simulation & Renderer Contract.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/05. Production Cases/22. Niagara CPU-GPU Simulation & Renderer Contract.md",
+    "title": "22. Niagara CPU-GPU Simulation & Renderer Contract",
+    "scope": "curated",
+    "score": 17,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "simulation",
+      "stage"
+    ],
+    "excerpt": "---\r\ntitle: \"Niagara CPU-GPU Simulation & Renderer Contract\"\r\ntags: [vfx, niagara, cpu, gpu, renderers, scalability, curated]\r\ntype: field-guide\r\n---\r\n\r\n# Niagara CPU-GPU Simulation & Renderer Contract\r\n\r\n## Ý chính\r\n\r\nChọn CPU hay GPU chỉ thay đổi đích của Particle Spawn, Particle Update và Simulation Stages; System và Emitter scripts vẫn có CPU overhead. GPU thường có lợi khi particle work lớn và song song tốt, nhưng CPU có thể phù hợp với workload nhỏ hoặc project đang nghẽn GPU. Renderer là hợp đồng giữa particle attributes, material/mesh và cách engine tạo hình ảnh; thêm renderer/component không miễn phí. Vì vậy quyết định production phải được kiểm chứng bằng instance count, target platform, renderer cost và capture đại diện.\r\n\r\n## Khi nào dùng\r\n\r\n- Chọn Sim Target cho một emitter mới hoặc điều tra CPU/GPU bottleneck.\r\n- Giảm chi phí khi System có quá nhiều instance hoặc Emitter.\r\n- Quyết định nên gộp emitter, dùng nhiều renderer trên một emitter hay dùng mesh array.\r\n- Đánh giá pooling, bounds, warmup và burst spawn trước khi đưa effect vào gameplay dày đặc.\r\n\r\n## Khi không nên dùng\r\n\r\n- Không mặc định GPU luôn nhanh hơn; GPU có thể là bottleneck, đặc biệt trên platform có tài nguyên GPU hạn chế.\r\n- Không giảm emitter count bằng cách gộp hai behavior khác nhau nếu làm mất khả năng culling, readability hoặc control cần thiết.\r\n- Không bật Component Renderer hàng loạt cho effect realtime; mỗi component có thể có tick riêng ngoài Niagara.\r\n- Không dùng Fixed Bounds lớn hơn nhiều so với visual chỉ để “không bao giờ bị cull”; bounds quá rộng có thể giữ effect relevant ngoà"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/04_Niagara_Simulation_Stage_Debugging.md",
+    "path": "E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/04_Niagara_Simulation_Stage_Debugging.md",
+    "title": "04_Niagara_Simulation_Stage_Debugging",
+    "scope": "curated",
+    "score": 17,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "simulation",
+      "stage"
+    ],
+    "excerpt": "---\r\ntitle: \"Niagara Simulation Stage: Debug và Guardrail\"\r\nbrain_core_id: \"simulation-stage\"\r\ntrust_level: \"community_crosschecked\"\r\nsource_grade: \"A+C\"\r\nengine_versions: [\"UE5\"]\r\nmutation_policy: \"approval_inspect_version_checkpoint\"\r\nreviewed: true\r\neditor_verified: false\r\nlast_reviewed: \"2026-07-31\"\r\nofficial_source: \"https://dev.epicgames.com/documentation/unreal-engine/niagara-simulation-stages\"\r\n---\r\n\r\n# Niagara Simulation Stage: Debug và Guardrail\r\n\r\n## Ý chính\r\n\r\nSimulation Stage chạy compute work trên GPU và phù hợp với grid, neighbor interaction hoặc nhiều iteration. Chi phí có thể tăng rất nhanh theo resolution, particle count và số vòng lặp. Bài Qiita gốc dùng UE4.26 khi tính năng còn experimental, nên chỉ giữ các nguyên tắc debug còn hợp lý và không coi tên UI cũ là chuẩn hiện tại.\r\n\r\n## Khi nào dùng\r\n\r\n- Mô phỏng Grid2D/Grid3D, fluid hoặc particle interaction cần GPU.\r\n- Cần chạy một stage nhiều iteration độc lập với Particle Update thông thường.\r\n\r\n## Khi không nên dùng\r\n\r\n- Chỉ cần math per-particle đơn giản trong Particle Update.\r\n- Không có budget GPU, bounds và giới hạn iteration rõ ràng.\r\n\r\n## Cách làm trong Unreal/Niagara/Material\r\n\r\n- Bắt đầu với resolution, particle count và iteration nhỏ.\r\n- Dùng biến `Local` để chụp giá trị cũ trước khi ghi nhiều output liên quan.\r\n- Phát triển Custom HLSL trong Scratch Pad, kiểm tra compile rồi mới chuyển thành module dùng chung.\r\n- Mở generated code để định vị dòng HLSL lỗi; không chỉ tin thông báo tổng quát của stack.\r\n- Debug Grid bằng Render Target hoặc visualization riêng, không đưa readback GPU→CPU vào runti"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/21_Niagara_Data_Interface_RenderTarget2D_Interactive_Simulation.md",
+    "path": "E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/21_Niagara_Data_Interface_RenderTarget2D_Interactive_Simulation.md",
+    "title": "21_Niagara_Data_Interface_RenderTarget2D_Interactive_Simulation",
+    "scope": "curated",
+    "score": 14,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "simulation",
+      "stage"
+    ],
+    "excerpt": "---\r\ntitle: \"Niagara Data Interface Render Target 2D\"\r\nbrain_core_id: \"ndi-rendertarget-2d\"\r\ntype: concept\r\ntrust_level: \"version_sensitive\"\r\nsource_grade: \"A\"\r\nengine_versions: [\"UE5\", \"UE5.7\", \"UE5.8\"]\r\nmutation_policy: \"approval_inspect_version_checkpoint\"\r\nintents: [\"niagara\", \"data-interface\", \"render-target\", \"interactive-vfx\", \"snow-mud-deformation\"]\r\nreviewed: true\r\neditor_verified: true\r\nlast_reviewed: \"2026-10-01\"\r\nofficial_source: \"https://dev.epicgames.com/documentation/en-us/unreal-engine/niagara-data-interfaces\"\r\n---\r\n\r\n# Niagara Data Interface Render Target 2D\r\n\r\n## Ý chính\r\n\r\n`UNiagaraDataInterfaceRenderTarget2D` cho phép các hạt Niagara ghi trực tiếp dữ liệu (vị trí, màu sắc, giá trị float/vector) vào một **2D Render Target Texture** trên GPU theo thời gian thực mà không cần đi vòng qua CPU Game Thread. Render Target này sau đó được cấp làm Texture Parameter cho Material của địa hình (Landscape), mặt nước hoặc sàn nhà để điều khiển **World Position Offset (WPO)** hoặc Opacity Mask. Đây là nền tảng kỹ thuật số một trong Unreal Engine để xây dựng các hiệu ứng tương tác môi trường sống động như: vệt bước chân lún sâu trong tuyết dày, vệt bánh xe cày nát bùn lầy, hoặc sóng nước xao động khi nhân vật bước qua.\r\n\r\n## Khi nào dùng\r\n\r\n- **Vết lún tuyết / Bùn lầy tương tác (Interactive Snow/Mud Deformation):** Nhân vật hoặc xe cộ di chuyển tới đâu, hạt Niagara vẽ vệt lún tới đó vào Render Target; Landscape Material đọc kênh này để dìm đỉnh vertex xuống dưới qua WPO.\r\n- **Sóng nước xao động (Water Ripples):** Hạt rơi chạm mặt nước ghi nhận xung lực vào Render Target,"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/VFX_TECH_ART_CHEATSHEET.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/VFX_TECH_ART_CHEATSHEET.md",
+    "title": "VFX_TECH_ART_CHEATSHEET",
+    "scope": "curated",
+    "score": 14,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "simulation",
+      "stage",
+      "flip",
+      "pbd",
+      "performance"
+    ],
+    "excerpt": "hực tế:* Đối với rừng cây lá masked dày đặc trong Unreal, luôn bật lượt **Depth Prepass** để ghi trước bản đồ độ sâu của tán cây.\r\n* *Kiểm chứng:* Dùng `stat GPU` so sánh thời gian pass `Translucency` khi bật và tắt tùy chọn Sort trong Niagara Renderer; hoặc kiểm tra số fragment bị loại tại giai đoạn `Z-Cull` trong Nsight.\r\n\r\n---\r\n\r\n## PHẦN 2: TOÁN ĐỒ HỌA, VECTOR & ĐẠO HÀM SHADER\r\n\r\n### 1. Nội Suy Tuyến Tính (LERP) & Lọc Song Tuyến Tính (Bilinear trong TMU)\r\n* **LERP (Nội suy tuyến tính):**\r\n  $$\\text{lerp}(A, B, T) = A + T \\times (B - A)$$\r\n  * Phép tính bao gồm 1 phép trừ $(B - A)$, 1 phép nhân với $T$, và 1 phép cộng với $A$.\r\n  * Lệnh FMA gộp nhân-cộng trong 1 chu kỳ, nhưng bước tính hiệu số $(B - A)$ vẫn chạy độc lập. Bản chất hình học: tìm một giá trị nằm giữa hai điểm A và B theo tỉ lệ phần trăm T từ 0.0 đến 1.0.\r\n* **Bilinear Filtering trong TMU:**\r\n  * Khi phóng to texture, để tránh vỡ hạt caro (Nearest), GPU lấy 4 texel lân cận và pha trộn trơn tru: 2 phép lerp theo trục ngang U, sau đó 1 phép lerp theo trục dọc V trên kết quả vừa có (tổng cộng 3 phép lerp cho mỗi kênh màu).\r\n  * *Bản chất phần cứng:* Thao tác này do khối phần cứng chuyên trách **TMU (Texture Mapping Unit)** đảm nhiệm hoàn toàn bằng mạch cố định (Fixed-Function), không tiêu tốn chu kỳ ALU của shader.\r\n  * Tuy nhiên lọc texture **có tiêu tốn thông lượng TMU**: 8-bit UNORM thường chạy full-rate, nhưng FP32, Trilinear, hoặc Anisotropic cao cấp sẽ làm giảm rate của TMU.\r\n  * *Giới hạn độ chính xác:* Trọng số nội suy phần cứng thường là 8-bit phần lẻ (256 bước lượng tử). Phóng to texture nhỏ quá mức sẽ"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/Houdini Explosion TOP Karma AOV Flipbook Pipeline.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/Houdini Explosion TOP Karma AOV Flipbook Pipeline.md",
+    "title": "Houdini Explosion TOP Karma AOV Flipbook Pipeline",
+    "scope": "curated",
+    "score": 13,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "simulation",
+      "stage",
+      "flip"
+    ],
+    "excerpt": "ốc.\r\n\r\n## Khi nào dùng\r\n- Sản xuất bộ kit Flipbook vụ nổ lớn trong game (Explosion Ground Large / Radial) gồm nhiều biến thể tách lớp (Fireball Core, Upward Plume, Dust Tendrils, Wispy Smoke) để ghép lại trong Niagara.\r\n- Cần xuất đầy đủ bộ 3 texture cho mỗi lớp Flipbook: **Packed Mask (`_m`)**, **6-Way / Tangent Normal Map (`_n`)** để bắt sáng động trong Unreal, và **Motion Vector (`_mv`)** để làm mượt chuyển động giữa các frame.\r\n- Cần tự động hóa toàn bộ chuỗi Cache `.bgeo.sc` -> Render Karma `.exr` -> Ghép Atlas `.png`/`.tga` chỉ bằng 1 nút Cook trong `topnet`.\r\n\r\n## Khi không nên dùng\r\n- Các hiệu ứng tia lửa nhỏ, mảnh vỡ (debris) hoặc khói đơn giản có thể giả lập trực tiếp bằng GPU Sprite/Ribbon hoặc Procedural Noise trong Material của Unreal Engine.\r\n- Tuyệt đối không chạy node `mosaic` trong COP2 qua TOP/PDG mà thiếu node **`waitforall`** chặn ở giữa: nếu thiếu barrier này, COP2 sẽ đóng gói sprite sheet khi Karma chưa render xong đủ 64 frame, gây lỗi ô đen trên atlas.\r\n- Không dùng `extrapolateboundaries` (Edge Padding) cho nhánh Motion Vector (`_mv`) vì vùng biên ngoài khói bắt buộc phải có vận tốc bằng `0` (`RG = 0.5, 0.5`).\r\n\r\n## Cách làm trong Unreal/Niagara/Material\r\n\r\n### 1. Quy chuẩn Layout & Network Box trong `/obj`\r\n- **Hộp tổng (Master Container)**: Dùng màu **Trắng `[1.0, 1.0, 1.0]`** cho từng họ vụ nổ (`Explosion_Large`, `explosion radial`) hoặc **Vàng Gold `[1.0, 0.725, 0.0]`** cho cụm mẫu chuẩn (Ground Truth / Tutorial).\r\n- **Tầng điều phối (Đặt trên đỉnh hộp tổng)**: Đặt `topnet` bên trái và `cop2net` (`COMP_OUTPUT`) bên phải ở hàng trên cùng để làm bả"
+  },
+  {
+    "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+    "path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+    "title": "01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics",
+    "scope": "plugin",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "flip"
+    ],
+    "excerpt": "# Niagara Fluids Grid3D FLIP & Scratch Pad HLSL Physics Contracts (UE 5.8 - 5.9)\r\n\r\n## 1. Divergence-Free Closed-Box Advection & Grid3D FLIP Column Compatibility\r\n- In a closed granular/fluid tank (`Grid3D_FLIP_FluidControl_Emitter`), every tick executes `Rasterize Particles -> Compute Divergence -> Solve Pressure -> Project Pressure`.\r\n- **Anti-Pattern (Uniform Linear Wind & Convergent Sinks):** Adding a uniform horizontal translation vector (`+v_wind`) or strong convergent horizontal sink (`div(v_xy) < 0`) drains upwind walls and evacuates `4 cm` spatial floor bins.\r\n- **Anti-Pattern (Vertical Shear Against FLIP Grid):** Pinning a basal sub-layer to `0.0 cm/s` while driving upper layers at `> 22 cm/s` introduces sharp vertical shear across FLIP grid cells, causing pressure projection to cavitate `15-40` floor bins.\r\n- **Verified Technique (`TECH_NIAGARA_HLSL_0012`):** Drive horizontal tank transport via strictly divergence-free 2D curl (`CURL2_SIMPLEX`: `float2(dPsi/dy, -dPsi/dx)`, `div == 0`) applied uniformly across the vertical FLIP column (`w_feed_z = 0.0`) with smooth C1 two-way wall tapering (`smoothstep`) and `tanh` speed soft-clipping (`<= 32.5-35.0 cm/s` at `76/46 cm` scales). Move macro wave formations via orbital + curl phase meandering of the ridge level-set field rather than draining tank mass.\r\n\r\n## 2. Smooth Non-Folding Domain Warping (Jacobian Gate)\r\n- Any 2D spatial or UV domain warp `q(x) = x - D(x, t)` must satisfy `det(I - J_D) > 0.10` (`0.00%` Jacobian folding) across the entire tank.\r\n- High-frequency (`<= 36 cm`) or excessive-amplitude warps fold sp"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/Senior_VFX_Video_Study_Guide.md",
+    "path": "E:/VFXForge-Suite/playbook/02. VFX Field Guide & Masterclass/Field Guide/08. References/Senior_VFX_Video_Study_Guide.md",
+    "title": "Senior_VFX_Video_Study_Guide",
+    "scope": "curated",
+    "score": 12,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "simulation",
+      "stage",
+      "flip",
+      "performance"
+    ],
+    "excerpt": "ideo Cho Senior VFX Technical Artist\r\n\r\nTài liệu này phân tích chi tiết **30 video masterclass có thật 100%** trên YouTube, bóc tách chính xác:\r\n1. **Kiến thức cốt lõi cần nắm vững** (Core mechanics, GPU/CPU pipeline, Shader math, Niagara architecture).\r\n2. **Những câu hỏi phỏng vấn & bài toán production đảm bảo trả lời được** sau khi học kỹ.\r\n3. **Điểm ăn tiền kỹ thuật (Senior Answer Key)** để trả lời tự tin, gãy gọn, đúng bản chất trước Art Director và Lead Technical Artist.\r\n\r\n---\r\n\r\n## PHẦN 1: GDC MASTER TALKS (AAA PRODUCTION & ART DIRECTION)\r\n\r\n### 01. The Subtle Art of Not Making VFX\r\n- **Diễn giả / Kênh:** Mandy Morland (The Coalition) | GDC\r\n- **Kiến thức cốt lõi cần nắm:**\r\n  - Nguyên lý *Subtractive Design* (thiết kế theo lối loại trừ): Hiệu ứng đỉnh cao không phải là nhồi nhét nhiều hạt nhất, mà là truyền tải đúng thông tin gameplay với ít hạt và ít overdraw nhất.\r\n  - Kỹ năng Scoping: Bóc tách một task VFX phức tạp thành 4 mốc chuẩn: Greybox -> Prototype -> Polish -> Optimization.\r\n  - Quản lý xung đột thị giác giữa Art Direction và Performance Budget.\r\n- **Câu hỏi phỏng vấn & bài toán production giải quyết được:**\r\n  - *Khi Art Director muốn một effect cực kỳ hoành tráng nhưng performance budget đã chạm trần, bạn sẽ xử lý và thương lượng ra sao?*\r\n  - *Quy trình scoping và phân bổ thời gian cho một Hero Ability từ lúc nhận concept đến lúc giao Gold Master?*\r\n  - *Làm thế nào để đo lường và quyết định xem một hiệu ứng phụ có thực sự cần thiết hay nên loại bỏ để nhường chỗ cho gameplay readability?*\r\n- **Điểm ăn tiền kỹ thuật:**\r\n  - Nhấn mạnh nguyên tắc: *\"Nếu m"
+  },
+  {
+    "source_id": "knowledge://E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/02_Niagara_Events_Data_Channels.md",
+    "path": "E:/VFXForge-Suite/playbook/03. Unreal Engine A-Z Reference/04. VFX & Simulation/02_Niagara_Events_Data_Channels.md",
+    "title": "02_Niagara_Events_Data_Channels",
+    "scope": "curated",
+    "score": 11,
+    "matched_terms": [
+      "niagara",
+      "gpu",
+      "simulation",
+      "stage"
+    ],
+    "excerpt": "---\r\ntitle: \"Niagara Events và Data Channels\"\r\ntags: [unreal-engine, vfx, niagara, events, data-channels, curated]\r\ntype: curated-reference\r\n---\r\n\r\n# Niagara Events và Data Channels\r\n\r\n## Ý chính\r\n\r\nNiagara có hai cơ chế truyền dữ liệu cần phân biệt: **Events/Event Handlers** cho tương tác giữa emitter, và **Niagara Data Channels (NDCs)** cho stream payload giữa game code, Niagara Systems và các System khác. Events là cơ chế CPU simulation và yêu cầu Persistent IDs ở emitter phát event. Data Channel dùng một payload có schema, một Data Channel Asset và các bên đọc/ghi dữ liệu. Chọn sai cơ chế thường dẫn đến handler không chạy, work tăng mạnh hoặc kiến trúc spawn quá nhiều System.\r\n\r\n## Khi nào dùng\r\n\r\n- Dùng **Events** cho location, death hoặc collision event giữa các Emitter trong cùng một System khi nguồn và bên nhận cần phản ứng theo lifecycle của particle.\r\n- Dùng **Data Channels** khi game code/Blueprint cần ghi payload cho Niagara, hoặc nhiều burst effect có thể gom vào một shared simulation.\r\n- Dùng location + death event cho chuỗi hành vi như rocket để lại trail rồi phát explosion khi particle kết thúc.\r\n- Dùng Data Channel cho nhiều impact giống nhau được spawn dồn trong một khu vực, sau khi đã kiểm tra engine version và target platform.\r\n\r\n## Khi không nên dùng\r\n\r\n- Không dùng Events cho GPU simulation; raw Epic docs hiện ghi rõ Events chỉ hoạt động với CPU simulation.\r\n- Không chọn Event Handler chỉ vì muốn truyền dữ liệu giữa rất nhiều System; với burst volume lớn, hãy đánh giá Data Channel/shared simulation và profile instance count.\r\n- Không đặt Event Handler "
+  }
+]

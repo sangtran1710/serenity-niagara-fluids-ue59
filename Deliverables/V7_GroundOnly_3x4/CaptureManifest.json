@@ -1,0 +1,46 @@
+{
+	"schema": "vfx_capture_manifest/v1.0",
+	"asset_path": "/Game/VFX/SonatFlow/Research/NS_DenseGroundCarrier_HeroCurlScratchV7.NS_DenseGroundCarrier_HeroCurlScratchV7",
+	"seed": 42,
+	"width": 810,
+	"height": 1080,
+	"dt": 0.016666666666666666,
+	"warmup_ticks": 60,
+	"all_assets_fully_resident": true,
+	"asset_residency": [],
+	"camera":
+	{
+		"source": "explicit_transform",
+		"manual_exposure_ev100": 0,
+		"tonemap_mode": "aces_tonemapped",
+		"location": "X=-450.000 Y=0.000 Z=140.000",
+		"rotation": "P=-17.280000 Y=0.000000 R=-0.000000",
+		"fov_degrees": 60
+	},
+	"frames": [
+		{
+			"frame_index": 0,
+			"sim_tick": 60,
+			"sim_time_seconds": 1,
+			"mean_luma": 0.0084294722037793444,
+			"p95_luma": 0.0019550342130987292,
+			"p99_rgb": 0.46725317693059626,
+			"max_rgb": 0.9521484375,
+			"active_coverage": 0.012711476909007773,
+			"edge_top_touch_ratio": 0,
+			"edge_bottom_touch_ratio": 0,
+			"edge_left_touch_ratio": 0,
+			"edge_right_touch_ratio": 0,
+			"max_edge_touch_ratio": 0,
+			"centroid_u": 0.49432111010852975,
+			"centroid_v": 0.40337212420344049,
+			"mean_abs_frame_delta": 0,
+			"optical_speed_p50_px_per_sec": 0,
+			"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/Deliverables/V7_GroundOnly_3x4/frame_0000.png",
+			"sha256": "c843a22c9a072524aef8514f66fc3a6f371c94a5377afa073c589ace3cf88955",
+			"file_size_bytes": 68834,
+			"world_time_seconds": 1,
+			"timestamp_s": 1
+		}
+	]
+}
