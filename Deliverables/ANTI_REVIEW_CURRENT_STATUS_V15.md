@@ -34,7 +34,7 @@ The spawn code partitions a repeating 60,000-ID sequence into 46,800 bed points 
 | Framing | [Eight corrected PNGs](V15/framed/checks.json) have RGB 0 on all four edges. The new post-save portrait capture matches the reviewed PNG [byte for byte](V15/archive_check/hashes.json). Reopening in a fresh editor has not been tested. |
 | Art | **FAIL** on bed-to-fold continuity, occupied cross-section, shadow, tip and grain spacing. No approval to merge into master. |
 | Artist controls | Zero exposed User parameters. Grey and aspect are compile-time substitutions. The black frame border does not prove black texture behavior. |
-| Motion and runtime | Each view has one frame. V15 fade, SimCache, live texture replacement and 60-second 1080p performance remain unverified. Older evidence belongs to other systems. |
+| Motion and runtime | The original matrix has one frame per view. A [two-second V15 clip](Stage1_Preview/V15_3x4_Preview.mp4) now shows increasing brightness with little change in shape. [Preview checks](Stage1_Preview/README.md) cover encoding and timing. Fade, SimCache, live texture replacement and standalone performance remain unverified. |
 
 ## Review requested from Anti
 
