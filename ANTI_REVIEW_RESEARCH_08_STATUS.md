@@ -179,3 +179,9 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - Restored 24000 control measured holes `9`, tearing `true`, overhang `0.4615`, heightfield warning `false`, speed p50/p90 `50.56/65.21 cm/s`.
 - Candidate was rejected because tearing remained, overhang regressed, and heightfield warning became true. Candidate was never saved.
 - Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/yband_070_summary_20261221.json`. Goal remains incomplete.
+
+## Corrected saved control checkpoint (2026-12-21)
+- Cold-load inspection exposed that checkpoint `4293796` contained SpawnRate `12000` despite earlier report text saying 24000. This discrepancy was corrected explicitly through the approved Research_08 analysis flow.
+- Research_08 Clean SpawnRate is now saved at `24000`. Forced compile reports zero errors and zero warnings. Runtime contract rerun passes with continuity ratio `1`, pure-black zero-lift `true`, HDR black `0`, and white response verified.
+- Authoritative SimCache at the corrected saved control remains incomplete. It reports 23602 live particles, speed p50/p90 `50.65/65.04 cm/s`, holes `12`, cavitation tearing `true`, overhang `0.4444`, and heightfield warning `false`.
+- This checkpoint fixes the report/asset mismatch. It does not clear the cavitation, fade, optical-flow, visual, performance, or video gates.
