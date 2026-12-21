@@ -37,3 +37,8 @@ git ls-remote origin refs/heads/ue59-handoff
 ```
 
 Inspect `NS_CurlContinuum_Research_08` and evidence under `Codex_UE59_Harness/CurlContinuum_Research_07/` and `work/`. Do not mark complete. The remaining blocker is the Niagara scratch-pad Custom HLSL graph mutation path, which has previously asserted in UE 5.9.
+
+## Tooling update
+
+Commit c9c161 uses UE 5.9 public GetOwningNodeUnchecked() while iterating linked pins. Minimal SerenityFlowUE59 editor target rebuild succeeded with 4/4 actions and produced a new VFXForge DLL at 2026-12-21 16:07:55. Niagara runtime/art gates remain incomplete and require a fresh editor session and Research_08 probe.
+
