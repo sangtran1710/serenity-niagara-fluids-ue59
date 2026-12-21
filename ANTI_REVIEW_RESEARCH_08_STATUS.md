@@ -127,3 +127,7 @@ Set Clean emitter SpawnRate.Module.SpawnRate from 3000 to 24000. The module comp
 
 Research_08 runtime contract verification passed. LiveSwap zero-reset continuity passed with continuity ratio 1 and median trajectory error 0.809 cm. Pure black zero-lift passed with max black RGB 0, HDR rendered black 0, and white contrast response 29.80. This is a runtime contract pass only. SimCache motion, cavitation, seam, fade, visual and performance gates remain incomplete.
 
+
+## Compile and stack audit
+
+Forced Niagara compile reports compile_healthy=true with SystemSpawn, SystemUpdate, Clean SpawnScript, Clean UpdateScript and GPUComputeScript all NCS_UpToDate. Stack audit reports error_count=0, warning_count=0, one informational SampleTexture usage note, and no deprecated modules or DI/dependency errors. Evidence is work/compile08_stack.out.
