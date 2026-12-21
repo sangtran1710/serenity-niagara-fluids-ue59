@@ -1,0 +1,103 @@
+compile_niagara_system {
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"compile_requested\": true,\r\n\t\"outstanding_compilation\": false,\r\n\t\"compile_healthy\": true,\r\n\t\"validation_scope\": \"compile_only; stack warnings and required DI bindings are not validated by this tool\",\r\n\t\"stack_validation_performed\": false,\r\n\t\"next_validation_tool\": \"VFXReview.get_niagara_compile_diagnostics\",\r\n\t\"scripts\": [\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemSpawnScript\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemUpdateScript\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.SpawnScript_1_0\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.UpdateScript_1_0\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.GPUComputeScript_1_0\",\r\n\t\t\t\"status\": \"NCS_UpToDate\"\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"compile_requested": true,
+			"outstanding_compilation": false,
+			"compile_healthy": true,
+			"validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+			"stack_validation_performed": false,
+			"next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+			"scripts": [
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemSpawnScript",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemUpdateScript",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.SpawnScript_1_0",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.UpdateScript_1_0",
+					"status": "NCS_UpToDate"
+				},
+				{
+					"path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.GPUComputeScript_1_0",
+					"status": "NCS_UpToDate"
+				}
+			]
+		},
+		"isError": false
+	}
+}
+get_niagara_stack_issues {
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"read_only\": true,\r\n\t\"source_unchanged\": true,\r\n\t\"complete\": true,\r\n\t\"compiled\": false,\r\n\t\"saved\": false,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"source_revision\": \"439186B06D40E195058621D883CE8CD0AE32BA94\",\r\n\t\"inspection_scope\": \"Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.\",\r\n\t\"visited_entries\": 492,\r\n\t\"issues\": [\r\n\t\t{\r\n\t\t\t\"issue_id\": \"b15a2c1cf36a042753c54165ed149796\",\r\n\t\t\t\"severity\": \"info\",\r\n\t\t\t\"native_severity\": \"info\",\r\n\t\t\t\"stage\": \"ParticleUpdate\",\r\n\t\t\t\"diagnostic_source\": \"native_stack_validation\",\r\n\t\t\t\"category\": \"stack_validation\",\r\n\t\t\t\"is_compile_diagnostic\": false,\r\n\t\t\t\"can_be_dismissed\": true,\r\n\t\t\t\"reviewed_info_dismiss_supported\": true,\r\n\t\t\t\"short_text\": \"Module Usage Note\",\r\n\t\t\t\"long_text\": \"When enabling Importance Sampling mode, the Importance Sample texture must have mips, and is highly sensitive to precision issues with compression.\\r\\n\\r\\n Increasing quality by changing compression settings may be required to achieve high quality results, otherwise dim texels may be missed during the mip generation process and result in blockyness in the importance sampled result, or stray particles that don't have a valid goal texel due to missing information.\\r\\n\\r\\nIf stray particles are a problem but compression fidelity cannot be increased, There is an option to detect these errors and kill the particle if an error is found. If the kill option is unchecked, the error will still be logged to a boolean particle attribute if different action is desired.\\r\\n\",\r\n\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\"emitter_handle_id\": \"A88D2575-432E-93B1-E43B-DA9EA37750F3\",\r\n\t\t\t\"module_guid\": \"7BCAFC12-4F45-4581-4BA5-B4AFDD96712E\",\r\n\t\t\t\"module_name\": \"SampleTexture\",\r\n\t\t\t\"entry_class\": \"/Script/NiagaraEditor.NiagaraStackModuleItem\",\r\n\t\t\t\"fix_options\": []\r\n\t\t}\r\n\t],\r\n\t\"issue_count\": 1,\r\n\t\"error_count\": 0,\r\n\t\"warning_count\": 0,\r\n\t\"info_count\": 1,\r\n\t\"deprecated_module_count\": 0,\r\n\t\"edit_condition_error_count\": 0,\r\n\t\"data_interface_issue_count\": 0,\r\n\t\"dependency_error_count\": 0\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"read_only": true,
+			"source_unchanged": true,
+			"complete": true,
+			"compiled": false,
+			"saved": false,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"source_revision": "439186B06D40E195058621D883CE8CD0AE32BA94",
+			"inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+			"visited_entries": 492,
+			"issues": [
+				{
+					"issue_id": "b15a2c1cf36a042753c54165ed149796",
+					"severity": "info",
+					"native_severity": "info",
+					"stage": "ParticleUpdate",
+					"diagnostic_source": "native_stack_validation",
+					"category": "stack_validation",
+					"is_compile_diagnostic": false,
+					"can_be_dismissed": true,
+					"reviewed_info_dismiss_supported": true,
+					"short_text": "Module Usage Note",
+					"long_text": "When enabling Importance Sampling mode, the Importance Sample texture must have mips, and is highly sensitive to precision issues with compression.\r\n\r\n Increasing quality by changing compression settings may be required to achieve high quality results, otherwise dim texels may be missed during the mip generation process and result in blockyness in the importance sampled result, or stray particles that don't have a valid goal texel due to missing information.\r\n\r\nIf stray particles are a problem but compression fidelity cannot be increased, There is an option to detect these errors and kill the particle if an error is found. If the kill option is unchecked, the error will still be logged to a boolean particle attribute if different action is desired.\r\n",
+					"emitter_name": "Serenity_CurlVeils_Clean",
+					"emitter_handle_id": "A88D2575-432E-93B1-E43B-DA9EA37750F3",
+					"module_guid": "7BCAFC12-4F45-4581-4BA5-B4AFDD96712E",
+					"module_name": "SampleTexture",
+					"entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+					"fix_options": []
+				}
+			],
+			"issue_count": 1,
+			"error_count": 0,
+			"warning_count": 0,
+			"info_count": 1,
+			"deprecated_module_count": 0,
+			"edit_condition_error_count": 0,
+			"data_interface_issue_count": 0,
+			"dependency_error_count": 0
+		},
+		"isError": false
+	}
+}
