@@ -87,3 +87,6 @@ Removed SetVariables_105330E14EE905236B183FB52AB13E6A from Serenity_CurlVeils_Cl
 
 Removed AddVelocity from Clean ParticleSpawn index 1. Post-remove probe shows CurlVeils speed p50/p90 = 0, confirming this module supplied the previous fixed 100 cm/s baseline. Heightfield warning remains false, overhang ~0.705, but cavitation remains true and dynamic curl motion is now absent. This edit is diagnostic and should not be treated as final art pass.
 
+
+Probe output after AddVelocity removal is stored in work/probe08_after_remove_velocity.out. It confirms Clean p50/p90 speed 0, proving AddVelocity was the constant-velocity source. The in-memory diagnostic edit is not saved as a final asset. Heightfield fix remains represented by the prior saved checkpoint.
+
