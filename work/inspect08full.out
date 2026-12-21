@@ -9824,26 +9824,28 @@
 			]
 		},
 		{
-			"name": "Serenity_CurlVeils",
-			"handle_id": "BEE3611E4E7878FE3126EFBCD5C735B8",
+			"name": "Serenity_CurlVeils_Clean",
+			"handle_id": "A88D2575432E93B1E43BDA9EA37750F3",
 			"enabled": true,
 			"emitter_mode": "Standard",
 			"instance_resolved": true,
-			"unique_emitter_name": "Serenity_CurlVeils",
-			"instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1",
+			"unique_emitter_name": "Serenity_CurlVeils_Clean",
+			"instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0",
 			"local_space": false,
-			"emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6",
-			"requires_persistent_ids": true,
+			"emitter_version_guid": "73B702B1-D0E7-65A5-A6CC-3CD4ED7717E5",
+			"requires_persistent_ids": false,
 			"determinism": false,
 			"random_seed": 0,
-			"sim_target": "GPUComputeSim",
+			"sim_target": "CPUSim",
 			"interpolated_spawn_mode": "Interpolation",
-			"calculate_bounds_mode": "Fixed",
+			"calculate_bounds_mode": "Dynamic",
+			"parent_path": "/Game/VFX/SonatFlow/Research/NE_CurlVeils_Research_08.NE_CurlVeils_Research_08",
+			"parent_at_last_merge_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.NE_CurlVeils_Research_08",
 			"script_compile_statuses": [
 				{
 					"stage": "EmitterSpawn",
 					"script_resolved": true,
-					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1.EmitterSpawnScript",
+					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.EmitterSpawnScript_1_0",
 					"usage": "EmitterSpawnScript",
 					"usage_id": "00000000000000000000000000000000",
 					"last_compile_status": "NCS_Unknown",
@@ -9852,7 +9854,7 @@
 				{
 					"stage": "EmitterUpdate",
 					"script_resolved": true,
-					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1.EmitterUpdateScript",
+					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.EmitterUpdateScript_1_0",
 					"usage": "EmitterUpdateScript",
 					"usage_id": "00000000000000000000000000000000",
 					"last_compile_status": "NCS_Unknown",
@@ -9861,7 +9863,7 @@
 				{
 					"stage": "ParticleSpawn",
 					"script_resolved": true,
-					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1.SpawnScript",
+					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.SpawnScript_1_0",
 					"usage": "ParticleSpawnScriptInterpolated",
 					"usage_id": "00000000000000000000000000000000",
 					"last_compile_status": "NCS_UpToDate",
@@ -9870,7 +9872,7 @@
 				{
 					"stage": "ParticleUpdate",
 					"script_resolved": true,
-					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1.UpdateScript",
+					"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.UpdateScript_1_0",
 					"usage": "ParticleUpdateScript",
 					"usage_id": "00000000000000000000000000000000",
 					"last_compile_status": "NCS_UpToDate",
@@ -9885,9 +9887,9 @@
 					"sort_order_hint": 0,
 					"source_mode": "Particles",
 					"resolved_materials": [
-						"/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite"
+						"/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial"
 					],
-					"material_path": "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite",
+					"material_path": "/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial",
 					"alignment": "Automatic",
 					"facing_mode": "Automatic",
 					"sub_image_size":
@@ -9913,8 +9915,8 @@
 				{
 					"stage": "EmitterUpdate",
 					"usage": "EmitterUpdateScript",
-					"module_count": 3,
-					"returned_module_count": 3,
+					"module_count": 2,
+					"returned_module_count": 2,
 					"modules": [
 						{
 							"function_name": "EmitterState",
@@ -9925,37 +9927,42 @@
 							"function_name": "SpawnRate",
 							"enabled": true,
 							"script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
-						},
-						{
-							"function_name": "SpawnBurst_Instantaneous",
-							"enabled": true,
-							"script_path": "/Niagara/Modules/Emitter/SpawnBurst_Instantaneous.SpawnBurst_Instantaneous"
 						}
 					]
 				},
 				{
 					"stage": "ParticleSpawn",
 					"usage": "ParticleSpawnScript",
-					"module_count": 2,
-					"returned_module_count": 2,
+					"module_count": 4,
+					"returned_module_count": 4,
 					"modules": [
 						{
-							"function_name": "InitializeParticle",
+							"function_name": "SystemLocation",
 							"enabled": true,
-							"script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+							"script_path": "/Niagara/Modules/Spawn/Location/SystemLocation.SystemLocation"
 						},
 						{
-							"function_name": "SP_P23_CurlVeilSpawn",
+							"function_name": "AddVelocity",
 							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilSpawn"
+							"script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity"
+						},
+						{
+							"function_name": "SetVariables_105330E14EE905236B183FB52AB13E6A",
+							"enabled": true,
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.NiagaraScriptSource_0.NiagaraGraph_0.NiagaraNodeAssignment_0.SetVariables_105330E14EE905236B183FB52AB13E6A"
+						},
+						{
+							"function_name": "SP_CurlCleanSpawn",
+							"enabled": true,
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanSpawn"
 						}
 					]
 				},
 				{
 					"stage": "ParticleUpdate",
 					"usage": "ParticleUpdateScript",
-					"module_count": 11,
-					"returned_module_count": 11,
+					"module_count": 4,
+					"returned_module_count": 4,
 					"modules": [
 						{
 							"function_name": "ParticleState",
@@ -9963,19 +9970,9 @@
 							"script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
 						},
 						{
-							"function_name": "SP_P23_CurlVeilUpdate",
+							"function_name": "Color",
 							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilUpdate"
-						},
-						{
-							"function_name": "SampleTexture",
-							"enabled": true,
-							"script_path": "/Niagara/Modules/Update/Textures/SampleTexture.SampleTexture"
-						},
-						{
-							"function_name": "CurlNoiseForce",
-							"enabled": true,
-							"script_path": "/Niagara/Modules/Update/Forces/V2/CurlNoiseForce.CurlNoiseForce"
+							"script_path": "/Niagara/Modules/Update/Color/Color.Color"
 						},
 						{
 							"function_name": "SolveForcesAndVelocity",
@@ -9983,34 +9980,9 @@
 							"script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
 						},
 						{
-							"function_name": "SP_P23_CurlVeilApplyColor",
-							"enabled": false,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilApplyColor"
-						},
-						{
-							"function_name": "ResearchColorContract",
+							"function_name": "SP_CurlCleanUpdate",
 							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:ResearchColorContract"
-						},
-						{
-							"function_name": "SP_P23_CurlVeilSpawn001",
-							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_P23_CurlVeilSpawn"
-						},
-						{
-							"function_name": "SP_P23_CurlVeilUpdate001",
-							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_P23_CurlVeilUpdate"
-						},
-						{
-							"function_name": "SP_P23_CurlVeilApplyColor001",
-							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_P23_CurlVeilApplyColor"
-						},
-						{
-							"function_name": "ResearchColorContract001",
-							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:ResearchColorContract"
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanUpdate"
 						}
 					]
 				}
@@ -10039,7 +10011,7 @@
 			]
 		}
 	],
-	"returned_module_total": 152,
+	"returned_module_total": 146,
 	"max_modules": 500,
 	"hard_max_modules": 500,
 	"modules_truncated": false,
@@ -10209,13 +10181,14 @@
 	"overview_system_nodes": 1,
 	"overview_emitter_nodes": 4,
 	"overview_nodes_without_handle": [],
-	"owned_emitter_object_count": 10,
+	"owned_emitter_object_count": 12,
 	"handle_instance_emitter_count": 4,
-	"merge_snapshot_emitter_count": 1,
+	"merge_snapshot_emitter_count": 2,
 	"unattributed_emitter_paths": [
 		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Source_0",
 		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_0",
 		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Source_3",
+		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1",
 		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1.Serenity_CurlVeils_Source_3",
 		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_0.Serenity_CurlVeils_Source_0"
 	]
