@@ -41,3 +41,7 @@ The sweep is retained as evidence of the measurement limitation in `vfxreview_fa
 ## Performance probe addendum
 
 The live Stats bridge was queried ten times after transient review cleanup. Every sample reported approximately `frameMs=333.333 ms` and `gameThreadMs=1490.052 ms`, with GPU around `0.3 ms`. This is the previously observed quantized editor harness context, not a valid runtime frame-time measurement. The performance gate remains **UNVERIFIED** and the values are explicitly stored as invalid-harness evidence in `performance_invalid_harness_20261221.json`.
+
+## Git checkpoint
+
+Evidence commits were pushed on `ue59-handoff`. The latest synchronized checkpoint for this addendum is `3cd549e948d517db61a9ebabdcbad906c094952d`. `git rev-parse HEAD` equals `git ls-remote origin refs/heads/ue59-handoff`.
