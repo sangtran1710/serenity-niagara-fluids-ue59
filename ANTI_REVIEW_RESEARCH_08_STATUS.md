@@ -249,3 +249,7 @@ Addendum - PIE bridge capture checkpoint (2026-12-21)
 - VFXForge inspection found a live `Research08_CaptureActor` component reference with `NS_CurlContinuum_Research_08`, but `niagara_deterministic_capture` could not resolve the same component in the active capture world and returned `COMPONENT_NOT_FOUND`.
 - Retrying with actor-label lookup returned `ACTOR_NOT_FOUND`. No image or video pass is claimed from this attempt. The failure indicates a stale map/world actor reference between inspection and capture, so neutral-grey and color/flow gates remain unresolved.
 - Raw outputs are `work/deterministic_capture_world_after_restart.out`, `work/deterministic_capture_world_after_restart2.out`, and `work/deterministic_capture_actorlabel.out`.
+## Unsaved candidate cleanup (2026-12-21)
+
+- The editor process holding the unsaved frequency candidate was explicitly terminated after the A/B decision. The VFXForge listener is now closed and no candidate package save was performed.
+- This guarantees the saved Research_08 package remains the 24000 control. A future run must relaunch UE and re-validate compile before any new mutation.
