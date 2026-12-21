@@ -38,3 +38,8 @@ This checkpoint does not mark the goal complete. Next work is an authoritative f
 - Saved-control SimCache remains unchanged at speed p50/p90 `50.646/65.035 cm/s`, 12 holes, tearing `true`, overhang `0.4444`, and heightfield warning `false`.
 - Runtime texture contract rerun passed with continuity `1.0`, pure-black zero-lift, black RGB `0`, rendered HDR black RGB `0`, and white contrast.
 - The fade gate remains unverified because the stack exposes lifetime state but no authoritative alpha-vs-time capture was available.
+
+## Fade read-only inspection
+- `SP_CurlCleanSpawn` has only a hidden `Particles.UniqueID` dependency and no lifetime/alpha control input.
+- `ParticleState` confirms lifetime handling and `Kill Particles When Lifetime Has Elapsed=true`, but its Lifetime input is computed by a custom graph and the probe schema does not expose alpha over time.
+- `Color` returned zero inputs in the live module query, so the current read-only evidence cannot certify a 2.5–3.5 second end-of-life alpha fade. The fade gate remains **UNVERIFIED**, and no mutation was attempted.
