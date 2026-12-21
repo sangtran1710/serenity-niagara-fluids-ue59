@@ -1,0 +1,14 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "SyntaxError: 'return' outside function (<execute_python>, line 5)"
+			}
+		],
+		"isError": true
+	}
+}

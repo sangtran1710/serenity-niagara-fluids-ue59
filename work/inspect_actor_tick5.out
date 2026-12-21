@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"path\\\": \\\"/Temp/Untitled_1.Untitled_1:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1898275386\\\", \\\"actor_tick\\\": false, \\\"component_tick\\\": false, \\\"active\\\": false}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"path\": \"/Temp/Untitled_1.Untitled_1:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1898275386\", \"actor_tick\": false, \"component_tick\": false, \"active\": false}]"
+		}
+	}
+}
