@@ -22,7 +22,8 @@
       "Advect_Particles_With_Grid",
       "ParticleSourceEmitter",
       "Grid3D_Gas_Master_Emitter"
-    ]
+    ],
+    "texture_binding": "Module.Texture linked to User.ColorTexture on Clean, Advect_Particles_With_Grid, ParticleSourceEmitter"
   },
   "verification": {
     "runtime_contracts_pass": false,
@@ -44,7 +45,15 @@
       "cavitation_tearing_detected": true,
       "worst_seam_p90_cie_de2000": 51.3787281089,
       "multi_layer_overhang_ratio": 0.7054054054
+    },
+    "runtime_contract_after_binding": {
+      "runtime_contracts_pass": false,
+      "continuity_ratio": 1.0,
+      "median_trajectory_error_cm": 0.1524202513,
+      "black_zero_lift_verified": false,
+      "max_rendered_hdr_black_rgb": 1.650390625,
+      "white_contrast_verified": true
     }
   },
-  "decision": "Texture modules now exist on all eligible emitters and GPU Clean path, but pure black contract still fails and SimCache remains incomplete."
+  "decision": "Binding is now explicit and compile-clean, but the runtime contract still reports non-zero black output. Goal remains incomplete."
 }
