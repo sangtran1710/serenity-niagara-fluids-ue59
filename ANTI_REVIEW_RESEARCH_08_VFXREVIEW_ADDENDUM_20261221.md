@@ -1,0 +1,33 @@
+# Research_08 checkpoint addendum
+
+Date: 2026-12-21
+Branch: `ue59-handoff`
+Commit before this addendum: `13d2e52ad20d68dccd9eb16ff4db52fd74ba5ea5`
+
+## Transient VFXReview capture
+
+The live UE 5.9 bridge was confirmed on ports 8000 and 19090. An approved Knowledge analysis (`analysis-30F4E3414035F233AC6E48A05649DAA2`) was used to create a transient, unsaved review actor for `NS_CurlContinuum_Research_08` in `L_SonatFlow_Studio`. The actor was destroyed after capture and the asset remained unchanged.
+
+- `get_niagara_compile_diagnostics` returned `compile_healthy=true`, `technical_validation_passed=true`, zero compile errors and zero warnings. One informational `SampleTexture` note remains.
+- Front capture `D73BA49B46A3B49406C34A9FA52FFD96` recorded 12 continuous DesiredAge samples with GPU particle counts 402 through 13,602.
+- Tight front capture `4387ADF64AC822929735CB82C20C85CC` used a 0.2 framing scale and still recorded the same active GPU counts.
+- Both captures reported emitter-union bounds `[-500,-500,-100]..[500,500,500]` and rendered PNGs remain studio/grid dominated. No readable granular fold silhouette is visible. The visual gate therefore remains **FAIL**, with no visual pass claimed.
+- `analyze_niagara_bounds` recommended even broader bounds. No bounds asset mutation was made because the current evidence does not justify changing the research asset.
+
+Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/vfxreview_*`.
+
+## Gate update
+
+| Gate | Status |
+|---|---|
+| Bridge/project/asset identity | PASS |
+| Compile and stack diagnostics | PASS |
+| Runtime black/white texture contract | PASS from saved control |
+| Heightfield collapse warning | PASS on saved control |
+| SimCache cavitation tearing | FAIL, saved control still reports tearing |
+| Neutral-grey/color visual capture | FAIL, grid-dominated transient capture |
+| Fade 2.5–3.5 s | UNVERIFIED |
+| Performance >=60 FPS and no hitch | UNVERIFIED |
+| Final 60 fps video and direct comparison | INCOMPLETE |
+
+The goal remains incomplete. This capture resolved the prior world/bridge blocker enough to obtain real GPU particle-count evidence, while exposing a remaining bounds/visibility problem. It does not certify art quality, fade, or performance.

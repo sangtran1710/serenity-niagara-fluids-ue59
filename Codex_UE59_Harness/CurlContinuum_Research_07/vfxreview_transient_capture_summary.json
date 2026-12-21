@@ -1,0 +1,57 @@
+{
+  "engine": "5.9.0-61469031",
+  "branch": "ue59-handoff",
+  "asset": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+  "review_session_id": "6E899F104AF40DD8161B29A86646738C",
+  "source_revision": "4EFBF487FAC5390DAAB833581B74D855AC297514",
+  "transient_actor": true,
+  "asset_mutated": false,
+  "compile_healthy": true,
+  "technical_validation_passed": true,
+  "front_capture": {
+    "capture_id": "D73BA49B46A3B49406C34A9FA52FFD96",
+    "frame_count": 12,
+    "particle_count_first": 402,
+    "particle_count_last": 13602,
+    "bounds": {
+      "min": [
+        -500,
+        -500,
+        -100
+      ],
+      "max": [
+        500,
+        500,
+        500
+      ]
+    },
+    "art_review_status": "not_reviewed"
+  },
+  "tight_capture": {
+    "capture_id": "4387ADF64AC822929735CB82C20C85CC",
+    "frame_count": 12,
+    "particle_count_first": 402,
+    "particle_count_last": 13602,
+    "camera_distance_cm": 398.394,
+    "bounds": {
+      "min": [
+        -500,
+        -500,
+        -100
+      ],
+      "max": [
+        500,
+        500,
+        500
+      ]
+    },
+    "art_review_status": "not_reviewed"
+  },
+  "visual_gate": "FAIL",
+  "visual_reason": "Rendered PNGs remain studio/grid dominated with no readable granular silhouette. Bounds are broad emitter union and require a future authored bounds/world fix.",
+  "fade_gate": "UNVERIFIED",
+  "performance_gate": "UNVERIFIED",
+  "simcache_gate": "FAIL_tearing_true",
+  "runtime_texture_contract": "PASS",
+  "heightfield_warning": "PASS_saved_control"
+}
