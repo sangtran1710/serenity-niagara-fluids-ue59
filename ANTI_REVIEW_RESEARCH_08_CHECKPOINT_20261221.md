@@ -30,3 +30,11 @@ UE: `5.9.0-61469031`
 | Final video/evidence package | INCOMPLETE |
 
 This checkpoint does not mark the goal complete. Next work is an authoritative fade probe followed by valid ticking-world visual and performance capture. No asset mutation was made.
+
+## Live bridge rerun
+- Bridge remained reachable during a fresh compile, SimCache baseline probe, and runtime texture contract check.
+- Forced compile returned `compile_healthy=true` with all five Research_08 scripts `NCS_UpToDate`.
+- Read-only stack issue audit returned zero errors and zero warnings. It reported one informational `SampleTexture` note only.
+- Saved-control SimCache remains unchanged at speed p50/p90 `50.646/65.035 cm/s`, 12 holes, tearing `true`, overhang `0.4444`, and heightfield warning `false`.
+- Runtime texture contract rerun passed with continuity `1.0`, pure-black zero-lift, black RGB `0`, rendered HDR black RGB `0`, and white contrast.
+- The fade gate remains unverified because the stack exposes lifetime state but no authoritative alpha-vs-time capture was available.
