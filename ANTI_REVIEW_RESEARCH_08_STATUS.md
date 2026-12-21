@@ -244,3 +244,8 @@ Addendum - PIE bridge capture checkpoint (2026-12-21)
 - `verify_niagara_runtime_contracts` passed for `User.ColorTexture` with continuity ratio `1.0`, median trajectory error `0.9943 cm`, pure-black zero-lift `true`, SimCache black RGB `0`, rendered HDR black RGB `0`, and white contrast verification `true`.
 - This confirms the texture contract survived the frequency candidate rollback. It does not pass the SimCache cavitation, visual, fade, performance, or warning-free cold-load gates.
 - Evidence: `work/runtime_contract_after_final_restart.out`.
+## World capture retry after bridge recovery (2026-12-21)
+
+- VFXForge inspection found a live `Research08_CaptureActor` component reference with `NS_CurlContinuum_Research_08`, but `niagara_deterministic_capture` could not resolve the same component in the active capture world and returned `COMPONENT_NOT_FOUND`.
+- Retrying with actor-label lookup returned `ACTOR_NOT_FOUND`. No image or video pass is claimed from this attempt. The failure indicates a stale map/world actor reference between inspection and capture, so neutral-grey and color/flow gates remain unresolved.
+- Raw outputs are `work/deterministic_capture_world_after_restart.out`, `work/deterministic_capture_world_after_restart2.out`, and `work/deterministic_capture_actorlabel.out`.

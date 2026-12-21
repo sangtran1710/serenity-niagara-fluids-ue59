@@ -1,0 +1,20 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"COMPONENT_NOT_FOUND\",\r\n\t\"error_message\": \"component_path not found: /Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.NiagaraActor_0.NiagaraComponent0\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "COMPONENT_NOT_FOUND",
+			"error_message": "component_path not found: /Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.NiagaraActor_0.NiagaraComponent0"
+		},
+		"isError": true
+	}
+}
