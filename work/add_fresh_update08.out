@@ -1,0 +1,29 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08\",\r\n\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\"stage\": \"ParticleUpdate\",\r\n\t\"module_script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanUpdateFresh\",\r\n\t\"module_name\": \"SP_CurlCleanUpdateFresh001\",\r\n\t\"module_index\": 3,\r\n\t\"previous_module_count\": 4,\r\n\t\"module_count\": 5,\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+			"emitter_name": "Serenity_CurlVeils_Clean",
+			"stage": "ParticleUpdate",
+			"module_script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanUpdateFresh",
+			"module_name": "SP_CurlCleanUpdateFresh001",
+			"module_index": 3,
+			"previous_module_count": 4,
+			"module_count": 5,
+			"compile_status": "compiled",
+			"saved": false,
+			"package_dirty": true
+		},
+		"isError": false
+	}
+}

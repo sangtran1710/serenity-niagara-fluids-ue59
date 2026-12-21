@@ -90,3 +90,8 @@ Removed AddVelocity from Clean ParticleSpawn index 1. Post-remove probe shows Cu
 
 Probe output after AddVelocity removal is stored in work/probe08_after_remove_velocity.out. It confirms Clean p50/p90 speed 0, proving AddVelocity was the constant-velocity source. The in-memory diagnostic edit is not saved as a final asset. Heightfield fix remains represented by the prior saved checkpoint.
 
+
+## Fresh update re-add result
+
+After removing AddVelocity, SP_CurlCleanUpdateFresh was re-added at ParticleUpdate index 3 and compiled. Probe showed Clean speed p50/p90 remained 0, cavitation true, and heightfield collapse warning reverted to true. This proves the scratch-pad module is compiled but not producing a valid dynamic trajectory in the current stack. The in-memory edit was not saved. The saved heightfield correction remains the prior checkpoint from 86147eb.
+
