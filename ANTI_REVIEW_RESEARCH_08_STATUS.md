@@ -95,3 +95,11 @@ Probe output after AddVelocity removal is stored in work/probe08_after_remove_ve
 
 After removing AddVelocity, SP_CurlCleanUpdateFresh was re-added at ParticleUpdate index 3 and compiled. Probe showed Clean speed p50/p90 remained 0, cavitation true, and heightfield collapse warning reverted to true. This proves the scratch-pad module is compiled but not producing a valid dynamic trajectory in the current stack. The in-memory edit was not saved. The saved heightfield correction remains the prior checkpoint from 86147eb.
 
+
+## Dynamic curl checkpoint (2026-12-21)
+- Fresh approved analysis nalysis-7A605CDA4EFB76C9291F5AB526D94F1C was used on the research-only copy.
+- SP_CurlCleanUpdateFresh now emits a compile-clean analytic curl field and Particles.Velocity; latest SimCache probe records Serenity_CurlVeils_Clean speed p50 82.20 cm/s, p90 99.45 cm/s, multi-layer overhang ratio 0.706, and no fixed 100 cm/s baseline.
+- Runtime live-swap continuity remains pass with ratio 1.0 and median trajectory error 0.149 cm.
+- Goal remains incomplete. SimCache cavitation still reports true, pure-black texture contract still fails (max black RGB 1.996), optical flow is unmeasured, and full visual/performance/video gates are outstanding.
+- Evidence snapshots are under Codex_UE59_Harness/CurlContinuum_Research_07/.
+
