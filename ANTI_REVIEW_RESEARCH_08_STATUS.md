@@ -185,3 +185,8 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - Research_08 Clean SpawnRate is now saved at `24000`. Forced compile reports zero errors and zero warnings. Runtime contract rerun passes with continuity ratio `1`, pure-black zero-lift `true`, HDR black `0`, and white response verified.
 - Authoritative SimCache at the corrected saved control remains incomplete. It reports 23602 live particles, speed p50/p90 `50.65/65.04 cm/s`, holes `12`, cavitation tearing `true`, overhang `0.4444`, and heightfield warning `false`.
 - This checkpoint fixes the report/asset mismatch. It does not clear the cavitation, fade, optical-flow, visual, performance, or video gates.
+
+## Deterministic capture gate (2026-12-21)
+- `niagara_deterministic_capture` completed 30 fixed-step frames at 640x360 and wrote `Captures_Research08_20261221/CaptureManifest.json` plus PNG frames.
+- The isolated preview produced `mean_luma=0`, `mean_active_coverage=0`, `max_rgb=0`, and `median_optical_speed_px_per_sec=0` for every frame. Four-edge clipping was technically clean because the frames were empty.
+- This evidence is recorded as a capture failure. It does not satisfy neutral-grey, color/flow, optical-flow, video, or performance gates. The likely limitation is that the isolated preview had no bound Niagara actor/renderer in the active preview scene.
