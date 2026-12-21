@@ -1,0 +1,46 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"runtime_contracts_pass\": true,\r\n\t\"elapsed_seconds\": 1.929508600383997,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"live_swap_zero_reset_contract\":\r\n\t{\r\n\t\t\"tested\": true,\r\n\t\t\"pass\": true,\r\n\t\t\"system_age_pre_seconds\": 0.50000017881393433,\r\n\t\t\"system_age_post_seconds\": 0.51666682958602905,\r\n\t\t\"system_age_monotonic_zero_reset\": true,\r\n\t\t\"expected_surviving_particles\": 3430,\r\n\t\t\"matched_surviving_particles\": 3430,\r\n\t\t\"continuity_ratio\": 1,\r\n\t\t\"median_trajectory_error_cm\": 0.14518949339243506\r\n\t},\r\n\t\"pure_black_zero_lift_contract\":\r\n\t{\r\n\t\t\"tested\": true,\r\n\t\t\"pass\": true,\r\n\t\t\"black_zero_lift_verified\": true,\r\n\t\t\"max_simcache_black_rgb\": 1.9961156845092773,\r\n\t\t\"hardware_hdr_rendered\": true,\r\n\t\t\"max_rendered_hdr_black_rgb\": 0,\r\n\t\t\"black_rgb_epsilon\": 0.0001,\r\n\t\t\"white_contrast_verified\": true,\r\n\t\t\"max_white_response_rgb\": 1.9961156845092773\r\n\t},\r\n\t\"package_dirty_preserved\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"runtime_contracts_pass": true,
+			"elapsed_seconds": 1.929508600383997,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"live_swap_zero_reset_contract":
+			{
+				"tested": true,
+				"pass": true,
+				"system_age_pre_seconds": 0.50000017881393433,
+				"system_age_post_seconds": 0.51666682958602905,
+				"system_age_monotonic_zero_reset": true,
+				"expected_surviving_particles": 3430,
+				"matched_surviving_particles": 3430,
+				"continuity_ratio": 1,
+				"median_trajectory_error_cm": 0.14518949339243506
+			},
+			"pure_black_zero_lift_contract":
+			{
+				"tested": true,
+				"pass": true,
+				"black_zero_lift_verified": true,
+				"max_simcache_black_rgb": 1.9961156845092773,
+				"hardware_hdr_rendered": true,
+				"max_rendered_hdr_black_rgb": 0,
+				"black_rgb_epsilon": 0.0001,
+				"white_contrast_verified": true,
+				"max_white_response_rgb": 1.9961156845092773
+			},
+			"package_dirty_preserved": true
+		},
+		"isError": false
+	}
+}

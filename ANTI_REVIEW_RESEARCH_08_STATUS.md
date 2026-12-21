@@ -57,3 +57,8 @@ Commit 92eac9 guards old HLSL pins with GetOwningNodeUnchecked() and disables U
 
 UE cold-load succeeded with MCP port 19090. A new SP_CurlCleanUpdateFresh module was created and minimal HLSL compiled successfully with save_asset=false. UnrealEditor remained alive after the call (PID 56264) and MCP remained reachable. This proves the minimal regression path is crash-free. Full curl payload is still not proven and final art/runtime gates remain incomplete.
 
+
+## Independent gate rerun
+
+Runtime contract probe on Research_08 reports pure black zero-lift and white contrast pass, with continuity ratio 1 and median trajectory error about 0.145 cm. SimCache rerun remains fail: simcache_probe_pass=false, Serenity_CurlVeils_Clean speed p50=100 cm/s, overhang ratio about 0.704, and single_valued_heightfield_collapse_warning=true. Seam color contract and optical flow remain fail/unverified. Evidence copied into Codex_UE59_Harness/CurlContinuum_Research_07/.
+
