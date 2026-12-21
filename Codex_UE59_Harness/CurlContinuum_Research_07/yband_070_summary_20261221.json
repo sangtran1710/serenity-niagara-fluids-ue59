@@ -1,0 +1,22 @@
+{
+  "experiment": "Y spawn band scalar 90 -> 70",
+  "analysis_id": "analysis-8B55623D48DE0BE6595D81A6C4E518B0",
+  "status": "rejected",
+  "baseline_after_rollback": {
+    "holes": 9,
+    "tearing": true,
+    "overhang": 0.46153846153846156,
+    "heightfield_warning": false,
+    "speed_p50_cms": 50.56336838369176,
+    "speed_p90_cms": 65.21221877650093
+  },
+  "candidate": {
+    "holes": 5,
+    "tearing": true,
+    "overhang": 0.4378238341968912,
+    "heightfield_warning": true,
+    "speed_p50_cms": 50.804145650642866,
+    "speed_p90_cms": 63.72095554659646
+  },
+  "decision": "Rejected. Narrower Y spread reduced holes to 5 but tearing remained true, overhang fell to 0.4378, and heightfield warning became true. Candidate was not saved."
+}

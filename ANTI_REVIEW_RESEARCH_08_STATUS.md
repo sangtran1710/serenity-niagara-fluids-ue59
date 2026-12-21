@@ -172,3 +172,10 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - The restored saved control measured holes `12`, tearing `true`, overhang `0.4444`, heightfield warning `false`, speed p50/p90 `50.65/65.04 cm/s`.
 - Candidate was rejected because holes increased, tearing remained, overhang regressed, and the heightfield warning became true. The 24000 control was restored and saved.
 - Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/speed_032_summary_20261221.json`. Goal remains incomplete.
+
+## Y-band spawn A/B checkpoint (2026-12-21)
+- Approved analysis `analysis-8B55623D48DE0BE6595D81A6C4E518B0` tested only the Clean spawn Y spread scalar, reducing `90` to `70` while keeping X, Z, curl update, renderer, material, texture and SpawnRate unchanged.
+- Candidate compiled with `save_asset=false` and measured holes `5`, tearing `true`, overhang `0.4378`, heightfield warning `true`, speed p50/p90 `50.80/63.72 cm/s`.
+- Restored 24000 control measured holes `9`, tearing `true`, overhang `0.4615`, heightfield warning `false`, speed p50/p90 `50.56/65.21 cm/s`.
+- Candidate was rejected because tearing remained, overhang regressed, and heightfield warning became true. Candidate was never saved.
+- Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/yband_070_summary_20261221.json`. Goal remains incomplete.
