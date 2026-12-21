@@ -259,3 +259,8 @@ Addendum - PIE bridge capture checkpoint (2026-12-21)
 - A closer 800x450 framing increased measured coverage to `0.1374` and optical speed to `1.062 px/s`, but introduced bottom-edge clipping with `max_edge_touch_ratio=0.58875`. The representative image still shows the studio plane and no readable Niagara fold silhouette.
 - These captures prove the capture tool is live, but they do not satisfy neutral-grey/direct visual match or color/flow gates. No Niagara asset, material, texture, renderer, or user parameter was mutated.
 - Evidence is in `Codex_UE59_Harness/CurlContinuum_Research_07/Captures_Research08_active_restart/`, `Captures_Research08_close/`, `work/deterministic_capture_active_restart.out`, and `work/deterministic_capture_close.out`.
+## Neutral-grey capture attempt (2026-12-21)
+
+- A capture-only `User.ColorMode=0` override was applied without saving or mutating Research_08. The metrics were unchanged from the prior active-world run: coverage `0.0782`, median optical speed `0.937 px/s`, four-edge clean `true`.
+- The representative frame remained a dark studio plane with no readable particle fold silhouette. The neutral-grey gate therefore remains fail. This suggests the capture's active world is rendering the carrier/studio plane while the Niagara renderer is not visible in that view.
+- Evidence is in `Codex_UE59_Harness/CurlContinuum_Research_07/Captures_Research08_neutral/`, `work/run_neutral_capture.py`, and `work/deterministic_capture_neutral.out`.
