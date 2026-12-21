@@ -1,0 +1,720 @@
+inspect_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "asset_name": "NS_CurlContinuum_Research_07",
+  "system_fixed_bounds_enabled": true,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-320.000 Y=-320.000 Z=-80.000), Max=(X=320.000 Y=320.000 Z=320.000)",
+  "compile_outstanding": false,
+  "emitter_handle_count": 1,
+  "returned_emitter_count": 1,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [
+    {
+      "name": "Serenity_CurlVeils",
+      "handle_id": "6FFE295F4B28DA9587F3CFA8A3AEA4D8",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Serenity_CurlVeils",
+      "instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0",
+      "local_space": false,
+      "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6",
+      "requires_persistent_ids": true,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Fixed",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.EmitterSpawnScript",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.EmitterUpdateScript",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[CurlAdvectionStage]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.NiagaraScript_0",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "931003144D9A043DE1A785BE43DD81E1",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite"
+          ],
+          "material_path": "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "cached_update_event_generators": [],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 1,
+      "simulation_stages": [
+        {
+          "index": 0,
+          "stage_name": "CurlAdvectionStage",
+          "usage_id": "931003144D9A043DE1A785BE43DD81E1",
+          "enabled": true,
+          "recipe_properties": {
+            "object_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.NiagaraSimulationStageGeneric_0",
+            "class": "NiagaraSimulationStageGeneric",
+            "class_path": "/Script/Niagara.NiagaraSimulationStageGeneric",
+            "properties": {
+              "EnabledBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "None",
+                  "ParamMapVariable": {
+                    "name": "None",
+                    "type": "NiagaraBool"
+                  },
+                  "DataSetName": "None",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "None",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": false
+                }
+              },
+              "IterationSource": {
+                "name": "Particles",
+                "value": 0
+              },
+              "NumIterations": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ExecuteBehavior": {
+                "name": "Always",
+                "value": 0
+              },
+              "bDisablePartialParticleUpdate": false,
+              "DataInterface": {
+                "struct_type": "NiagaraVariableDataInterfaceBinding",
+                "fields": {
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  }
+                }
+              },
+              "bParticleIterationStateEnabled": false,
+              "ParticleIterationStateBinding": {
+                "struct_type": "NiagaraVariableAttributeBinding",
+                "fields": {
+                  "RootName": "StateIndex",
+                  "ParamMapVariable": {
+                    "name": "Particles.StateIndex",
+                    "type": "NiagaraInt32"
+                  },
+                  "DataSetName": "StateIndex",
+                  "BoundVariable": {
+                    "name": "None",
+                    "type": "Vector4f"
+                  },
+                  "CachedDisplayName": "Particles.StateIndex",
+                  "BindingSourceMode": {
+                    "name": "ImplicitFromSource",
+                    "value": 0
+                  },
+                  "bBindingExistsOnSource": false,
+                  "bIsCachedParticleValue": true
+                }
+              },
+              "ParticleIterationStateRange": {
+                "struct_type": "IntPoint",
+                "fields": {
+                  "X": 0,
+                  "Y": 0
+                }
+              },
+              "bGpuDispatchForceLinear": false,
+              "bOverrideGpuDispatchNumThreads": false,
+              "OverrideGpuDispatchNumThreadsX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    64,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "OverrideGpuDispatchNumThreadsZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "DirectDispatchType": {
+                "name": "OneD",
+                "value": 0
+              },
+              "DirectDispatchElementType": {
+                "name": "NumThreads",
+                "value": 0
+              },
+              "ElementCountX": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountY": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "ElementCountZ": {
+                "struct_type": "NiagaraParameterBindingWithValue",
+                "fields": {
+                  "DefaultValue": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "ResolvedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  },
+                  "AliasedParameter": {
+                    "name": "None",
+                    "type": "NiagaraInt32"
+                  }
+                }
+              },
+              "Script": {
+                "object_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.NiagaraScript_0",
+                "class": "NiagaraScript",
+                "class_path": "/Script/Niagara.NiagaraScript"
+              },
+              "SimulationStageName": "CurlAdvectionStage",
+              "bEnabled": true,
+              "OuterEmitterVersion": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": 2008580518,
+                  "B": -477025405,
+                  "C": -688296918,
+                  "D": 359244262
+                }
+              },
+              "MergeId": {
+                "struct_type": "Guid",
+                "fields": {
+                  "A": -1219537473,
+                  "B": 1183720228,
+                  "C": -9864803,
+                  "D": 1887352441
+                }
+              }
+            }
+          },
+          "recipe_snapshot_stats": {
+            "properties_visited": 72,
+            "properties_serialized": 72,
+            "export_text_fallbacks": 0,
+            "truncated_values": 0,
+            "fallback_types": [],
+            "complete": true
+          },
+          "iteration_source": "Particles",
+          "execute_behavior": "Always",
+          "num_iterations": 1,
+          "data_interface_parameter": "None",
+          "data_interface_type": "Vector4f"
+        }
+      ],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 3,
+          "returned_module_count": 3,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnRate",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
+            },
+            {
+              "function_name": "SpawnBurst_Instantaneous",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnBurst_Instantaneous.SpawnBurst_Instantaneous"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilSpawn",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilSpawn"
+            }
+          ]
+        },
+        {
+          "stage": "Particle
+get_niagara_stack_issues {
+  "success": true,
+  "read_only": true,
+  "source_unchanged": true,
+  "complete": true,
+  "compiled": false,
+  "saved": false,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "source_revision": "E19CF6EA9D65E3837284C2E39DAB9A9B29FA8850",
+  "inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+  "visited_entries": 999,
+  "issues": [
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Zero attributes defined on grid",
+      "long_text": "Zero attributes defined on grid",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "ParticleUpdate",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+      "module_name": "Grid3D_ComputeCurlAtPosition",
+      "input_name": "Module.SimGrid"
+    },
+    {
+      "issue_id": "33bc5b56ddbee70d8dcacbecd649a42a",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleUpdate",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+      "module_name": "Grid3D_ComputeCurlAtPosition",
+      "input_name": "Module.SimGrid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Zero attributes defined on grid",
+      "long_text": "Zero attributes defined on grid",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "ParticleUpdate",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+      "module_name": "Grid3D_Advect_Particle",
+      "input_name": "Module.Grid"
+    },
+    {
+      "issue_id": "5b03c9846e7312b60bd5a3e5f9393467",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleUpdate",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+      "module_name": "Grid3D_Advect_Particle",
+      "input_name": "Module.Grid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Zero attributes defined on grid",
+      "long_text": "Zero attributes defined on grid",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "ParticleUpdate",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+      "module_name": "Grid3D_Turbulence",
+      "input_name": "Module.Simulation Grid"
+    },
+    {
+      "issue_id": "391117352e39a74a39b9f943e7779c3f",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleUpdate",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+      "module_name": "Grid3D_Turbulence",
+      "input_name": "Module.Simulation Grid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Zero attributes defined on grid",
+      "long_text": "Zero attributes defined on grid",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "ParticleUpdate",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+      "module_name": "Grid3D_MaccormackAdvectVector",
+      "input_name": "Module.Grid"
+    },
+    {
+      "issue_id": "f53fda054a2c6bdaa686060905cf6d01",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleUpdate",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+      "module_name": "Grid3D_MaccormackAdvectVector",
+      "input_name": "Module.Grid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "issue_id": "33bc5b56ddbee70d8dcacbecd649a42a",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleSimulationStage",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+      "module_name": "Grid3D_ComputeCurlAtPosition",
+      "input_name": "Module.SimGrid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "issue_id": "5b03c9846e7312b60bd5a3e5f9393467",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleSimulationStage",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+      "module_name": "Grid3D_Advect_Particle",
+      "input_name": "Module.Grid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "issue_id": "391117352e39a74a39b9f943e7779c3f",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleSimulationStage",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+      "module_name": "Grid3D_Turbulence",
+      "input_name": "Module.Simulation Grid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "issue_id": "f53fda054a2c6bdaa686060905cf6d01",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleSimulationStage",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+      "module_name": "Grid3D_MaccormackAdvectVector",
+      "input_name": "Module.Grid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Missing FIndActors.",
+      "long_text": "RigidMeshCollisionQuery is missing call to FindActors which is needed to find collision primitives.",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "UserParameters",
+      "emitter_name": "System",
+      "emitter_handle_id": "",
+      "module_guid": "",
+      "module_name": "",
+      "input_name": "User.Collide_Meshes"
+    }
+  ],
+  "issue_count": 13,
+  "error_count": 0,
+  "warning_count": 13,
+  "info_count": 0,
+  "deprecated_module_count": 0,
+  "edit_condition_error_count": 0,
+  "data_interface_issue_count": 5,
+  "dependency_error_count": 0
+}
+compile_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "compile_requested": true,
+  "outstanding_compilation": false,
+  "compile_healthy": true,
+  "validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+  "stack_validation_performed": false,
+  "next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+  "scripts": [
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+      "status": "NCS_UpToDate"
+    }
+  ]
+}
