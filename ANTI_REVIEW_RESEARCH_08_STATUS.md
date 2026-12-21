@@ -72,3 +72,8 @@ Runtime contract: PASS for black zero-lift, white contrast, continuity ratio 1, 
 
 Removed only outdated SP_CurlCleanUpdate at ParticleUpdate index 3 from Serenity_CurlVeils_Clean; compile status was compiled. The remaining fresh module stayed intact. Post-remove probe remains fail: Serenity_CurlVeils_Clean p50=100 cm/s, cavitation tearing true, overhang ratio 0.689, and heightfield collapse warning still true. The change did not resolve static/heightfield behavior and is recorded for review.
 
+
+## Follow-up inspection
+
+After removing the outdated update module, the remaining clean emitter still reports the same fixed 9-particle baseline and heightfield warning. A follow-up live inspection was saved as work/inspect08_current.out. ParticleSpawn/ParticleUpdate detailed module rows were truncated by the current inspection response, so no additional destructive removal was attempted without exact module index/path. The targeted removal and before/after probe remain committed in ce8a555.
+
