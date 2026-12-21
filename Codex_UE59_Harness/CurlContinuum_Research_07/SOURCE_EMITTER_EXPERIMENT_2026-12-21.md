@@ -1,0 +1,2 @@
+# Source emitter restoration experiment
+Copying stock `ParticleSourceEmitter` into Research_07 made its own runtime particles move at p50=211.8 cm/s, and increased overhang to 0.21875. However, Lagrangian and gas emitters still report p50=0. The copied source emitter also creates color seam failures. This proves the source path is live and was missing, but does not yet route velocity into Lagrangian readers.

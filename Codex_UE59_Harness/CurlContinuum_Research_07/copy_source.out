@@ -1,0 +1,34 @@
+{
+	"jsonrpc": "2.0",
+	"id": 1,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"source_asset_path\": \"/Game/VFX/SonatFlow/Research/NS_Grid3D_StockReference.NS_Grid3D_StockReference\",\r\n\t\"destination_asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07\",\r\n\t\"source_emitter_name\": \"ParticleSourceEmitter\",\r\n\t\"source_emitter_handle_id\": \"13A09563-40FB-0830-8E4E-0BA4421B5E92\",\r\n\t\"emitter_name\": \"ParticleSourceEmitter\",\r\n\t\"emitter_handle_id\": \"D6EF9347-4B34-BC19-370C-65A78B3B898A\",\r\n\t\"module_count\": 13,\r\n\t\"renderer_count\": 1,\r\n\t\"enabled\": true,\r\n\t\"source_dirty_before\": false,\r\n\t\"source_dirty_after\": false,\r\n\t\"source_dirty_unchanged\": true,\r\n\t\"destination_dirty_before\": true,\r\n\t\"destination_package_dirty\": true,\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": false\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"source_asset_path": "/Game/VFX/SonatFlow/Research/NS_Grid3D_StockReference.NS_Grid3D_StockReference",
+			"destination_asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+			"source_emitter_name": "ParticleSourceEmitter",
+			"source_emitter_handle_id": "13A09563-40FB-0830-8E4E-0BA4421B5E92",
+			"emitter_name": "ParticleSourceEmitter",
+			"emitter_handle_id": "D6EF9347-4B34-BC19-370C-65A78B3B898A",
+			"module_count": 13,
+			"renderer_count": 1,
+			"enabled": true,
+			"source_dirty_before": false,
+			"source_dirty_after": false,
+			"source_dirty_unchanged": true,
+			"destination_dirty_before": true,
+			"destination_package_dirty": true,
+			"compile_status": "compiled",
+			"saved": false
+		},
+		"isError": false
+	}
+}

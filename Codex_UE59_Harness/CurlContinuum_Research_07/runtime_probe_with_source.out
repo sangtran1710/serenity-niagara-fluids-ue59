@@ -1,0 +1,271 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"simcache_probe_pass\": false,\r\n\t\"elapsed_seconds\": 0.94235910102725029,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07\",\r\n\t\"total_alive_particles\": 227450,\r\n\t\"emitters\": [\r\n\t\t{\r\n\t\t\t\"emitter_name\": \"Serenity_CurlVeils\",\r\n\t\t\t\"alive_count\": 216597,\r\n\t\t\t\"speed_p10_cms\": 0.30211794832158972,\r\n\t\t\t\"speed_p50_cms\": 0.63887372845069501,\r\n\t\t\t\"speed_p90_cms\": 0.90514359235152897,\r\n\t\t\t\"speed_p99_cms\": 1.0104301731566985,\r\n\t\t\t\"z_p10\": -13.666328811645508,\r\n\t\t\t\"z_p50\": -10.92917537689209,\r\n\t\t\t\"z_p90\": -5.8600957870483397,\r\n\t\t\t\"reverse_flow_fraction\": 0,\r\n\t\t\t\"below_min_z_fraction\": 0\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_name\": \"Serenity_Lagrangian_Advected\",\r\n\t\t\t\"alive_count\": 4917,\r\n\t\t\t\"speed_p10_cms\": 0,\r\n\t\t\t\"speed_p50_cms\": 0,\r\n\t\t\t\"speed_p90_cms\": 0,\r\n\t\t\t\"speed_p99_cms\": 0,\r\n\t\t\t\"z_p10\": 206.86924133300781,\r\n\t\t\t\"z_p50\": 301.1260986328125,\r\n\t\t\t\"z_p90\": 393.14071044921877,\r\n\t\t\t\"reverse_flow_fraction\": 0,\r\n\t\t\t\"below_min_z_fraction\": 0\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_name\": \"Advect_Particles_With_Grid\",\r\n\t\t\t\"alive_count\": 4917,\r\n\t\t\t\"speed_p10_cms\": 0,\r\n\t\t\t\"speed_p50_cms\": 0,\r\n\t\t\t\"speed_p90_cms\": 0,\r\n\t\t\t\"speed_p99_cms\": 0,\r\n\t\t\t\"z_p10\": 207.79622497558594,\r\n\t\t\t\"z_p50\": 300.43423461914062,\r\n\t\t\t\"z_p90\": 393.994140625,\r\n\t\t\t\"reverse_flow_fraction\": 0,\r\n\t\t\t\"below_min_z_fraction\": 0\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_name\": \"Grid3D_Gas_Master_Emitter\",\r\n\t\t\t\"alive_count\": 19,\r\n\t\t\t\"speed_p10_cms\": 0,\r\n\t\t\t\"speed_p50_cms\": 0,\r\n\t\t\t\"speed_p90_cms\": 0,\r\n\t\t\t\"speed_p99_cms\": 0,\r\n\t\t\t\"z_p10\": 215.85897827148438,\r\n\t\t\t\"z_p50\": 330.3345947265625,\r\n\t\t\t\"z_p90\": 382.64274902343749,\r\n\t\t\t\"reverse_flow_fraction\": 0,\r\n\t\t\t\"below_min_z_fraction\": 0\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_name\": \"ParticleSourceEmitter\",\r\n\t\t\t\"alive_count\": 1000,\r\n\t\t\t\"speed_p10_cms\": 159.52411399098546,\r\n\t\t\t\"speed_p50_cms\": 211.82103281706821,\r\n\t\t\t\"speed_p90_cms\": 261.92266262217549,\r\n\t\t\t\"speed_p99_cms\": 304.45951719209273,\r\n\t\t\t\"z_p10\": 235.84967193603515,\r\n\t\t\t\"z_p50\": 325.24288940429688,\r\n\t\t\t\"z_p90\": 414.79733886718748,\r\n\t\t\t\"reverse_flow_fraction\": 0,\r\n\t\t\t\"below_min_z_fraction\": 0\r\n\t\t}\r\n\t],\r\n\t\"occupancy_audit\":\r\n\t{\r\n\t\t\"plane\": \"XY\",\r\n\t\t\"total_bins\": 1024,\r\n\t\t\"occupied_bins\": 1024,\r\n\t\t\"empty_bins\": 0,\r\n\t\t\"occupied_fraction\": 1,\r\n\t\t\"empty_fraction\": 0,\r\n\t\t\"interior_cavitation_hole_bins\": 0,\r\n\t\t\"cavitation_tearing_detected\": false\r\n\t},\r\n\t\"multi_emitter_seam_cie_de2000\": [\r\n\t\t{\r\n\t\t\t\"emitter_a\": \"Serenity_Lagrangian_Advected\",\r\n\t\t\t\"emitter_b\": \"Advect_Particles_With_Grid\",\r\n\t\t\t\"overlapping_bins\": 66,\r\n\t\t\t\"mean_cie_de2000\": 0,\r\n\t\t\t\"p90_cie_de2000\": 0,\r\n\t\t\t\"max_cie_de2000\": 0,\r\n\t\t\t\"continuous_single_medium_pass\": true,\r\n\t\t\t\"secondary_splash_foam_pass\": true,\r\n\t\t\t\"seam_mismatch_warning\": false\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_a\": \"Serenity_Lagrangian_Advected\",\r\n\t\t\t\"emitter_b\": \"Grid3D_Gas_Master_Emitter\",\r\n\t\t\t\"overlapping_bins\": 17,\r\n\t\t\t\"mean_cie_de2000\": 0,\r\n\t\t\t\"p90_cie_de2000\": 0,\r\n\t\t\t\"max_cie_de2000\": 0,\r\n\t\t\t\"continuous_single_medium_pass\": true,\r\n\t\t\t\"secondary_splash_foam_pass\": true,\r\n\t\t\t\"seam_mismatch_warning\": false\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_a\": \"Serenity_Lagrangian_Advected\",\r\n\t\t\t\"emitter_b\": \"ParticleSourceEmitter\",\r\n\t\t\t\"overlapping_bins\": 44,\r\n\t\t\t\"mean_cie_de2000\": 66.531550345405577,\r\n\t\t\t\"p90_cie_de2000\": 85.593531317879808,\r\n\t\t\t\"max_cie_de2000\": 94.490984171623623,\r\n\t\t\t\"continuous_single_medium_pass\": false,\r\n\t\t\t\"secondary_splash_foam_pass\": false,\r\n\t\t\t\"seam_mismatch_warning\": true,\r\n\t\t\t\"uv_lag_compensation_hint\": \"Apply 1-line analytical UV lag compensation at spawn (0 extra domain-warp calls): spawn_uv = ev_uv - (ev_vg * tau_lag) / L_domain;\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_a\": \"Advect_Particles_With_Grid\",\r\n\t\t\t\"emitter_b\": \"Grid3D_Gas_Master_Emitter\",\r\n\t\t\t\"overlapping_bins\": 17,\r\n\t\t\t\"mean_cie_de2000\": 0,\r\n\t\t\t\"p90_cie_de2000\": 0,\r\n\t\t\t\"max_cie_de2000\": 0,\r\n\t\t\t\"continuous_single_medium_pass\": true,\r\n\t\t\t\"secondary_splash_foam_pass\": true,\r\n\t\t\t\"seam_mismatch_warning\": false\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_a\": \"Advect_Particles_With_Grid\",\r\n\t\t\t\"emitter_b\": \"ParticleSourceEmitter\",\r\n\t\t\t\"overlapping_bins\": 44,\r\n\t\t\t\"mean_cie_de2000\": 66.531550345405577,\r\n\t\t\t\"p90_cie_de2000\": 85.593531317879808,\r\n\t\t\t\"max_cie_de2000\": 94.490984171623623,\r\n\t\t\t\"continuous_single_medium_pass\": false,\r\n\t\t\t\"secondary_splash_foam_pass\": false,\r\n\t\t\t\"seam_mismatch_warning\": true,\r\n\t\t\t\"uv_lag_compensation_hint\": \"Apply 1-line analytical UV lag compensation at spawn (0 extra domain-warp calls): spawn_uv = ev_uv - (ev_vg * tau_lag) / L_domain;\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"emitter_a\": \"Grid3D_Gas_Master_Emitter\",\r\n\t\t\t\"emitter_b\": \"ParticleSourceEmitter\",\r\n\t\t\t\"overlapping_bins\": 14,\r\n\t\t\t\"mean_cie_de2000\": 62.527983365254201,\r\n\t\t\t\"p90_cie_de2000\": 82.051726653679083,\r\n\t\t\t\"max_cie_de2000\": 88.135526687878482,\r\n\t\t\t\"continuous_single_medium_pass\": false,\r\n\t\t\t\"secondary_splash_foam_pass\": false,\r\n\t\t\t\"seam_mismatch_warning\": true,\r\n\t\t\t\"uv_lag_compensation_hint\": \"Apply 1-line analytical UV lag compensation at spawn (0 extra domain-warp calls): spawn_uv = ev_uv - (ev_vg * tau_lag) / L_domain;\"\r\n\t\t}\r\n\t],\r\n\t\"seam_color_contract\":\r\n\t{\r\n\t\t\"seam_medium_mode\": \"continuous_single_medium\",\r\n\t\t\"active_threshold_cie_de2000\": 4.5,\r\n\t\t\"continuous_single_medium_threshold\": 4.5,\r\n\t\t\"secondary_splash_foam_threshold\": 10,\r\n\t\t\"worst_p90_cie_de2000\": 85.593531317879808,\r\n\t\t\"continuous_single_medium_pass\": false,\r\n\t\t\"secondary_splash_foam_pass\": false,\r\n\t\t\"active_mode_pass\": false,\r\n\t\t\"analytical_spawn_uv_lag_formula\": \"ev_uv - (ev_vg * tau_lag) / L_domain\"\r\n\t},\r\n\t\"worst_seam_p90_cie_de2000\": 85.593531317879808,\r\n\t\"directional_half_space_roi\":\r\n\t{\r\n\t\t\"axis_source\": \"simcache_mean_horizontal_velocity\",\r\n\t\t\"axis\":\r\n\t\t{\r\n\t\t\t\"x\": 0.41643337068198555,\r\n\t\t\t\"y\": 0.90916623770487659,\r\n\t\t\t\"z\": 0\r\n\t\t},\r\n\t\t\"origin\":\r\n\t\t{\r\n\t\t\t\"x\": 0.056661713232510104,\r\n\t\t\t\"y\": 0.22408520078804769,\r\n\t\t\t\"z\": 4.7642315044477304\r\n\t\t},\r\n\t\t\"front_positive_half_space\":\r\n\t\t{\r\n\t\t\t\"particle_count\": 113672,\r\n\t\t\t\"speed_p10_cms\": 0.29260440451280206,\r\n\t\t\t\"speed_p50_cms\": 0.66444718859081642,\r\n\t\t\t\"speed_p90_cms\": 0.92528035169604217,\r\n\t\t\t\"axial_velocity_p50_cms\": 0.53208848238181949,\r\n\t\t\t\"z_p10\": -13.253639221191406,\r\n\t\t\t\"z_p50\": -8.7565999031066895,\r\n\t\t\t\"z_p90\": -5.2802301406860339\r\n\t\t},\r\n\t\t\"rear_negative_half_space\":\r\n\t\t{\r\n\t\t\t\"particle_count\": 113778,\r\n\t\t\t\"speed_p10_cms\": 0.20636378789654639,\r\n\t\t\t\"speed_p50_cms\": 0.58023801625189009,\r\n\t\t\t\"speed_p90_cms\": 0.87642739731094776,\r\n\t\t\t\"axial_velocity_p50_cms\": 0.41110935881606914,\r\n\t\t\t\"z_p10\": -13.848154163360595,\r\n\t\t\t\"z_p50\": -11.807340145111084,\r\n\t\t\t\"z_p90\": -5.4341720104217526\r\n\t\t},\r\n\t\t\"front_to_rear_speed_p50_ratio\": 1.1451286713043805,\r\n\t\t\"trough_z_p10_delta_cm\": 0.5945149421691891\r\n\t},\r\n\t\"camera_hierarchy_and_overhang_audit\":\r\n\t{\r\n\t\t\"dz_hollow_cm\": 12,\r\n\t\t\"occupied_xy_columns\": 576,\r\n\t\t\"hollow_two_layer_columns\": 126,\r\n\t\t\"multi_layer_overhang_ratio\": 0.21875,\r\n\t\t\"thick_z_span_ratio\": 0.24131944444444445,\r\n\t\t\"max_observed_hollow_gap_cm\": 448.54857444763184,\r\n\t\t\"top_down_projection\":\r\n\t\t{\r\n\t\t\t\"occupied_cells\": 784,\r\n\t\t\t\"silhouette_components\": 1,\r\n\t\t\t\"ridge_core_components\": 39,\r\n\t\t\t\"ray_multi_layer_overlap_ratio\": 0.22576530612244897\r\n\t\t},\r\n\t\t\"primary_camera_projection\":\r\n\t\t{\r\n\t\t\t\"camera_forward_source\": \"default_oblique_40deg\",\r\n\t\t\t\"camera_forward\":\r\n\t\t\t{\r\n\t\t\t\t\"x\": 0.71877911238282877,\r\n\t\t\t\t\"y\": 0.24957608068848222,\r\n\t\t\t\t\"z\": -0.64889780979005385\r\n\t\t\t},\r\n\t\t\t\"occupied_cells\": 384,\r\n\t\t\t\"silhouette_components\": 1,\r\n\t\t\t\"ridge_core_components\": 3,\r\n\t\t\t\"ray_multi_layer_overlap_ratio\": 0.096354166666666671\r\n\t\t},\r\n\t\t\"single_valued_heightfield_collapse_warning\": false\r\n\t},\r\n\t\"temporal_autocorrelation\": [],\r\n\t\"mechanical_periodicity_detected\": false,\r\n\t\"aperture_trap_audit\":\r\n\t{\r\n\t\t\"optical_flow_measured\": false,\r\n\t\t\"simcache_physical_speed_p50_cms\": 0.62369536956174765,\r\n\t\t\"simcache_physical_speed_p90_cms\": 0.90480922727067647,\r\n\t\t\"projected_physical_speed_p50_px_per_sec\": 0,\r\n\t\t\"screen_optical_flow_p50_px_per_sec\": 0,\r\n\t\t\"optical_to_physical_ratio\": 1,\r\n\t\t\"median_sprite_diameter_cm\": 1.2400000095367432,\r\n\t\t\"estimated_particle_spacing_cm\": 0.59269977010457109,\r\n\t\t\"sprite_overlap_ratio\": 2.0921216306832173,\r\n\t\t\"aperture_trap_warning\": false\r\n\t},\r\n\t\"package_dirty_preserved\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"simcache_probe_pass": false,
+			"elapsed_seconds": 0.94235910102725029,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+			"total_alive_particles": 227450,
+			"emitters": [
+				{
+					"emitter_name": "Serenity_CurlVeils",
+					"alive_count": 216597,
+					"speed_p10_cms": 0.30211794832158972,
+					"speed_p50_cms": 0.63887372845069501,
+					"speed_p90_cms": 0.90514359235152897,
+					"speed_p99_cms": 1.0104301731566985,
+					"z_p10": -13.666328811645508,
+					"z_p50": -10.92917537689209,
+					"z_p90": -5.8600957870483397,
+					"reverse_flow_fraction": 0,
+					"below_min_z_fraction": 0
+				},
+				{
+					"emitter_name": "Serenity_Lagrangian_Advected",
+					"alive_count": 4917,
+					"speed_p10_cms": 0,
+					"speed_p50_cms": 0,
+					"speed_p90_cms": 0,
+					"speed_p99_cms": 0,
+					"z_p10": 206.86924133300781,
+					"z_p50": 301.1260986328125,
+					"z_p90": 393.14071044921877,
+					"reverse_flow_fraction": 0,
+					"below_min_z_fraction": 0
+				},
+				{
+					"emitter_name": "Advect_Particles_With_Grid",
+					"alive_count": 4917,
+					"speed_p10_cms": 0,
+					"speed_p50_cms": 0,
+					"speed_p90_cms": 0,
+					"speed_p99_cms": 0,
+					"z_p10": 207.79622497558594,
+					"z_p50": 300.43423461914062,
+					"z_p90": 393.994140625,
+					"reverse_flow_fraction": 0,
+					"below_min_z_fraction": 0
+				},
+				{
+					"emitter_name": "Grid3D_Gas_Master_Emitter",
+					"alive_count": 19,
+					"speed_p10_cms": 0,
+					"speed_p50_cms": 0,
+					"speed_p90_cms": 0,
+					"speed_p99_cms": 0,
+					"z_p10": 215.85897827148438,
+					"z_p50": 330.3345947265625,
+					"z_p90": 382.64274902343749,
+					"reverse_flow_fraction": 0,
+					"below_min_z_fraction": 0
+				},
+				{
+					"emitter_name": "ParticleSourceEmitter",
+					"alive_count": 1000,
+					"speed_p10_cms": 159.52411399098546,
+					"speed_p50_cms": 211.82103281706821,
+					"speed_p90_cms": 261.92266262217549,
+					"speed_p99_cms": 304.45951719209273,
+					"z_p10": 235.84967193603515,
+					"z_p50": 325.24288940429688,
+					"z_p90": 414.79733886718748,
+					"reverse_flow_fraction": 0,
+					"below_min_z_fraction": 0
+				}
+			],
+			"occupancy_audit":
+			{
+				"plane": "XY",
+				"total_bins": 1024,
+				"occupied_bins": 1024,
+				"empty_bins": 0,
+				"occupied_fraction": 1,
+				"empty_fraction": 0,
+				"interior_cavitation_hole_bins": 0,
+				"cavitation_tearing_detected": false
+			},
+			"multi_emitter_seam_cie_de2000": [
+				{
+					"emitter_a": "Serenity_Lagrangian_Advected",
+					"emitter_b": "Advect_Particles_With_Grid",
+					"overlapping_bins": 66,
+					"mean_cie_de2000": 0,
+					"p90_cie_de2000": 0,
+					"max_cie_de2000": 0,
+					"continuous_single_medium_pass": true,
+					"secondary_splash_foam_pass": true,
+					"seam_mismatch_warning": false
+				},
+				{
+					"emitter_a": "Serenity_Lagrangian_Advected",
+					"emitter_b": "Grid3D_Gas_Master_Emitter",
+					"overlapping_bins": 17,
+					"mean_cie_de2000": 0,
+					"p90_cie_de2000": 0,
+					"max_cie_de2000": 0,
+					"continuous_single_medium_pass": true,
+					"secondary_splash_foam_pass": true,
+					"seam_mismatch_warning": false
+				},
+				{
+					"emitter_a": "Serenity_Lagrangian_Advected",
+					"emitter_b": "ParticleSourceEmitter",
+					"overlapping_bins": 44,
+					"mean_cie_de2000": 66.531550345405577,
+					"p90_cie_de2000": 85.593531317879808,
+					"max_cie_de2000": 94.490984171623623,
+					"continuous_single_medium_pass": false,
+					"secondary_splash_foam_pass": false,
+					"seam_mismatch_warning": true,
+					"uv_lag_compensation_hint": "Apply 1-line analytical UV lag compensation at spawn (0 extra domain-warp calls): spawn_uv = ev_uv - (ev_vg * tau_lag) / L_domain;"
+				},
+				{
+					"emitter_a": "Advect_Particles_With_Grid",
+					"emitter_b": "Grid3D_Gas_Master_Emitter",
+					"overlapping_bins": 17,
+					"mean_cie_de2000": 0,
+					"p90_cie_de2000": 0,
+					"max_cie_de2000": 0,
+					"continuous_single_medium_pass": true,
+					"secondary_splash_foam_pass": true,
+					"seam_mismatch_warning": false
+				},
+				{
+					"emitter_a": "Advect_Particles_With_Grid",
+					"emitter_b": "ParticleSourceEmitter",
+					"overlapping_bins": 44,
+					"mean_cie_de2000": 66.531550345405577,
+					"p90_cie_de2000": 85.593531317879808,
+					"max_cie_de2000": 94.490984171623623,
+					"continuous_single_medium_pass": false,
+					"secondary_splash_foam_pass": false,
+					"seam_mismatch_warning": true,
+					"uv_lag_compensation_hint": "Apply 1-line analytical UV lag compensation at spawn (0 extra domain-warp calls): spawn_uv = ev_uv - (ev_vg * tau_lag) / L_domain;"
+				},
+				{
+					"emitter_a": "Grid3D_Gas_Master_Emitter",
+					"emitter_b": "ParticleSourceEmitter",
+					"overlapping_bins": 14,
+					"mean_cie_de2000": 62.527983365254201,
+					"p90_cie_de2000": 82.051726653679083,
+					"max_cie_de2000": 88.135526687878482,
+					"continuous_single_medium_pass": false,
+					"secondary_splash_foam_pass": false,
+					"seam_mismatch_warning": true,
+					"uv_lag_compensation_hint": "Apply 1-line analytical UV lag compensation at spawn (0 extra domain-warp calls): spawn_uv = ev_uv - (ev_vg * tau_lag) / L_domain;"
+				}
+			],
+			"seam_color_contract":
+			{
+				"seam_medium_mode": "continuous_single_medium",
+				"active_threshold_cie_de2000": 4.5,
+				"continuous_single_medium_threshold": 4.5,
+				"secondary_splash_foam_threshold": 10,
+				"worst_p90_cie_de2000": 85.593531317879808,
+				"continuous_single_medium_pass": false,
+				"secondary_splash_foam_pass": false,
+				"active_mode_pass": false,
+				"analytical_spawn_uv_lag_formula": "ev_uv - (ev_vg * tau_lag) / L_domain"
+			},
+			"worst_seam_p90_cie_de2000": 85.593531317879808,
+			"directional_half_space_roi":
+			{
+				"axis_source": "simcache_mean_horizontal_velocity",
+				"axis":
+				{
+					"x": 0.41643337068198555,
+					"y": 0.90916623770487659,
+					"z": 0
+				},
+				"origin":
+				{
+					"x": 0.056661713232510104,
+					"y": 0.22408520078804769,
+					"z": 4.7642315044477304
+				},
+				"front_positive_half_space":
+				{
+					"particle_count": 113672,
+					"speed_p10_cms": 0.29260440451280206,
+					"speed_p50_cms": 0.66444718859081642,
+					"speed_p90_cms": 0.92528035169604217,
+					"axial_velocity_p50_cms": 0.53208848238181949,
+					"z_p10": -13.253639221191406,
+					"z_p50": -8.7565999031066895,
+					"z_p90": -5.2802301406860339
+				},
+				"rear_negative_half_space":
+				{
+					"particle_count": 113778,
+					"speed_p10_cms": 0.20636378789654639,
+					"speed_p50_cms": 0.58023801625189009,
+					"speed_p90_cms": 0.87642739731094776,
+					"axial_velocity_p50_cms": 0.41110935881606914,
+					"z_p10": -13.848154163360595,
+					"z_p50": -11.807340145111084,
+					"z_p90": -5.4341720104217526
+				},
+				"front_to_rear_speed_p50_ratio": 1.1451286713043805,
+				"trough_z_p10_delta_cm": 0.5945149421691891
+			},
+			"camera_hierarchy_and_overhang_audit":
+			{
+				"dz_hollow_cm": 12,
+				"occupied_xy_columns": 576,
+				"hollow_two_layer_columns": 126,
+				"multi_layer_overhang_ratio": 0.21875,
+				"thick_z_span_ratio": 0.24131944444444445,
+				"max_observed_hollow_gap_cm": 448.54857444763184,
+				"top_down_projection":
+				{
+					"occupied_cells": 784,
+					"silhouette_components": 1,
+					"ridge_core_components": 39,
+					"ray_multi_layer_overlap_ratio": 0.22576530612244897
+				},
+				"primary_camera_projection":
+				{
+					"camera_forward_source": "default_oblique_40deg",
+					"camera_forward":
+					{
+						"x": 0.71877911238282877,
+						"y": 0.24957608068848222,
+						"z": -0.64889780979005385
+					},
+					"occupied_cells": 384,
+					"silhouette_components": 1,
+					"ridge_core_components": 3,
+					"ray_multi_layer_overlap_ratio": 0.096354166666666671
+				},
+				"single_valued_heightfield_collapse_warning": false
+			},
+			"temporal_autocorrelation": [],
+			"mechanical_periodicity_detected": false,
+			"aperture_trap_audit":
+			{
+				"optical_flow_measured": false,
+				"simcache_physical_speed_p50_cms": 0.62369536956174765,
+				"simcache_physical_speed_p90_cms": 0.90480922727067647,
+				"projected_physical_speed_p50_px_per_sec": 0,
+				"screen_optical_flow_p50_px_per_sec": 0,
+				"optical_to_physical_ratio": 1,
+				"median_sprite_diameter_cm": 1.2400000095367432,
+				"estimated_particle_spacing_cm": 0.59269977010457109,
+				"sprite_overlap_ratio": 2.0921216306832173,
+				"aperture_trap_warning": false
+			},
+			"package_dirty_preserved": true
+		},
+		"isError": false
+	}
+}
