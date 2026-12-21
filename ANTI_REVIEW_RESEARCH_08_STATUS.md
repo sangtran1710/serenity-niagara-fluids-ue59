@@ -47,3 +47,8 @@ Commit c9c161 uses UE 5.9 public GetOwningNodeUnchecked() while iterating linke
 
 After rebuilding DLL at c9c161 and cold-loading UE, the minimal update HLSL still crashes. Exact log: Assertion failed: OwningNode at EdGraphPin.h:467, callsite VFXForgeNiagaraStructureOperations.cpp:4248, session timestamp 2026-12-21-09.17.01. The guard around MapSet linked pins did not cover the failing engine path. No further HLSL crash-loop attempts were made. Research_08 remains incomplete.
 
+
+## Rollback-path patch
+
+Commit 92eac9 guards old HLSL pins with GetOwningNodeUnchecked() and disables UndoLastEdit in the failure path to prevent the known assertion during rollback. Minimal UE 5.9 editor rebuild succeeded 4/4 actions. This patch has not yet passed the required live regression call, so it is not considered a crash-free gate. Remote parity must be rechecked after any further changes.
+
