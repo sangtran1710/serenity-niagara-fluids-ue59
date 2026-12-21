@@ -1,0 +1,150 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"simcache_probe_pass\": false,\r\n\t\"elapsed_seconds\": 0.24982050061225891,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"total_alive_particles\": 23602,\r\n\t\"emitters\": [\r\n\t\t{\r\n\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\"alive_count\": 23602,\r\n\t\t\t\"speed_p10_cms\": 29.597712972981192,\r\n\t\t\t\"speed_p50_cms\": 53.694347755046948,\r\n\t\t\t\"speed_p90_cms\": 64.913881097478594,\r\n\t\t\t\"speed_p99_cms\": 74.304243638856548,\r\n\t\t\t\"z_p10\": 3.3882684469223014,\r\n\t\t\t\"z_p50\": 55.32630729675293,\r\n\t\t\t\"z_p90\": 109.2256462097168,\r\n\t\t\t\"reverse_flow_fraction\": 0,\r\n\t\t\t\"below_min_z_fraction\": 0\r\n\t\t}\r\n\t],\r\n\t\"occupancy_audit\":\r\n\t{\r\n\t\t\"plane\": \"XY\",\r\n\t\t\"total_bins\": 1024,\r\n\t\t\"occupied_bins\": 538,\r\n\t\t\"empty_bins\": 486,\r\n\t\t\"occupied_fraction\": 0.525390625,\r\n\t\t\"empty_fraction\": 0.474609375,\r\n\t\t\"interior_cavitation_hole_bins\": 9,\r\n\t\t\"cavitation_tearing_detected\": true\r\n\t},\r\n\t\"multi_emitter_seam_cie_de2000\": [],\r\n\t\"seam_color_contract\":\r\n\t{\r\n\t\t\"seam_medium_mode\": \"continuous_single_medium\",\r\n\t\t\"active_threshold_cie_de2000\": 4.5,\r\n\t\t\"continuous_single_medium_threshold\": 4.5,\r\n\t\t\"secondary_splash_foam_threshold\": 10,\r\n\t\t\"worst_p90_cie_de2000\": 0,\r\n\t\t\"continuous_single_medium_pass\": true,\r\n\t\t\"secondary_splash_foam_pass\": true,\r\n\t\t\"active_mode_pass\": true,\r\n\t\t\"analytical_spawn_uv_lag_formula\": \"ev_uv - (ev_vg * tau_lag) / L_domain\"\r\n\t},\r\n\t\"worst_seam_p90_cie_de2000\": 0,\r\n\t\"directional_half_space_roi\":\r\n\t{\r\n\t\t\"axis_source\": \"simcache_mean_horizontal_velocity\",\r\n\t\t\"axis\":\r\n\t\t{\r\n\t\t\t\"x\": -0.18977705045906662,\r\n\t\t\t\"y\": -0.98182721041894983,\r\n\t\t\t\"z\": 0\r\n\t\t},\r\n\t\t\"origin\":\r\n\t\t{\r\n\t\t\t\"x\": -3.9536783352228237,\r\n\t\t\t\"y\": -33.573916563845231,\r\n\t\t\t\"z\": 56.005985338220164\r\n\t\t},\r\n\t\t\"front_positive_half_space\":\r\n\t\t{\r\n\t\t\t\"particle_count\": 12991,\r\n\t\t\t\"speed_p10_cms\": 27.937403948143686,\r\n\t\t\t\"speed_p50_cms\": 50.163364998798379,\r\n\t\t\t\"speed_p90_cms\": 60.79505891522534,\r\n\t\t\t\"axial_velocity_p50_cms\": 43.544481861270903,\r\n\t\t\t\"z_p10\": 4.9919328689575195,\r\n\t\t\t\"z_p50\": 56.350173950195312,\r\n\t\t\t\"z_p90\": 104.66967010498047\r\n\t\t},\r\n\t\t\"rear_negative_half_space\":\r\n\t\t{\r\n\t\t\t\"particle_count\": 10611,\r\n\t\t\t\"speed_p10_cms\": 34.252920643831189,\r\n\t\t\t\"speed_p50_cms\": 57.808531921445343,\r\n\t\t\t\"speed_p90_cms\": 68.44472196433847,\r\n\t\t\t\"axial_velocity_p50_cms\": 29.714087974935758,\r\n\t\t\t\"z_p10\": 0.44439756870269775,\r\n\t\t\t\"z_p50\": 54.231708526611328,\r\n\t\t\t\"z_p90\": 120.28952789306641\r\n\t\t},\r\n\t\t\"front_to_rear_speed_p50_ratio\": 0.86775019761726868,\r\n\t\t\"trough_z_p10_delta_cm\": 4.5475353002548218\r\n\t},\r\n\t\"camera_hierarchy_and_overhang_audit\":\r\n\t{\r\n\t\t\"dz_hollow_cm\": 12,\r\n\t\t\"occupied_xy_columns\": 322,\r\n\t\t\"hollow_two_layer_columns\": 140,\r\n\t\t\"multi_layer_overhang_ratio\": 0.43478260869565216,\r\n\t\t\"thick_z_span_ratio\": 0.74844720496894412,\r\n\t\t\"max_observed_hollow_gap_cm\": 69.672996044158936,\r\n\t\t\"top_down_projection\":\r\n\t\t{\r\n\t\t\t\"occupied_cells\": 430,\r\n\t\t\t\"silhouette_components\": 1,\r\n\t\t\t\"ridge_core_components\": 11,\r\n\t\t\t\"ray_multi_layer_overlap_ratio\": 0.44418604651162791\r\n\t\t},\r\n\t\t\"primary_camera_projection\":\r\n\t\t{\r\n\t\t\t\"camera_forward_source\": \"default_oblique_40deg\",\r\n\t\t\t\"camera_forward\":\r\n\t\t\t{\r\n\t\t\t\t\"x\": 0.71877911238282877,\r\n\t\t\t\t\"y\": 0.24957608068848222,\r\n\t\t\t\t\"z\": -0.64889780979005385\r\n\t\t\t},\r\n\t\t\t\"occupied_cells\": 390,\r\n\t\t\t\"silhouette_components\": 1,\r\n\t\t\t\"ridge_core_components\": 14,\r\n\t\t\t\"ray_multi_layer_overlap_ratio\": 0.54358974358974355\r\n\t\t},\r\n\t\t\"single_valued_heightfield_collapse_warning\": true,\r\n\t\t\"diagnostic_note\": \"3D masses appear separated/layered along oblique camera view but flatten/merge into a single-valued heightfield ramp z=f(x,y) from Top-Down (low true hollow 2-layer overhang z_top - z_under > dz_hollow).\"\r\n\t},\r\n\t\"temporal_autocorrelation\": [],\r\n\t\"mechanical_periodicity_detected\": false,\r\n\t\"aperture_trap_audit\":\r\n\t{\r\n\t\t\"optical_flow_measured\": false,\r\n\t\t\"simcache_physical_speed_p50_cms\": 53.694347755046948,\r\n\t\t\"simcache_physical_speed_p90_cms\": 64.913881097478594,\r\n\t\t\"projected_physical_speed_p50_px_per_sec\": 0,\r\n\t\t\"screen_optical_flow_p50_px_per_sec\": 0,\r\n\t\t\"optical_to_physical_ratio\": 1,\r\n\t\t\"median_sprite_diameter_cm\": 1.0399999618530273,\r\n\t\t\"estimated_particle_spacing_cm\": 1.7526573130122374,\r\n\t\t\"sprite_overlap_ratio\": 0.59338465890152359,\r\n\t\t\"aperture_trap_warning\": false\r\n\t},\r\n\t\"package_dirty_preserved\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"simcache_probe_pass": false,
+			"elapsed_seconds": 0.24982050061225891,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"total_alive_particles": 23602,
+			"emitters": [
+				{
+					"emitter_name": "Serenity_CurlVeils_Clean",
+					"alive_count": 23602,
+					"speed_p10_cms": 29.597712972981192,
+					"speed_p50_cms": 53.694347755046948,
+					"speed_p90_cms": 64.913881097478594,
+					"speed_p99_cms": 74.304243638856548,
+					"z_p10": 3.3882684469223014,
+					"z_p50": 55.32630729675293,
+					"z_p90": 109.2256462097168,
+					"reverse_flow_fraction": 0,
+					"below_min_z_fraction": 0
+				}
+			],
+			"occupancy_audit":
+			{
+				"plane": "XY",
+				"total_bins": 1024,
+				"occupied_bins": 538,
+				"empty_bins": 486,
+				"occupied_fraction": 0.525390625,
+				"empty_fraction": 0.474609375,
+				"interior_cavitation_hole_bins": 9,
+				"cavitation_tearing_detected": true
+			},
+			"multi_emitter_seam_cie_de2000": [],
+			"seam_color_contract":
+			{
+				"seam_medium_mode": "continuous_single_medium",
+				"active_threshold_cie_de2000": 4.5,
+				"continuous_single_medium_threshold": 4.5,
+				"secondary_splash_foam_threshold": 10,
+				"worst_p90_cie_de2000": 0,
+				"continuous_single_medium_pass": true,
+				"secondary_splash_foam_pass": true,
+				"active_mode_pass": true,
+				"analytical_spawn_uv_lag_formula": "ev_uv - (ev_vg * tau_lag) / L_domain"
+			},
+			"worst_seam_p90_cie_de2000": 0,
+			"directional_half_space_roi":
+			{
+				"axis_source": "simcache_mean_horizontal_velocity",
+				"axis":
+				{
+					"x": -0.18977705045906662,
+					"y": -0.98182721041894983,
+					"z": 0
+				},
+				"origin":
+				{
+					"x": -3.9536783352228237,
+					"y": -33.573916563845231,
+					"z": 56.005985338220164
+				},
+				"front_positive_half_space":
+				{
+					"particle_count": 12991,
+					"speed_p10_cms": 27.937403948143686,
+					"speed_p50_cms": 50.163364998798379,
+					"speed_p90_cms": 60.79505891522534,
+					"axial_velocity_p50_cms": 43.544481861270903,
+					"z_p10": 4.9919328689575195,
+					"z_p50": 56.350173950195312,
+					"z_p90": 104.66967010498047
+				},
+				"rear_negative_half_space":
+				{
+					"particle_count": 10611,
+					"speed_p10_cms": 34.252920643831189,
+					"speed_p50_cms": 57.808531921445343,
+					"speed_p90_cms": 68.44472196433847,
+					"axial_velocity_p50_cms": 29.714087974935758,
+					"z_p10": 0.44439756870269775,
+					"z_p50": 54.231708526611328,
+					"z_p90": 120.28952789306641
+				},
+				"front_to_rear_speed_p50_ratio": 0.86775019761726868,
+				"trough_z_p10_delta_cm": 4.5475353002548218
+			},
+			"camera_hierarchy_and_overhang_audit":
+			{
+				"dz_hollow_cm": 12,
+				"occupied_xy_columns": 322,
+				"hollow_two_layer_columns": 140,
+				"multi_layer_overhang_ratio": 0.43478260869565216,
+				"thick_z_span_ratio": 0.74844720496894412,
+				"max_observed_hollow_gap_cm": 69.672996044158936,
+				"top_down_projection":
+				{
+					"occupied_cells": 430,
+					"silhouette_components": 1,
+					"ridge_core_components": 11,
+					"ray_multi_layer_overlap_ratio": 0.44418604651162791
+				},
+				"primary_camera_projection":
+				{
+					"camera_forward_source": "default_oblique_40deg",
+					"camera_forward":
+					{
+						"x": 0.71877911238282877,
+						"y": 0.24957608068848222,
+						"z": -0.64889780979005385
+					},
+					"occupied_cells": 390,
+					"silhouette_components": 1,
+					"ridge_core_components": 14,
+					"ray_multi_layer_overlap_ratio": 0.54358974358974355
+				},
+				"single_valued_heightfield_collapse_warning": true,
+				"diagnostic_note": "3D masses appear separated/layered along oblique camera view but flatten/merge into a single-valued heightfield ramp z=f(x,y) from Top-Down (low true hollow 2-layer overhang z_top - z_under > dz_hollow)."
+			},
+			"temporal_autocorrelation": [],
+			"mechanical_periodicity_detected": false,
+			"aperture_trap_audit":
+			{
+				"optical_flow_measured": false,
+				"simcache_physical_speed_p50_cms": 53.694347755046948,
+				"simcache_physical_speed_p90_cms": 64.913881097478594,
+				"projected_physical_speed_p50_px_per_sec": 0,
+				"screen_optical_flow_p50_px_per_sec": 0,
+				"optical_to_physical_ratio": 1,
+				"median_sprite_diameter_cm": 1.0399999618530273,
+				"estimated_particle_spacing_cm": 1.7526573130122374,
+				"sprite_overlap_ratio": 0.59338465890152359,
+				"aperture_trap_warning": false
+			},
+			"package_dirty_preserved": true
+		},
+		"isError": false
+	}
+}

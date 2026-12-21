@@ -158,3 +158,10 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - Recovery attempts were made by relaunching UE 5.9 with the restored package, first windowed and then `-nullrhi -unattended -log`.
 - Both attempts produced a responsive UnrealEditor process briefly, but no window was registered and TCP `127.0.0.1:19090` never opened. The `-nullrhi` process exited before exposing the bridge. The project log did not advance beyond the previous shader-statistics endpoint, so no new Niagara mutation or gate result is claimed.
 - The tip-field A/B remains blocked by unavailable live MCP. Research_08 remains at the saved 24000 checkpoint and goal remains incomplete.
+
+## Curl tip-field A/B checkpoint (2026-12-21)
+- Fresh approved analysis `analysis-B9C9BC5343DC5938804535A53E3D4E78` tested only the bounded `+Z` tip amplitude in `SP_CurlCleanUpdateFresh`, from `0.32` to `0.48`, with the Clean SpawnRate held at 24000. No renderer, material, texture, mesh, AddVelocity, or particle-count edits were made.
+- Saved 24000 control measured holes `12`, tearing `true`, overhang `0.4444`, heightfield warning `false`, speed p50/p90 `50.65/65.04 cm/s`.
+- Candidate compiled with `save_asset=false`, then measured holes `9`, tearing `true`, overhang `0.4348`, heightfield warning `true`, speed p50/p90 `53.69/64.91 cm/s`, seam p90 `0`, aperture warning `false`.
+- Candidate was rejected because tearing remained, overhang regressed, and the heightfield warning became true. It was never saved. The control asset at SpawnRate 24000 and tip amplitude 0.32 remains saved.
+- Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/tip_lift_048_summary_20261221.json` and the raw analysis/apply/probe/compile files beside it. Goal remains incomplete.

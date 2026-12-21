@@ -1,0 +1,24 @@
+{
+  "experiment": "tip amplitude 0.32 -> 0.48 on SP_CurlCleanUpdateFresh",
+  "analysis_id": "analysis-B9C9BC5343DC5938804535A53E3D4E78",
+  "status": "rejected",
+  "baseline": {
+    "holes": 12,
+    "tearing": true,
+    "overhang": 0.4444444444444444,
+    "heightfield_warning": false,
+    "speed_p50_cms": 50.64598167746927,
+    "speed_p90_cms": 65.03515866806238
+  },
+  "candidate": {
+    "holes": 9,
+    "tearing": true,
+    "overhang": 0.43478260869565216,
+    "heightfield_warning": true,
+    "speed_p50_cms": 53.69434775504695,
+    "speed_p90_cms": 64.9138810974786,
+    "seam_p90_cie_de2000": 0,
+    "aperture_warning": false
+  },
+  "decision": "Rejected. The tip increase left tearing true, reduced overhang from 0.4444 to 0.4348, and turned on the heightfield collapse warning. Candidate was never saved. Control 24000 asset remains saved."
+}
