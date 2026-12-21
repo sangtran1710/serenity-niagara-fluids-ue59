@@ -225,3 +225,9 @@ Addendum - PIE bridge capture checkpoint (2026-12-21)
 - A 5.898 s PIE recording at 640x360 and nominal 60 fps was finalized with 349 frames, 0 dropped frames, achieved 59.17 fps, and no encoder warnings. The MP4 is `Codex_UE59_Harness/CurlContinuum_Research_07/pie_grid_only_6s.mp4`. It is retained as blocker evidence and does not satisfy the visual, flow, or performance gates.
 - Evidence JSON is `Codex_UE59_Harness/CurlContinuum_Research_07/pie_bridge_capture_checkpoint.json`, with PNG and raw MCP outputs nearby.
 - Goal remains active and incomplete. Cavitation, fade, neutral-grey match, color/flow, authoritative performance, warning-free cold-load, and valid Niagara video/image gates remain unresolved.
+## Frequency_012 probe blocker (2026-12-21)
+
+- The approved `frequency_012` candidate compiled in memory with `save_asset=false`, but the live VFXForge listener was gone before the SimCache probe. `work/probe08_frequency_012.out` records `ConnectionRefusedError` to `127.0.0.1:19090`.
+- The UnrealEditor process was no longer present when checked. The project log ends with the Research_08 Niagara compile completion at `13:49:45`, without a candidate SimCache result or save confirmation.
+- Candidate disposition is **unresolved and unsaved**. No frequency candidate pass is claimed. The last saved Git checkpoint remains the control at commit `931689c`.
+- This is a live-editor bridge/process blocker. Research_06, FastTrack, and production assets were not touched.
