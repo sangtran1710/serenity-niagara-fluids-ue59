@@ -31,3 +31,9 @@ Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/vfxreview_*`.
 | Final 60 fps video and direct comparison | INCOMPLETE |
 
 The goal remains incomplete. This capture resolved the prior world/bridge blocker enough to obtain real GPU particle-count evidence, while exposing a remaining bounds/visibility problem. It does not certify art quality, fade, or performance.
+
+## Fade sweep addendum
+
+A transient 15-sample sweep from 0.5 s through 5.0 s was captured with continuous DesiredAge simulation (`capture_id=3286A8D74916B3D68FD30988548BA18A`). GPU particle counts were active and rose from 11,202 to 89,600 as the emitter spawned. The PNGs contain an opaque composited alpha channel of 255 for every pixel. This channel cannot be treated as Niagara particle alpha, so the 2.5–3.5 s fade gate remains **UNVERIFIED**. No saved asset mutation was made.
+
+The sweep is retained as evidence of the measurement limitation in `vfxreview_fade_*` files. It does not certify fade.
