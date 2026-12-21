@@ -1,0 +1,2 @@
+import requests,json
+u='http://127.0.0.1:8000/mcp'; s=requests.Session(); r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-03-26','capabilities':{},'clientInfo':{'name':'list','version':'1'}}}); s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id']; s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized','params':{}}); r=s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/list','params':{}}); print(r.text[:5000]); open('work/ue800_tools.out','w').write(r.text)

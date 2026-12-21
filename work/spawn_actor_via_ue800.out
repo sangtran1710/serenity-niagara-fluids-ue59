@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"{\\\"actor\\\": \\\"/Temp/Untitled_1.Untitled_1:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1750770384\\\", \\\"component\\\": \\\"/Temp/Untitled_1.Untitled_1:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1750770384.NiagaraComponent0\\\", \\\"actor_tick\\\": false, \\\"component_tick\\\": false, \\\"active\\\": false}\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "{\"actor\": \"/Temp/Untitled_1.Untitled_1:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1750770384\", \"component\": \"/Temp/Untitled_1.Untitled_1:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1750770384.NiagaraComponent0\", \"actor_tick\": false, \"component_tick\": false, \"active\": false}"
+		}
+	}
+}
