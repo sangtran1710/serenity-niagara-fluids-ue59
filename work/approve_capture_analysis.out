@@ -1,0 +1,133 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"analysis_id\": \"analysis-F25C98C04624BBECC8C0AFA0D4F8C178\",\r\n\t\"status\": \"approved\",\r\n\t\"domain\": \"niagara\",\r\n\t\"request_summary\": \"Bind a real Research_08 Niagara actor/component in the active editor world for neutral-grey and color-flow evidence capture. This is evidence setup only and must not alter emitter topology, materials, textures, mesh, renderer, or FastTrack/Research_06.\",\r\n\t\"observations\": [\r\n\t\t\"The prior isolated deterministic capture was empty because no Niagara actor/component was bound.\",\r\n\t\t\"The saved Research_08 control is SpawnRate 24000, compile-clean, with runtime black/white texture contract passing.\",\r\n\t\t\"Authoritative SimCache remains cavitation-fail, so no visual gate may be declared pass from this setup.\"\r\n\t],\r\n\t\"knowledge_refs\": [\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md\",\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md\"\r\n\t],\r\n\t\"visual_structure\":\r\n\t{\r\n\t\t\"silhouette\": \"Layered granular fold silhouette with hero overhangs and calm bed.\",\r\n\t\t\"topology\": \"Existing Research_08 Niagara emitters and renderer stack, unchanged.\",\r\n\t\t\"spatial_organization\": \"Existing world-space placement mirrored into deterministic capture camera.\",\r\n\t\t\"motion_model\": \"Existing saved curl-advection trajectory only.\",\r\n\t\t\"value_structure\": \"Neutral-grey lit read with no clipping.\",\r\n\t\t\"color_structure\": \"Existing User.ColorTexture contract, black/white runtime swap unchanged.\",\r\n\t\t\"layer_decomposition\": [\r\n\t\t\t\"calm bed\",\r\n\t\t\t\"hero folds\",\r\n\t\t\t\"meso curls\",\r\n\t\t\t\"micro grain\"\r\n\t\t],\r\n\t\t\"representation_constraints\": [\r\n\t\t\t\"No new renderer\",\r\n\t\t\t\"No material or texture assignment\",\r\n\t\t\t\"No HLSL mutation\",\r\n\t\t\t\"Evidence setup only\"\r\n\t\t],\r\n\t\t\"performance_constraints\": [\r\n\t\t\t\"Keep existing SpawnRate 24000\",\r\n\t\t\t\"Do not increase particle count\",\r\n\t\t\t\"Preserve compile-clean state\"\r\n\t\t]\r\n\t},\r\n\t\"rejection_criteria\": [\r\n\t\t\"Any asset mutation beyond actor spawn\",\r\n\t\t\"Zero coverage after actor/component binding\",\r\n\t\t\"Renderer/material changes\",\r\n\t\t\"Compile or runtime contract regression\"\r\n\t],\r\n\t\"hypotheses\": [\r\n\t\t{\r\n\t\t\t\"id\": \"real_world_actor_binding\",\r\n\t\t\t\"representation\": \"spawn one actor from the saved Research_08 system at the origin and capture through the active editor world\",\r\n\t\t\t\"rationale\": \"The previous isolated preview had zero coverage because it lacked a bound Niagara actor/component.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Spawn one NiagaraActor using the saved Research_08 system at origin\",\r\n\t\t\t\t\"Inspect the exact component path and bounds\",\r\n\t\t\t\t\"Run deterministic capture with actor_label/component_path and isolated_preview=false\",\r\n\t\t\t\t\"Record coverage and optical flow\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Nonzero coverage if renderer and world are valid\",\r\n\t\t\t\t\"Keeps asset unchanged\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"Actor may render off-camera or world may lack lighting\",\r\n\t\t\t\t\"Capture tool may still require explicit component path\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"no_mutation_control\",\r\n\t\t\t\"representation\": \"leave the saved asset untouched and record the capture as unavailable if the world binding remains empty\",\r\n\t\t\t\"rationale\": \"Prevents a false visual pass and preserves the known-good Research_08 checkpoint when bridge/world setup is insufficient.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Inspect the active world for existing components\",\r\n\t\t\t\t\"If no valid actor is found, do not edit the asset\",\r\n\t\t\t\t\"Record zero-coverage capture as failed evidence\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"zero asset risk\",\r\n\t\t\t\t\"honest gate classification\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"visual and performance gates remain unresolved\"\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"constraints\": [\r\n\t\t\"UE 5.9.0-61469031\",\r\n\t\t\"research-only Research_08\",\r\n\t\t\"no resource swaps\",\r\n\t\t\"no module edits\",\r\n\t\t\"do not touch FastTrack or Research_06\",\r\n\t\t\"preserve saved 24000 control\",\r\n\t\t\"capture must use real active editor world actor/component\"\r\n\t],\r\n\t\"target_asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08\",\r\n\t\"organization_audit\":\r\n\t{\r\n\t\t\"mode\": \"warn\",\r\n\t\t\"status\": \"warn\",\r\n\t\t\"blocking\": false,\r\n\t\t\"read_only\": true,\r\n\t\t\"issues\": [\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PROFILE_MISSING_OR_INVALID\",\r\n\t\t\t\t\"message\": \"Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PLAN_MISSING\",\r\n\t\t\t\t\"message\": \"Add organization_plan to the existing visual analysis.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"profile_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json\"\r\n\t},\r\n\t\"approved_hypothesis_id\": \"real_world_actor_binding\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"analysis_id": "analysis-F25C98C04624BBECC8C0AFA0D4F8C178",
+			"status": "approved",
+			"domain": "niagara",
+			"request_summary": "Bind a real Research_08 Niagara actor/component in the active editor world for neutral-grey and color-flow evidence capture. This is evidence setup only and must not alter emitter topology, materials, textures, mesh, renderer, or FastTrack/Research_06.",
+			"observations": [
+				"The prior isolated deterministic capture was empty because no Niagara actor/component was bound.",
+				"The saved Research_08 control is SpawnRate 24000, compile-clean, with runtime black/white texture contract passing.",
+				"Authoritative SimCache remains cavitation-fail, so no visual gate may be declared pass from this setup."
+			],
+			"knowledge_refs": [
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md"
+			],
+			"visual_structure":
+			{
+				"silhouette": "Layered granular fold silhouette with hero overhangs and calm bed.",
+				"topology": "Existing Research_08 Niagara emitters and renderer stack, unchanged.",
+				"spatial_organization": "Existing world-space placement mirrored into deterministic capture camera.",
+				"motion_model": "Existing saved curl-advection trajectory only.",
+				"value_structure": "Neutral-grey lit read with no clipping.",
+				"color_structure": "Existing User.ColorTexture contract, black/white runtime swap unchanged.",
+				"layer_decomposition": [
+					"calm bed",
+					"hero folds",
+					"meso curls",
+					"micro grain"
+				],
+				"representation_constraints": [
+					"No new renderer",
+					"No material or texture assignment",
+					"No HLSL mutation",
+					"Evidence setup only"
+				],
+				"performance_constraints": [
+					"Keep existing SpawnRate 24000",
+					"Do not increase particle count",
+					"Preserve compile-clean state"
+				]
+			},
+			"rejection_criteria": [
+				"Any asset mutation beyond actor spawn",
+				"Zero coverage after actor/component binding",
+				"Renderer/material changes",
+				"Compile or runtime contract regression"
+			],
+			"hypotheses": [
+				{
+					"id": "real_world_actor_binding",
+					"representation": "spawn one actor from the saved Research_08 system at the origin and capture through the active editor world",
+					"rationale": "The previous isolated preview had zero coverage because it lacked a bound Niagara actor/component.",
+					"implementation_steps": [
+						"Spawn one NiagaraActor using the saved Research_08 system at origin",
+						"Inspect the exact component path and bounds",
+						"Run deterministic capture with actor_label/component_path and isolated_preview=false",
+						"Record coverage and optical flow"
+					],
+					"expected_strengths": [
+						"Nonzero coverage if renderer and world are valid",
+						"Keeps asset unchanged"
+					],
+					"failure_risks": [
+						"Actor may render off-camera or world may lack lighting",
+						"Capture tool may still require explicit component path"
+					]
+				},
+				{
+					"id": "no_mutation_control",
+					"representation": "leave the saved asset untouched and record the capture as unavailable if the world binding remains empty",
+					"rationale": "Prevents a false visual pass and preserves the known-good Research_08 checkpoint when bridge/world setup is insufficient.",
+					"implementation_steps": [
+						"Inspect the active world for existing components",
+						"If no valid actor is found, do not edit the asset",
+						"Record zero-coverage capture as failed evidence"
+					],
+					"expected_strengths": [
+						"zero asset risk",
+						"honest gate classification"
+					],
+					"failure_risks": [
+						"visual and performance gates remain unresolved"
+					]
+				}
+			],
+			"constraints": [
+				"UE 5.9.0-61469031",
+				"research-only Research_08",
+				"no resource swaps",
+				"no module edits",
+				"do not touch FastTrack or Research_06",
+				"preserve saved 24000 control",
+				"capture must use real active editor world actor/component"
+			],
+			"target_asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+			"organization_audit":
+			{
+				"mode": "warn",
+				"status": "warn",
+				"blocking": false,
+				"read_only": true,
+				"issues": [
+					{
+						"status": "warn",
+						"code": "PROFILE_MISSING_OR_INVALID",
+						"message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+						"path": ""
+					},
+					{
+						"status": "warn",
+						"code": "PLAN_MISSING",
+						"message": "Add organization_plan to the existing visual analysis.",
+						"path": ""
+					}
+				],
+				"profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+			},
+			"approved_hypothesis_id": "real_world_actor_binding"
+		},
+		"isError": false
+	}
+}

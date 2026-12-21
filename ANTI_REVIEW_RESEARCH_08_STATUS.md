@@ -190,3 +190,12 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - `niagara_deterministic_capture` completed 30 fixed-step frames at 640x360 and wrote `Captures_Research08_20261221/CaptureManifest.json` plus PNG frames.
 - The isolated preview produced `mean_luma=0`, `mean_active_coverage=0`, `max_rgb=0`, and `median_optical_speed_px_per_sec=0` for every frame. Four-edge clipping was technically clean because the frames were empty.
 - This evidence is recorded as a capture failure. It does not satisfy neutral-grey, color/flow, optical-flow, video, or performance gates. The likely limitation is that the isolated preview had no bound Niagara actor/renderer in the active preview scene.
+
+
+## Live world capture checkpoint (2026-12-21)
+- MCP bridge recovered on `127.0.0.1:19090`. Approved evidence analysis `analysis-F25C98C04624BBECC8C0AFA0D4F8C178` was used only to spawn a Research_08 actor in the active editor world. FastTrack and Research_06 were untouched.
+- `niagara_deterministic_capture` with `actor_label=Research08_CaptureActor`, explicit component path, and `isolated_preview=false` completed 30 frames at 640x360. Summary metrics were mean luma `0.02078`, active coverage `0.82695`, optical speed p50 `0.361 px/s`, and `four_edge_clean=false`.
+- The representative frame is dominated by the studio grid. This is valid non-empty capture evidence but fails the neutral-grey/direct visual match gate. Optical motion is too low to claim flow or performance.
+- Runtime black/white contract was rerun after actor binding and remains PASS. Continuity ratio `1.0`, trajectory error `0.836 cm`, pure-black zero-lift `true`, HDR black `0`, white response `14.664`.
+- SimCache remains FAIL at saved SpawnRate `24000`: alive `23602`, speed p50/p90 `50.646/65.035 cm/s`, cavitation holes `12`, tearing `true`, overhang `0.4444`, heightfield warning `false`.
+- No goal completion is claimed. Fade, authoritative performance/hitch, neutral-grey target match, color/flow, optical flow, video, and warning-free cold-load gates remain unresolved.
