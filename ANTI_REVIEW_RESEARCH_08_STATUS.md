@@ -42,3 +42,8 @@ Inspect `NS_CurlContinuum_Research_08` and evidence under `Codex_UE59_Harness/Cu
 
 Commit c9c161 uses UE 5.9 public GetOwningNodeUnchecked() while iterating linked pins. Minimal SerenityFlowUE59 editor target rebuild succeeded with 4/4 actions and produced a new VFXForge DLL at 2026-12-21 16:07:55. Niagara runtime/art gates remain incomplete and require a fresh editor session and Research_08 probe.
 
+
+## Fresh DLL retest blocker
+
+After rebuilding DLL at c9c161 and cold-loading UE, the minimal update HLSL still crashes. Exact log: Assertion failed: OwningNode at EdGraphPin.h:467, callsite VFXForgeNiagaraStructureOperations.cpp:4248, session timestamp 2026-12-21-09.17.01. The guard around MapSet linked pins did not cover the failing engine path. No further HLSL crash-loop attempts were made. Research_08 remains incomplete.
+
