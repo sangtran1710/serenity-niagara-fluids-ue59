@@ -1,0 +1,2 @@
+# Emitter-level copy experiment
+Copied stock `Advect_Particles_With_Grid` emitter into Research_07 in-memory with `save_asset=false`. It compiled successfully and produced 4,917 particles, but speed p50/p90 remained 0. This indicates the copied emitter's `GridReaderSim` still resolves to an empty or missing field in Research_07. Seam between Lagrangian and copied emitter passes (dE p90 ~1e-6), while seam against gas emitter remains dE=100.0. Overhang remained 0.1701. No asset save occurred.
