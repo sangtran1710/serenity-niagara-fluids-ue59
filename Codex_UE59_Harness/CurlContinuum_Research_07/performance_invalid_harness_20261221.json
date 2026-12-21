@@ -1,0 +1,78 @@
+{
+  "samples": [
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.2841999530792236,
+      "rhiThreadMs": 1.138200044631958,
+      "gpuMs": 0.2928999960422516
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.4428999423980713,
+      "rhiThreadMs": 1.1606999635696411,
+      "gpuMs": 0.2928999960422516
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.2839999198913574,
+      "rhiThreadMs": 1.1862000226974487,
+      "gpuMs": 0.3091999888420105
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.170099973678589,
+      "rhiThreadMs": 1.245300054550171,
+      "gpuMs": 0.31949999928474426
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.0373001098632812,
+      "rhiThreadMs": 1.4280999898910522,
+      "gpuMs": 0.3133000135421753
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 1.8722000122070312,
+      "rhiThreadMs": 1.2173000574111938,
+      "gpuMs": 0.3257000148296356
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.327699899673462,
+      "rhiThreadMs": 1.1793999671936035,
+      "gpuMs": 0.3287000060081482
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.2708001136779785,
+      "rhiThreadMs": 1.3495999574661255,
+      "gpuMs": 0.3328999876976013
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 2.2583000659942627,
+      "rhiThreadMs": 1.1862000226974487,
+      "gpuMs": 0.3646000027656555
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 1490.0517578125,
+      "renderThreadMs": 1.9753999710083008,
+      "rhiThreadMs": 1.337399959564209,
+      "gpuMs": 0.32659998536109924
+    }
+  ],
+  "sample_count": 10,
+  "authoritative": false,
+  "gate": "UNVERIFIED",
+  "reason": "Stats bridge reports quantized 333.333 ms frame and gameThreadMs 1490 ms in editor harness. This is the known invalid harness/runtime context and cannot certify Research_08 performance."
+}

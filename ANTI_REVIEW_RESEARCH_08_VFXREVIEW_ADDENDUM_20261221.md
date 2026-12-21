@@ -37,3 +37,7 @@ The goal remains incomplete. This capture resolved the prior world/bridge blocke
 A transient 15-sample sweep from 0.5 s through 5.0 s was captured with continuous DesiredAge simulation (`capture_id=3286A8D74916B3D68FD30988548BA18A`). GPU particle counts were active and rose from 11,202 to 89,600 as the emitter spawned. The PNGs contain an opaque composited alpha channel of 255 for every pixel. This channel cannot be treated as Niagara particle alpha, so the 2.5–3.5 s fade gate remains **UNVERIFIED**. No saved asset mutation was made.
 
 The sweep is retained as evidence of the measurement limitation in `vfxreview_fade_*` files. It does not certify fade.
+
+## Performance probe addendum
+
+The live Stats bridge was queried ten times after transient review cleanup. Every sample reported approximately `frameMs=333.333 ms` and `gameThreadMs=1490.052 ms`, with GPU around `0.3 ms`. This is the previously observed quantized editor harness context, not a valid runtime frame-time measurement. The performance gate remains **UNVERIFIED** and the values are explicitly stored as invalid-harness evidence in `performance_invalid_harness_20261221.json`.
