@@ -1,0 +1,91 @@
+create_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01.NS_CurlContinuum_Research_01",
+  "asset_type": "NiagaraSystem",
+  "emitter_count": 0,
+  "compile_status": "compiled",
+  "default_system_nodes": true,
+  "saved": true,
+  "package_dirty": false
+}
+copy_niagara_emitter_instance_between_systems {
+  "success": false,
+  "error_code": "SAVE_FAILED",
+  "error_message": "Saving after editing cross-system emitter copy Serenity_CurlContinuum_01 failed; rollback succeeded.",
+  "rollback_succeeded": true
+}
+inspect_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01.NS_CurlContinuum_Research_01",
+  "asset_name": "NS_CurlContinuum_Research_01",
+  "system_fixed_bounds_enabled": false,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-100.000 Y=-100.000 Z=-100.000), Max=(X=100.000 Y=100.000 Z=100.000)",
+  "compile_outstanding": false,
+  "emitter_handle_count": 0,
+  "returned_emitter_count": 0,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [],
+  "system_stages": [
+    {
+      "stage": "SystemSpawn",
+      "usage": "SystemSpawnScript",
+      "module_count": 0,
+      "returned_module_count": 0,
+      "modules": []
+    },
+    {
+      "stage": "SystemUpdate",
+      "usage": "SystemUpdateScript",
+      "module_count": 1,
+      "returned_module_count": 1,
+      "modules": [
+        {
+          "function_name": "SystemState",
+          "enabled": true,
+          "script_path": "/Niagara/Modules/System/SystemState.SystemState"
+        }
+      ]
+    }
+  ],
+  "returned_module_total": 1,
+  "max_modules": 200,
+  "hard_max_modules": 500,
+  "modules_truncated": false,
+  "exposed_parameter_count": 0,
+  "exposed_parameters": [],
+  "system_script_compile_statuses": [
+    {
+      "stage": "SystemSpawn",
+      "script_resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01.NS_CurlContinuum_Research_01:SystemSpawnScript",
+      "usage": "SystemSpawnScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_UpToDate",
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "SystemUpdate",
+      "script_resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01.NS_CurlContinuum_Research_01:SystemUpdateScript",
+      "usage": "SystemUpdateScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_UpToDate",
+      "vm_executable_valid": true
+    }
+  ],
+  "has_editor_data": true,
+  "has_overview_graph": true,
+  "overview_system_nodes": 1,
+  "overview_emitter_nodes": 0,
+  "overview_nodes_without_handle": [],
+  "owned_emitter_object_count": 3,
+  "handle_instance_emitter_count": 0,
+  "merge_snapshot_emitter_count": 0,
+  "unattributed_emitter_paths": [
+    "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01.NS_CurlContinuum_Research_01:Serenity_CurlContinuum_01_Source_0",
+    "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01.NS_CurlContinuum_Research_01:Serenity_CurlContinuum_01_Source_1",
+    "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01.NS_CurlContinuum_Research_01:Serenity_CurlContinuum_01_Source_1.Serenity_CurlContinuum_01_Source_0"
+  ]
+}

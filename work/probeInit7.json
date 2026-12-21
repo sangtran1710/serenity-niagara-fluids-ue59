@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "operation": "remove",
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07",
+  "emitter_name": "Serenity_Grid3D_Field",
+  "stage": "EmitterSpawn",
+  "module_index": 5,
+  "module_name": "Grid3D_Gas_InitializeParticleSource",
+  "module_script_path": "/NiagaraFluids/Modules/Grid3D/Grid3D_Gas_InitializeParticleSource.Grid3D_Gas_InitializeParticleSource",
+  "previous_module_count": 6,
+  "module_count": 5,
+  "compile_status": "compiled",
+  "saved": true,
+  "package_dirty": false
+}

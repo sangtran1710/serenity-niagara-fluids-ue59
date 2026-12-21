@@ -1,0 +1,757 @@
+{
+  "success": true,
+  "system_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "outstanding_compilation": false,
+  "error_script_count": 0,
+  "warning_script_count": 1,
+  "compile_healthy": true,
+  "scripts": [
+    {
+      "stage": "SystemSpawn",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+        "usage": "ENiagaraScriptUsage::SystemSpawnScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_UpToDate",
+      "has_error": false,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "SystemUpdate",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+        "usage": "ENiagaraScriptUsage::SystemUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDateWithWarnings",
+        "message_count": 10,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 10,
+        "messages": [
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_UpToDateWithWarnings",
+      "has_error": false,
+      "has_warning": true,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "Serenity_CurlVeils/ParticleSpawnScriptInterpolated",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+        "usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_UpToDate",
+      "has_error": false,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "Serenity_CurlVeils/ParticleUpdateScript",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+        "usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_UpToDate",
+      "has_error": false,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "Serenity_CurlVeils/ParticleGPUComputeScript",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+        "usage": "ENiagaraScriptUsage::ParticleGPUComputeScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_UpToDate",
+      "has_error": false,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    }
+  ],
+  "diagnostic_scope": "public compile status, VM validity and cached native compile events",
+  "message_limitation": "Cached events can describe the previous compile when source is dirty/pending. Empty events are not proof of no errors. GPU shader diagnostics are not fully covered.",
+  "native_compile_messages": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+    "outstanding_compilation": false,
+    "scripts": [
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+        "usage": "ENiagaraScriptUsage::SystemSpawnScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+        "usage": "ENiagaraScriptUsage::SystemUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDateWithWarnings",
+        "message_count": 10,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 10,
+        "messages": [
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+        "usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+        "usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+        "usage": "ENiagaraScriptUsage::ParticleGPUComputeScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+      }
+    ],
+    "capture_phase": "read_current_cached_compile"
+  },
+  "overall_healthy": false,
+  "blocking_reasons": [
+    "compile_warnings: 1 script(s) have compile warnings",
+    "stack_warnings: 15 warning(s) reported on Niagara stack"
+  ],
+  "stack_validation_performed": true,
+  "stack_validation_complete": true,
+  "stack_error_count": 0,
+  "stack_warning_count": 15,
+  "deprecated_module_count": 0,
+  "edit_condition_error_count": 0,
+  "data_interface_issue_count": 6,
+  "dependency_error_count": 0,
+  "technical_validation_passed": false,
+  "validation_status": "issues_found",
+  "validation_scope": "Compile plus native stack/DI checks only; no runtime, binding coverage or visual certification. compile_healthy alone is not system validation; check overall_healthy and blocking_reasons.",
+  "stack_validation": {
+    "success": true,
+    "read_only": true,
+    "source_unchanged": true,
+    "complete": true,
+    "compiled": false,
+    "saved": false,
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+    "source_revision": "D7ACD44CD979079D286841BEA40C3DC600F216D3",
+    "inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+    "visited_entries": 1030,
+    "issues": [
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "SystemUpdate",
+        "emitter_name": "System",
+        "emitter_handle_id": "",
+        "module_guid": "EAC1C482-4B75-6B29-13B2-009BEEE45EC9",
+        "module_name": "Grid3D_SetResolution",
+        "input_name": "Module.Grid"
+      },
+      {
+        "issue_id": "238a901339c636b2ecff2c7df7fd067d",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "SystemUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "System",
+        "emitter_handle_id": "",
+        "module_guid": "EAC1C482-4B75-6B29-13B2-009BEEE45EC9",
+        "module_name": "Grid3D_SetResolution",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+        "module_name": "Grid3D_ComputeCurlAtPosition",
+        "input_name": "Module.SimGrid"
+      },
+      {
+        "issue_id": "33bc5b56ddbee70d8dcacbecd649a42a",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+        "module_name": "Grid3D_ComputeCurlAtPosition",
+        "input_name": "Module.SimGrid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+        "module_name": "Grid3D_Advect_Particle",
+        "input_name": "Module.Grid"
+      },
+      {
+        "issue_id": "5b03c9846e7312b60bd5a3e5f9393467",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+        "module_name": "Grid3D_Advect_Particle",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+        "module_name": "Grid3D_Turbulence",
+        "input_name": "Module.Simulation Grid"
+      },
+      {
+        "issue_id": "391117352e39a74a39b9f943e7779c3f",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+        "module_name": "Grid3D_Turbulence",
+        "input_name": "Module.Simulation Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+        "module_name": "Grid3D_MaccormackAdvectVector",
+        "input_name": "Module.Grid"
+      },
+      {
+        "issue_id": "f53fda054a2c6bdaa686060905cf6d01",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+        "module_name": "Grid3D_MaccormackAdvectVector",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "33bc5b56ddbee70d8dcacbecd649a42a",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+        "module_name": "Grid3D_ComputeCurlAtPosition",
+        "input_name": "Module.SimGrid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "5b03c9846e7312b60bd5a3e5f9393467",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+        "module_name": "Grid3D_Advect_Particle",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "391117352e39a74a39b9f943e7779c3f",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+        "module_name": "Grid3D_Turbulence",
+        "input_name": "Module.Simulation Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "f53fda054a2c6bdaa686060905cf6d01",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+        "module_name": "Grid3D_MaccormackAdvectVector",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Missing FIndActors.",
+        "long_text": "RigidMeshCollisionQuery is missing call to FindActors which is needed to find collision primitives.",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "UserParameters",
+        "emitter_name": "System",
+        "emitter_handle_id": "",
+        "module_guid": "",
+        "module_name": "",
+        "input_name": "User.Collide_Meshes"
+      }
+    ],
+    "issue_count": 15,
+    "error_count": 0,
+    "warning_count": 15,
+    "info_count": 0,
+    "deprecated_module_count": 0,
+    "edit_condition_error_count": 0,
+    "data_interface_issue_count": 6,
+    "dependency_error_count": 0
+  }
+}

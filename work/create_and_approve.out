@@ -1,0 +1,298 @@
+{
+  "success": true,
+  "characters_used": 24000,
+  "documents": [
+    {
+      "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/04_SimulationStagesDeepDive.md",
+      "path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/04_SimulationStagesDeepDive.md",
+      "title": "04_SimulationStagesDeepDive",
+      "scope": "plugin",
+      "content": "> Distribution note: project identifiers in this record are anonymized examples. Original records are retained outside the distributable plugin. Historical verification is not certification for this engine port.\r\n\r\n# B\u00f3c T\u00e1ch Chuy\u00ean S\u00e2u Ki\u1ebfn Tr\u00fac Simulation Stages trong UE 5.8 (Simulation Stages Deep Dive)\r\n\r\nT\u00e0i li\u1ec7u n\u00e0y b\u00f3c t\u00e1ch v\u00e0 t\u1ed5ng h\u1ee3p ki\u1ebfn tr\u00fac **Simulation Stages** trong Niagara UE 5.8 d\u1ef1a tr\u00ean b\u1eb1ng ch\u1ee9ng ki\u1ec3m tra t\u0129nh th\u1ef1c nghi\u1ec7m (reflection serialization, live system inspection qua MCP session) t\u1eeb m\u1eabu \u0111\u1ea1i di\u1ec7n ch\u00ednh th\u1ee9c c\u1ee7a Engine:\r\n- **Sample Asset:** `/Niagara/DefaultAssets/Templates/BehaviorExamples/RenderTargetTexturePainter.uasset` (`UNiagaraSystem`)\r\n- **Emitter \u0111\u1ea1i di\u1ec7n:** `PaintGrid` (`GPUComputeSim`)\r\n- **C\u00e1c m\u1eabu kh\u1ea3o s\u00e1t m\u1edf r\u1ed9ng:** `/Game/NiagaraExamples/Utilities/SpriteGeneration/SmokePuffLight/NS_SmokePuffLight.uasset` (18 simulation stages cho 3D Gas Simulation) v\u00e0 `NS_ExplosionRoil.uasset`.\r\n- **Engine Source UE 5.8:** `NiagaraSimulationStageBase.h`, `NiagaraCore.h`, `NiagaraScriptBase.h`, `NiagaraHlslTranslator.h`, `NiagaraHlslTranslator.cpp`, `NiagaraStackSimulationStageGroup.cpp`, `NiagaraGpuComputeDispatch.cpp`, `NiagaraDataInterfaceGrid2DCollection.h`, `NiagaraDataInterfaceGrid2DCollection.cpp`.\r\n\r\n---\r\n\r\n## 1. S\u01a1 \u0110\u1ed3 Execution Pipeline & Data Flow\r\n\r\n### 1.1. V\u1ecb Tr\u00ed Simulation Stages Trong GPU Execution Pipeline & Runtime Scheduling\r\n*Source \u0111\u1ed1i chi\u1ebfu: `NiagaraHlslTranslator.cpp:1942-1965`, `NiagaraGpuComputeDispatch.cpp:903-950`*\r\n\r\nC\u1ea7n ph\u00e2n bi\u1ec7t r\u00f5 gi\u1eefa **Simulation Tick** v\u00e0 **Frame Hi\u1ec3n Th\u1ecb (Render Frame)**:\r\n- **Simulation Tick:** Di\u1ec5n ra tr\u00ean GameThread (t\u00ednh delta time, chu\u1ea9n b\u1ecb dynamic parameters) v\u00e0 RenderThread (enqueue c\u00e1c GPU Compute Dispatches). M\u1ed9t Emitter c\u00f3 th\u1ec3 ch\u1ea1y nhi\u1ec1u simulation ticks trong m\u1ed9t frame hi\u1ec3n th\u1ecb (sub-stepping) ho\u1eb7c b\u1ecb cull \u0111\u1ed9c l\u1eadp v\u1edbi frame rate hi\u1ec3n th\u1ecb c\u1ee7a Viewport.\r\n- **Frame Hi\u1ec3n Th\u1ecb (Render Frame):** Giai \u0111o\u1ea1n SceneRenderer th\u1ef1c thi c\u00e1c pass rasterization (G-Buffer, Translucency, Post-Processing) v\u00e0 Present l\u00ean m\u00e0n h\u00ecnh.\r\n\r\nTrong m\u1ed9t Simulation Tick c\u1ee7a GPU Emitter:\r\n1. `EmitterSpawn` / `EmitterUpdate` chu\u1ea9n b\u1ecb constants v\u00e0 k\u00edch th\u01b0\u1edbc t\u00e0i nguy\u00ean.\r\n2. `ParticleSpawn` / `ParticleUpdate` (n\u1ebfu c\u00f3 module v\u00e0 c\u00f3 h\u1ea1t active).\r\n3. **Simulation Stages (0..N-1):** \u0110\u01b0\u1ee3c \u0111i\u1ec1u ph\u1ed1i tu\u1ea7n t\u1ef1 sau Particle Update. T\u1ea1i runtime (`NiagaraGpuComputeDispatch.cpp`), m\u1ed7i stage v\u00e0 m\u1ed7i v\u00f2ng l\u1eb7p `IterationIndex` (t\u1eeb $0$ \u0111\u1ebfn $\\text{NumIterations}-1$) t\u1ea1o ra m\u1ed9t `FNiagaraGpuDispatchGroup` v\u1edbi `FNiagaraSimStageData` ri\u00eang bi\u1ec7t tr\u00ean Command Queue GPU.\r\n4. **Renderer:** \u0110\u1ecdc buffer k\u1ebft qu\u1ea3 (h\u1ea1t ho\u1eb7c Texture) \u0111\u1ec3 k\u1ebft xu\u1ea5t quad / mesh l\u00ean m\u00e0n h\u00ecnh trong render pass t\u01b0\u01a1ng \u1ee9ng. Stage `RenderGridToRenderTarget` l\u00e0 stage cu\u1ed1i c\u00f9ng trong c\u1ea5u h\u00ecnh Emitter c\u1ee7a sample, kh\u00f4ng m\u1eb7c \u0111\u1ecbnh l\u00e0 th\u1eddi \u0111i\u1ec3m k\u1ebft th\u00fac khung h\u00ecnh hi\u1ec3n th\u1ecb.\r\n\r\n```mermaid\r\nflowchart TD\r\n    subgraph CPU_Thread [\"GameThread Simulation Tick\"]\r\n        A[\"Emitter Spawn / Update Script\"] --> B[\"Compute Particle Counts & Dynamic Constants\"]\r\n    end\r\n\r\n    subgraph GPU_Pipeline [\"GPU Compute Pipeline (Niagara GpuComputeDispatch)\"]\r\n        B --> C[\"Stage: Particle Spawn (N\u1ebfu c\u00f3 h\u1ea1t m\u1edbi)\"]\r\n        C --> D[\"Stage: Particle Update (N\u1ebfu c\u00f3 h\u1ea1t active)\"]\r\n        \r\n        subgraph SimStages [\"Simulation Stages (Th\u1ef1c thi tu\u1ea7n t\u1ef1 0..N-1)\"]\r\n            direction TB\r\n            E1[\"Simulation Stage 0: PaintToGrid (1 Dispatch)\"]\r\n            E2[\"Simulation Stage 1: BlurGrid (4 Iterations = 4 Dispatches)\"]\r\n            E3[\"Simulation Stage 2: AdvectGrid (1 Dispatch)\"]\r\n            E4[\"Simulation Stage 3: RenderGridToRenderTarget (Stage cu\u1ed1i c\u1ee7a sample)\"]\r\n            \r\n            E1 -->|GPU Resource Barrier / Buffer Sync| E2\r\n            E2 -->|GPU Resource Barrier / Buffer Sync| E3\r\n            E3 -->|GPU Resource Barrier / Buffer Sync| E4\r\n        end\r\n        \r\n        D --> E1\r\n        E4 --> F[\"Renderer: NiagaraSpriteRenderer (SourceMode = Emitter)\"]\r\n    end\r\n```\r\n\r\n### 1.2. S\u01a1 \u0110\u1ed3 Lu\u1ed3ng D\u1eef Li\u1ec7u C\u1ee7a M\u1eabu `RenderTargetTexturePainter`\r\n\r\nEmitter m\u1eabu `PaintGrid` c\u1ea5u h\u00ecnh stack `ParticleSpawn` v\u00e0 `ParticleUpdate` r\u1ed7ng. To\u00e0n b\u1ed9 t\u00ednh to\u00e1n \u0111\u01b0\u1ee3c th\u1ef1c hi\u1ec7n tr\u1ef1c ti\u1ebfp tr\u00ean c\u00e1c \u00f4 l\u01b0\u1edbi 2D (`Grid2D Collection`) v\u1edbi k\u00edch th\u01b0\u1edbc $512 \\times 512$ v\u00e0 xu\u1ea5t k\u1ebft qu\u1ea3 ra Texture (`RenderTarget2D` $512 \\times 512$):\r\n\r\n```mermaid\r\nsequenceDiagram\r\n    autonumber\r\n    participant Emitter as Emitter Lifecycle (GPUComputeSim)\r\n    participant Grid as Data Interface: Grid2D Collection (512x512)\r\n    participant RT as Data Interface: Render Target 2D (512x512)\r\n    participant Renderer as Sprite Renderer (SourceMode: Emitter)\r\n\r\n    Note over Emitter,Grid: EmitterSpawn: InitializeGridToRenderTargetSize (g\u00e1n 512x512)\r\n    Emitter->>Grid: Stage 0 [PaintToGrid]: RenderCircleToGrid (V\u1ebd v\u00f2ng tr\u00f2n v\u00e0o \u00f4 l\u01b0\u1edbi)\r\n    Note over Grid: Ch\u1ecdn buffer \u0111\u1ea7u ti\u00ean (Buffer != CurrentData || !RequiresBuffering)\r\n    loop 4 Iterations (Ping-Pong Swap)\r\n        Emitter->>Grid: Stage 1 [BlurGrid]: BlurGridValues (Diagonal 4-corner box filter, m\u1edf r\u1ed9ng b\u00e1n k\u00ednh)\r\n    end\r\n    Note over Grid: Buffer A <-> Buffer B ho\u00e1n \u0111\u1ed5i an to\u00e0n tr\u00e1nh race condition\r\n    Emitter->>Grid: Stage 2 [AdvectGrid]: AdvectGrid (1st-order Semi-Lagrangian Advection)\r\n    Emitter->>RT: Stage 3 [RenderGridToRenderTarget]: RenderGrid (\u0110\u1ecdc \u00f4 l\u01b0\u1edbi -> Ghi pixel Texture)\r\n    RT-->>Renderer: [UNRESOLVED] G\u00e1n Texture Render Target v\u00e0o MID Parameter c\u1ee7a Material (Ch\u01b0a serialize qua reflection)\r\n```\r\n\r\n---\r\n\r\n## 2. B\u1ea3ng Gi\u1ea3i Th\u00edch C\u1ea5u H\u00ecnh M\u1eabu \u0110\u1ea1i Di\u1ec7n (`RenderTargetTexturePainter`)\r\n\r\nD\u1eef li\u1ec7u tr\u00edch xu\u1ea5t th\u1ef1c nghi\u1ec7m t\u1eeb [`RenderTargetTexturePainter_SystemInspection.json`](file:///d:/01_Work_Projects/ExampleProject/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/Raw/RenderTargetTexturePainter_SystemInspection.json):\r\n\r\n| Thu\u1ed9c T\u00ednh (Property) | Gi\u00e1 Tr\u1ecb Th\u1ef1c T\u1ebf | \u00dd Ngh\u0129a K\u1ef9 Thu\u1eadt | Ph\u00e2n Lo\u1ea1i |\r\n|---|---|---|---|\r\n| **Emitter Name** | `PaintGrid` | T\u00ean Emitter duy nh\u1ea5t trong System. | [Observed] |\r\n| **Sim Target** | `GPUComputeSim` | B\u1eaft bu\u1ed9c cho Emitter c\u00f3 Simulation Stage; CPU kh\u00f4ng \u0111\u01b0\u1ee3c h\u1ed7 tr\u1ee3. | [Source-Backed] |\r\n| **Particle Stack** | R\u1ed7ng (`ParticleSpawn`, `ParticleUpdate` kh\u00f4ng c\u00f3 module) | C\u1ea5u h\u00ecnh ch\u1ee7 \u0111\u00edch kh\u00f4ng d\u00f9ng logic h\u1ea1t; \u0111\u00e2y l\u00e0 quan s\u00e1t c\u1ea5u h\u00ecnh, kh\u00f4ng ph\u1ea3i ph\u00e9p \u0111o telemetry runtime count. | [Observed] |\r\n| **System Fixed Bounds** | `system_fixed_bounds_enabled = false` | System kh\u00f4ng b\u1eadt Fixed Bounds. | [Observed] |\r\n| **Calculate Bounds Mode** | `Dynamic` | Emitter d\u00f9ng ch\u1ebf \u0111\u1ed9 bounds Dynamic, kh\u00f4ng b\u1eadt Fixed Bounds. Ngu\u1ed3n bounds th\u1ef1c t\u1ebf t\u1ea1i runtime ghi nh\u1eadn **unresolved**. | [Observed] |\r\n| **Stage 0: Name** | `PaintToGrid` | Kh\u1edfi t\u1ea1o / v\u1ebd h\u00ecnh vector v\u00e0o tr\u01b0\u1eddng \u00f4 l\u01b0\u1edbi. | [Observed] |\r\n| **Stage 0: IterationSource** | `DataInterface` | L\u1eb7p qua c\u00e1c \u00f4 cell c\u1ee7a `Emitter.Grid2D Collection`. | [Observed] |\r\n| **Stage 0: NumIterations** | 1 | Ch\u1ea1y 1 v\u00f2ng l\u1eb7p per-frame. | [Observed] |\r\n| **Stage 0: Module** | `RenderCircleToGrid` | V\u1ebd v\u00f2ng tr\u00f2n n\u0103ng l\u01b0\u1ee3ng v\u00e0o t\u1ecda \u0111\u1ed9 \u00f4 l\u01b0\u1edbi. | [Observed] |\r\n| **Stage 1: Name** | `BlurGrid` | L\u00e0m m\u1edd tr\u01b0\u1eddng gi\u00e1 tr\u1ecb \u00f4 l\u01b0\u1edbi theo ma tr\u1eadn l\u00e1ng gi\u1ec1ng. | [Observed] |\r\n| **Stage 1: IterationSource** | `DataInterface` | L\u1eb7p qua c\u00e1c \u00f4 cell c\u1ee7a `Emitter.Grid2D Collection`. | [Observed] |\r\n| **Stage 1: NumIterations** | **4** | **Multi-Pass Iteration**: L\u1eb7p 4 l\u1ea7n tu\u1ea7n t\u1ef1 trong c\u00f9ng 1 frame \u0111\u1ec3 m\u1edf r\u1ed9ng v\u00f9ng nh\u00f2e. | [Observed] |\r\n| **Stage 1: Module** | `BlurGridValues` | Diagonal 4-corner tap (Offsets $\\pm 0.5$, l\u1ea5y m\u1eabu bilinear `SampleGridVector4Value`). | [Observed] |\r\n| **Stage 2: Name** | `AdvectGrid` | T\u1ea3i v\u1eadn (advection) ch\u1ea5t l\u1ecfng theo tr\u01b0\u1eddng v\u1eadn t\u1ed1c. | [Observed] |\r\n| **Stage 2: IterationSource** | `DataInterface` | L\u1eb7p qua c\u00e1c \u00f4 cell c\u1ee7a `Emitter.Grid2D Collection`. | [Observed] |\r\n| **Stage 2: NumIterations** | 1 | Ch\u1ea1y 1 b\u01b0\u1edbc advection m\u1ed7i khung h\u00ecnh. | [Observed] |\r\n| **Stage 2: Module** | `AdvectGrid` | Semi-Lagrangian Advection: Euler backtracking UV theo Curl Noise + Vector h\u01b0\u1edbng t\u00e2m. | [Observed] |\r\n| **Stage 3: Name** | `RenderGridToRenderTarget` | Xu\u1ea5t d\u1eef li\u1ec7u t\u1eeb \u00f4 l\u01b0\u1edbi t\u00ednh to\u00e1n sang Texture hi\u1ec3n th\u1ecb. | [Observed] |\r\n| **Stage 3: IterationSource** | `DataInterface` | L\u1eb7p qua c\u00e1c pixel c\u1ee7a `Emitter.Render Target 2D`. | [Observed] |\r\n| **Stage 3: NumIterations** | 1 | Ch\u1ea1y 1 l\u1ea7n \u1edf stage cu\u1ed1i c\u1ee7a Emitter m\u1eabu (kh\u00f4ng m\u1eb7c \u0111\u1ecbnh l\u00e0 cu\u1ed1i frame). | [Observed] |\r\n| **Stage 3: Module** | `RenderGrid` | \u0110\u1ecdc gi\u00e1 tr\u1ecb \u00f4 l\u01b0\u1edbi v\u00e0 ghi v\u00e0o Render Target Texture. | [Observed] |\r\n| **Renderer** | `NiagaraSpriteRendererProperties` | `SourceMode = Emitter`, render 1 quad duy nh\u1ea5t hi\u1ec3n th\u1ecb texture t\u1eeb Render Target. | [Observed] |\r\n\r\n---\r\n\r\n## 3. Khi N\u00e0o D\u00f9ng Simulation Stage vs Khi N\u00e0o Particle Update \u0110\u1ee7?\r\n\r\n| Ti\u00eau Ch\u00ed So S\u00e1nh | Particle Update Truy\u1ec1n Th\u1ed1ng | Simulation Stage |\r\n|---|---|---|\r\n| **S\u1ed1 l\u1ea7n th\u1ef1c thi per-frame** | Ph\u1ee5 thu\u1ed9c culling, scalability v\u00e0 sub-stepping (m\u1eb7c \u0111\u1ecbnh 1 l\u1ea7n khi active). | **$1$ ho\u1eb7c $N$ l\u1ea7n** (`NumIterations \\ge 1`), ch\u1ea1y multi-pass dispatches \u0111\u1ed9c l\u1eadp. |\r\n| **\u0110\u1ed1i t\u01b0\u1ee3ng l\u1eb7p (Iteration)** | Ch\u1ec9 l\u1eb7p tr\u00ean **t\u1eadp h\u1ea1t active** (`NumParticles`). | H\u1ea1t (`Particles`), \u00d4 l\u01b0\u1edbi (`Grid2D/3D`), Texture (`RenderTarget`), ho\u1eb7c ch\u1ec9 s\u1ed1 t\u1ef1 do (`DirectSet`). |\r\n| **Truy c\u1eadp l\u00e1ng gi\u1ec1ng (Spatial/Neighbor)** | R\u1ea5t kh\u00f3; h\u1ea1t kh\u00f4ng th\u1ec3 \u0111\u1ecdc thu\u1ed9c t\u00ednh c\u1eadp nh\u1eadt c\u1ee7a h\u1ea1t kh\u00e1c trong c\u00f9ng frame m\u00e0 kh\u00f4ng b\u1ecb race condition. | **R\u1ea5t m\u1ea1nh**: H\u1ed7 tr\u1ee3 \u0111\u1ecdc cell l\u00e2n c\u1eadn (Neighbor grid, Convolution Stencil, Blur, Pressure Solve). |\r\n| **C\u01a1 ch\u1ebf Buffer** | Double-buffer m\u1eb7c \u0111\u1ecbnh c\u1ee7a particle dataset (Read Current $\\to$ Write Destination). | **Ping-Pong Buffer** gi\u1eefa c\u00e1c iterations \u0111\u1ed1i v\u1edbi Data Interface RW (ho\u1eb7c in-place khi ch\u1ec9 ghi) theo implementation Grid2D \u0111\u00e3 ki\u1ec3m tra. |\r\n| **Y\u00eau c\u1ea7u ph\u1ea7n c\u1ee9ng / SimTarget** | Ch\u1ea1y t\u1ed1t tr\u00ean c\u1ea3 `CPUSim` v\u00e0 `GPUComputeSim`. | **Ch\u1ec9 h\u1ed7 tr\u1ee3 `GPUComputeSim`**. C\u1ea5m ho\u00e0n to\u00e0n tr\u00ean CPU. |\r\n| **L\u1eadp l\u1ecbch Dispatch** | 1 Compute Dispatch th\u00f4ng th\u01b0\u1eddng cho Update (n\u1ebfu active). | \u0110i\u1ec1u ph\u1ed1i theo t\u1eebng stage v\u00e0 t\u1eebng iteration (`FNiagaraGpuDispatchGroup`). |\r\n| **Tr\u01b0\u1eddng h\u1ee3p s\u1eed d\u1ee5ng \u0111i\u1ec3n h\u00ecnh** | Kh\u00f3i b\u1ee5i c\u01a1 b\u1ea3n, tia l\u1eeda, \u0111\u1ea1n bay, point-sprite th\u00f4ng th\u01b0\u1eddng. | M\u00f4 ph\u1ecfng ch\u1ea5t l\u1ecfng (Fluid/Gas Grid 2D/3D), ph\u1ea3n \u1ee9ng boids l\u00e1ng gi\u1ec1ng, v\u1ebd render target t\u01b0\u01a1ng t\u00e1c th\u1eddi gian th\u1ef1c. |\r\n\r\n---\r\n\r\n## 4. B\u00f3c T\u00e1ch Chi Ti\u1ebft 5 Tr\u1ee5c K\u1ef9 Thu\u1eadt\r\n\r\n### Tr\u1ee5c 1: V\u1ecb Tr\u00ed Trong Execution Pipeline & Gi\u1edbi H\u1ea1n Stage trong UE 5.8\r\n*Source \u0111\u1ed1i chi\u1ebfu: `NiagaraHlslTranslator.h:84-85`, `NiagaraHlslTranslator.cpp:1942-1965`, `NiagaraGpuComputeDispatch.cpp:903-950`*\r\n\r\n1. **Th\u1ee9 t\u1ef1 th\u1ef1c thi v\u00e0 Runtime Dispatch:**\r\n   - Trong HLSL Translator, c\u00e1c stage sinh code tu\u1ea7n t\u1ef1 theo `ENiagaraCodeChunkMode::SimulationStageBody` t\u1eeb Stage 0 \u0111\u1ebfn $N-1$ sau Particle Update.\r\n   - T\u1ea1i runtime GPU dispatcher (`NiagaraGpuComputeDispatch.cpp`), m\u1ed7i stage v\u00e0 m\u1ed7i v\u00f2ng l\u1eb7p `IterationIndex` \u0111\u01b0\u1ee3c enqueue th\u00e0nh m\u1ed9t `FNiagaraGpuDispatchGroup` v\u1edbi metadata `FNiagaraSimStageData` x\u00e1c \u0111\u1ecbnh `Source` v\u00e0 `Destination` buffer d\u1ef1a tr\u00ean `bWritesParticles` v\u00e0 `bPartialParticleUpdate`.\r\n2. **S\u1ed1 l\u01b0\u1ee3ng Stage t\u1ed1i \u0111a (C++ Source UE 5.8):** [Source-Backed]\r\n   - C\u0103n c\u1ee9 `NiagaraHlslTranslator.h:85`:\r\n     ```cpp\r\n     SimulationStageBody,\r\n     SimulationStageBodyMax = SimulationStageBody + 100,\r\n     ```\r\n   - C\u0103n c\u1ee9 `NiagaraHlslTranslator.cpp:1948-1953`:\r\n     ```cpp\r\n     SimStage.ChunkModeIndex = (ENiagaraCodeChunkMode)(((int32)ENiagaraCodeChunkMode::SimulationStageBody) + (TranslationStageIndex - 2));\r\n     if (SimStage.ChunkModeIndex >= ENiagaraCodeChunkMode::SimulationStageBodyMax)\r\n     {\r\n         Error(FText::Format(LOCTEXT(\"TooManySimulationStages\", \"Cannot support more than %d simulation stages when adding %d!\"),\r\n             FText::AsNumber((int32)ENiagaraCodeChunkMode::SimulationStageBodyMax - (int32)ENiagaraCodeChunkMode::SimulationStageBody), ...));\r\n     }\r\n     ```\r\n   - **Gi\u1edbi h\u1ea1n 100 l\u00e0 gi\u1edbi h\u1ea1n v\u00f9ng m\u00e3 enum (code chunk mode index) c\u1ee7a translator \u0111\u00e3 \u0111\u1ed1i chi\u1ebfu trong UE 5.8**, kh\u00f4ng kh\u1eb3ng \u0111\u1ecbnh kh\u1ea3 n\u0103ng runtime ph\u1ed5 qu\u00e1t tr\u00ean m\u1ecdi ki\u1ebfn tr\u00fac GPU hay ph\u1ea7n c\u1ee9ng kh\u00e1c nhau.\r\n\r\n---\r\n\r\n### Tr\u1ee5c 2: Ba Ngu\u1ed3n L\u1eb7p (`ENiagaraIterationSource`)\r\n*Source \u0111\u1ed1i chi\u1ebfu: `NiagaraCore.h:27-36`*\r\n\r\n```cpp\r\nenum class ENiagaraIterationSource : uint8\r\n{\r\n    /** Iterate over all active particles. */\r\n    Particles = 0,\r\n    /** Iterate over all elements in the data interface. */\r\n    DataInterface,\r\n    /** Iterate over a user provided number of elements. */\r\n    DirectSet,\r\n};\r\n```\r\n\r\n1. **`Particles` (0):** Lu\u1ed3ng GPU dispatch theo s\u1ed1 h\u1ea1t active (`NumParticles`). C\u00f3 th\u1ec3 k\u1ebft h\u1ee3p l\u1ecdc tr\u1ea1ng th\u00e1i qua `bParticleIterationStateEnabled` (`Particles.StateIndex`).\r\n2. **`DataInterface` (1):** Lu\u1ed3ng GPU dispatch theo k\u00edch th\u01b0\u1edbc ph\u1ea7n t\u1eed c\u1ee7a Data Interface li\u00ean k\u1ebft (v\u00ed d\u1ee5 $512 \\times 512$ threads cho Grid2D). Ho\u00e0n to\u00e0n \u0111\u1ed9c l\u1eadp v\u1edbi particle count.\r\n3. **`DirectSet` (2):** Lu\u1ed3ng GPU dispatch theo k\u00edch th\u01b0\u1edbc t\u00f9y bi\u1ebfn (`ElementCountX/Y/Z`) do ng\u01b0\u1eddi d\u00f9ng ch\u1ec9 \u0111\u1ecbnh.\r\n\r\n---\r\n\r\n### Tr\u1ee5c 3: C\u01a1 Ch\u1ebf Buffering C\u1ee7a Grid2D Collection trong UE 5.8\r\n*Source \u0111\u1ed1i chi\u1ebfu: `NiagaraDataInterfaceGrid2DCollection.h:84-95`, `NiagaraDataInterfaceGrid2DCollection.cpp:2683-2775`*\r\n\r\nC\u01a1 ch\u1ebf qu\u1ea3n l\u00fd b\u1ed9 \u0111\u1ec7m c\u1ee7a `FGrid2DCollectionRWInstanceData_RenderThread` di\u1ec5n ra nh\u01b0 sau:\r\n1. **`PreStage(Context)` & `BeginSimulate(GraphBuilder, RequiresBuffering)`:**\r\n   - Khi stage l\u00e0 Output Stage (`Context.IsOutputStage() == true`), h\u00e0m `PreStage` g\u1ecdi:\r\n     ```cpp\r\n     ProxyData->BeginSimulate(GraphBuilder, Context.IsInputStage());\r\n     ```\r\n   - `RequiresBuffering = Context.IsInputStage()`:\r\n     - **Tr\u01b0\u1eddng h\u1ee3p Buffered Write (Ping-Pong Swap, `Context.IsInputStage() == true`):** Stage v\u1eeba \u0111\u1ecdc v\u1eeba ghi v\u00e0o c\u00f9ng Grid2D Collection (v\u00ed d\u1ee5 `BlurGrid`, `AdvectGrid`), `RequiresBuffering = true`. `BeginSimulate` b\u1eaft bu\u1ed9c t\u00ecm/c\u1ea5p ph\u00e1t m\u1ed9t buffer kh\u00e1c v\u1edbi buffer hi\u1ec7n t\u1ea1i (`Buffer.Get() != CurrentData`), g\u00e1n `DestinationData` ri\u00eang bi\u1ec7t \u0111\u1ec3 ng\u0103n ch\u1eb7n xung \u0111\u1ed9t \u0111\u1ecdc-ghi gi\u1eefa c\u00e1c GPU threads.\r\n     - **Tr\u01b0\u1eddng h\u1ee3p `RequiresBuffering == false` (`Context.IsInputStage() == false`):** \u0110i\u1ec1u ki\u1ec7n `Buffer.Get() != CurrentData || !RequiresBuffering` trong C++ engine cho ph\u00e9p ch\u1ecdn ngay buffer \u0111\u1ea7u ti\u00ean trong m\u1ea3ng `Buffers` (`Buffers[0]`). **\u0110i\u1ec1u n\u00e0y kh\u00f4ng b\u1ea3o \u0111\u1ea3m `DestinationData == CurrentData`** n\u1ebfu tr\u01b0\u1edbc \u0111\u00f3 \u0111\u00e3 t\u1ed3n t\u1ea1i nhi\u1ec1u buffer v\u00e0 `Buffers[0] != CurrentData`. N\u00f3 ch\u1ec9 cho ph\u00e9p t\u00e1i s\u1eed d\u1ee5ng buffer hi\u1ec7n c\u00f3 m\u00e0 kh\u00f4ng \u00e9p bu\u1ed9c ph\u1ea3i ch\u1ecdn buffer kh\u00e1c `CurrentData`.\r\n     - *L\u01b0u \u00fd:* Tr\u1ea1ng th\u00e1i Output-only c\u1ee7a `PaintToGrid` ch\u01b0a \u0111\u01b0\u1ee3c ch\u1ee9ng minh b\u1eb1ng AST c\u1ee7a `RenderCircleToGrid` $\\to$ [Inferred / Ch\u01b0a x\u00e1c minh].\r\n2. **`PostStage(Context)` & `EndSimulate()` (CPU Bookkeeping vs GPU Dispatch):**\r\n   - Cu\u1ed1i m\u1ed7i stage xu\u1ea5t, `PostStage` g\u1ecdi `ProxyData->EndSimulate()`, th\u1ef1c hi\u1ec7n c\u1eadp nh\u1eadt con tr\u1ecf tr\u00ean CPU:\r\n     ```cpp\r\n     CurrentData = DestinationData;\r\n     DestinationData = nullptr;\r\n     ```\r\n   - \u0110\u00e2y l\u00e0 thao t\u00e1c bookkeeping tr\u00ean RenderThread CPU khi ghi l\u1ec7nh v\u00e0o RDG, **kh\u00f4ng \u0111\u1ed3ng ngh\u0129a GPU \u0111\u00e3 ho\u00e0n t\u1ea5t compute dispatch**. Barrier c\u1ee7a RDG ch\u1ec9 gi\u1ea3i quy\u1ebft resource dependency gi\u1eefa c\u00e1c dispatches; race condition gi\u1eefa c\u00e1c GPU threads trong c\u00f9ng 1 dispatch (intra-dispatch) b\u1eaft bu\u1ed9c ph\u1ea3i gi\u1ea3i quy\u1ebft b\u1eb1ng Double-Buffering (Ping-Pong buffers).\r\n3. **`PostSimulate(Context)`:**\r\n   - N\u1ebfu c\u00f3 y\u00eau c\u1ea7u sao ch\u00e9p ra Render Target (`RenderTargetToCopyTo != nullptr`), h\u00e0m sao ch\u00e9p `CurrentData->CopyToTexture(...)` sang Render Target Texture.\r\n4. **Ph\u00e2n \u0111\u1ecbnh ranh gi\u1edbi:**\r\n   - \u0110\u00e2y l\u00e0 c\u01a1 ch\u1ebf ri\u00eang c\u1ee7a `NiagaraDataInterfaceGrid2DCollection`, kh\u00f4ng th\u1ec3 kh\u00e1i qu\u00e1t th\u00e0nh quy t\u1eafc chung cho m\u1ecdi RW Data Interface.\r\n   - Thu\u1ed9c t\u00ednh `bDisablePartialParticleUpdate` thu\u1ed9c v\u1ec1 qu\u1ea3n l\u00fd dataset h\u1ea1t particle trong `NiagaraGpuComputeDispatch.cpp:940`, ho\u00e0n to\u00e0n kh\u00f4ng li\u00ean quan v\u00e0 kh\u00f4ng ph\u1ea3i b\u1eb1ng ch\u1ee9ng cho c\u01a1 ch\u1ebf buffering c\u1ee7a Grid2D.\r\n\r\n---\r\n\r\n### Tr\u1ee5c 4: Thu\u1eadt To\u00e1n B\u00ean Trong M\u1eabu (`BlurGridValues` & `AdvectGrid`)\r\n*Source \u0111\u1ed1i chi\u1ebfu: Graph AST t\u1eeb `inspect_niagara_script_graph`*\r\n\r\n1. **`BlurGridValues` (Stage 1):** [Observed & Source-Backed]\r\n   - S\u1eed d\u1ee5ng Custom HLSL node v\u1edbi **4-corner diagonal stencil** (m\u1eabu l\u1ea5y m\u1eabu 4 g\u00f3c \u0111\u01b0\u1eddng ch\u00e9o):\r\n     ```hlsl\r\n     float2 Offsets = float2(0.5, -0.5);\r\n     StageIterations += 1;\r\n     CornerTap = dxdy * StageIterations;\r\n     Taps[0] = CornerTap * Offsets.yy; // (-0.5, -0.5)\r\n     Taps[1] = CornerTap * Offsets.xy; // (+0.5, -0.5)\r\n     Taps[2] = CornerTap * Offsets.yx; // (-0.5, +0.5)\r\n     Taps[3] = CornerTap * Offsets.xx; // (+0.5, +0.5)\r\n     // L\u1ea5y m\u1eabu song tuy\u1ebfn (bilinear) tr\u00ean Grid2D t\u1ea1i 4 g\u00f3c:\r\n     Grid2DCollection.SampleGridVector4Value<Attribute=RGBA>(Unit + Taps[0], Outputs[0]);\r\n     ...\r\n     OutputBlurGrid = (Outputs[0] + Outputs[1] + Outputs[2] + Outputs[3]) / 4.0;\r\n     ```\r\n   - V\u1edbi m\u1ed7i v\u00f2ng l\u1eb7p c\u1ee7a `NumIterations = 4`, kho\u1ea3ng c\u00e1ch `CornerTap` m\u1edf r\u1ed9ng ra ngo\u00e0i theo `StageIterations`, t\u1ea1o hi\u1ec7u \u1ee9ng l\u00e0m m\u1edd \u0111a l\u1edbp (multi-pass box filter blur).\r\n2. **`AdvectGrid` (Stage 2):** [Observed & Source-Backed]\r\n   - Th\u1ef1c thi thu\u1eadt to\u00e1n **Semi-Lagrangian Advection b\u1eadc 1**:\r\n     - Quy \u0111\u1ed5i ch\u1ec9 s\u1ed1 lu\u1ed3ng sang t\u1ecda \u0111\u1ed9 UV `Unit` $[0, 1] \\times [0, 1]$.\r\n     - T\u00ednh vector v\u1eadn t\u1ed1c t\u1ea3i v\u1eadn b\u1eb1ng c\u00e1ch h\u00f2a tr\u1ed9n gi\u1eefa tr\u01b0\u1eddng `Curl Noise` (`NiagaraDataInterfaceCurlNoise`) v\u00e0 vector h\u01b0\u1edbng t\u00e2m.\r\n     - Truy ng\u01b0\u1ee3c t\u1ecda \u0111\u1ed9 theo th\u1eddi gian (Euler backtracking): $\\text{BacktrackedUV} = \\text{GridUV} - \\text{AdvectionAmount}$.\r\n     - L\u1ea5y m\u1eabu song tuy\u1ebfn gi\u00e1 tr\u1ecb tr\u01b0\u1eddng \u00f4 l\u01b0\u1edbi t\u1ea1i t\u1ecda \u0111\u1ed9 l\u00f9i qua `SampleGridVector4Value` v\u00e0 ghi l\u1ea1i v\u00e0o `AdvectedGrid`.\r\n3. **\u0110\u1ed9 Ph\u00e2n Gi\u1ea3i Grid2D & RenderTarget:** [Observed]\r\n   - Serialize AST c\u1ee7a `NiagaraDataInterfaceRenderTarget2D` ghi nh\u1eadn thu\u1ed9c t\u00ednh `Size = (X: 512, Y: 512)`.\r\n   - T\u1ea1i `EmitterSpawn`, module `InitializeGridToRenderTargetSize` \u0111\u1ecdc k\u00edch th\u01b0\u1edbc n\u00e0y v\u00e0 truy\u1ec1n v\u00e0o `Grid2DCollection.SetNumCells(512, 512)`. C\u1ea3 hai \u0111\u1ec1u \u0111\u01b0\u1ee3c thi\u1ebft l\u1eadp chu\u1ea9n x\u00e1c \u1edf \u0111\u1ed9 ph\u00e2n gi\u1ea3i $512 \\times 512$.\r\n4. **\u0110\u01b0\u1eddng D\u1eabn Texture T\u1edbi Material:** [Unresolved]\r\n   - Sprite Renderer s\u1eed d\u1ee5ng `/Niagara/DefaultAssets/DefaultTextureSpriteMaterial`. M\u00e3 C++ `NiagaraSpriteRendererProperties.h:365` h\u1ed7 tr\u1ee3 `MaterialParameters` \u0111\u1ec3 t\u1ea1o `MaterialInstanceDynamic` g\u1eafn texture t\u1eeb bi\u1ebfn Niagara. Tuy nhi\u00ean trong raw dump hi\u1ec7n t\u1ea1i, tr\u01b0\u1eddng n\u00e0y ch\u01b0a \u0111\u01b0\u1ee3c serialize chi ti\u1ebft $\\to$ Ghi nh\u1eadn **unresolved** do gi\u1edbi h\u1ea1n extractor.\r\n\r\n---\r\n\r\n### Tr\u1ee5c 5: Ranh Gi\u1edbi CPU/GPU, Bounds & Failure Modes\r\n\r\n1. **L\u1ec7nh c\u1ea5m CPU tuy\u1ec7t \u0111\u1ed1i trong UE 5.8:** [Source-Backed]\r\n   - `NiagaraStackSimulationStageGroup.cpp:144-145`: *\"Simulation stages are not supported on CPU, please change the emitter to GPU\"*.\r\n2. **Bounds c\u1ee7a Emitter Kh\u00f4ng D\u00f9ng H\u1ea1t:** [Observed & Unresolved]\r\n   - Trong raw dump c\u1ee7a m\u1eabu: `system_fixed_bounds_enabled = false` v\u00e0 `calculate_bounds_mode = \"Dynamic\"`.\r\n   - B\u00e1c b\u1ecf k\u1ebft lu\u1eadn ph\u1ecfng \u0111o\u00e1n tr\u01b0\u1edbc \u0111\u00e2y r\u1eb1ng *\"zero-particle emitter b\u1eaft bu\u1ed9c Fixed Bounds\"*.\r\n   - V\u1edbi `SourceMode = Emitter`, Sprite Renderer k\u1ebft xu\u1ea5t 1 quad duy nh\u1ea5t. C\u00e1ch th\u1ee9c dynamic bounds \u0111\u01b0\u1ee3c c\u1eadp nh\u1eadt \u1edf runtime tr\u00ean GPUComputeSim khi kh\u00f4ng c\u00f3 h\u1ea1t v\u1eadt l\u00fd ch\u01b0a th\u1ec3 x\u00e1c minh b\u1eb1ng static analysis $\\to$ Ghi nh\u1eadn **unresolved**.\r\n3. **Gotchas & Ph\u01b0\u01a1ng Ph\u00e1p Debug:**\r\n   - *L\u1ed7i ph\u1ee5 thu\u1ed9c tr\u1eadt t\u1ef1:* \u0110\u1eb7t stage Render tr\u01b0\u1edbc stage Blur/Advect s\u1ebd l\u00e0m Render Target hi\u1ec3n th\u1ecb d\u1eef li\u1ec7u ch\u01b0a qua x\u1eed l\u00fd ho\u1eb7c tr\u1ec5 frame.\r\n   - *B\u00f9ng n\u1ed5 chi ph\u00ed GPU:* M\u1ed7i iteration l\u00e0 m\u1ed9t GPU Compute Dispatch \u0111\u1ed9c l\u1eadp k\u00e8m GPU memory barrier. \u0110\u1eb7t `NumIterations` l\u1edbn tr\u00ean \u00f4 l\u01b0\u1edbi \u0111\u1ed9 ph\u00e2n gi\u1ea3i cao s\u1ebd g\u00e2y ngh\u1ebdn h\u00e0ng \u0111\u1ee3i l\u1ec7nh GPU.\r\n   - *C\u00f4ng c\u1ee5 Debug:* S\u1eed d\u1ee5ng GPU Profiler trong Editor, Unreal Insights, ho\u1eb7c RenderDoc \u0111\u1ec3 ch\u1ee5p capture t\u1eebng dispatch shader. (CVar `fx.Niagara.Debug.ShowSimStages` kh\u00f4ng t\u1ed3n t\u1ea1i trong source UE 5.8).\r\n\r\n---\r\n\r\n## 5. B\u1ed1n Invariant C\u1ea5u H\u00ecnh Ki\u1ec3m Th\u1eed (`STAGE-01` \u0111\u1ebfn `STAGE-04`)\r\n\r\nB\u1ed1n ki\u1ec3m tra invariant c\u1ea5u h\u00ecnh \u0111\u00e3 \u0111\u01b0\u1ee3c t\u00edch h\u1ee3p v\u00e0o `Evidence/Scripts/simple_mcp_test.py` nh\u1eb1m b\u1ea3o v\u1ec7 t\u00ednh to\u00e0n v\u1eb9n c\u1ee7a m\u1eabu \u0111\u1ea1i di\u1ec7n:\r\n> [!NOTE]\r\n> \u0110\u00e2y l\u00e0 c\u00e1c **ki\u1ec3m tra c\u1ea5u h\u00ecnh t\u0129nh (Configuration Checks)** d\u1ef1a tr\u00ean raw dump, kh\u00f4ng ch\u1ee9ng minh thu\u1eadt to\u00e1n, dispatch count th\u1ef1c t\u1ebf, h\u00ecnh \u1ea3nh visual hay hi\u1ec7u n\u0103ng runtime.\r\n\r\n| M\u00e3 Ki\u1ec3m Tra | N\u1ed9i Dung Ki\u1ec3m Tra | K\u1ebft Qu\u1ea3 Baseline | Ki\u1ec3m Th\u1eed \u00c2m T\u00ednh (Fault Injection) |\r\n|---|---|---|---|\r\n| **STAGE-01** | `sim_target == 'GPUComputeSim'` v\u00e0 duy nh\u1ea5t 1 Emitter. | **PASS** | \u0110\u1ed5i sang `CPUSim` $\\to$ **FAIL** (`NEG-STAGE-01`). |\r\n| **STAGE-02** | 4 Simulation Stages enabled, \u0111\u00fang th\u1ee9 t\u1ef1: `PaintToGrid` $\\to$ `BlurGrid` $\\to$ `AdvectGrid` $\\to$ `RenderGridToRenderTarget`. | **PASS** | \u0110\u1ea3o th\u1ee9 t\u1ef1 `BlurGrid` v\u00e0 `RenderGrid` $\\to$ **FAIL** (`NEG-STAGE-02`). |\r\n| **STAGE-03** | C\u1ea3 4 stages d\u00f9ng `IterationSource = DataInterface`, 3 stage \u0111\u1ea7u li\u00ean k\u1ebft `Emitter.Grid2D Collection`, stage cu\u1ed1i li\u00ean k\u1ebft `Emitter.Render Target 2D`. | **PASS** | \u0110\u1ed5i stage 3 tr\u1ecf v\u1ec1 `Grid2D` $\\to$ **FAIL** (`NEG-STAGE-03`). |\r\n| **STAGE-04** | `NumIterations` \u0111\u00fang chu\u1ed7i `[1, 4, 1, 1]`, `ExecuteBehavior` \u0111\u1ec1u l\u00e0 `Always`. | **PASS** | \u0110\u1ed5i `BlurGrid.NumIterations` t\u1eeb 4 v\u1ec1 1 $\\to$ **FAIL** (`NEG-STAGE-04`). |\r\n\r\n---\r\n\r\n## 6. K\u1ebf Ho\u1ea1ch Smoke Tests Runtime \u0110\u1ec1 Xu\u1ea5t (Ch\u01b0a Th\u1ef1c Thi)\r\n\r\n1. **Test 1 (\u0110o L\u01b0\u1eddng Telemetry GPU Dispatches):**\r\n   - D\u00f9ng Unreal Insights (GPU Track) \u0111\u1ec3 quan s\u00e1t s\u1ed1 l\u01b0\u1ee3ng Compute Dispatches th\u1ef1c t\u1ebf ph\u00e1t sinh b\u1edfi Emitter `PaintGrid`.\r\n2. **Test 2 (Ki\u1ec3m Ch\u1ee9ng Multi-Pass Blur):**\r\n   - Thay \u0111\u1ed5i `BlurGrid.NumIterations` gi\u1eefa c\u00e1c gi\u00e1 tr\u1ecb 1, 2, 4 tr\u00ean runtime PIE v\u00e0 ch\u1ee5p \u1ea3nh buffer Render Target \u0111\u1ec3 \u0111o l\u01b0\u1eddng \u0111\u1ed9 ph\u00e2n t\u00e1n gradient nh\u00f2e.\r\n3. **Test 3 (\u0110o \u0110\u1ea1c Dynamic Bounds Runtime):**\r\n   - D\u00f9ng `show Bounds` trong viewport \u0111\u1ec3 ki\u1ec3m tra h\u1ed9p bao th\u1ef1c t\u1ebf c\u1ee7a Emitter khi ch\u1ea1y v\u1edbi `calculate_bounds_mode = \"Dynamic\"` v\u00e0 kh\u00f4ng c\u00f3 particle spawn.\r\n\r\n---\r\n\r\n## 7. Danh M\u1ee5c Graph Dumps B\u1ed5 Sung Trong Evidence/Raw\r\n\r\nTo\u00e0n b\u1ed9 AST \u0111\u1ed3 th\u1ecb c\u1ee7a 4 scripts quy\u1ebft \u0111\u1ecbnh h\u00e0nh vi m\u1eabu \u0111\u00e3 \u0111\u01b0\u1ee3c tr\u00edch xu\u1ea5t v\u00e0 l\u01b0u tr\u1eef nguy\u00ean v\u1eb9n:\r\n\r\n| T\u00ean Script | Object Path Trong Asset | Nodes / Pins | Custom HLSL | Truncated | File L\u01b0u Tr\u1eef |\r\n|---|---|---|---|---|---|\r\n| **`BlurGridValues`** | `.../RenderTargetTexturePainter:BlurGridValues` | 16 nodes / 53 pins | 1 node (4-corner tap) | `False` | [`BlurGridValues_GraphInspection.json`](file:///d:/01_Work_Projects/ExampleProject/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/Raw/BlurGridValues_GraphInspection.json) (40.8 KB) |\r\n| **`AdvectGrid`** | `.../RenderTargetTexturePainter:AdvectGrid` | 45 nodes / 153 pins | 0 | `False` | [`AdvectGrid_GraphInspection.json`](file:///d:/01_Work_Projects/ExampleProject/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/Raw/AdvectGrid_GraphInspection.json) (110.1 KB) |\r\n| **`InitializeGridToRenderTargetSize`** | `.../RenderTargetTexturePainter:InitializeGridToRenderTargetSize` | 6 nodes / 21 pins | 0 | `False` | [`InitializeGridToRenderTargetSize_GraphInspection.json`](file:///d:/01_Work_Projects/ExampleProject/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/Raw/InitializeGridToRenderTargetSize_GraphInspection.json) (15.9 KB) |\r\n| **`RenderGrid`** | `.../RenderTargetTexturePainter:RenderGrid` | 11 nodes / 29 pins | 0 | `False` | [`RenderGrid_GraphInspection.json`](file:///d:/01_Work_Projects/ExampleProject/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/Raw/RenderGrid_GraphInspection.json) (24.1 KB) |\r\n\r\n---\r\n\r\n## 8. Tr\u1ea1ng Th\u00e1i Qu\u1ea3n L\u00fd, Gaps & \u0110\u1ec1 Xu\u1ea5t Ti\u1ebfp Theo\r\n\r\n- **Tr\u1ea1ng th\u00e1i x\u00e1c minh:** Gi\u1eef nguy\u00ean `runtime_verified = 0`, `visually_reviewed = 0`. To\u00e0n b\u1ed9 asset tr\u00ean \u0111\u0129a \u0111\u01b0\u1ee3c gi\u1eef nguy\u00ean Read-Only 100%.\r\n- **Gaps \u0111\u00e3 l\u00e0m r\u00f5:**\r\n  - Ngu\u1ed3n dynamic bounds th\u1ef1c t\u1ebf tr\u00ean GPUComputeSim khi kh\u00f4ng c\u00f3 particle: Unresolved.\r\n  - Chi ti\u1ebft binding c\u1ee7a MID material parameter tr\u00ean Sprite Renderer: Unresolved do gi\u1edbi h\u1ea1n extractor.\r\n- **\u0110\u1ec1 xu\u1ea5t ch\u1ee7 \u0111\u1ec1 ti\u1ebfp theo:**\r\n  - **Grid2D Collection + RenderTarget Read/Write Lifecycle:** Ti\u1ebfp t\u1ee5c \u0111\u00e0o s\u00e2u v\u00f2ng \u0111\u1eddi \u0111\u1ecdc/ghi d\u1eef li\u1ec7u gi\u1eefa CPU GameThread, RenderThread RDG v\u00e0 GPU Shaders tr\u00ean ch\u00ednh m\u1eabu `RenderTargetTexturePainter` \u0111\u1ec3 t\u00e1i s\u1eed d\u1ee5ng to\u00e0n b\u1ed9 b\u1eb1ng ch\u1ee9ng v\u00e0 raw dump \u0111\u00e3 tr\u00edch xu\u1ea5t.\r\n  - **Ch\u01b0a m\u1edf r\u1ed9ng sang 18-stage Navier-Stokes 3D Gas Simulation** c\u1ee7a `NS_SmokePuffLight`.\r\n"
+    },
+    {
+      "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md",
+      "path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md",
+      "title": "EvidenceSummary",
+      "scope": "plugin",
+      "content": "> Distribution note: project identifiers in this record are anonymized examples. Original records are retained outside the distributable plugin. Historical verification is not certification for this engine port.\r\n\r\n# B\u00e1o C\u00e1o T\u1ed5ng H\u1ee3p B\u1eb1ng Ch\u1ee9ng \u0110\u1ed1i Chi\u1ebfu K\u1ef9 Thu\u1eadt (Evidence Summary)\r\n\r\n> **Phi\u00ean b\u1ea3n engine \u0111\u1ed1i chi\u1ebfu:** Unreal Engine `5.8.3-58210709+++UE5+Release-5.8`  \r\n"
+    }
+  ],
+  "source_results": [
+    {
+      "request_index": 0,
+      "status": "returned",
+      "counted_as_read": true,
+      "returned_characters": 23628,
+      "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/04_SimulationStagesDeepDive.md",
+      "original_characters": 23628,
+      "reason": "complete"
+    },
+    {
+      "request_index": 1,
+      "status": "truncated",
+      "counted_as_read": true,
+      "returned_characters": 372,
+      "source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md",
+      "original_characters": 106309,
+      "reason": "character_budget"
+    }
+  ],
+  "max_characters": 24000,
+  "read_contract": "Only a nonempty excerpt returned by this call is counted as read; truncated means excerpt coverage, not full-document coverage."
+}
+{
+  "analysis_id": "analysis-EBB6D6CF48A6C6BE45778FBD2D145744",
+  "status": "draft",
+  "domain": "niagara",
+  "request_summary": "Create a research-only UE5.9 copy for a unified granular continuum prototype driven by bounded 3D curl advection, with a live User.ColorTexture contract and real tip alpha fade.",
+  "observations": [
+    "FastTrack anti-review proves the current ribbon is a static single-valued molehill with nearly frozen motion and negligible multi-layer overhang.",
+    "The target requires one continuous 3D granular medium with hero and meso folds, camera-ward tapered tips, and a 25\u201335% calm bed.",
+    "The current research system already has one GPU emitter and one sprite renderer that can be preserved while the new copy is evaluated.",
+    "The current copy has User.ColorTexture and lifetime-related parameters present in the asset inventory, but the anti-review found the compiled color and alpha paths were trimmed and must be verified in the new prototype."
+  ],
+  "knowledge_refs": [
+    "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/04_SimulationStagesDeepDive.md",
+    "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md"
+  ],
+  "visual_structure": {
+    "silhouette": "A dense connected granular continuum with one or two hero S-folds, smaller meso curls, and sharp camera-ward tapered tips.",
+    "topology": "One unified GPU particle continuum with one sprite renderer and true 3D depth layering.",
+    "spatial_organization": "25\u201335% calm bed with 65\u201375% active curl field, multi-scale and asymmetric in a 3:4 composition.",
+    "motion_model": "Lagrangian particle advection through a bounded divergence-free curl-inspired 3D velocity field with dt-invariant damping and soft speed limiting.",
+    "value_structure": "Neutral-grey grain must show deep crevice separation and readable under-fold density before color is enabled.",
+    "color_structure": "Spawn-locked sampling from User.ColorTexture with no time-driven pigment drift, plus a 2.5\u20133.5 s end-of-life alpha fade.",
+    "layer_decomposition": [
+      "unified calm bed",
+      "hero curl fold",
+      "secondary meso curls",
+      "camera-ward tapered tips",
+      "spawn-locked mineral pigment",
+      "tip alpha dissolve"
+    ],
+    "representation_constraints": [
+      "No static z=f(x,y) ribbon as the final mechanism",
+      "No hard flat floor or crest clamp",
+      "No sprite-size inflation to fake density",
+      "No extra renderer or resource swap",
+      "No ground-contact texture on airborne portions"
+    ],
+    "performance_constraints": [
+      "GPUComputeSim",
+      "one sprite renderer",
+      "profile on target RTX 3090 class hardware",
+      "keep stock Niagara/NiagaraFluids runtime dependencies",
+      "validate standalone frame time after structural plausibility"
+    ]
+  },
+  "rejection_criteria": [
+    "Any flat-bottom or square-tile clipping",
+    "multi_layer_overhang_ratio below 0.12 after the structural prototype",
+    "motion remains effectively frozen with nearly all particles below 5 cm/s",
+    "User.ColorTexture black and white inputs render identically in a lit studio",
+    "PhaseLife or alpha is trimmed or absent from compiled metadata",
+    "particle sprite size exceeds 1.15x User.GrainSize",
+    "compile-pending cold-load state after save"
+  ],
+  "hypotheses": [
+    {
+      "id": "particle_curl_update",
+      "representation": "Keep one GPU emitter and replace ParticleUpdate with a bounded analytic curl-inspired 3D velocity field, preserving the existing spawn distribution and renderer.",
+      "rationale": "Smallest verifiable structural change that can produce real depth advection and overhang while retaining the existing research asset contract.",
+      "implementation_steps": [
+        "Create a copy-only destination System and copy the existing emitter instance.",
+        "Add or replace only the research ParticleUpdate behavior in the destination.",
+        "Compile and inspect neutral-grey side/front views before color or cleanup changes.",
+        "Verify HLSL liveness for SpawnUV, User.ColorTexture, PhaseLife, and alpha."
+      ],
+      "expected_strengths": [
+        "One writer and easy rollback",
+        "No renderer/material/texture swap",
+        "Directly tests whether 3D advection resolves the root cause"
+      ],
+      "failure_risks": [
+        "Analytic field may still look too regular",
+        "GPU script graph limits may require a simulation stage for richer flow"
+      ]
+    },
+    {
+      "id": "grid_simulation_stage",
+      "representation": "Use the UE5.9 GPU Simulation Stage path with a small 3D grid velocity field and particle advection stage, still in one research System.",
+      "rationale": "Simulation Stages provide a native route for grid velocity evolution and can support multi-scale curls when the analytic prototype is insufficient.",
+      "implementation_steps": [
+        "Keep this as a follow-up branch after the smallest particle update is inspected.",
+        "Add a bounded grid stage only if the analytic field fails the overhang gate.",
+        "Re-run compile, SimCache, and performance gates from the same neutral-grey baseline."
+      ],
+      "expected_strengths": [
+        "More natural multi-scale continuity",
+        "Potentially stronger overhang and fold interaction"
+      ],
+      "failure_risks": [
+        "Higher complexity and dispatch cost",
+        "Requires more careful bounds and stage validation"
+      ]
+    }
+  ],
+  "constraints": [
+    "UE 5.9.0-61469031 only",
+    "branch ue59-handoff",
+    "one writer",
+    "new research copy only",
+    "preserve FastTrack and Scratch as rollback references",
+    "no material texture flipbook mesh renderer or atlas swaps",
+    "do not touch production, V18, or start V19",
+    "do not claim visual pass from full-frame shots alone"
+  ],
+  "target_asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01",
+  "organization_audit": {
+    "mode": "warn",
+    "status": "warn",
+    "blocking": false,
+    "read_only": true,
+    "issues": [
+      {
+        "status": "warn",
+        "code": "PROFILE_MISSING_OR_INVALID",
+        "message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+        "path": ""
+      },
+      {
+        "status": "warn",
+        "code": "PLAN_MISSING",
+        "message": "Add organization_plan to the existing visual analysis.",
+        "path": ""
+      }
+    ],
+    "profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+  }
+}
+ANALYSIS_ID analysis-EBB6D6CF48A6C6BE45778FBD2D145744
+{
+  "analysis_id": "analysis-EBB6D6CF48A6C6BE45778FBD2D145744",
+  "status": "approved",
+  "domain": "niagara",
+  "request_summary": "Create a research-only UE5.9 copy for a unified granular continuum prototype driven by bounded 3D curl advection, with a live User.ColorTexture contract and real tip alpha fade.",
+  "observations": [
+    "FastTrack anti-review proves the current ribbon is a static single-valued molehill with nearly frozen motion and negligible multi-layer overhang.",
+    "The target requires one continuous 3D granular medium with hero and meso folds, camera-ward tapered tips, and a 25\u201335% calm bed.",
+    "The current research system already has one GPU emitter and one sprite renderer that can be preserved while the new copy is evaluated.",
+    "The current copy has User.ColorTexture and lifetime-related parameters present in the asset inventory, but the anti-review found the compiled color and alpha paths were trimmed and must be verified in the new prototype."
+  ],
+  "knowledge_refs": [
+    "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/04_SimulationStagesDeepDive.md",
+    "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md"
+  ],
+  "visual_structure": {
+    "silhouette": "A dense connected granular continuum with one or two hero S-folds, smaller meso curls, and sharp camera-ward tapered tips.",
+    "topology": "One unified GPU particle continuum with one sprite renderer and true 3D depth layering.",
+    "spatial_organization": "25\u201335% calm bed with 65\u201375% active curl field, multi-scale and asymmetric in a 3:4 composition.",
+    "motion_model": "Lagrangian particle advection through a bounded divergence-free curl-inspired 3D velocity field with dt-invariant damping and soft speed limiting.",
+    "value_structure": "Neutral-grey grain must show deep crevice separation and readable under-fold density before color is enabled.",
+    "color_structure": "Spawn-locked sampling from User.ColorTexture with no time-driven pigment drift, plus a 2.5\u20133.5 s end-of-life alpha fade.",
+    "layer_decomposition": [
+      "unified calm bed",
+      "hero curl fold",
+      "secondary meso curls",
+      "camera-ward tapered tips",
+      "spawn-locked mineral pigment",
+      "tip alpha dissolve"
+    ],
+    "representation_constraints": [
+      "No static z=f(x,y) ribbon as the final mechanism",
+      "No hard flat floor or crest clamp",
+      "No sprite-size inflation to fake density",
+      "No extra renderer or resource swap",
+      "No ground-contact texture on airborne portions"
+    ],
+    "performance_constraints": [
+      "GPUComputeSim",
+      "one sprite renderer",
+      "profile on target RTX 3090 class hardware",
+      "keep stock Niagara/NiagaraFluids runtime dependencies",
+      "validate standalone frame time after structural plausibility"
+    ]
+  },
+  "rejection_criteria": [
+    "Any flat-bottom or square-tile clipping",
+    "multi_layer_overhang_ratio below 0.12 after the structural prototype",
+    "motion remains effectively frozen with nearly all particles below 5 cm/s",
+    "User.ColorTexture black and white inputs render identically in a lit studio",
+    "PhaseLife or alpha is trimmed or absent from compiled metadata",
+    "particle sprite size exceeds 1.15x User.GrainSize",
+    "compile-pending cold-load state after save"
+  ],
+  "hypotheses": [
+    {
+      "id": "particle_curl_update",
+      "representation": "Keep one GPU emitter and replace ParticleUpdate with a bounded analytic curl-inspired 3D velocity field, preserving the existing spawn distribution and renderer.",
+      "rationale": "Smallest verifiable structural change that can produce real depth advection and overhang while retaining the existing research asset contract.",
+      "implementation_steps": [
+        "Create a copy-only destination System and copy the existing emitter instance.",
+        "Add or replace only the research ParticleUpdate behavior in the destination.",
+        "Compile and inspect neutral-grey side/front views before color or cleanup changes.",
+        "Verify HLSL liveness for SpawnUV, User.ColorTexture, PhaseLife, and alpha."
+      ],
+      "expected_strengths": [
+        "One writer and easy rollback",
+        "No renderer/material/texture swap",
+        "Directly tests whether 3D advection resolves the root cause"
+      ],
+      "failure_risks": [
+        "Analytic field may still look too regular",
+        "GPU script graph limits may require a simulation stage for richer flow"
+      ]
+    },
+    {
+      "id": "grid_simulation_stage",
+      "representation": "Use the UE5.9 GPU Simulation Stage path with a small 3D grid velocity field and particle advection stage, still in one research System.",
+      "rationale": "Simulation Stages provide a native route for grid velocity evolution and can support multi-scale curls when the analytic prototype is insufficient.",
+      "implementation_steps": [
+        "Keep this as a follow-up branch after the smallest particle update is inspected.",
+        "Add a bounded grid stage only if the analytic field fails the overhang gate.",
+        "Re-run compile, SimCache, and performance gates from the same neutral-grey baseline."
+      ],
+      "expected_strengths": [
+        "More natural multi-scale continuity",
+        "Potentially stronger overhang and fold interaction"
+      ],
+      "failure_risks": [
+        "Higher complexity and dispatch cost",
+        "Requires more careful bounds and stage validation"
+      ]
+    }
+  ],
+  "constraints": [
+    "UE 5.9.0-61469031 only",
+    "branch ue59-handoff",
+    "one writer",
+    "new research copy only",
+    "preserve FastTrack and Scratch as rollback references",
+    "no material texture flipbook mesh renderer or atlas swaps",
+    "do not touch production, V18, or start V19",
+    "do not claim visual pass from full-frame shots alone"
+  ],
+  "target_asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_01",
+  "organization_audit": {
+    "mode": "warn",
+    "status": "warn",
+    "blocking": false,
+    "read_only": true,
+    "issues": [
+      {
+        "status": "warn",
+        "code": "PROFILE_MISSING_OR_INVALID",
+        "message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+        "path": ""
+      },
+      {
+        "status": "warn",
+        "code": "PLAN_MISSING",
+        "message": "Add organization_plan to the existing visual analysis.",
+        "path": ""
+      }
+    ],
+    "profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+  },
+  "approved_hypothesis_id": "particle_curl_update"
+}

@@ -1,0 +1,297 @@
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": true,\r\n\t\"simcache_probe_pass\": true,\r\n\t\"elapsed_seconds\": 0.71042070165276527,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06\",\r\n\t\"total_alive_particles\": 216597,\r\n\t\"emitters\": [\r\n\t\t{\r\n\t\t\t\"emitter_name\": \"Serenity_CurlVeils\",\r\n\t\t\t\"alive_count\": 216597,\r\n\t\t\t\"speed_p10_cms\": 0.30211794832158972,\r\n\t\t\t\"speed_p50_cms\": 0.63887372845069501,\r\n\t\t\t\"speed_p90_cms\": 0.90514359235152897,\r\n\t\t\t\"speed_p99_cms\": 1.0104301731566985,\r\n\t\t\t\"z_p10\": -13.666328811645508,\r\n\t\t\t\"z_p50\": -10.92917537689209,\r\n\t\t\t\"z_p90\": -5.8600957870483397,\r\n\t\t\t\"reverse_flow_fraction\": 0,\r\n\t\t\t\"below_min_z_fraction\": 0\r\n\t\t}\r\n\t],\r\n\t\"occupancy_audit\":\r\n\t{\r\n\t\t\"plane\": \"XY\",\r\n\t\t\"total_bins\": 1024,\r\n\t\t\"occupied_bins\": 1024,\r\n\t\t\"empty_bins\": 0,\r\n\t\t\"occupied_fraction\": 1,\r\n\t\t\"empty_fraction\": 0,\r\n\t\t\"interior_cavitation_hole_bins\": 0,\r\n\t\t\"cavitation_tearing_detected\": false\r\n\t},\r\n\t\"multi_emitter_seam_cie_de2000\": [],\r\n\t\"seam_color_contract\":\r\n\t{\r\n\t\t\"seam_medium_mode\": \"continuous_single_medium\",\r\n\t\t\"active_threshold_cie_de2000\": 4.5,\r\n\t\t\"continuous_single_medium_threshold\": 4.5,\r\n\t\t\"secondary_splash_foam_threshold\": 10,\r\n\t\t\"worst_p90_cie_de2000\": 0,\r\n\t\t\"continuous_single_medium_pass\": true,\r\n\t\t\"secondary_splash_foam_pass\": true,\r\n\t\t\"active_mode_pass\": true,\r\n\t\t\"analytical_spawn_uv_lag_formula\": \"ev_uv - (ev_vg * tau_lag) / L_domain\"\r\n\t},\r\n\t\"worst_seam_p90_cie_de2000\": 0,\r\n\t\"directional_half_space_roi\":\r\n\t{\r\n\t\t\"axis_source\": \"simcache_mean_horizontal_velocity\",\r\n\t\t\"axis\":\r\n\t\t{\r\n\t\t\t\"x\": 0.22107027755318626,\r\n\t\t\t\"y\": 0.97525787993871504,\r\n\t\t\t\"z\": 0\r\n\t\t},\r\n\t\t\"origin\":\r\n\t\t{\r\n\t\t\t\"x\": 0.075211623096358843,\r\n\t\t\t\"y\": 0.25168925860858771,\r\n\t\t\t\"z\": -10.174408076429408\r\n\t\t},\r\n\t\t\"front_positive_half_space\":\r\n\t\t{\r\n\t\t\t\"particle_count\": 108201,\r\n\t\t\t\"speed_p10_cms\": 0.3375780093462305,\r\n\t\t\t\"speed_p50_cms\": 0.66726548000379948,\r\n\t\t\t\"speed_p90_cms\": 0.92462014921838653,\r\n\t\t\t\"axial_velocity_p50_cms\": 0.53171416144933192,\r\n\t\t\t\"z_p10\": -13.381234169006348,\r\n\t\t\t\"z_p50\": -9.6135635375976562,\r\n\t\t\t\"z_p90\": -5.8329343795776367\r\n\t\t},\r\n\t\t\"rear_negative_half_space\":\r\n\t\t{\r\n\t\t\t\"particle_count\": 108396,\r\n\t\t\t\"speed_p10_cms\": 0.27032890349625083,\r\n\t\t\t\"speed_p50_cms\": 0.608145087186164,\r\n\t\t\t\"speed_p90_cms\": 0.88131353445448801,\r\n\t\t\t\"axial_velocity_p50_cms\": 0.47382115938578095,\r\n\t\t\t\"z_p10\": -13.851387023925781,\r\n\t\t\t\"z_p50\": -11.821154117584229,\r\n\t\t\t\"z_p90\": -5.9359474182128906\r\n\t\t},\r\n\t\t\"front_to_rear_speed_p50_ratio\": 1.097214289917527,\r\n\t\t\"trough_z_p10_delta_cm\": 0.47015285491943359\r\n\t},\r\n\t\"camera_hierarchy_and_overhang_audit\":\r\n\t{\r\n\t\t\"dz_hollow_cm\": 12,\r\n\t\t\"occupied_xy_columns\": 576,\r\n\t\t\"hollow_two_layer_columns\": 2,\r\n\t\t\"multi_layer_overhang_ratio\": 0.003472222222222222,\r\n\t\t\"thick_z_span_ratio\": 0.052083333333333336,\r\n\t\t\"max_observed_hollow_gap_cm\": 15.154255390167236,\r\n\t\t\"top_down_projection\":\r\n\t\t{\r\n\t\t\t\"occupied_cells\": 784,\r\n\t\t\t\"silhouette_components\": 1,\r\n\t\t\t\"ridge_core_components\": 27,\r\n\t\t\t\"ray_multi_layer_overlap_ratio\": 0.0051020408163265302\r\n\t\t},\r\n\t\t\"primary_camera_projection\":\r\n\t\t{\r\n\t\t\t\"camera_forward_source\": \"default_oblique_40deg\",\r\n\t\t\t\"camera_forward\":\r\n\t\t\t{\r\n\t\t\t\t\"x\": 0.71877911238282877,\r\n\t\t\t\t\"y\": 0.24957608068848222,\r\n\t\t\t\t\"z\": -0.64889780979005385\r\n\t\t\t},\r\n\t\t\t\"occupied_cells\": 535,\r\n\t\t\t\"silhouette_components\": 1,\r\n\t\t\t\"ridge_core_components\": 15,\r\n\t\t\t\"ray_multi_layer_overlap_ratio\": 0.029906542056074768\r\n\t\t},\r\n\t\t\"single_valued_heightfield_collapse_warning\": false\r\n\t},\r\n\t\"temporal_autocorrelation\": [],\r\n\t\"mechanical_periodicity_detected\": false,\r\n\t\"aperture_trap_audit\":\r\n\t{\r\n\t\t\"optical_flow_measured\": false,\r\n\t\t\"simcache_physical_speed_p50_cms\": 0.63887372845069501,\r\n\t\t\"simcache_physical_speed_p90_cms\": 0.90514359235152897,\r\n\t\t\"projected_physical_speed_p50_px_per_sec\": 0,\r\n\t\t\"screen_optical_flow_p50_px_per_sec\": 0,\r\n\t\t\"optical_to_physical_ratio\": 1,\r\n\t\t\"median_sprite_diameter_cm\": 1.2400000095367432,\r\n\t\t\"estimated_particle_spacing_cm\": 0.59738143936717658,\r\n\t\t\"sprite_overlap_ratio\": 2.0757257052551061,\r\n\t\t\"aperture_trap_warning\": false\r\n\t},\r\n\t\"package_dirty_preserved\": true\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": true,
+
+			"simcache_probe_pass": true,
+
+			"elapsed_seconds": 0.71042070165276527,
+
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06",
+
+			"total_alive_particles": 216597,
+
+			"emitters": [
+
+				{
+
+					"emitter_name": "Serenity_CurlVeils",
+
+					"alive_count": 216597,
+
+					"speed_p10_cms": 0.30211794832158972,
+
+					"speed_p50_cms": 0.63887372845069501,
+
+					"speed_p90_cms": 0.90514359235152897,
+
+					"speed_p99_cms": 1.0104301731566985,
+
+					"z_p10": -13.666328811645508,
+
+					"z_p50": -10.92917537689209,
+
+					"z_p90": -5.8600957870483397,
+
+					"reverse_flow_fraction": 0,
+
+					"below_min_z_fraction": 0
+
+				}
+
+			],
+
+			"occupancy_audit":
+
+			{
+
+				"plane": "XY",
+
+				"total_bins": 1024,
+
+				"occupied_bins": 1024,
+
+				"empty_bins": 0,
+
+				"occupied_fraction": 1,
+
+				"empty_fraction": 0,
+
+				"interior_cavitation_hole_bins": 0,
+
+				"cavitation_tearing_detected": false
+
+			},
+
+			"multi_emitter_seam_cie_de2000": [],
+
+			"seam_color_contract":
+
+			{
+
+				"seam_medium_mode": "continuous_single_medium",
+
+				"active_threshold_cie_de2000": 4.5,
+
+				"continuous_single_medium_threshold": 4.5,
+
+				"secondary_splash_foam_threshold": 10,
+
+				"worst_p90_cie_de2000": 0,
+
+				"continuous_single_medium_pass": true,
+
+				"secondary_splash_foam_pass": true,
+
+				"active_mode_pass": true,
+
+				"analytical_spawn_uv_lag_formula": "ev_uv - (ev_vg * tau_lag) / L_domain"
+
+			},
+
+			"worst_seam_p90_cie_de2000": 0,
+
+			"directional_half_space_roi":
+
+			{
+
+				"axis_source": "simcache_mean_horizontal_velocity",
+
+				"axis":
+
+				{
+
+					"x": 0.22107027755318626,
+
+					"y": 0.97525787993871504,
+
+					"z": 0
+
+				},
+
+				"origin":
+
+				{
+
+					"x": 0.075211623096358843,
+
+					"y": 0.25168925860858771,
+
+					"z": -10.174408076429408
+
+				},
+
+				"front_positive_half_space":
+
+				{
+
+					"particle_count": 108201,
+
+					"speed_p10_cms": 0.3375780093462305,
+
+					"speed_p50_cms": 0.66726548000379948,
+
+					"speed_p90_cms": 0.92462014921838653,
+
+					"axial_velocity_p50_cms": 0.53171416144933192,
+
+					"z_p10": -13.381234169006348,
+
+					"z_p50": -9.6135635375976562,
+
+					"z_p90": -5.8329343795776367
+
+				},
+
+				"rear_negative_half_space":
+
+				{
+
+					"particle_count": 108396,
+
+					"speed_p10_cms": 0.27032890349625083,
+
+					"speed_p50_cms": 0.608145087186164,
+
+					"speed_p90_cms": 0.88131353445448801,
+
+					"axial_velocity_p50_cms": 0.47382115938578095,
+
+					"z_p10": -13.851387023925781,
+
+					"z_p50": -11.821154117584229,
+
+					"z_p90": -5.9359474182128906
+
+				},
+
+				"front_to_rear_speed_p50_ratio": 1.097214289917527,
+
+				"trough_z_p10_delta_cm": 0.47015285491943359
+
+			},
+
+			"camera_hierarchy_and_overhang_audit":
+
+			{
+
+				"dz_hollow_cm": 12,
+
+				"occupied_xy_columns": 576,
+
+				"hollow_two_layer_columns": 2,
+
+				"multi_layer_overhang_ratio": 0.003472222222222222,
+
+				"thick_z_span_ratio": 0.052083333333333336,
+
+				"max_observed_hollow_gap_cm": 15.154255390167236,
+
+				"top_down_projection":
+
+				{
+
+					"occupied_cells": 784,
+
+					"silhouette_components": 1,
+
+					"ridge_core_components": 27,
+
+					"ray_multi_layer_overlap_ratio": 0.0051020408163265302
+
+				},
+
+				"primary_camera_projection":
+
+				{
+
+					"camera_forward_source": "default_oblique_40deg",
+
+					"camera_forward":
+
+					{
+
+						"x": 0.71877911238282877,
+
+						"y": 0.24957608068848222,
+
+						"z": -0.64889780979005385
+
+					},
+
+					"occupied_cells": 535,
+
+					"silhouette_components": 1,
+
+					"ridge_core_components": 15,
+
+					"ray_multi_layer_overlap_ratio": 0.029906542056074768
+
+				},
+
+				"single_valued_heightfield_collapse_warning": false
+
+			},
+
+			"temporal_autocorrelation": [],
+
+			"mechanical_periodicity_detected": false,
+
+			"aperture_trap_audit":
+
+			{
+
+				"optical_flow_measured": false,
+
+				"simcache_physical_speed_p50_cms": 0.63887372845069501,
+
+				"simcache_physical_speed_p90_cms": 0.90514359235152897,
+
+				"projected_physical_speed_p50_px_per_sec": 0,
+
+				"screen_optical_flow_p50_px_per_sec": 0,
+
+				"optical_to_physical_ratio": 1,
+
+				"median_sprite_diameter_cm": 1.2400000095367432,
+
+				"estimated_particle_spacing_cm": 0.59738143936717658,
+
+				"sprite_overlap_ratio": 2.0757257052551061,
+
+				"aperture_trap_warning": false
+
+			},
+
+			"package_dirty_preserved": true
+
+		},
+
+		"isError": false
+
+	}
+
+}

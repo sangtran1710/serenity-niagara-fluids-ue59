@@ -1,0 +1,6 @@
+import requests,json
+u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-03-26','capabilities':{},'clientInfo':{'name':'replace-lag2','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized'})
+def c(t,a):return s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':t,'arguments':a}}}).json()
+A='/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07';aid='analysis-EBB6D6CF48A6C6BE45778FBD2D145744'
+print(json.dumps(c('remove_niagara_emitter',{'asset_path':A,'emitter_name':'Serenity_Lagrangian_Advected','expected_emitter_handle_id':'436163FF4E8EC6D3085A8992EEE531AB','analysis_id':aid,'save_asset':False}))[:800])
+print(json.dumps(c('copy_niagara_emitter_instance_between_systems',{'source_asset_path':'/Game/VFX/SonatFlow/Research/NS_Grid3D_StockReference','source_emitter_name':'Advect_Particles_With_Grid','expected_source_emitter_handle_id':'B48BE1074989522E3798D78BD1945D72','destination_asset_path':A,'emitter_name':'Serenity_Lagrangian_Advected','analysis_id':aid,'save_asset':False}))[:1200])

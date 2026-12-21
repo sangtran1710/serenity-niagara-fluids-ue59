@@ -1,0 +1,1087 @@
+compile_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06",
+  "compile_requested": true,
+  "outstanding_compilation": false,
+  "compile_healthy": true,
+  "validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+  "stack_validation_performed": false,
+  "next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+  "scripts": [
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SystemSpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SystemUpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.SpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.UpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.GPUComputeScript",
+      "status": "NCS_UpToDate"
+    }
+  ]
+}
+inspect_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06",
+  "asset_name": "NS_CurlContinuum_Research_06",
+  "system_fixed_bounds_enabled": true,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-320.000 Y=-320.000 Z=-80.000), Max=(X=320.000 Y=320.000 Z=320.000)",
+  "compile_outstanding": false,
+  "emitter_handle_count": 1,
+  "returned_emitter_count": 1,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [
+    {
+      "name": "Serenity_CurlVeils",
+      "handle_id": "6FFE295F4B28DA9587F3CFA8A3AEA4D8",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Serenity_CurlVeils",
+      "instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0",
+      "local_space": false,
+      "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6",
+      "requires_persistent_ids": true,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Fixed",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.EmitterSpawnScript",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.EmitterUpdateScript",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.SpawnScript",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.UpdateScript",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite"
+          ],
+          "material_path": "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "cached_update_event_generators": [],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 3,
+          "returned_module_count": 3,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnRate",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
+            },
+            {
+              "function_name": "SpawnBurst_Instantaneous",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnBurst_Instantaneous.SpawnBurst_Instantaneous"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilSpawn",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SP_P23_CurlVeilSpawn"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 6,
+          "returned_module_count": 6,
+          "modules": [
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilUpdate",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SP_P23_CurlVeilUpdate"
+            },
+            {
+              "function_name": "SampleTexture",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Textures/SampleTexture.SampleTexture"
+            },
+            {
+              "function_name": "CurlNoiseForce",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Forces/V2/CurlNoiseForce.CurlNoiseForce"
+            },
+            {
+              "function_name": "SolveForcesAndVelocity",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilApplyColor",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SP_P23_CurlVeilApplyColor"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "system_stages": [
+    {
+      "stage": "SystemSpawn",
+      "usage": "SystemSpawnScript",
+      "module_count": 1,
+      "returned_module_count": 1,
+      "modules": [
+        {
+          "function_name": "SetVariables_AE3818DB49496552E83D74B03E840C2D",
+          "enabled": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SystemSpawnScript.SystemScriptSource.SystemScriptGraph.NiagaraNodeAssignment_2.SetVariables_AE3818DB49496552E83D74B03E840C2D"
+        }
+      ]
+    },
+    {
+      "stage": "SystemUpdate",
+      "usage": "SystemUpdateScript",
+      "module_count": 3,
+      "returned_module_count": 3,
+      "modules": [
+        {
+          "function_name": "SystemState",
+          "enabled": true,
+          "script_path": "/Niagara/Modules/System/SystemState.SystemState"
+        },
+        {
+          "function_name": "SetVariables_BE01C2DF4119A8DE6483C38CCD445C8B",
+          "enabled": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SystemSpawnScript.SystemScriptSource.SystemScriptGraph.NiagaraNodeAssignment_1.SetVariables_BE01C2DF4119A8DE6483C38CCD445C8B"
+        },
+        {
+          "function_name": "Grid3D_CreateUnitToWorldTransform",
+          "enabled": true,
+          "script_path": "/NiagaraFluids/Modules/Grid3D/Grid3D_CreateUnitToWorldTransform.Grid3D_CreateUnitToWorldTransform"
+        }
+      ]
+    }
+  ],
+  "returned_module_total": 15,
+  "max_modules": 200,
+  "hard_max_modules": 500,
+  "modules_truncated": false,
+  "exposed_parameter_count": 37,
+  "exposed_parameters": [
+    {
+      "name": "User.BoxHalfExtentX",
+      "type": "NiagaraFloat",
+      "default_value": 120,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.BoxHalfExtentY",
+      "type": "NiagaraFloat",
+      "default_value": 160,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Collide_Meshes",
+      "type": "NiagaraDataInterfaceRigidMeshCollisionQuery",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:NiagaraDataInterfaceRigidMeshCollisionQuery_1",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Collision Velocity Mult",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.ColorBrightnessNorm",
+      "type": "NiagaraFloat",
+      "default_value": 0.10000000149011612,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.ColorMode",
+      "type": "NiagaraFloat",
+      "default_value": 0,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.ColorTexture",
+      "type": "NiagaraDataInterfaceTexture",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:NiagaraDataInterfaceTexture_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.CurtainThinness",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.EffectiveGravityZ",
+      "type": "NiagaraFloat",
+      "default_value": -230,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.EnableBrightnessNorm",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.FadeOutDurationScale",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.FloorZ",
+      "type": "NiagaraFloat",
+      "default_value": -0.11999999731779099,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.GeometryCollectionCollisions",
+      "type": "NiagaraDataInterfaceGeometryCollection",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:NiagaraDataInterfaceGeometryCollection_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.GrainSize",
+      "type": "NiagaraFloat",
+      "default_value": 1.2400000095367432,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.GroundDepthWave",
+      "type": "NiagaraFloat",
+      "default_value": 1.149999976158142,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.HeroFormationScale",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.LandscapeCollisions",
+      "type": "NiagaraDataInterfaceLandscape",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:NiagaraDataInterfaceLandscape_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.LifecycleMaxSeconds",
+      "type": "NiagaraFloat",
+      "default_value": 11,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.LifecycleMinSeconds",
+      "type": "NiagaraFloat",
+      "default_value": 9,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.MesoCurlStrength",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.MineralGrainContrast",
+      "type": "NiagaraFloat",
+      "default_value": 0.36000001430511475,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Num Cells Max Axis",
+      "type": "NiagaraInt32",
+      "default_value": 80,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.OverhangCurl",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PaletteMip",
+      "type": "NiagaraFloat",
+      "default_value": 0,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Particles Per Cell",
+      "type": "NiagaraInt32",
+      "default_value": 9,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PBDCollides",
+      "type": "NiagaraBool",
+      "default_value": true,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PBDCollisionRadius",
+      "type": "NiagaraFloat",
+      "default_value": 0.5600000023841858,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PBDRelaxation",
+      "type": "NiagaraFloat",
+      "default_value": 0.75,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PhysicsCollisions",
+      "type": "NiagaraDataInterfacePhysicsAsset",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:NiagaraDataInterfacePhysicsAsset_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PicFlipRatio",
+      "type": "NiagaraFloat",
+      "default_value": 0.30000001192092896,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PlumeForceScale",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Pressure Iterations",
+      "type": "NiagaraInt32",
+      "default_value": 14,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Show Bounds",
+      "type": "NiagaraBool",
+      "default_value": false,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.TipTaperStrength",
+      "type": "NiagaraFloat",
+      "default_value": 0.7200000286102295,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.UndertowCarve",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Water Height",
+      "type": "NiagaraFloat",
+      "default_value": 25,
+      "default_value_supported": true,
+
+inspect_niagara_script_graph {
+  "success": true,
+  "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:SP_P23_CurlVeilApplyColor",
+  "script_name": "SP_P23_CurlVeilApplyColor",
+  "usage": "Module",
+  "usage_id": "00000000000000000000000000000000",
+  "last_compile_status": "NCS_Unknown",
+  "vm_executable_valid": false,
+  "graph_fingerprint_md5": "1b7db347fce13d7613df6e089a204140",
+  "node_count": 6,
+  "returned_node_count": 6,
+  "returned_pin_total": 56,
+  "custom_hlsl_node_count": 2,
+  "max_nodes": 512,
+  "max_pins_per_node": 128,
+  "nodes_truncated": false,
+  "called_scripts": [],
+  "nodes": [
+    {
+      "index": 0,
+      "node_guid": "B70EDAEE475EAECA72637F85602F3DCC",
+      "class": "NiagaraNodeOutput",
+      "title": "Output Module",
+      "editor_x": 240,
+      "editor_y": -96,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "output_usage": "Module",
+      "output_usage_id": "00000000000000000000000000000000",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "56EE0A53416C847EB072009C7845031E",
+          "name": "OutputMap",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "93589F764AAAC02BADCB47A77EC614B8",
+              "pin_name": "Dest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+      "class": "NiagaraNodeInput",
+      "title": "InputMap",
+      "editor_x": -624,
+      "editor_y": -96,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "input_variable_name": "InputMap",
+      "input_variable_type": "NiagaraParameterMap",
+      "pin_count": 1,
+      "returned_pin_count": 1,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "34D05B1C45BB4050FF95298311BA0501",
+          "name": "Input",
+          "friendly_name": "",
+          "direction": "output",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+              "pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+              "pin_name": "Source"
+            },
+            {
+              "node_guid": "AAF4A4F34C72C0DBD9B765B862231DF0",
+              "pin_id": "F3921B7A4404E1D75DA04A861CA45D7E",
+              "pin_name": "Source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "node_guid": "B47EA575449F2A202ABE6A81F7C87E33",
+      "class": "NiagaraNodeParameterMapGet",
+      "title": "Map Get",
+      "editor_x": -448,
+      "editor_y": 0,
+      "comment": "",
+      "comment_bubble_visible": false,
+      "enabled": true,
+      "pin_count": 30,
+      "returned_pin_count": 30,
+      "pins_truncated": false,
+      "pins": [
+        {
+          "index": 0,
+          "pin_id": "C6443FCE4E3CD34338CBB3B470F90056",
+          "name": "Source",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraParameterMap",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "2B45B5F243A8A69A63BBD0B999312CF7",
+              "pin_id": "34D05B1C45BB4050FF95298311BA0501",
+              "pin_name": "Input"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "pin_id": "9C687F5049B515F7BA5F3CADC1551DC0",
+          "name": "Particles.SpawnUV",
+          "friendly_name": "Particles.SpawnUV",
+          "direction": "output",
+          "niagara_type": "Vector2f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 2,
+          "pin_id": "F473C0F54B582F6EB0DBC99D7315978A",
+          "name": "Particles.Color",
+          "friendly_name": "Particles.Color",
+          "direction": "output",
+          "niagara_type": "LinearColor",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A125DDD47189B542204699F73DB5896",
+              "pin_id": "8151727042F0F9B42AE72AB92C117137",
+              "pin_name": "SampledColor"
+            },
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "2DF9D05646B3C83E0DDEE79B8BA2D101",
+              "pin_name": "SampledColor"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "pin_id": "F182ABB3467E2AD4833B03A1621B40FB",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "Vector2f",
+          "default_value": "(X=0.000, Y=0.000)",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 4,
+          "pin_id": "D3DE27AB4C70BFF345FB5A85B818A642",
+          "name": "User.ColorMode",
+          "friendly_name": "User.ColorMode",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A125DDD47189B542204699F73DB5896",
+              "pin_id": "DFA93DC44FE8D15CCDDA69834B100286",
+              "pin_name": "Mode"
+            },
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "8E20490B435C46B9011EF9BE97209E5E",
+              "pin_name": "Mode"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "pin_id": "8F07F3554C4BA56BF95652A6BD53348B",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "LinearColor",
+          "default_value": "(R=1.000000,G=1.000000,B=1.000000,A=1.000000)",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 6,
+          "pin_id": "BCD3786648FF8987AE8CDA8A36FE1BEB",
+          "name": "Particles.PhaseLife",
+          "friendly_name": "Particles.PhaseLife",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A125DDD47189B542204699F73DB5896",
+              "pin_id": "D81585604AEAAF8976D12186DA56D056",
+              "pin_name": "Fade"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "pin_id": "07D381D94F3AB763E8C671B5ABE18AF3",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 8,
+          "pin_id": "B0B8A1944505A018886FC881A52BEBAC",
+          "name": "User.EnableBrightnessNorm",
+          "friendly_name": "User.EnableBrightnessNorm",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 9,
+          "pin_id": "22E2360C4572D331056DFA9AE8195C42",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 10,
+          "pin_id": "6C429C854CDF6E5AD35677A6EDD80910",
+          "name": "User.ColorBrightnessNorm",
+          "friendly_name": "User.ColorBrightnessNorm",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": []
+        },
+        {
+          "index": 11,
+          "pin_id": "AF1E6B1F4C16C92854FE9DA8E6185DCA",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 12,
+          "pin_id": "A169FBD0497DF0A3C56D118629FBF997",
+          "name": "User.MineralGrainContrast",
+          "friendly_name": "User.MineralGrainContrast",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A125DDD47189B542204699F73DB5896",
+              "pin_id": "419D91CB45EEEBBA63C3B2B6B0210C6D",
+              "pin_name": "Contrast"
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "pin_id": "082B46394A63CC5E7AD94D988A934E0F",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 14,
+          "pin_id": "B52247074DF0F3AD02E507A20FA25915",
+          "name": "Particles.P23VeilData",
+          "friendly_name": "Particles.P23VeilData",
+          "direction": "output",
+          "niagara_type": "Vector4f",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "5A125DDD47189B542204699F73DB5896",
+              "pin_id": "97AF479548E0A39363D31D909498B069",
+              "pin_name": "DataIn"
+            },
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "A21FEFAC49D7960487CDF6B04A357C7E",
+              "pin_name": "DataIn"
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "pin_id": "2F2F68AA49291FD4AAD93B99A764EDB0",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 16,
+          "pin_id": "92FB5FA74EC045244B5718A75F25C12E",
+          "name": "Engine.Owner.Position",
+          "friendly_name": "Engine.Owner.Position",
+          "direction": "output",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "E48FC40E44D14395107E8EABD0D4D5AD",
+              "pin_name": "OwnerPos"
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "pin_id": "4C05C4574952A45A61747299C05B9A4B",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "Vector4f",
+          "default_value": "0.000,0.000,0.000,0.000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 18,
+          "pin_id": "B965350B43F2D8AEAC774B8ADA9C26D5",
+          "name": "User.FloorZ",
+          "friendly_name": "User.FloorZ",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "1044432046B2E2F330ECE087AD338776",
+              "pin_name": "FloorZ"
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "pin_id": "E15BF56749616D188FD698A192BD3566",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraPosition",
+          "default_value": "0.000,0.000,0.000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 20,
+          "pin_id": "A73A74E142C3116F6C36AE80FD4180C1",
+          "name": "User.BoxHalfExtentX",
+          "friendly_name": "User.BoxHalfExtentX",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "C3D5F6B84CE1C6DE1093B99433B6A199",
+              "pin_name": "HX"
+            }
+          ]
+        },
+        {
+          "index": 21,
+          "pin_id": "D8B7498F43BB541301B16AB66BA817C0",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 22,
+          "pin_id": "6B6267234196D39DFA923AB6FAD1FD55",
+          "name": "User.BoxHalfExtentY",
+          "friendly_name": "User.BoxHalfExtentY",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "D0FD87AF4BC1586D142B82858DB6F5E3",
+              "pin_name": "HY"
+            }
+          ]
+        },
+        {
+          "index": 23,
+          "pin_id": "76F153DF4015A39034B477BD5A58D83A",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 24,
+          "pin_id": "BF3FA2EF4358C70D05B70C80057360BA",
+          "name": "User.GrainSize",
+          "friendly_name": "User.GrainSize",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "B1ED722A44600C076ADBB48FF9412F72",
+              "pin_name": "Grain"
+            }
+          ]
+        },
+        {
+          "index": 25,
+          "pin_id": "7FE2C36B43D2D5E788C8B6950E17719F",
+          "name": "None",
+          "friendly_name": "",
+          "direction": "input",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "0.000000",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": true,
+          "links": []
+        },
+        {
+          "index": 26,
+          "pin_id": "D61F114D43BBB60438B40EAAF39FDD77",
+          "name": "System.Age",
+          "friendly_name": "System.Age",
+          "direction": "output",
+          "niagara_type": "NiagaraFloat",
+          "default_value": "",
+          "default_text_value": "",
+          "default_object_path": "",
+          "orphaned": false,
+          "hidden": false,
+          "links": [
+            {
+              "node_guid": "03A643A344B52608122112B7C075B43B",
+              "pin_id": "81CC497646F095E853B7728AA00BBB9B"
+verify_niagara_runtime_contracts {
+  "success": false,
+  "error_code": "PARAMETER_TYPE_MISMATCH",
+  "error_message": "Texture parameter 'User.ColorTexture' requires a non-empty asset path or '__SOLID_BLACK__' / '__SOLID_WHITE__'."
+}

@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "error_code": "INVALID_ARGUMENT",
+  "error_message": "Argument is not declared by this tool schema.",
+  "argument_path": "arguments.module_script_path",
+  "suggested_next_tool": "describe_toolset",
+  "object_context": {
+    "toolset_name": "Niagara",
+    "tool_name": "get_niagara_module_inputs"
+  }
+}

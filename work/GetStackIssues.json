@@ -1,0 +1,14 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "Parameter error: /Game/VFX/SonatFlow/Research/NS_FastTrack_UnifiedField_CrestRibbon_Test is not a valid object path for property 'System'."
+			}
+		],
+		"isError": true
+	}
+}

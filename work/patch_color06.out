@@ -1,0 +1,17 @@
+lint_niagara_hlsl_physics {
+  "success": true,
+  "physics_lint_pass": true,
+  "elapsed_seconds": 0.00029239803552627563,
+  "inspected_snippet_count": 1,
+  "error_count": 0,
+  "warning_count": 0,
+  "findings": [],
+  "numeric_physics_audit": {
+    "simplex_kernel": "simplex_0p5_c3"
+  }
+}
+set_niagara_scratch_pad_custom_hlsl {
+  "success": false,
+  "error_code": "SCRATCH_PAD_NOT_FOUND",
+  "error_message": "System-local Scratch Pad 'UnifiedField Apply Color' was not found."
+}

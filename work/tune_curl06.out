@@ -1,0 +1,122 @@
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"VALUE_NOT_PERSISTED\",\r\n\t\"error_message\": \"The constant Constants.Serenity_CurlVeils.CurlNoiseForce.Noise Frequency did not survive compilation on /Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.SpawnScript (the constant was removed during compilation), so the value would not take effect; the previous state was restored.\"\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "VALUE_NOT_PERSISTED",
+
+			"error_message": "The constant Constants.Serenity_CurlVeils.CurlNoiseForce.Noise Frequency did not survive compilation on /Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.SpawnScript (the constant was removed during compilation), so the value would not take effect; the previous state was restored."
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06\",\r\n\t\"emitter_name\": \"Serenity_CurlVeils\",\r\n\t\"unique_emitter_name\": \"Serenity_CurlVeils\",\r\n\t\"stage\": \"ParticleUpdate\",\r\n\t\"module_name\": \"CurlNoiseForce\",\r\n\t\"input_name\": \"Module.Noise Strength\",\r\n\t\"aliased_name\": \"CurlNoiseForce.Noise Strength\",\r\n\t\"rapid_iteration_name\": \"Constants.Serenity_CurlVeils.CurlNoiseForce.Noise Strength\",\r\n\t\"input_type\": \"float\",\r\n\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\"previous_value\": 10,\r\n\t\"previous_value_present\": true,\r\n\t\"applied_value\": 30,\r\n\t\"value_changed\": true,\r\n\t\"created_rapid_iteration_constant\": true,\r\n\t\"written_scripts\": [\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.UpdateScript\",\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.SpawnScript\",\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.GPUComputeScript\"\r\n\t],\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": true,\r\n\t\"package_dirty\": false,\r\n\t\"unmodified_input_guard_verified\": false\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": true,
+
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06",
+
+			"emitter_name": "Serenity_CurlVeils",
+
+			"unique_emitter_name": "Serenity_CurlVeils",
+
+			"stage": "ParticleUpdate",
+
+			"module_name": "CurlNoiseForce",
+
+			"input_name": "Module.Noise Strength",
+
+			"aliased_name": "CurlNoiseForce.Noise Strength",
+
+			"rapid_iteration_name": "Constants.Serenity_CurlVeils.CurlNoiseForce.Noise Strength",
+
+			"input_type": "float",
+
+			"niagara_type": "NiagaraFloat",
+
+			"previous_value": 10,
+
+			"previous_value_present": true,
+
+			"applied_value": 30,
+
+			"value_changed": true,
+
+			"created_rapid_iteration_constant": true,
+
+			"written_scripts": [
+
+				"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.UpdateScript",
+
+				"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.SpawnScript",
+
+				"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06.NS_CurlContinuum_Research_06:Serenity_CurlVeils_0.GPUComputeScript"
+
+			],
+
+			"compile_status": "compiled",
+
+			"saved": true,
+
+			"package_dirty": false,
+
+			"unmodified_input_guard_verified": false
+
+		},
+
+		"isError": false
+
+	}
+
+}

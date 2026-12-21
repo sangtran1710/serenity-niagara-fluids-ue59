@@ -1,0 +1,65 @@
+lint_niagara_hlsl_physics {
+  "success": true,
+  "physics_lint_pass": false,
+  "elapsed_seconds": 0.1615183986723423,
+  "inspected_snippet_count": 13,
+  "error_count": 1,
+  "warning_count": 3,
+  "findings": [
+    {
+      "rule_id": "HLSL_PHYS_005_UNCLIPPED_VORTEX_CENTRIFUGAL",
+      "severity": "WARNING",
+      "source": "SystemScratchPad[SP_P23_CurlVeilUpdate]::P23Curl Veil Update",
+      "line": 183,
+      "snippet": "float3 k1=F17.field(p,region,t-Dt,max(.15,Hero),Curl);",
+      "message": "Curl/vortex velocity lacks soft speed clipping (`p99 |grad n| ~ 2.4x p50` produces ~6x centrifugal acceleration V^2/R and cavitates vortex cores in FLIP/PBD).",
+      "proven_fix": "Soft-clip rotational speed before integration: `float spd = length(v_curl); v_curl *= (spd > 1e-5) ? (v_max * tanh(spd / v_max) / spd) : 1.0;`."
+    },
+    {
+      "rule_id": "HLSL_PHYS_005_UNCLIPPED_VORTEX_CENTRIFUGAL",
+      "severity": "WARNING",
+      "source": "SystemScratchPad[SP_P23_CurlVeilUpdate]::P23Curl Veil Update",
+      "line": 184,
+      "snippet": "float3 k2=F17.field(p+.5*Dt*k1,region,t-.5*Dt,max(.15,Hero),Curl);",
+      "message": "Curl/vortex velocity lacks soft speed clipping (`p99 |grad n| ~ 2.4x p50` produces ~6x centrifugal acceleration V^2/R and cavitates vortex cores in FLIP/PBD).",
+      "proven_fix": "Soft-clip rotational speed before integration: `float spd = length(v_curl); v_curl *= (spd > 1e-5) ? (v_max * tanh(spd / v_max) / spd) : 1.0;`."
+    },
+    {
+      "rule_id": "HLSL_PHYS_005b_MISSING_VORTEX_STARTUP_RAMP",
+      "severity": "WARNING",
+      "source": "SystemScratchPad[SP_P23_CurlVeilUpdate]::P23Curl Veil Update",
+      "line": 183,
+      "snippet": "float3 k1=F17.field(p,region,t-Dt,max(.15,Hero),Curl);",
+      "message": "Curl/swirl/vortex field runs at full amplitude at `SystemAge == 0` without a startup ramp, risking immediate vortex core cavitation at warmup start.",
+      "proven_fix": "Gate rotational suction/curl by `float startup_ramp = smoothstep(0.0, t_ramp, SystemAge);` (e.g. `t_ramp = 0.5..1.5s`)."
+    },
+    {
+      "rule_id": "HLSL_PHYS_003_FP32_SIN_HASH_INSTABILITY",
+      "severity": "ERROR",
+      "source": "SystemScratchPad[SP_P23_CurlVeilApplyColor]::Unified Field Apply Color",
+      "line": 10,
+      "snippet": "float grain=0.94+0.12*frac(sin(dot(uv,float2(91.7,37.3)))*43758.5);",
+      "message": "Large-argument `sin(...) * 43758.5` hash loses mantissa precision in FP32 on GPUs and causes spatial banding across LWC coordinates.",
+      "proven_fix": "Use integer bit-mixing (PCG3D / `uint` hash: `h = (h ^ 61u) ^ (h >> 16); h *= 9u; ...`) converted via `(h & 0x00FFFFFFu) / float(0x01000000u)`."
+    }
+  ],
+  "numeric_physics_audit": {
+    "simplex_kernel": "simplex_0p5_c3",
+    "voxel_size": 1,
+    "force_sigma": 0.5,
+    "sigma_to_voxel_ratio": 0.5,
+    "subvoxel_sigma_pass": true,
+    "domain_warp_amplitude": 0.1,
+    "domain_warp_frequency": 1,
+    "jacobian_min_det": 0.47353088016020756,
+    "jacobian_mean_det": 0.9972654102055714,
+    "jacobian_folding_fraction": 0,
+    "jacobian_injective_pass": true,
+    "curl_speed_p50": 2.5870815962905676,
+    "curl_speed_p99": 5.420525448901245,
+    "curl_p99_to_p50_ratio": 2.095227864738921,
+    "centrifugal_v2_over_r_p99_to_p50": 4.389979805178418,
+    "curl_divergence_rms": 0.0020754323979785723,
+    "soft_clip_applied": true
+  }
+}

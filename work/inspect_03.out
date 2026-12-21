@@ -1,0 +1,693 @@
+create_niagara_system {
+  "success": false,
+  "error_code": "ASSET_ALREADY_EXISTS",
+  "error_message": "Destination package already exists: /Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03. Creation is add-only; choose a different path."
+}
+copy_niagara_emitter_instance_between_systems {
+  "success": true,
+  "source_asset_path": "/Game/VFX/SonatFlow/Research/NS_Scratch_UnifiedField_CrestRibbon.NS_Scratch_UnifiedField_CrestRibbon",
+  "destination_asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03",
+  "source_emitter_name": "Serenity_CurlVeils",
+  "source_emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+  "emitter_name": "Serenity_CurlContinuum_01",
+  "emitter_handle_id": "5E27C271-4D07-EAF7-C82A-1383B0A3FE45",
+  "module_count": 9,
+  "renderer_count": 1,
+  "enabled": true,
+  "source_dirty_before": false,
+  "source_dirty_after": false,
+  "source_dirty_unchanged": true,
+  "destination_dirty_before": true,
+  "destination_package_dirty": true,
+  "compile_status": "compiled",
+  "saved": false
+}
+inspect_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03",
+  "asset_name": "NS_CurlContinuum_Research_03",
+  "system_fixed_bounds_enabled": true,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-320.000 Y=-320.000 Z=-80.000), Max=(X=320.000 Y=320.000 Z=320.000)",
+  "compile_outstanding": false,
+  "emitter_handle_count": 2,
+  "returned_emitter_count": 2,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [
+    {
+      "name": "Serenity_CurlVeils",
+      "handle_id": "6FFE295F4B28DA9587F3CFA8A3AEA4D8",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Serenity_CurlVeils",
+      "instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlVeils_0",
+      "local_space": false,
+      "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6",
+      "requires_persistent_ids": true,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Fixed",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlVeils_0.EmitterSpawnScript",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlVeils_0.EmitterUpdateScript",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlVeils_0.SpawnScript",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlVeils_0.UpdateScript",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite"
+          ],
+          "material_path": "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "cached_update_event_generators": [],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 3,
+          "returned_module_count": 3,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnRate",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
+            },
+            {
+              "function_name": "SpawnBurst_Instantaneous",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnBurst_Instantaneous.SpawnBurst_Instantaneous"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilSpawn",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:SP_P23_CurlVeilSpawn"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 4,
+          "returned_module_count": 4,
+          "modules": [
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilUpdate",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:SP_P23_CurlVeilUpdate"
+            },
+            {
+              "function_name": "SampleTexture",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Textures/SampleTexture.SampleTexture"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilApplyColor",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:SP_P23_CurlVeilApplyColor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Serenity_CurlContinuum_01",
+      "handle_id": "5E27C2714D07EAF7C82A1383B0A3FE45",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Serenity_CurlContinuum_01",
+      "instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlContinuum_01_0",
+      "local_space": false,
+      "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6",
+      "requires_persistent_ids": true,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Fixed",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlContinuum_01_0.EmitterSpawnScript",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlContinuum_01_0.EmitterUpdateScript",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlContinuum_01_0.SpawnScript",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlContinuum_01_0.UpdateScript",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite"
+          ],
+          "material_path": "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "cached_update_event_generators": [],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 3,
+          "returned_module_count": 3,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnRate",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
+            },
+            {
+              "function_name": "SpawnBurst_Instantaneous",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnBurst_Instantaneous.SpawnBurst_Instantaneous"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilSpawn",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_Scratch_UnifiedField_CrestRibbon.NS_Scratch_UnifiedField_CrestRibbon:SP_P23_CurlVeilSpawn"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 4,
+          "returned_module_count": 4,
+          "modules": [
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilUpdate",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_Scratch_UnifiedField_CrestRibbon.NS_Scratch_UnifiedField_CrestRibbon:SP_P23_CurlVeilUpdate"
+            },
+            {
+              "function_name": "SampleTexture",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Textures/SampleTexture.SampleTexture"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilApplyColor",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_Scratch_UnifiedField_CrestRibbon.NS_Scratch_UnifiedField_CrestRibbon:SP_P23_CurlVeilApplyColor"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "system_stages": [
+    {
+      "stage": "SystemSpawn",
+      "usage": "SystemSpawnScript",
+      "module_count": 1,
+      "returned_module_count": 1,
+      "modules": [
+        {
+          "function_name": "SetVariables_AE3818DB49496552E83D74B03E840C2D",
+          "enabled": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:SystemSpawnScript.SystemScriptSource.SystemScriptGraph.NiagaraNodeAssignment_2.SetVariables_AE3818DB49496552E83D74B03E840C2D"
+        }
+      ]
+    },
+    {
+      "stage": "SystemUpdate",
+      "usage": "SystemUpdateScript",
+      "module_count": 3,
+      "returned_module_count": 3,
+      "modules": [
+        {
+          "function_name": "SystemState",
+          "enabled": true,
+          "script_path": "/Niagara/Modules/System/SystemState.SystemState"
+        },
+        {
+          "function_name": "SetVariables_BE01C2DF4119A8DE6483C38CCD445C8B",
+          "enabled": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:SystemSpawnScript.SystemScriptSource.SystemScriptGraph.NiagaraNodeAssignment_1.SetVariables_BE01C2DF4119A8DE6483C38CCD445C8B"
+        },
+        {
+          "function_name": "Grid3D_CreateUnitToWorldTransform",
+          "enabled": true,
+          "script_path": "/NiagaraFluids/Modules/Grid3D/Grid3D_CreateUnitToWorldTransform.Grid3D_CreateUnitToWorldTransform"
+        }
+      ]
+    }
+  ],
+  "returned_module_total": 22,
+  "max_modules": 200,
+  "hard_max_modules": 500,
+  "modules_truncated": false,
+  "exposed_parameter_count": 37,
+  "exposed_parameters": [
+    {
+      "name": "User.BoxHalfExtentX",
+      "type": "NiagaraFloat",
+      "default_value": 120,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.BoxHalfExtentY",
+      "type": "NiagaraFloat",
+      "default_value": 160,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Collide_Meshes",
+      "type": "NiagaraDataInterfaceRigidMeshCollisionQuery",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:NiagaraDataInterfaceRigidMeshCollisionQuery_1",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Collision Velocity Mult",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.ColorBrightnessNorm",
+      "type": "NiagaraFloat",
+      "default_value": 0.10000000149011612,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.ColorMode",
+      "type": "NiagaraFloat",
+      "default_value": 0,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.ColorTexture",
+      "type": "NiagaraDataInterfaceTexture",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:NiagaraDataInterfaceTexture_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.CurtainThinness",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.EffectiveGravityZ",
+      "type": "NiagaraFloat",
+      "default_value": -230,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.EnableBrightnessNorm",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.FadeOutDurationScale",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.FloorZ",
+      "type": "NiagaraFloat",
+      "default_value": -0.11999999731779099,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.GeometryCollectionCollisions",
+      "type": "NiagaraDataInterfaceGeometryCollection",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:NiagaraDataInterfaceGeometryCollection_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.GrainSize",
+      "type": "NiagaraFloat",
+      "default_value": 1.2400000095367432,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.GroundDepthWave",
+      "type": "NiagaraFloat",
+      "default_value": 1.149999976158142,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.HeroFormationScale",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.LandscapeCollisions",
+      "type": "NiagaraDataInterfaceLandscape",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:NiagaraDataInterfaceLandscape_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.LifecycleMaxSeconds",
+      "type": "NiagaraFloat",
+      "default_value": 11,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.LifecycleMinSeconds",
+      "type": "NiagaraFloat",
+      "default_value": 9,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.MesoCurlStrength",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.MineralGrainContrast",
+      "type": "NiagaraFloat",
+      "default_value": 0.36000001430511475,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Num Cells Max Axis",
+      "type": "NiagaraInt32",
+      "default_value": 80,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.OverhangCurl",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PaletteMip",
+      "type": "NiagaraFloat",
+      "default_value": 0,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Particles Per Cell",
+      "type": "NiagaraInt32",
+      "default_value": 9,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PBDCollides",
+      "type": "NiagaraBool",
+      "default_value": true,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PBDCollisionRadius",
+      "type": "NiagaraFloat",
+      "default_value": 0.5600000023841858,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PBDRelaxation",
+      "type": "NiagaraFloat",
+      "default_value": 0.75,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PhysicsCollisions",
+      "type": "NiagaraDataInterfacePhysicsAsset",
+      "default_value": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:NiagaraDataInterfacePhysicsAsset_0",
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PicFlipRatio",
+      "type": "NiagaraFloat",
+      "default_value": 0.30000001192092896,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.PlumeForceScale",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Pressure Iterations",
+      "type": "NiagaraInt32",
+      "default_value": 14,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Show Bounds",
+      "type": "NiagaraBool",
+      "default_value": false,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.TipTaperStrength",
+      "type": "NiagaraFloat",
+      "default_value": 0.7200000286102295,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.UndertowCarve",
+      "type": "NiagaraFloat",
+      "default_value": 1,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.Water Height",
+      "type": "NiagaraFloat",
+      "default_value": 25,
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    },
+    {
+      "name": "User.World Grid Extents",
+      "type": "Vector3f",
+      "default_value": {
+        "x": 252,
+        "y": 252,
+        "z": 114
+      },
+      "default_value_supported": true,
+      "value_scope": "asset_default; component/Blueprint/runtime overrides not evaluated"
+    }
+  ],
+  "system_script_compile_statuses": [
+    {
+      "stage": "SystemSpawn",
+      "script_resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:SystemSpawnScript",
+      "usage": "SystemSpawnScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_UpToDate",
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "SystemUpdate",
+      "script_resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:SystemUpdateScript",
+      "usage": "SystemUpdateScript",
+      "usage_id": "00000000000000000000000000000000",
+      "last_compile_status": "NCS_UpToDate",
+      "vm_executable_valid": true
+    }
+  ],
+  "has_editor_data": true,
+  "has_overview_graph": true,
+  "overview_system_nodes": 1,
+  "overview_emitter_nodes": 2,
+  "overview_nodes_without_handle": [],
+  "owned_emitter_object_count": 4,
+  "handle_instance_emitter_count": 2,
+  "merge_snapshot_emitter_count": 0,
+  "unattributed_emitter_paths": [
+    "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlContinuum_01_Source_0",
+    "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_03.NS_CurlContinuum_Research_03:Serenity_CurlContinuum_01_0.Serenity_CurlContinuum_01_Source_0"
+  ]
+}

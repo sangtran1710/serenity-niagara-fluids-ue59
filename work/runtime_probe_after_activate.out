@@ -1,0 +1,20 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"SIMCACHE_CAPTURE_FAILED\",\r\n\t\"error_message\": \"UNiagaraSimCache::WriteFrame failed at baseline frame.\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "SIMCACHE_CAPTURE_FAILED",
+			"error_message": "UNiagaraSimCache::WriteFrame failed at baseline frame."
+		},
+		"isError": true
+	}
+}

@@ -1,0 +1,45 @@
+get_niagara_stack_issues {
+  "success": true,
+  "read_only": true,
+  "source_unchanged": true,
+  "complete": true,
+  "compiled": false,
+  "saved": false,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian.NS_Scratch_V17_3DCurl_Lagrangian",
+  "source_revision": "3545D91C870E82E761B265BF8A512D79AA7CE73B",
+  "inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+  "visited_entries": 627,
+  "issues": [
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Missing FIndActors.",
+      "long_text": "RigidMeshCollisionQuery is missing call to FindActors which is needed to find collision primitives.",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "UserParameters",
+      "emitter_name": "System",
+      "emitter_handle_id": "",
+      "module_guid": "",
+      "module_name": "",
+      "input_name": "User.Collide_Meshes"
+    }
+  ],
+  "issue_count": 1,
+  "error_count": 0,
+  "warning_count": 1,
+  "info_count": 0,
+  "deprecated_module_count": 0,
+  "edit_condition_error_count": 0,
+  "data_interface_issue_count": 1,
+  "dependency_error_count": 0
+}
+inspect_niagara_script_graph {
+  "success": false,
+  "error_code": "SCRIPT_NOT_FOUND",
+  "error_message": "Could not load UNiagaraScript at /Game/VFX/SonatFlow/Research/NS_Scratch_V17_3DCurl_Lagrangian:SP_P23_CurlVeilUpdate."
+}

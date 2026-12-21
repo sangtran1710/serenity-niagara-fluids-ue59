@@ -1,0 +1,13 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"toolsets\":{\"NiagaraToolsets.NiagaraToolset_Assets\":{\"name\":\"NiagaraToolsets.NiagaraToolset_Assets\",\"version\":\"1.0\",\"description\":\"Niagara Toolset for asset-registry-backed discovery and metadata editing of UNiagaraScript assets.\\nRead paths use the asset registry only. Write paths load the script and refresh registry tags.\",\"tools\":[{\"description\":\"Sets the Description field on a Niagara script's FVersionedNiagaraScriptData.\\n\\nDoes not checkout or save the asset but will update the asset registry tags.\",\"name\":\"NiagaraToolsets.NiagaraToolset_Assets.SetNiagaraScriptDescription\",\"annotations\":{\"accessMode\":\"write\"}},{\"description\":\"Returns the decoded asset-registry tag metadata for a Niagara script asset.\",\"name\":\"NiagaraToolsets.NiagaraToolset_Assets.GetNiagaraScriptDigest\",\"annotations\":{\"accessMode\":\"read\"}},{\"description\":\"Returns the project's configured asset discovery groups.\",\"name\":\"NiagaraToolsets.NiagaraToolset_Assets.GetAssetDiscoveryInfo\",\"annotations\":{\"accessMode\":\"read\"}},{\"description\":\"Searches for UNiagaraScript assets matching the given filters.\",\"name\":\"NiagaraToolsets.NiagaraToolset_Assets.FindNiagaraScripts\",\"annotations\":{\"accessMode\":\"read\"}}]}},\"errors\":{}}"
+			}
+		]
+	}
+}

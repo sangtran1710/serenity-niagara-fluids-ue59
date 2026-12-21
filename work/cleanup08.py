@@ -1,0 +1,7 @@
+import requests,json
+u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-03-26','capabilities':{},'clientInfo':{'name':'cleanup08','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers['Mcp-Session-Id'];s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized'})
+def c(a):return s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'Niagara','tool_name':'remove_niagara_module','arguments':a}}}).json()
+A='/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08';aid='analysis-EBB6D6CF48A6C6BE45778FBD2D145744'
+# remove old update reverse then spawn
+for stage,idx,path in [('ParticleUpdate',6,'/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilApplyColor'),('ParticleUpdate',5,'/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilApplyColor'),('ParticleUpdate',1,'/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilUpdate'),('ParticleSpawn',1,'/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilSpawn')]:
+ a={'asset_path':A,'emitter_name':'Serenity_CurlVeils','stage':stage,'module_index':idx,'expected_module_script_path':path,'analysis_id':aid,'save_asset':False};o=c(a);print(stage,idx,json.dumps(o)[:450])

@@ -1,0 +1,1381 @@
+{
+  "success": true,
+  "system_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "outstanding_compilation": false,
+  "error_script_count": 3,
+  "warning_script_count": 1,
+  "compile_healthy": false,
+  "scripts": [
+    {
+      "stage": "SystemSpawn",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+        "usage": "ENiagaraScriptUsage::SystemSpawnScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_UpToDate",
+      "has_error": false,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "SystemUpdate",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+        "usage": "ENiagaraScriptUsage::SystemUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDateWithWarnings",
+        "message_count": 10,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 10,
+        "messages": [
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_UpToDateWithWarnings",
+      "has_error": false,
+      "has_warning": true,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "Serenity_CurlVeils/ParticleSpawnScriptInterpolated",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+        "usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+        "message_count": 8,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 8,
+        "warning_message_count": 0,
+        "messages": [
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_VelocityIndex - Node: Map Set Pin: Emitter.SimGrid_VelocityIndex - ",
+            "short_description": "",
+            "node_guid": "58FE842E-4204-3212-54B9-97B3B5F7767C",
+            "pin_guid": "8FBD5F1B-4E5C-77F5-8683-7B80760EEDCB",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_DensityIndex - Node: Map Set Pin: Emitter.SimGrid_DensityIndex - ",
+            "short_description": "",
+            "node_guid": "0811DE2C-4BC5-C7ED-5A91-B895A4EDF1E5",
+            "pin_guid": "0C1369D7-48A8-62C4-7359-40BA0049AA89",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "94018013-40B5-459F-3F4F-C8820A22C184",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_Density_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_Density_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "E6384715-4F97-E60F-23D5-D6A68313B658",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SolidVelocityIndex - Node: Map Set Pin: Emitter.SimGrid_SolidVelocityIndex - ",
+            "short_description": "",
+            "node_guid": "EE2B8D0F-4943-8D11-E422-1FA9E5F5C36F",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_BoundaryIndex - Node: Map Set Pin: Emitter.SimGrid_BoundaryIndex - ",
+            "short_description": "",
+            "node_guid": "64D3A829-4E23-785C-214E-7690867DA448",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_PressureIndex - Node: Map Set Pin: Emitter.SimGrid_PressureIndex - ",
+            "short_description": "",
+            "node_guid": "D5357319-450B-6DF9-10CA-3A9B84318999",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SimFloatIndex - Node: Map Set Pin: Emitter.SimGrid_SimFloatIndex - ",
+            "short_description": "",
+            "node_guid": "A885511A-423F-F686-E90F-4996AA606333",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_Error",
+      "has_error": true,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "Serenity_CurlVeils/ParticleUpdateScript",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+        "usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+        "message_count": 8,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 8,
+        "warning_message_count": 0,
+        "messages": [
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_VelocityIndex - Node: Map Set Pin: Emitter.SimGrid_VelocityIndex - ",
+            "short_description": "",
+            "node_guid": "58FE842E-4204-3212-54B9-97B3B5F7767C",
+            "pin_guid": "8FBD5F1B-4E5C-77F5-8683-7B80760EEDCB",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_DensityIndex - Node: Map Set Pin: Emitter.SimGrid_DensityIndex - ",
+            "short_description": "",
+            "node_guid": "0811DE2C-4BC5-C7ED-5A91-B895A4EDF1E5",
+            "pin_guid": "0C1369D7-48A8-62C4-7359-40BA0049AA89",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "94018013-40B5-459F-3F4F-C8820A22C184",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_Density_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_Density_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "E6384715-4F97-E60F-23D5-D6A68313B658",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SolidVelocityIndex - Node: Map Set Pin: Emitter.SimGrid_SolidVelocityIndex - ",
+            "short_description": "",
+            "node_guid": "EE2B8D0F-4943-8D11-E422-1FA9E5F5C36F",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_BoundaryIndex - Node: Map Set Pin: Emitter.SimGrid_BoundaryIndex - ",
+            "short_description": "",
+            "node_guid": "64D3A829-4E23-785C-214E-7690867DA448",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_PressureIndex - Node: Map Set Pin: Emitter.SimGrid_PressureIndex - ",
+            "short_description": "",
+            "node_guid": "D5357319-450B-6DF9-10CA-3A9B84318999",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SimFloatIndex - Node: Map Set Pin: Emitter.SimGrid_SimFloatIndex - ",
+            "short_description": "",
+            "node_guid": "A885511A-423F-F686-E90F-4996AA606333",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_Error",
+      "has_error": true,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    },
+    {
+      "stage": "Serenity_CurlVeils/ParticleGPUComputeScript",
+      "resolved": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+      "compile_messages": {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+        "usage": "ENiagaraScriptUsage::ParticleGPUComputeScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+        "message_count": 8,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 8,
+        "warning_message_count": 0,
+        "messages": [
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_VelocityIndex - Node: Map Set Pin: Emitter.SimGrid_VelocityIndex - ",
+            "short_description": "",
+            "node_guid": "58FE842E-4204-3212-54B9-97B3B5F7767C",
+            "pin_guid": "8FBD5F1B-4E5C-77F5-8683-7B80760EEDCB",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_DensityIndex - Node: Map Set Pin: Emitter.SimGrid_DensityIndex - ",
+            "short_description": "",
+            "node_guid": "0811DE2C-4BC5-C7ED-5A91-B895A4EDF1E5",
+            "pin_guid": "0C1369D7-48A8-62C4-7359-40BA0049AA89",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "94018013-40B5-459F-3F4F-C8820A22C184",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_Density_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_Density_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "E6384715-4F97-E60F-23D5-D6A68313B658",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SolidVelocityIndex - Node: Map Set Pin: Emitter.SimGrid_SolidVelocityIndex - ",
+            "short_description": "",
+            "node_guid": "EE2B8D0F-4943-8D11-E422-1FA9E5F5C36F",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_BoundaryIndex - Node: Map Set Pin: Emitter.SimGrid_BoundaryIndex - ",
+            "short_description": "",
+            "node_guid": "64D3A829-4E23-785C-214E-7690867DA448",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_PressureIndex - Node: Map Set Pin: Emitter.SimGrid_PressureIndex - ",
+            "short_description": "",
+            "node_guid": "D5357319-450B-6DF9-10CA-3A9B84318999",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SimFloatIndex - Node: Map Set Pin: Emitter.SimGrid_SimFloatIndex - ",
+            "short_description": "",
+            "node_guid": "A885511A-423F-F686-E90F-4996AA606333",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      "status": "NCS_Error",
+      "has_error": true,
+      "has_warning": false,
+      "vm_executable_applicable": true,
+      "vm_executable_valid": true
+    }
+  ],
+  "diagnostic_scope": "public compile status, VM validity and cached native compile events",
+  "message_limitation": "Cached events can describe the previous compile when source is dirty/pending. Empty events are not proof of no errors. GPU shader diagnostics are not fully covered.",
+  "native_compile_messages": {
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+    "outstanding_compilation": false,
+    "scripts": [
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+        "usage": "ENiagaraScriptUsage::SystemSpawnScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+        "message_count": 0,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 0,
+        "messages": [],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+        "usage": "ENiagaraScriptUsage::SystemUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDateWithWarnings",
+        "message_count": 10,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 0,
+        "warning_message_count": 10,
+        "messages": [
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldGridExtents in system scripts. - Node: Map Set Pin: Emitter.Module.WorldGridExtents - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D703B0EF-4642-F31C-ABE6-0199DA1F378E",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.WorldCellSize in system scripts. - Node: Map Set Pin: Emitter.Module.WorldCellSize - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "0C796B38-4889-8755-3645-27A08EA6F4FE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsX in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsX - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "E04A19CF-4DE6-1D93-3236-1FA1DC7167F0",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsY in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsY - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "B67BCD5E-4146-EB64-3676-C68AB6DA7383",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "warning",
+            "message": "Cannot set variable Emitter.Module.NumCellsZ in system scripts. - Node: Map Set Pin: Emitter.Module.NumCellsZ - ",
+            "short_description": "",
+            "node_guid": "AAF4A4F3-4C72-C0DB-D9B7-65B862231DF0",
+            "pin_guid": "D676FA06-42F0-0CA8-CF14-FA978590EAEE",
+            "callstack_guids": [
+              "EAC1C482-4B75-6B29-13B2-009BEEE45EC9"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+        "usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+        "message_count": 8,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 8,
+        "warning_message_count": 0,
+        "messages": [
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_VelocityIndex - Node: Map Set Pin: Emitter.SimGrid_VelocityIndex - ",
+            "short_description": "",
+            "node_guid": "58FE842E-4204-3212-54B9-97B3B5F7767C",
+            "pin_guid": "8FBD5F1B-4E5C-77F5-8683-7B80760EEDCB",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_DensityIndex - Node: Map Set Pin: Emitter.SimGrid_DensityIndex - ",
+            "short_description": "",
+            "node_guid": "0811DE2C-4BC5-C7ED-5A91-B895A4EDF1E5",
+            "pin_guid": "0C1369D7-48A8-62C4-7359-40BA0049AA89",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "94018013-40B5-459F-3F4F-C8820A22C184",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_Density_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_Density_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "E6384715-4F97-E60F-23D5-D6A68313B658",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SolidVelocityIndex - Node: Map Set Pin: Emitter.SimGrid_SolidVelocityIndex - ",
+            "short_description": "",
+            "node_guid": "EE2B8D0F-4943-8D11-E422-1FA9E5F5C36F",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_BoundaryIndex - Node: Map Set Pin: Emitter.SimGrid_BoundaryIndex - ",
+            "short_description": "",
+            "node_guid": "64D3A829-4E23-785C-214E-7690867DA448",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_PressureIndex - Node: Map Set Pin: Emitter.SimGrid_PressureIndex - ",
+            "short_description": "",
+            "node_guid": "D5357319-450B-6DF9-10CA-3A9B84318999",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SimFloatIndex - Node: Map Set Pin: Emitter.SimGrid_SimFloatIndex - ",
+            "short_description": "",
+            "node_guid": "A885511A-423F-F686-E90F-4996AA606333",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+        "usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+        "message_count": 8,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 8,
+        "warning_message_count": 0,
+        "messages": [
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_VelocityIndex - Node: Map Set Pin: Emitter.SimGrid_VelocityIndex - ",
+            "short_description": "",
+            "node_guid": "58FE842E-4204-3212-54B9-97B3B5F7767C",
+            "pin_guid": "8FBD5F1B-4E5C-77F5-8683-7B80760EEDCB",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_DensityIndex - Node: Map Set Pin: Emitter.SimGrid_DensityIndex - ",
+            "short_description": "",
+            "node_guid": "0811DE2C-4BC5-C7ED-5A91-B895A4EDF1E5",
+            "pin_guid": "0C1369D7-48A8-62C4-7359-40BA0049AA89",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "94018013-40B5-459F-3F4F-C8820A22C184",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_Density_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_Density_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "E6384715-4F97-E60F-23D5-D6A68313B658",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SolidVelocityIndex - Node: Map Set Pin: Emitter.SimGrid_SolidVelocityIndex - ",
+            "short_description": "",
+            "node_guid": "EE2B8D0F-4943-8D11-E422-1FA9E5F5C36F",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_BoundaryIndex - Node: Map Set Pin: Emitter.SimGrid_BoundaryIndex - ",
+            "short_description": "",
+            "node_guid": "64D3A829-4E23-785C-214E-7690867DA448",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_PressureIndex - Node: Map Set Pin: Emitter.SimGrid_PressureIndex - ",
+            "short_description": "",
+            "node_guid": "D5357319-450B-6DF9-10CA-3A9B84318999",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SimFloatIndex - Node: Map Set Pin: Emitter.SimGrid_SimFloatIndex - ",
+            "short_description": "",
+            "node_guid": "A885511A-423F-F686-E90F-4996AA606333",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+      },
+      {
+        "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+        "usage": "ENiagaraScriptUsage::ParticleGPUComputeScript",
+        "usage_guid": "00000000-0000-0000-0000-000000000000",
+        "compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+        "message_count": 8,
+        "messages_truncated": false,
+        "compilation_pending": false,
+        "error_message_count": 8,
+        "warning_message_count": 0,
+        "messages": [
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_VelocityIndex - Node: Map Set Pin: Emitter.SimGrid_VelocityIndex - ",
+            "short_description": "",
+            "node_guid": "58FE842E-4204-3212-54B9-97B3B5F7767C",
+            "pin_guid": "8FBD5F1B-4E5C-77F5-8683-7B80760EEDCB",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_DensityIndex - Node: Map Set Pin: Emitter.SimGrid_DensityIndex - ",
+            "short_description": "",
+            "node_guid": "0811DE2C-4BC5-C7ED-5A91-B895A4EDF1E5",
+            "pin_guid": "0C1369D7-48A8-62C4-7359-40BA0049AA89",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "94018013-40B5-459F-3F4F-C8820A22C184",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_Density_TemperatureIndex - Node: Map Set Pin: Emitter.SimGrid_Density_TemperatureIndex - ",
+            "short_description": "",
+            "node_guid": "E6384715-4F97-E60F-23D5-D6A68313B658",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SolidVelocityIndex - Node: Map Set Pin: Emitter.SimGrid_SolidVelocityIndex - ",
+            "short_description": "",
+            "node_guid": "EE2B8D0F-4943-8D11-E422-1FA9E5F5C36F",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_BoundaryIndex - Node: Map Set Pin: Emitter.SimGrid_BoundaryIndex - ",
+            "short_description": "",
+            "node_guid": "64D3A829-4E23-785C-214E-7690867DA448",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_PressureIndex - Node: Map Set Pin: Emitter.SimGrid_PressureIndex - ",
+            "short_description": "",
+            "node_guid": "D5357319-450B-6DF9-10CA-3A9B84318999",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          },
+          {
+            "severity": "error",
+            "message": "Cannot Set external constant, Type: int32 Variable: Emitter.SimGrid_SimFloatIndex - Node: Map Set Pin: Emitter.SimGrid_SimFloatIndex - ",
+            "short_description": "",
+            "node_guid": "A885511A-423F-F686-E90F-4996AA606333",
+            "pin_guid": "3DBA0263-4C2F-5476-326D-1794C89EE84D",
+            "callstack_guids": [
+              "B15CF379-43E2-3956-457A-B3B9906A5F98"
+            ],
+            "native_source": 0
+          }
+        ],
+        "provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+      }
+    ],
+    "capture_phase": "read_current_cached_compile"
+  },
+  "overall_healthy": false,
+  "blocking_reasons": [
+    "compile_unhealthy: one or more scripts have compile errors or pending compilation",
+    "compile_warnings: 1 script(s) have compile warnings",
+    "stack_errors: 2 error(s) reported on Niagara stack",
+    "stack_warnings: 15 warning(s) reported on Niagara stack"
+  ],
+  "stack_validation_performed": true,
+  "stack_validation_complete": true,
+  "stack_error_count": 2,
+  "stack_warning_count": 15,
+  "deprecated_module_count": 0,
+  "edit_condition_error_count": 0,
+  "data_interface_issue_count": 6,
+  "dependency_error_count": 0,
+  "technical_validation_passed": false,
+  "validation_status": "issues_found",
+  "validation_scope": "Compile plus native stack/DI checks only; no runtime, binding coverage or visual certification. compile_healthy alone is not system validation; check overall_healthy and blocking_reasons.",
+  "stack_validation": {
+    "success": true,
+    "read_only": true,
+    "source_unchanged": true,
+    "complete": true,
+    "compiled": false,
+    "saved": false,
+    "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+    "source_revision": "E54334E26EE3DA3CA408706E1A94B92A7CD33E5B",
+    "inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+    "visited_entries": 1098,
+    "issues": [
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "SystemUpdate",
+        "emitter_name": "System",
+        "emitter_handle_id": "",
+        "module_guid": "EAC1C482-4B75-6B29-13B2-009BEEE45EC9",
+        "module_name": "Grid3D_SetResolution",
+        "input_name": "Module.Grid"
+      },
+      {
+        "issue_id": "238a901339c636b2ecff2c7df7fd067d",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "SystemUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "System",
+        "emitter_handle_id": "",
+        "module_guid": "EAC1C482-4B75-6B29-13B2-009BEEE45EC9",
+        "module_name": "Grid3D_SetResolution",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "cfa16f66639e332f838533cf742f7bc5",
+        "severity": "error",
+        "native_severity": "error",
+        "stage": "ParticleSpawn",
+        "diagnostic_source": "native_stack_validation",
+        "category": "cached_compile_status",
+        "is_compile_diagnostic": true,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "This stage has compile errors.",
+        "long_text": "Errors were generated while compiling this stage. Check for modules showing errors or check the niagara log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "",
+        "module_name": "",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackScriptItemGroup",
+        "fix_options": [
+          {
+            "option_index": 0,
+            "description": "Show the errors in the Niagara Log",
+            "callable": false
+          }
+        ]
+      },
+      {
+        "issue_id": "d74c940ff53d33737720182f13e51826",
+        "severity": "error",
+        "native_severity": "error",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "cached_compile_status",
+        "is_compile_diagnostic": true,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "This stage has compile errors.",
+        "long_text": "Errors were generated while compiling this stage. Check for modules showing errors or check the niagara log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "",
+        "module_name": "",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackScriptItemGroup",
+        "fix_options": [
+          {
+            "option_index": 0,
+            "description": "Show the errors in the Niagara Log",
+            "callable": false
+          }
+        ]
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+        "module_name": "Grid3D_ComputeCurlAtPosition",
+        "input_name": "Module.SimGrid"
+      },
+      {
+        "issue_id": "33bc5b56ddbee70d8dcacbecd649a42a",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+        "module_name": "Grid3D_ComputeCurlAtPosition",
+        "input_name": "Module.SimGrid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+        "module_name": "Grid3D_Advect_Particle",
+        "input_name": "Module.Grid"
+      },
+      {
+        "issue_id": "5b03c9846e7312b60bd5a3e5f9393467",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+        "module_name": "Grid3D_Advect_Particle",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+        "module_name": "Grid3D_Turbulence",
+        "input_name": "Module.Simulation Grid"
+      },
+      {
+        "issue_id": "391117352e39a74a39b9f943e7779c3f",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+        "module_name": "Grid3D_Turbulence",
+        "input_name": "Module.Simulation Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Zero attributes defined on grid",
+        "long_text": "Zero attributes defined on grid",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "ParticleUpdate",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+        "module_name": "Grid3D_MaccormackAdvectVector",
+        "input_name": "Module.Grid"
+      },
+      {
+        "issue_id": "f53fda054a2c6bdaa686060905cf6d01",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+        "module_name": "Grid3D_MaccormackAdvectVector",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "51fdfb5206f8e3430e606185aa15c52c",
+        "severity": "info",
+        "native_severity": "info",
+        "stage": "ParticleUpdate",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": true,
+        "reviewed_info_dismiss_supported": true,
+        "short_text": "Module Usage Note",
+        "long_text": "This module caches grid attribute indices to emitter parameters. These attributes can then be used to efficiently reference grid data while maintaining a readable format.\r\nCheck the module writes to see the attributes.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "B15CF379-43E2-3956-457A-B3B9906A5F98",
+        "module_name": "Grid3D_CreateGridAttributeIndices",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+        "fix_options": []
+      },
+      {
+        "issue_id": "33bc5b56ddbee70d8dcacbecd649a42a",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "3261CBB8-4A8D-33ED-3186-1B974897FE79",
+        "module_name": "Grid3D_ComputeCurlAtPosition",
+        "input_name": "Module.SimGrid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "5b03c9846e7312b60bd5a3e5f9393467",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+        "module_name": "Grid3D_Advect_Particle",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "391117352e39a74a39b9f943e7779c3f",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "39139246-42C7-16E7-47F8-A7BEC40565FD",
+        "module_name": "Grid3D_Turbulence",
+        "input_name": "Module.Simulation Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "f53fda054a2c6bdaa686060905cf6d01",
+        "severity": "warning",
+        "native_severity": "warning",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "short_text": "Object has warnings",
+        "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "5F8AFD9E-4B8D-549A-7F32-95A60A4C2B5E",
+        "module_name": "Grid3D_MaccormackAdvectVector",
+        "input_name": "Module.Grid",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+        "fix_options": []
+      },
+      {
+        "issue_id": "51fdfb5206f8e3430e606185aa15c52c",
+        "severity": "info",
+        "native_severity": "info",
+        "stage": "ParticleSimulationStage",
+        "diagnostic_source": "native_stack_validation",
+        "category": "stack_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": true,
+        "reviewed_info_dismiss_supported": true,
+        "short_text": "Module Usage Note",
+        "long_text": "This module caches grid attribute indices to emitter parameters. These attributes can then be used to efficiently reference grid data while maintaining a readable format.\r\nCheck the module writes to see the attributes.",
+        "emitter_name": "Serenity_CurlVeils",
+        "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+        "module_guid": "B15CF379-43E2-3956-457A-B3B9906A5F98",
+        "module_name": "Grid3D_CreateGridAttributeIndices",
+        "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+        "fix_options": []
+      },
+      {
+        "severity": "warning",
+        "native_severity": "warning",
+        "short_text": "Missing FIndActors.",
+        "long_text": "RigidMeshCollisionQuery is missing call to FindActors which is needed to find collision primitives.",
+        "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceRigidMeshCollisionQuery",
+        "diagnostic_source": "native_data_interface_feedback",
+        "category": "data_interface_validation",
+        "is_compile_diagnostic": false,
+        "can_be_dismissed": false,
+        "reviewed_info_dismiss_supported": false,
+        "stage": "UserParameters",
+        "emitter_name": "System",
+        "emitter_handle_id": "",
+        "module_guid": "",
+        "module_name": "",
+        "input_name": "User.Collide_Meshes"
+      }
+    ],
+    "issue_count": 19,
+    "error_count": 2,
+    "warning_count": 15,
+    "info_count": 2,
+    "deprecated_module_count": 0,
+    "edit_condition_error_count": 0,
+    "data_interface_issue_count": 6,
+    "dependency_error_count": 0
+  }
+}
