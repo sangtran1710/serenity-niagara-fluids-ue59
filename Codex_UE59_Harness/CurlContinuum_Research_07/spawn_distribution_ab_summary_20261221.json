@@ -1,0 +1,24 @@
+{
+  "experiment": "deterministic XY spawn redistribution A/B",
+  "analysis_id": "analysis-0C9B502A40B0F1613BA253B8C9E31025",
+  "status": "rejected",
+  "baseline": {
+    "holes": 12,
+    "tearing": true,
+    "overhang": 0.4444444444444444,
+    "heightfield_warning": false,
+    "speed_p50_cms": 50.64598167746927,
+    "speed_p90_cms": 65.03515866806238
+  },
+  "candidate": {
+    "holes": 7,
+    "tearing": true,
+    "overhang": 0.34441805225653205,
+    "heightfield_warning": false,
+    "speed_p50_cms": 51.76985965521804,
+    "speed_p90_cms": 65.834341871095,
+    "seam_p90_cie_de2000": 0,
+    "aperture_warning": false
+  },
+  "decision": "Rejected because cavitation tearing stayed true and overhang fell from 0.4615 to 0.3444. Candidate was never saved. Binary asset was restored to commit 4293796 after the in-memory test."
+}

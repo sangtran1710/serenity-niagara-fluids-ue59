@@ -141,3 +141,10 @@ A single-variable test raised Clean SpawnRate from 24000 to 30000. It did not re
 
 A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increased to 9 and overhang fell to ~0.389, while speed remained ~48.97 cm/s. This was rejected and the asset was restored/saved at 24000. Evidence: work/probe08_spawn18000.out.
 
+
+## Spawn-distribution A/B checkpoint (2026-12-21)
+- Approved analysis `analysis-0C9B502A40B0F1613BA253B8C9E31025` tested one variable on the research-only Clean emitter. `SP_CurlCleanSpawn` used deterministic independent XY hash offsets. No renderer, material, texture, mesh, particle count, AddVelocity, or curl-update changes were made.
+- Candidate compiled with `save_asset=false` and was probed in SimCache. Candidate metrics were holes `7`, cavitation tearing `true`, overhang `0.3444`, heightfield warning `false`, speed p50/p90 `51.77/65.83 cm/s`, seam p90 `0`, aperture warning `false`.
+- Cold-loaded 24000 baseline after binary restore measured holes `12`, cavitation tearing `true`, overhang `0.4615`, heightfield warning `false`, speed p50/p90 `50.56/65.21 cm/s`. The candidate reduced hole count, but tearing remained and overhang regressed by `0.1171`, so it was rejected and never saved.
+- Evidence is in `Codex_UE59_Harness/CurlContinuum_Research_07/spawn_distribution_ab_summary_20261221.json`, with raw apply, rollback, baseline, candidate, approval and compile outputs alongside it.
+- The Research_08 binary was restored to the exact `4293796` checkpoint hash. Goal remains incomplete. Cavitation, fade, optical flow, visual, performance and video gates are still unresolved.
