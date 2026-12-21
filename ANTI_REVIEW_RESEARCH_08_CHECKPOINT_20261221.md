@@ -43,3 +43,11 @@ This checkpoint does not mark the goal complete. Next work is an authoritative f
 - `SP_CurlCleanSpawn` has only a hidden `Particles.UniqueID` dependency and no lifetime/alpha control input.
 - `ParticleState` confirms lifetime handling and `Kill Particles When Lifetime Has Elapsed=true`, but its Lifetime input is computed by a custom graph and the probe schema does not expose alpha over time.
 - `Color` returned zero inputs in the live module query, so the current read-only evidence cannot certify a 2.5–3.5 second end-of-life alpha fade. The fade gate remains **UNVERIFIED**, and no mutation was attempted.
+
+## Continuation cycle — tip A/B, rollback, and actor binding
+- The approved `tip_lift_048` A/B was applied in memory with `save_asset=false` and compiled successfully. Candidate SimCache measured holes `9`, overhang `0.4348`, speed p50/p90 `53.694/64.914 cm/s`, and `single_valued_heightfield_collapse_warning=true`. It was rejected against the saved control because overhang fell from `0.4444` and the heightfield warning regressed to true.
+- UnrealEditor was closed with `bDiscardUnsavedChanges=true` and relaunched with the SerenityFlowUE59 project. The saved control was re-probed after restart and returned holes `12`, tearing `true`, overhang `0.4444`, heightfield warning `false`. Runtime texture contract remained pass with continuity `1.0`.
+- The active studio world contains the Research_08 asset and an editor actor with component tick enabled, but the component bounds remain `[-1,1]` and `inspect_niagara_components` cannot measure live particles. Deterministic capture with this actor remains low-coverage studio-grid output and is not accepted as a visual pass.
+- A tick-enabled capture produced 30 frames, coverage `0.0782`, optical speed `0.937 px/s`, and edge-clean output. It is retained as diagnostic evidence only.
+- After restart the saved ParticleUpdate module resolves as `SP_CurlCleanUpdateFresh004`, with hidden dependencies on `Particles.Age`, `Particles.Lifetime`, and `Particles.Color`. `ParticleState` has lifetime kill enabled, but no authoritative alpha-vs-time measurement exists. Fade remains **UNVERIFIED**.
+- Goal remains incomplete. No Research_06, FastTrack, material, texture, mesh, renderer, or production asset was mutated.

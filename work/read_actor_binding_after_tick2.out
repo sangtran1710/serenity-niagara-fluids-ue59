@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"actor\\\": \\\"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0\\\", \\\"component\\\": \\\"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0.NiagaraComponent0\\\", \\\"active\\\": true, \\\"ctick\\\": true, \\\"asset\\\": \\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\\\", \\\"primary_actor_tick\\\": \\\"<Struct 'ActorTickFunction' (0x000002F2276FA538) {}>\\\", \\\"tick_enabled\\\": \\\"ERR:NiagaraActor: Failed to find property 'tick_enabled' for attribute 'tick_enabled' on 'NiagaraActor'\\\", \\\"can_ever_tick\\\": \\\"ERR:NiagaraActor: Failed to find property 'can_ever_tick' for attribute 'can_ever_tick' on 'NiagaraActor'\\\"}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"actor\": \"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0\", \"component\": \"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0.NiagaraComponent0\", \"active\": true, \"ctick\": true, \"asset\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\", \"primary_actor_tick\": \"<Struct 'ActorTickFunction' (0x000002F2276FA538) {}>\", \"tick_enabled\": \"ERR:NiagaraActor: Failed to find property 'tick_enabled' for attribute 'tick_enabled' on 'NiagaraActor'\", \"can_ever_tick\": \"ERR:NiagaraActor: Failed to find property 'can_ever_tick' for attribute 'can_ever_tick' on 'NiagaraActor'\"}]"
+		}
+	}
+}

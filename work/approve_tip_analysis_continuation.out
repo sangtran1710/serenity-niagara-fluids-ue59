@@ -1,0 +1,128 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"analysis_id\": \"analysis-E3ED28C74F3D8B2A60F5F6B7DF3A0D44\",\r\n\t\"status\": \"approved\",\r\n\t\"domain\": \"niagara\",\r\n\t\"request_summary\": \"A/B test a small camera-ward +Z curl-tip term on Research_08 Clean update while preserving the saved 24000 spawn baseline.\",\r\n\t\"observations\": [\r\n\t\t\"Research_08 uses a compile-clean analytic curl update and has real 3D motion.\",\r\n\t\t\"The saved baseline has heightfield warning false but cavitation tearing true.\",\r\n\t\t\"The goal requires camera-ward +Z tips and layered overhang, so one bounded tip-field test is justified.\"\r\n\t],\r\n\t\"knowledge_refs\": [\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md\",\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md\"\r\n\t],\r\n\t\"visual_structure\":\r\n\t{\r\n\t\t\"silhouette\": \"Connected granular folds with a calm bed and layered overhang.\",\r\n\t\t\"topology\": \"Single Clean GPU particle emitter with existing Grid3D advection.\",\r\n\t\t\"spatial_organization\": \"Hero fold layers with camera-ward +Z tip lift.\",\r\n\t\t\"motion_model\": \"Analytic divergence-free-like curl update with bounded tip component.\",\r\n\t\t\"value_structure\": \"Neutral grey continuity with no black lift.\",\r\n\t\t\"color_structure\": \"Existing User.ColorTexture path unchanged.\",\r\n\t\t\"layer_decomposition\": [\r\n\t\t\t\"calm bed\",\r\n\t\t\t\"hero folds\",\r\n\t\t\t\"meso curls\",\r\n\t\t\t\"micro grain\"\r\n\t\t],\r\n\t\t\"representation_constraints\": [\r\n\t\t\t\"No material or texture swap\",\r\n\t\t\t\"No new emitter\",\r\n\t\t\t\"No constant AddVelocity\"\r\n\t\t],\r\n\t\t\"performance_constraints\": [\r\n\t\t\t\"24000 spawn rate\",\r\n\t\t\t\"60 FPS target\"\r\n\t\t]\r\n\t},\r\n\t\"rejection_criteria\": [\r\n\t\t\"cavitation tearing remains true with no overhang gain\",\r\n\t\t\"heightfield warning true\",\r\n\t\t\"compile failure\",\r\n\t\t\"runtime contract regression\"\r\n\t],\r\n\t\"hypotheses\": [\r\n\t\t{\r\n\t\t\t\"id\": \"tip_lift_048\",\r\n\t\t\t\"representation\": \"raise only the bounded +Z tip amplitude from 0.32 to 0.48\",\r\n\t\t\t\"rationale\": \"Strengthens camera-ward overhang without changing horizontal curl frequency or spawn topology.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"edit only SP_CurlCleanUpdateFresh tip scalar\",\r\n\t\t\t\t\"compile with save_asset=false\",\r\n\t\t\t\t\"probe SimCache and compare to saved baseline\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"more +Z tip pull\",\r\n\t\t\t\t\"preserves fold phase\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"tearing or excessive vertical stretch\",\r\n\t\t\t\t\"overhang regression\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"baseline_unchanged\",\r\n\t\t\t\"representation\": \"retain saved 24000 curl field as control\",\r\n\t\t\t\"rationale\": \"Provides a direct rollback control for the single scalar test.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"capture baseline\",\r\n\t\t\t\t\"compare candidate\",\r\n\t\t\t\t\"restore baseline if rejected\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"known warning-free heightfield state\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"cavitation remains unresolved\"\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"constraints\": [\r\n\t\t\"UE 5.9.0-61469031\",\r\n\t\t\"research copy only\",\r\n\t\t\"single curl-field scalar change\",\r\n\t\t\"keep SpawnRate 24000\",\r\n\t\t\"no resource or renderer swaps\",\r\n\t\t\"rollback on tearing, overhang regression, or compile failure\"\r\n\t],\r\n\t\"target_asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08\",\r\n\t\"organization_audit\":\r\n\t{\r\n\t\t\"mode\": \"warn\",\r\n\t\t\"status\": \"warn\",\r\n\t\t\"blocking\": false,\r\n\t\t\"read_only\": true,\r\n\t\t\"issues\": [\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PROFILE_MISSING_OR_INVALID\",\r\n\t\t\t\t\"message\": \"Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PLAN_MISSING\",\r\n\t\t\t\t\"message\": \"Add organization_plan to the existing visual analysis.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"profile_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json\"\r\n\t},\r\n\t\"approved_hypothesis_id\": \"tip_lift_048\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"analysis_id": "analysis-E3ED28C74F3D8B2A60F5F6B7DF3A0D44",
+			"status": "approved",
+			"domain": "niagara",
+			"request_summary": "A/B test a small camera-ward +Z curl-tip term on Research_08 Clean update while preserving the saved 24000 spawn baseline.",
+			"observations": [
+				"Research_08 uses a compile-clean analytic curl update and has real 3D motion.",
+				"The saved baseline has heightfield warning false but cavitation tearing true.",
+				"The goal requires camera-ward +Z tips and layered overhang, so one bounded tip-field test is justified."
+			],
+			"knowledge_refs": [
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md"
+			],
+			"visual_structure":
+			{
+				"silhouette": "Connected granular folds with a calm bed and layered overhang.",
+				"topology": "Single Clean GPU particle emitter with existing Grid3D advection.",
+				"spatial_organization": "Hero fold layers with camera-ward +Z tip lift.",
+				"motion_model": "Analytic divergence-free-like curl update with bounded tip component.",
+				"value_structure": "Neutral grey continuity with no black lift.",
+				"color_structure": "Existing User.ColorTexture path unchanged.",
+				"layer_decomposition": [
+					"calm bed",
+					"hero folds",
+					"meso curls",
+					"micro grain"
+				],
+				"representation_constraints": [
+					"No material or texture swap",
+					"No new emitter",
+					"No constant AddVelocity"
+				],
+				"performance_constraints": [
+					"24000 spawn rate",
+					"60 FPS target"
+				]
+			},
+			"rejection_criteria": [
+				"cavitation tearing remains true with no overhang gain",
+				"heightfield warning true",
+				"compile failure",
+				"runtime contract regression"
+			],
+			"hypotheses": [
+				{
+					"id": "tip_lift_048",
+					"representation": "raise only the bounded +Z tip amplitude from 0.32 to 0.48",
+					"rationale": "Strengthens camera-ward overhang without changing horizontal curl frequency or spawn topology.",
+					"implementation_steps": [
+						"edit only SP_CurlCleanUpdateFresh tip scalar",
+						"compile with save_asset=false",
+						"probe SimCache and compare to saved baseline"
+					],
+					"expected_strengths": [
+						"more +Z tip pull",
+						"preserves fold phase"
+					],
+					"failure_risks": [
+						"tearing or excessive vertical stretch",
+						"overhang regression"
+					]
+				},
+				{
+					"id": "baseline_unchanged",
+					"representation": "retain saved 24000 curl field as control",
+					"rationale": "Provides a direct rollback control for the single scalar test.",
+					"implementation_steps": [
+						"capture baseline",
+						"compare candidate",
+						"restore baseline if rejected"
+					],
+					"expected_strengths": [
+						"known warning-free heightfield state"
+					],
+					"failure_risks": [
+						"cavitation remains unresolved"
+					]
+				}
+			],
+			"constraints": [
+				"UE 5.9.0-61469031",
+				"research copy only",
+				"single curl-field scalar change",
+				"keep SpawnRate 24000",
+				"no resource or renderer swaps",
+				"rollback on tearing, overhang regression, or compile failure"
+			],
+			"target_asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+			"organization_audit":
+			{
+				"mode": "warn",
+				"status": "warn",
+				"blocking": false,
+				"read_only": true,
+				"issues": [
+					{
+						"status": "warn",
+						"code": "PROFILE_MISSING_OR_INVALID",
+						"message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+						"path": ""
+					},
+					{
+						"status": "warn",
+						"code": "PLAN_MISSING",
+						"message": "Add organization_plan to the existing visual analysis.",
+						"path": ""
+					}
+				],
+				"profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+			},
+			"approved_hypothesis_id": "tip_lift_048"
+		},
+		"isError": false
+	}
+}
