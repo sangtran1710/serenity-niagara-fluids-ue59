@@ -4203,11 +4203,8 @@ bool FVFXForgeNiagaraStructureOperations::SetScratchPadCustomHlsl(
 							OutPin = HlslNode->FindPin(FName(*Spec.Name), EGPD_Output);
 						}
 						if (WritePin)
-                        for (UEdGraphPin* Linked : WritePin->LinkedTo)
-                        {
-                            if (!Linked || !Linked->GetOwningNodeUnchecked()) continue;
-                        }
-                        WritePin->BreakAllPinLinks();
+						{
+							WritePin->BreakAllPinLinks();
 						}
 						if (!WritePin || !OutPin || !Schema->TryCreateConnection(OutPin, WritePin))
 						{
@@ -6943,6 +6940,3 @@ bool FVFXForgeNiagaraStructureOperations::SetModuleEnabled(
 }
 
 #undef LOCTEXT_NAMESPACE
-
-
-
