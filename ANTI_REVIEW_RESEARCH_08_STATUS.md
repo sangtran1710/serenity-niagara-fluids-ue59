@@ -67,3 +67,8 @@ Runtime contract probe on Research_08 reports pure black zero-lift and white con
 
 Runtime contract: PASS for black zero-lift, white contrast, continuity ratio 1, trajectory error ~0.145 cm. SimCache: FAIL with simcache_probe_pass=false; CurlVeils_Clean p50=100 cm/s; overhang ratio 0.704; cavitation tearing detected; heightfield collapse warning true. Seam color contract fails with worst p90 CIE DE2000 71.43. Optical flow was not measured. The requested compile diagnostics tool identifier was unavailable in the current registry (TOOL_NOT_FOUND), so warning-free cold-load remains unverified. No graph edit was made because the current clean emitter lacks a validated curl field mutation path and blind editing would risk the Research_08 checkpoint.
 
+
+## Targeted clean-emitter edit
+
+Removed only outdated SP_CurlCleanUpdate at ParticleUpdate index 3 from Serenity_CurlVeils_Clean; compile status was compiled. The remaining fresh module stayed intact. Post-remove probe remains fail: Serenity_CurlVeils_Clean p50=100 cm/s, cavitation tearing true, overhang ratio 0.689, and heightfield collapse warning still true. The change did not resolve static/heightfield behavior and is recorded for review.
+
