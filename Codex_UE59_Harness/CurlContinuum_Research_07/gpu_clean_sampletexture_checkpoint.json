@@ -1,0 +1,39 @@
+{
+  "asset": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+  "change": {
+    "emitter": "Serenity_CurlVeils_Clean",
+    "sim_target": "GPUComputeSim",
+    "fixed_bounds": {
+      "min": [
+        -500,
+        -500,
+        -100
+      ],
+      "max": [
+        500,
+        500,
+        500
+      ]
+    },
+    "added_module": "/Niagara/Modules/Update/Textures/SampleTexture.SampleTexture",
+    "module_index": 1,
+    "compile_status": "compiled"
+  },
+  "verification": {
+    "runtime_contracts_pass": false,
+    "continuity_ratio": 1.0,
+    "median_trajectory_error_cm": 0.1557520231,
+    "black_zero_lift_verified": false,
+    "max_simcache_black_rgb": 1.9961156845,
+    "max_rendered_hdr_black_rgb": 1.2939453125,
+    "white_contrast_verified": true,
+    "simcache_probe_pass": false,
+    "clean_speed_p50_cms": 49.6506834,
+    "clean_speed_p90_cms": 59.2550463,
+    "overhang_ratio": 0.7158774373,
+    "heightfield_warning": false,
+    "cavitation_tearing": true,
+    "seam_worst_p90_cie_de2000": 80.7736578
+  },
+  "decision": "Keep asset research-only and incomplete. Black output remains from other emitters or independent color paths."
+}
