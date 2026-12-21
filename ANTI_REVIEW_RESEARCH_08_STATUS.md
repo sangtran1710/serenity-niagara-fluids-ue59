@@ -238,3 +238,9 @@ Addendum - PIE bridge capture checkpoint (2026-12-21)
 - Candidate measured holes `11`, cavitation tearing `true`, overhang `0.4611`, heightfield warning `true`, speed p50/p90 `56.612/65.379 cm/s`, seam P90 DeltaE `0`.
 - Candidate was rejected. It improved hole count and overhang, but tearing remained and the heightfield warning became true. It was never saved. The editor was closed to discard the in-memory candidate and restore the saved control.
 - Evidence is `Codex_UE59_Harness/CurlContinuum_Research_07/frequency_012_ab_20261221.json` and `work/probe08_frequency_012_fresh.out`.
+## Post-rollback runtime contract (2026-12-21)
+
+- UE 5.9 was relaunched on the Serenity project and VFXForge `19090` was live. The saved control was reloaded after rejecting frequency_012.
+- `verify_niagara_runtime_contracts` passed for `User.ColorTexture` with continuity ratio `1.0`, median trajectory error `0.9943 cm`, pure-black zero-lift `true`, SimCache black RGB `0`, rendered HDR black RGB `0`, and white contrast verification `true`.
+- This confirms the texture contract survived the frequency candidate rollback. It does not pass the SimCache cavitation, visual, fade, performance, or warning-free cold-load gates.
+- Evidence: `work/runtime_contract_after_final_restart.out`.
