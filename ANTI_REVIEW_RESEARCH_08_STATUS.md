@@ -153,3 +153,8 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - After the rejected XY candidate, the Research_08 package was restored byte-for-byte to checkpoint `4293796` and the saved 24000 baseline was re-probed successfully. The restored baseline remained `simcache_probe_pass=false`, holes `12`, tearing `true`, overhang `0.4615`, heightfield warning `false`, speed p50/p90 `50.56/65.21 cm/s`.
 - A new approved tip-field analysis was prepared in the editor session, but the editor bridge became unavailable before mutation. UE process `53404` remained present/responding while TCP `127.0.0.1:19090` stayed closed. The latest project log stopped at `2026-12-21-10.45.30` after shader statistics, with no MCP listener recovery. No tip-field edit was applied.
 - This is a tooling/editor-session blocker, not a gate pass. The asset remains at the restored checkpoint and the goal remains incomplete. Resume only after a live MCP bridge and fresh approved analysis are available.
+
+## MCP recovery retry (2026-12-21)
+- Recovery attempts were made by relaunching UE 5.9 with the restored package, first windowed and then `-nullrhi -unattended -log`.
+- Both attempts produced a responsive UnrealEditor process briefly, but no window was registered and TCP `127.0.0.1:19090` never opened. The `-nullrhi` process exited before exposing the bridge. The project log did not advance beyond the previous shader-statistics endpoint, so no new Niagara mutation or gate result is claimed.
+- The tip-field A/B remains blocked by unavailable live MCP. Research_08 remains at the saved 24000 checkpoint and goal remains incomplete.
