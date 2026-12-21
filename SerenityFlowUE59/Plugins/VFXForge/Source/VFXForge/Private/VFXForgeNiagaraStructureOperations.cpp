@@ -4204,6 +4204,10 @@ bool FVFXForgeNiagaraStructureOperations::SetScratchPadCustomHlsl(
 						}
 						if (WritePin)
 						{
+							for (UEdGraphPin* Linked : WritePin->LinkedTo)
+							{
+								if (!Linked || !Linked->GetOwningNodeUnchecked()) continue;
+							}
 							WritePin->BreakAllPinLinks();
 						}
 						if (!WritePin || !OutPin || !Schema->TryCreateConnection(OutPin, WritePin))
