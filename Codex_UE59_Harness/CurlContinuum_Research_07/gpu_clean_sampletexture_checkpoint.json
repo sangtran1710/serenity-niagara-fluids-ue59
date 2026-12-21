@@ -17,7 +17,12 @@
     },
     "added_module": "/Niagara/Modules/Update/Textures/SampleTexture.SampleTexture",
     "module_index": 1,
-    "compile_status": "compiled"
+    "compile_status": "compiled",
+    "additional_sampletexture_emitters": [
+      "Advect_Particles_With_Grid",
+      "ParticleSourceEmitter",
+      "Grid3D_Gas_Master_Emitter"
+    ]
   },
   "verification": {
     "runtime_contracts_pass": false,
@@ -33,7 +38,13 @@
     "overhang_ratio": 0.7158774373,
     "heightfield_warning": false,
     "cavitation_tearing": true,
-    "seam_worst_p90_cie_de2000": 80.7736578
+    "seam_worst_p90_cie_de2000": 80.7736578,
+    "latest_probe": {
+      "simcache_probe_pass": false,
+      "cavitation_tearing_detected": true,
+      "worst_seam_p90_cie_de2000": 51.3787281089,
+      "multi_layer_overhang_ratio": 0.7054054054
+    }
   },
-  "decision": "Keep asset research-only and incomplete. Black output remains from other emitters or independent color paths."
+  "decision": "Texture modules now exist on all eligible emitters and GPU Clean path, but pure black contract still fails and SimCache remains incomplete."
 }
