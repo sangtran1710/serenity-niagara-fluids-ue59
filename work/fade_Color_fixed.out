@@ -1,0 +1,67 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"asset_name\": \"NS_CurlContinuum_Research_08\",\r\n\t\"compile_outstanding\": false,\r\n\t\"emitter_filter\": \"Serenity_CurlVeils_Clean\",\r\n\t\"stage_filter\": \"ParticleUpdate\",\r\n\t\"module_filter\": \"Color\",\r\n\t\"emitters\": [\r\n\t\t{\r\n\t\t\t\"name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\"unique_emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"emitter_mode\": \"Standard\",\r\n\t\t\t\"stages\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"stage\": \"ParticleUpdate\",\r\n\t\t\t\t\t\"usage\": \"ParticleUpdateScript\",\r\n\t\t\t\t\t\"stage_script_resolved\": true,\r\n\t\t\t\t\t\"module_count\": 5,\r\n\t\t\t\t\t\"matched_module_count\": 1,\r\n\t\t\t\t\t\"returned_module_count\": 1,\r\n\t\t\t\t\t\"modules\": [\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\"function_name\": \"Color\",\r\n\t\t\t\t\t\t\t\"enabled\": false,\r\n\t\t\t\t\t\t\t\"script_path\": \"/Niagara/Modules/Update/Color/Color.Color\",\r\n\t\t\t\t\t\t\t\"input_count\": 0,\r\n\t\t\t\t\t\t\t\"returned_input_count\": 0,\r\n\t\t\t\t\t\t\t\"inputs_truncated\": false,\r\n\t\t\t\t\t\t\t\"inputs\": []\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t]\r\n\t\t\t\t}\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"system_stages\": [],\r\n\t\"returned_module_total\": 1,\r\n\t\"returned_input_total\": 0,\r\n\t\"max_modules\": 200,\r\n\t\"hard_max_modules\": 500,\r\n\t\"modules_truncated\": false,\r\n\t\"max_inputs_per_module\": 64,\r\n\t\"hard_max_inputs_per_module\": 200,\r\n\t\"max_source_depth\": 16,\r\n\t\"hard_max_source_depth\": 64,\r\n\t\"max_source_nodes_per_input\": 1024,\r\n\t\"hard_max_source_nodes_per_input\": 10000,\r\n\t\"live_stack_available\": false,\r\n\t\"live_stack_traversal_complete\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"asset_name": "NS_CurlContinuum_Research_08",
+			"compile_outstanding": false,
+			"emitter_filter": "Serenity_CurlVeils_Clean",
+			"stage_filter": "ParticleUpdate",
+			"module_filter": "Color",
+			"emitters": [
+				{
+					"name": "Serenity_CurlVeils_Clean",
+					"unique_emitter_name": "Serenity_CurlVeils_Clean",
+					"enabled": true,
+					"emitter_mode": "Standard",
+					"stages": [
+						{
+							"stage": "ParticleUpdate",
+							"usage": "ParticleUpdateScript",
+							"stage_script_resolved": true,
+							"module_count": 5,
+							"matched_module_count": 1,
+							"returned_module_count": 1,
+							"modules": [
+								{
+									"function_name": "Color",
+									"enabled": false,
+									"script_path": "/Niagara/Modules/Update/Color/Color.Color",
+									"input_count": 0,
+									"returned_input_count": 0,
+									"inputs_truncated": false,
+									"inputs": []
+								}
+							]
+						}
+					]
+				}
+			],
+			"system_stages": [],
+			"returned_module_total": 1,
+			"returned_input_total": 0,
+			"max_modules": 200,
+			"hard_max_modules": 500,
+			"modules_truncated": false,
+			"max_inputs_per_module": 64,
+			"hard_max_inputs_per_module": 200,
+			"max_source_depth": 16,
+			"hard_max_source_depth": 64,
+			"max_source_nodes_per_input": 1024,
+			"hard_max_source_nodes_per_input": 10000,
+			"live_stack_available": false,
+			"live_stack_traversal_complete": true
+		},
+		"isError": false
+	}
+}

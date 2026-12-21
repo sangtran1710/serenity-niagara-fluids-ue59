@@ -1,0 +1,31 @@
+{
+  "branch": "ue59-handoff",
+  "head": "f7df4d12489c6a986eaf250789a5e0ae11bce4b6",
+  "ue": "5.9.0-61469031",
+  "editor_pid": 27640,
+  "mcp": {
+    "vfxforge19090": true,
+    "ue8000": true
+  },
+  "asset": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+  "saved_control": {
+    "heightfield_warning": false,
+    "spawn_rate": 24000,
+    "holes": 12,
+    "cavitation_tearing": true,
+    "speed_p90_cms": 65.03515866806238,
+    "overhang": 0.4444,
+    "speed_p50_cms": 50.64598167746927
+  },
+  "gates": {
+    "fade": "unverified",
+    "performance": "unverified",
+    "compile": "pass",
+    "cold_load_warning": "unverified",
+    "texture_contract": "pass",
+    "visual": "fail",
+    "neutral_grey": "fail",
+    "cavitation": "fail"
+  },
+  "goal_complete": false
+}

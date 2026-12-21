@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"{\\\"project\\\": \\\"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/SerenityFlowUE59.uproject\\\", \\\"dir\\\": \\\"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/\\\", \\\"content\\\": \\\"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Content/\\\"}\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "{\"project\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/SerenityFlowUE59.uproject\", \"dir\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/\", \"content\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Content/\"}"
+		}
+	}
+}
