@@ -110,3 +110,9 @@ After removing AddVelocity, SP_CurlCleanUpdateFresh was re-added at ParticleUpda
 - Runtime continuity remains pass at 1.0, trajectory error  .142 cm. Pure-black contract remains fail with max black RGB 1.996. Optical flow and final visual/performance/video gates remain outstanding.
 - Dedup evidence is in Codex_UE59_Harness/CurlContinuum_Research_07/.
 
+
+## Density checkpoint (2026-12-21)
+- Raised only the research clean emitter SpawnRate from 10 to 300 after reading its exact stack input. Alive clean particles increased from 9 to 295, while compile remained clean.
+- Latest SimCache records Clean speed p50 49.65 cm/s, p90 59.26 cm/s, overhang ratio  .710, and single_valued_heightfield_collapse_warning=false. Overall SimCache still fails because cavitation tearing remains true and seam color p90 is 61.75.
+- Runtime continuity was previously pass at ratio 1.0, but pure-black zero-lift remains unproven/failing. Optical flow and final visual/performance/video gates remain outstanding.
+
