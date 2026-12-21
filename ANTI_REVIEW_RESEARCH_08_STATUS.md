@@ -1,43 +1,39 @@
-# Serenity UE59 Research_08 Anti-Review Report
+# Research_08 Anti-Review Status Update
 
-Date: 2026-12-21
-Branch: `ue59-handoff`
-UE: `5.9.0-61469031`
+Branch `ue59-handoff` has been pushed. Local and remote are expected to match at the final commit after this report is committed.
 
-## Current commits
+## Latest findings
 
-- `1af8b9c` Research_08 clean-emitter baseline and SimCache evidence
-- `911510d` HLSL crash diagnostics
-- `12e0859` fresh update scratch-pad evidence
-- `edb96b7` fresh update compile attempt evidence
-- `b4c8d7f` this report and tooling rollback
+- Remote push succeeded after merging remote documentation commits.
+- Attempted C++ fix using `GetOwningNodeUnchecked()` was made, but the first source edit malformed the wiring block and failed compilation.
+- Build failure is recorded in UBT output. The patch was reverted to the clean source.
+- Existing deprecated `FNiagaraEmitterInstance::GetSpawnInfo` warning remains.
+- Research_08 asset checkpoint remains the safe stock-backed baseline at `1af8b9c`.
 
-## Gate status
+## Honest gates
 
-| Gate | Status | Evidence |
-|---|---|---|
-| Research-only copy | PASS | Research_08 exists. Research_06 and FastTrack preserved |
-| Stock Grid3D runtime motion | PASS | `work/probe08_simple.out`, Grid3D and advected emitters have non-zero speed |
-| Overhang / multi-layer audit | PASS | Research_08 probe reports multi-layer overhang ratio about 0.71 |
-| Compile baseline | PASS at checkpoint | `1af8b9c` saved clean stock-backed Research_08 |
-| CurlVeils full 3D curl update | FAIL | Fresh update HLSL causes UE graph crash during custom HLSL mutation |
-| ColorTexture black/white contract | FAIL | No fresh Research_08 proof after clean emitter rewrite |
-| Alpha fade 2.5–3.5 s | FAIL | Not revalidated on Research_08 clean emitter |
-| Neutral-grey / color visual match | FAIL | No new approved captures |
-| SimCache speed/overhang/fade for final curl | FAIL | Stock baseline only, final curl not proven |
-| Performance >=60 FPS, no >50 ms hitch | UNVERIFIED | No final runtime performance capture |
-| Warning-free cold load | FAIL | Plugin build has existing deprecated `GetSpawnInfo` warning, and curl tooling crash remains |
+| Gate | Result |
+|---|---|
+| Research-only copy | PASS |
+| FastTrack and Research_06 preserved | PASS |
+| Stock Grid3D runtime motion | PASS |
+| Overhang baseline | PASS, ~0.71 ratio |
+| Final 3D curl-advection emitter | FAIL |
+| User.ColorTexture black/white contract on final Research_08 | FAIL / unverified |
+| 2.5–3.5 s fade on final emitter | FAIL / unverified |
+| Neutral-grey and color visual match | FAIL |
+| Final SimCache speed/overhang/fade | FAIL |
+| Performance >=60 FPS and hitch gate | UNVERIFIED |
+| Warning-free cold load | FAIL |
 
-## Tooling blocker
-
-`SetScratchPadCustomHlsl` reaches an invalid Niagara graph/pin state and UE asserts at `EdGraphPin.h:467` with `OwningNode`. An attempted guard was reverted because `UEdGraphPin::OwningNode` is private in UE 5.9 and the patch did not compile. The asset checkpoint remains intact.
-
-## Anti-review pull/check instructions
+## Reproduction and review
 
 ```powershell
+git fetch origin ue59-handoff
 git checkout ue59-handoff
-git pull
-git log --oneline -8
+git pull --ff-only origin ue59-handoff
+git rev-parse HEAD
+git ls-remote origin refs/heads/ue59-handoff
 ```
 
-Open `/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08` in UE 5.9. Check the stock Grid3D emitters and inspect `work/probe08_simple.out`. Do not mark the goal complete. Reproduce the blocker only on a research copy. FastTrack and Research_06 are rollback references.
+Inspect `NS_CurlContinuum_Research_08` and evidence under `Codex_UE59_Harness/CurlContinuum_Research_07/` and `work/`. Do not mark complete. The remaining blocker is the Niagara scratch-pad Custom HLSL graph mutation path, which has previously asserted in UE 5.9.
