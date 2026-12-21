@@ -116,3 +116,4 @@ After removing AddVelocity, SP_CurlCleanUpdateFresh was re-added at ParticleUpda
 - Latest SimCache records Clean speed p50 49.65 cm/s, p90 59.26 cm/s, overhang ratio  .710, and single_valued_heightfield_collapse_warning=false. Overall SimCache still fails because cavitation tearing remains true and seam color p90 is 61.75.
 - Runtime continuity was previously pass at ratio 1.0, but pure-black zero-lift remains unproven/failing. Optical flow and final visual/performance/video gates remain outstanding.
 
+- Spawn300 runtime rerun: live-swap continuity pass 1.0, median trajectory error  .156 cm; pure-black zero-lift remains fail with max black RGB 1.996 and white contrast pass. Goal remains incomplete.
