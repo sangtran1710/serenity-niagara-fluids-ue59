@@ -82,3 +82,8 @@ After removing the outdated update module, the remaining clean emitter still rep
 
 Removed SetVariables_105330E14EE905236B183FB52AB13E6A from Serenity_CurlVeils_Clean ParticleSpawn index 2. Post-remove SimCache changed materially: single_valued_heightfield_collapse_warning=false, overhang ratio increased to ~0.740, thick Z span ~0.808. CurlVeils remains fixed at p50=100 cm/s and cavitation tearing remains true, so overall SimCache still fails. The correction was saved and evidence is in work/probe08_after_spawn_assignment.out.
 
+
+## AddVelocity removal result
+
+Removed AddVelocity from Clean ParticleSpawn index 1. Post-remove probe shows CurlVeils speed p50/p90 = 0, confirming this module supplied the previous fixed 100 cm/s baseline. Heightfield warning remains false, overhang ~0.705, but cavitation remains true and dynamic curl motion is now absent. This edit is diagnostic and should not be treated as final art pass.
+

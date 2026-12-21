@@ -1,0 +1,30 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"operation\": \"remove\",\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08\",\r\n\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\"stage\": \"ParticleSpawn\",\r\n\t\"module_index\": 1,\r\n\t\"module_name\": \"AddVelocity\",\r\n\t\"module_script_path\": \"/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity\",\r\n\t\"previous_module_count\": 3,\r\n\t\"module_count\": 2,\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": false,\r\n\t\"package_dirty\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"operation": "remove",
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+			"emitter_name": "Serenity_CurlVeils_Clean",
+			"stage": "ParticleSpawn",
+			"module_index": 1,
+			"module_name": "AddVelocity",
+			"module_script_path": "/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity",
+			"previous_module_count": 3,
+			"module_count": 2,
+			"compile_status": "compiled",
+			"saved": false,
+			"package_dirty": true
+		},
+		"isError": false
+	}
+}
