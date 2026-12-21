@@ -1,0 +1,878 @@
+{
+  "mode": "PlayMode_Play",
+  "start": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Parameter error: 'PlayMode_Play' is not a valid value for enum EPlayModeType. Valid values: 0=PlayMode_InViewPort, 1=PlayMode_InEditorFloating, 2=PlayMode_InMobilePreview, 3=PlayMode_InTargetedMobilePreview, 4=PlayMode_InVulkanPreview, 5=PlayMode_InNewProcess, 6=PlayMode_InVR, 7=PlayMode_Simulate, 8=PlayMode_QuickLaunch, 9=PlayMode_Count."
+        }
+      ],
+      "isError": true
+    }
+  },
+  "stop": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "A play session is not currently running."
+        }
+      ],
+      "isError": true
+    }
+  },
+  "sample_count": 120,
+  "frame_ms_p50": 333.3335876464844,
+  "frame_ms_p90": 333.3337097167969,
+  "frame_ms_max": 333.333984375,
+  "hitch_over_50ms": 120,
+  "fps_p50": 2.999997711183387,
+  "fps_p90": 2.999996612552653,
+  "raw": [
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.253000020980835,
+      "rhiThreadMs": 1.195199966430664,
+      "gpuMs": 0.3019999861717224
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.398200035095215,
+      "rhiThreadMs": 1.3952000141143799,
+      "gpuMs": 0.3319000005722046
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.401099920272827,
+      "rhiThreadMs": 1.2035000324249268,
+      "gpuMs": 0.30410000681877136
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.1075000762939453,
+      "rhiThreadMs": 1.548799991607666,
+      "gpuMs": 0.29820001125335693
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0120999813079834,
+      "rhiThreadMs": 1.101699948310852,
+      "gpuMs": 0.30709999799728394
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8386000394821167,
+      "rhiThreadMs": 1.0400999784469604,
+      "gpuMs": 0.30309998989105225
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.075500011444092,
+      "rhiThreadMs": 1.11080002784729,
+      "gpuMs": 0.29789999127388
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8551000356674194,
+      "rhiThreadMs": 1.0666999816894531,
+      "gpuMs": 0.31049999594688416
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7381000518798828,
+      "rhiThreadMs": 1.0814000368118286,
+      "gpuMs": 0.31130000948905945
+    },
+    {
+      "frameMs": 333.3338928222656,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.024399995803833,
+      "rhiThreadMs": 1.0604000091552734,
+      "gpuMs": 0.35839998722076416
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0190999507904053,
+      "rhiThreadMs": 1.2580000162124634,
+      "gpuMs": 0.31850001215934753
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7714999914169312,
+      "rhiThreadMs": 1.2367000579833984,
+      "gpuMs": 0.3336000144481659
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8389999866485596,
+      "rhiThreadMs": 1.0901000499725342,
+      "gpuMs": 0.33709999918937683
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8948999643325806,
+      "rhiThreadMs": 1.3049999475479126,
+      "gpuMs": 0.337799996137619
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.964900016784668,
+      "rhiThreadMs": 1.1022000312805176,
+      "gpuMs": 0.39730000495910645
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.174799919128418,
+      "rhiThreadMs": 1.3207000494003296,
+      "gpuMs": 0.3930000066757202
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8417999744415283,
+      "rhiThreadMs": 1.2871999740600586,
+      "gpuMs": 0.3603000044822693
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7096999883651733,
+      "rhiThreadMs": 0.9623000025749207,
+      "gpuMs": 0.36959999799728394
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8503999710083008,
+      "rhiThreadMs": 1.0478999614715576,
+      "gpuMs": 0.36160001158714294
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.960800051689148,
+      "rhiThreadMs": 1.1562000513076782,
+      "gpuMs": 0.36059999465942383
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.150899887084961,
+      "rhiThreadMs": 1.0959999561309814,
+      "gpuMs": 0.4147999882698059
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.174299955368042,
+      "rhiThreadMs": 1.341599941253662,
+      "gpuMs": 0.3328999876976013
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.099400043487549,
+      "rhiThreadMs": 1.1721999645233154,
+      "gpuMs": 0.33799999952316284
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0966999530792236,
+      "rhiThreadMs": 1.138100028038025,
+      "gpuMs": 0.33169999718666077
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8289999961853027,
+      "rhiThreadMs": 1.1471999883651733,
+      "gpuMs": 0.328900009393692
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.84660005569458,
+      "rhiThreadMs": 0.9919000267982483,
+      "gpuMs": 0.3296999931335449
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0522000789642334,
+      "rhiThreadMs": 1.1205999851226807,
+      "gpuMs": 0.36169999837875366
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.6113998889923096,
+      "rhiThreadMs": 1.388100028038025,
+      "gpuMs": 0.36660000681877136
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.3847999572753906,
+      "rhiThreadMs": 1.6365000009536743,
+      "gpuMs": 0.37070000171661377
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9696999788284302,
+      "rhiThreadMs": 1.2854000329971313,
+      "gpuMs": 0.376800000667572
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8622000217437744,
+      "rhiThreadMs": 1.1541999578475952,
+      "gpuMs": 0.2824999988079071
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.885599970817566,
+      "rhiThreadMs": 1.1098999977111816,
+      "gpuMs": 0.2888000011444092
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2348999977111816,
+      "rhiThreadMs": 1.3330999612808228,
+      "gpuMs": 0.3296999931335449
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.348099946975708,
+      "rhiThreadMs": 1.3617000579833984,
+      "gpuMs": 0.2989000082015991
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.093400001525879,
+      "rhiThreadMs": 1.3167999982833862,
+      "gpuMs": 0.2856999933719635
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7683000564575195,
+      "rhiThreadMs": 1.0700000524520874,
+      "gpuMs": 0.28369998931884766
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9844000339508057,
+      "rhiThreadMs": 1.0497000217437744,
+      "gpuMs": 0.29260000586509705
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8345999717712402,
+      "rhiThreadMs": 1.1642999649047852,
+      "gpuMs": 0.29910001158714294
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.103100061416626,
+      "rhiThreadMs": 1.1222000122070312,
+      "gpuMs": 0.3357999920845032
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.992400050163269,
+      "rhiThreadMs": 1.416200041770935,
+      "gpuMs": 0.34310001134872437
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9250999689102173,
+      "rhiThreadMs": 1.343400001525879,
+      "gpuMs": 0.3122999966144562
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7799999713897705,
+      "rhiThreadMs": 1.1261999607086182,
+      "gpuMs": 0.31139999628067017
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8003000020980835,
+      "rhiThreadMs": 1.1820000410079956,
+      "gpuMs": 0.3165000081062317
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9701000452041626,
+      "rhiThreadMs": 1.261199951171875,
+      "gpuMs": 0.3693999946117401
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.930299997329712,
+      "rhiThreadMs": 1.3487000465393066,
+      "gpuMs": 0.32580000162124634
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9076999425888062,
+      "rhiThreadMs": 1.0855000019073486,
+      "gpuMs": 0.3253999948501587
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.736199975013733,
+      "rhiThreadMs": 1.1121000051498413,
+      "gpuMs": 0.3391999900341034
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.6999000310897827,
+      "rhiThreadMs": 1.1303000450134277,
+      "gpuMs": 0.3357999920845032
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.498199939727783,
+      "rhiThreadMs": 1.1895999908447266,
+      "gpuMs": 0.3806999921798706
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2883999347686768,
+      "rhiThreadMs": 1.4180999994277954,
+      "gpuMs": 0.3529999852180481
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.826799988746643,
+      "rhiThreadMs": 1.2100000381469727,
+      "gpuMs": 0.3594000041484833
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7740999460220337,
+      "rhiThreadMs": 1.1306999921798706,
+      "gpuMs": 0.36469998955726624
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.886299967765808,
+      "rhiThreadMs": 1.2782000303268433,
+      "gpuMs": 0.3564000129699707
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9407000541687012,
+      "rhiThreadMs": 1.0256999731063843,
+      "gpuMs": 0.38510000705718994
+    },
+    {
+      "frameMs": 333.333984375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8797999620437622,
+      "rhiThreadMs": 1.0152000188827515,
+      "gpuMs": 0.6051999926567078
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7791999578475952,
+      "rhiThreadMs": 1.1556999683380127,
+      "gpuMs": 0.31439998745918274
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8172999620437622,
+      "rhiThreadMs": 1.2002999782562256,
+      "gpuMs": 0.31630000472068787
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.3183999061584473,
+      "rhiThreadMs": 1.0058000087738037,
+      "gpuMs": 0.3612000048160553
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.4619998931884766,
+      "rhiThreadMs": 1.4579999446868896,
+      "gpuMs": 0.35100001096725464
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9361000061035156,
+      "rhiThreadMs": 1.3284000158309937,
+      "gpuMs": 0.32679998874664307
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8329999446868896,
+      "rhiThreadMs": 1.232699990272522,
+      "gpuMs": 0.3400999903678894
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8228000402450562,
+      "rhiThreadMs": 1.1265000104904175,
+      "gpuMs": 0.34929999709129333
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8603999614715576,
+      "rhiThreadMs": 1.0793999433517456,
+      "gpuMs": 0.3483000099658966
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.199899911880493,
+      "rhiThreadMs": 1.3248000144958496,
+      "gpuMs": 0.3903999924659729
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.957900047302246,
+      "rhiThreadMs": 1.4323999881744385,
+      "gpuMs": 0.3952000141143799
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.860200047492981,
+      "rhiThreadMs": 1.2257000207901,
+      "gpuMs": 0.374099999666214
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.893399953842163,
+      "rhiThreadMs": 1.1998000144958496,
+      "gpuMs": 0.3564999997615814
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7491999864578247,
+      "rhiThreadMs": 1.0370999574661255,
+      "gpuMs": 0.3698999881744385
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.779099941253662,
+      "rhiThreadMs": 0.9674999713897705,
+      "gpuMs": 0.6227999925613403
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8938000202178955,
+      "rhiThreadMs": 1.1081000566482544,
+      "gpuMs": 0.35030001401901245
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8783999681472778,
+      "rhiThreadMs": 1.1897000074386597,
+      "gpuMs": 0.33899998664855957
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8025000095367432,
+      "rhiThreadMs": 1.1335999965667725,
+      "gpuMs": 0.3319000005722046
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.415800094604492,
+      "rhiThreadMs": 1.1849000453948975,
+      "gpuMs": 0.3880000114440918
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.411900043487549,
+      "rhiThreadMs": 1.3270000219345093,
+      "gpuMs": 0.35670000314712524
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9128999710083008,
+      "rhiThreadMs": 1.1755000352859497,
+      "gpuMs": 0.3666999936103821
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.265500068664551,
+      "rhiThreadMs": 1.2142000198364258,
+      "gpuMs": 0.3675999939441681
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.371000051498413,
+      "rhiThreadMs": 1.2590999603271484,
+      "gpuMs": 0.31040000915527344
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.46370005607605,
+      "rhiThreadMs": 1.325700044631958,
+      "gpuMs": 0.3093000054359436
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.5083000659942627,
+      "rhiThreadMs": 1.22160005569458,
+      "gpuMs": 0.3296999931335449
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9961999654769897,
+      "rhiThreadMs": 1.2019000053405762,
+      "gpuMs": 0.3043000102043152
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2014999389648438,
+      "rhiThreadMs": 1.094499945640564,
+      "gpuMs": 0.30730000138282776
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0648999214172363,
+      "rhiThreadMs": 1.0390000343322754,
+      "gpuMs": 0.29679998755455017
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.288800001144409,
+      "rhiThreadMs": 1.3325999975204468,
+      "gpuMs": 0.3203999996185303
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2607998847961426,
+      "rhiThreadMs": 1.0892000198364258,
+      "gpuMs": 0.30720001459121704
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2702999114990234,
+      "rhiThreadMs": 1.2158000469207764,
+      "gpuMs": 0.3165999948978424
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.7263998985290527,
+      "rhiThreadMs": 1.315000057220459,
+      "gpuMs": 0.3255000114440918
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2904000282287598,
+      "rhiThreadMs": 1.4118000268936157,
+      "gpuMs": 0.3357999920845032
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.4488000869750977,
+      "rhiThreadMs": 1.513700008392334,
+      "gpuMs": 0.34540000557899475
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.337399959564209,
+      "rhiThreadMs": 1.9191999435424805,
+      "gpuMs": 0.3880000114440918
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0227999687194824,
+      "rhiThreadMs": 1.3910000324249268,
+      "gpuMs": 0.3531000018119812
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2653000354766846,
+      "rhiThreadMs": 1.0959999561309814,
+      "gpuMs": 0.35659998655319214
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.087599992752075,
+      "rhiThreadMs": 1.1878999471664429,
+      "gpuMs": 0.3637000024318695
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7811000347137451,
+      "rhiThreadMs": 1.1359000205993652,
+      "gpuMs": 0.36250001192092896
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.1719000339508057,
+      "rhiThreadMs": 1.0842000246047974,
+      "gpuMs": 0.3695000112056732
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0836000442504883,
+      "rhiThreadMs": 1.4918999671936035,
+      "gpuMs": 0.6431000232696533
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7389999628067017,
+      "rhiThreadMs": 1.1868000030517578,
+      "gpuMs": 0.3257000148296356
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7705999612808228,
+      "rhiThreadMs": 0.9804999828338623,
+      "gpuMs": 0.34200000762939453
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8844000101089478,
+      "rhiThreadMs": 1.142699956893921,
+      "gpuMs": 0.32690000534057617
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2704999446868896,
+      "rhiThreadMs": 1.1002000570297241,
+      "gpuMs": 0.358599990606308
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2867000102996826,
+      "rhiThreadMs": 1.345900058746338,
+      "gpuMs": 0.3707999885082245
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2202999591827393,
+      "rhiThreadMs": 1.2623000144958496,
+      "gpuMs": 0.3492000102996826
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0136001110076904,
+      "rhiThreadMs": 1.0703999996185303,
+      "gpuMs": 0.3643999993801117
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7901999950408936,
+      "rhiThreadMs": 1.1028000116348267,
+      "gpuMs": 0.3675999939441681
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7868000268936157,
+      "rhiThreadMs": 1.1029000282287598,
+      "gpuMs": 0.37389999628067017
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8818999528884888,
+      "rhiThreadMs": 1.0099999904632568,
+      "gpuMs": 0.3637000024318695
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.736299991607666,
+      "rhiThreadMs": 1.0302000045776367,
+      "gpuMs": 0.3564000129699707
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.917199969291687,
+      "rhiThreadMs": 1.0273000001907349,
+      "gpuMs": 0.35519999265670776
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.072499990463257,
+      "rhiThreadMs": 1.1412999629974365,
+      "gpuMs": 0.3594000041484833
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.1937999725341797,
+      "rhiThreadMs": 1.1444000005722046,
+      "gpuMs": 0.3684999942779541
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.1923000812530518,
+      "rhiThreadMs": 1.2454999685287476,
+      "gpuMs": 0.3993000090122223
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9818999767303467,
+      "rhiThreadMs": 1.0484000444412231,
+      "gpuMs": 0.3582000136375427
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8519999980926514,
+      "rhiThreadMs": 1.0996999740600586,
+      "gpuMs": 0.30000001192092896
+    },
+    {
+      "frameMs": 333.3334045410156,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8329999446868896,
+      "rhiThreadMs": 1.048699975013733,
+      "gpuMs": 0.2989000082015991
+    },
+    {
+      "frameMs": 333.33380126953125,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0109000205993652,
+      "rhiThreadMs": 1.0951999425888062,
+      "gpuMs": 0.3407999873161316
+    },
+    {
+      "frameMs": 333.3337097167969,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.2959001064300537,
+      "rhiThreadMs": 1.358199954032898,
+      "gpuMs": 0.3091999888420105
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.9671000242233276,
+      "rhiThreadMs": 1.2237999439239502,
+      "gpuMs": 0.29179999232292175
+    },
+    {
+      "frameMs": 333.3335876464844,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.7978999614715576,
+      "rhiThreadMs": 1.059999942779541,
+      "gpuMs": 0.2971000075340271
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 1.8423999547958374,
+      "rhiThreadMs": 1.0253000259399414,
+      "gpuMs": 0.31450000405311584
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.0510001182556152,
+      "rhiThreadMs": 1.0576000213623047,
+      "gpuMs": 0.31520000100135803
+    },
+    {
+      "frameMs": 333.33349609375,
+      "gameThreadMs": 3997.537109375,
+      "renderThreadMs": 2.4351999759674072,
+      "rhiThreadMs": 1.2367000579833984,
+      "gpuMs": 0.337799996137619
+    }
+  ]
+}

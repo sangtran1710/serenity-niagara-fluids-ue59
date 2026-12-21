@@ -264,3 +264,9 @@ Addendum - PIE bridge capture checkpoint (2026-12-21)
 - A capture-only `User.ColorMode=0` override was applied without saving or mutating Research_08. The metrics were unchanged from the prior active-world run: coverage `0.0782`, median optical speed `0.937 px/s`, four-edge clean `true`.
 - The representative frame remained a dark studio plane with no readable particle fold silhouette. The neutral-grey gate therefore remains fail. This suggests the capture's active world is rendering the carrier/studio plane while the Niagara renderer is not visible in that view.
 - Evidence is in `Codex_UE59_Harness/CurlContinuum_Research_07/Captures_Research08_neutral/`, `work/run_neutral_capture.py`, and `work/deterministic_capture_neutral.out`.
+## Performance probe (2026-12-21)
+
+- UE Stats MCP was sampled for 120 frames in both Simulate and real Play modes. Both returned a stable `333.333 ms` frame timing, `3.0 FPS`, and 120/120 samples over 50 ms.
+- This is clearly a harness/runtime-context failure because the capture tool renders fixed-step frames independently and the Stats value is quantized identically in both modes. It is recorded as a failed/unusable performance gate, not a claim that the Niagara asset runs at 3 FPS.
+- A valid performance gate still requires an authoritative runtime CSV or live viewport timing source with the Research_08 actor actually ticking.
+- Evidence is `work/performance_pie_120.out` and `work/performance_pie_play_120.out`.
