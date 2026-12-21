@@ -136,3 +136,8 @@ Forced Niagara compile reports compile_healthy=true with SystemSpawn, SystemUpda
 
 A single-variable test raised Clean SpawnRate from 24000 to 30000. It did not reduce cavitation: holes increased from 8 to 11, heightfield warning changed from false to true, overhang fell to ~0.383, while speed stayed ~48.90 cm/s and overlap rose to ~0.713. The 30000 change was rejected and the asset was restored/saved at 24000. Evidence: work/probe08_spawn30000.out.
 
+
+## Spawn density comparison 18000
+
+A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increased to 9 and overhang fell to ~0.389, while speed remained ~48.97 cm/s. This was rejected and the asset was restored/saved at 24000. Evidence: work/probe08_spawn18000.out.
+
