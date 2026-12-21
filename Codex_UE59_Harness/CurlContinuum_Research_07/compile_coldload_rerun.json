@@ -1,0 +1,9 @@
+{
+  "asset": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+  "compile_healthy": true,
+  "outstanding_compilation": false,
+  "all_reported_scripts": "NCS_UpToDate",
+  "validation_scope": "compile_only",
+  "stack_validation_performed": false,
+  "known_stack_warning": "Grid3D_Gas_Master_Emitter ParticleReader source emitter None"
+}
