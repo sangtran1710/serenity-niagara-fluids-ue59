@@ -4202,10 +4202,7 @@ bool FVFXForgeNiagaraStructureOperations::SetScratchPadCustomHlsl(
 							WritePin = MapSet->FindPin(ParamFName, EGPD_Input);
 							OutPin = HlslNode->FindPin(FName(*Spec.Name), EGPD_Output);
 						}
-						if (WritePin)
-						{
-							WritePin->BreakAllPinLinks();
-						}
+						if (WritePin && !WritePin->OwningNode) { bAllWired = false; WireFailureReason = FString::Printf(TEXT("MapSet pin %s has no owning node."), *Spec.ParamName); }\n\t\t\t\t\t\tif (bAllWired && WritePin) { WritePin->BreakAllPinLinks(); }
 						if (!WritePin || !OutPin || !Schema->TryCreateConnection(OutPin, WritePin))
 						{
 							bAllWired = false;
@@ -6940,3 +6937,5 @@ bool FVFXForgeNiagaraStructureOperations::SetModuleEnabled(
 }
 
 #undef LOCTEXT_NAMESPACE
+
+
