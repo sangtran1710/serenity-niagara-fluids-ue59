@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-12-21",
+  "asset": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+  "branch": "ue59-handoff",
+  "runtime_contract": {
+    "runtime_contracts_pass": false,
+    "live_swap_zero_reset_contract": {
+      "pass": true,
+      "continuity_ratio": 1.0,
+      "median_trajectory_error_cm": 0.1534945921
+    },
+    "pure_black_zero_lift_contract": {
+      "pass": false,
+      "black_zero_lift_verified": false,
+      "max_simcache_black_rgb": 1.9961156845,
+      "max_rendered_hdr_black_rgb": 1.96484375,
+      "white_contrast_verified": true
+    }
+  },
+  "simcache": {
+    "simcache_probe_pass": false,
+    "clean_emitter": "Serenity_CurlVeils_Clean",
+    "alive_count": 295,
+    "speed_p50_cms": 49.650686072,
+    "speed_p90_cms": 59.2550534263,
+    "multi_layer_overhang_ratio": 0.6961325967,
+    "single_valued_heightfield_collapse_warning": false,
+    "cavitation_tearing_detected": true,
+    "seam_worst_p90_cie_de2000": 46.5230152378,
+    "optical_flow_measured": false
+  },
+  "decision": "Goal remains incomplete. No asset mutation was made during this rerun."
+}
