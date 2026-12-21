@@ -165,3 +165,10 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - Candidate compiled with `save_asset=false`, then measured holes `9`, tearing `true`, overhang `0.4348`, heightfield warning `true`, speed p50/p90 `53.69/64.91 cm/s`, seam p90 `0`, aperture warning `false`.
 - Candidate was rejected because tearing remained, overhang regressed, and the heightfield warning became true. It was never saved. The control asset at SpawnRate 24000 and tip amplitude 0.32 remains saved.
 - Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/tip_lift_048_summary_20261221.json` and the raw analysis/apply/probe/compile files beside it. Goal remains incomplete.
+
+## Curl speed A/B checkpoint (2026-12-21)
+- Approved analysis `analysis-D839292948240FEAEF03CBAEC005C908` tested only the Clean curl update speed scalar, reducing `38` to `32 cm/s` while holding SpawnRate at 24000.
+- Candidate compiled with `save_asset=false` and measured holes `14`, tearing `true`, overhang `0.4410`, heightfield warning `true`, speed p50/p90 `45.95/55.43 cm/s`.
+- The restored saved control measured holes `12`, tearing `true`, overhang `0.4444`, heightfield warning `false`, speed p50/p90 `50.65/65.04 cm/s`.
+- Candidate was rejected because holes increased, tearing remained, overhang regressed, and the heightfield warning became true. The 24000 control was restored and saved.
+- Evidence is under `Codex_UE59_Harness/CurlContinuum_Research_07/speed_032_summary_20261221.json`. Goal remains incomplete.

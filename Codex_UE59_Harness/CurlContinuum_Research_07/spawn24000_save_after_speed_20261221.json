@@ -1,0 +1,41 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\"unique_emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\"stage\": \"EmitterUpdate\",\r\n\t\"module_name\": \"SpawnRate\",\r\n\t\"input_name\": \"Module.SpawnRate\",\r\n\t\"aliased_name\": \"SpawnRate.SpawnRate\",\r\n\t\"rapid_iteration_name\": \"Constants.Serenity_CurlVeils_Clean.SpawnRate.SpawnRate\",\r\n\t\"input_type\": \"float\",\r\n\t\"niagara_type\": \"NiagaraFloat\",\r\n\t\"previous_value\": 12000,\r\n\t\"previous_value_present\": true,\r\n\t\"applied_value\": 24000,\r\n\t\"value_changed\": true,\r\n\t\"created_rapid_iteration_constant\": false,\r\n\t\"written_scripts\": [\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.EmitterUpdateScript_1_0\",\r\n\t\t\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemUpdateScript\"\r\n\t],\r\n\t\"compile_status\": \"compiled\",\r\n\t\"saved\": true,\r\n\t\"package_dirty\": false,\r\n\t\"unmodified_input_guard_verified\": false\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"emitter_name": "Serenity_CurlVeils_Clean",
+			"unique_emitter_name": "Serenity_CurlVeils_Clean",
+			"stage": "EmitterUpdate",
+			"module_name": "SpawnRate",
+			"input_name": "Module.SpawnRate",
+			"aliased_name": "SpawnRate.SpawnRate",
+			"rapid_iteration_name": "Constants.Serenity_CurlVeils_Clean.SpawnRate.SpawnRate",
+			"input_type": "float",
+			"niagara_type": "NiagaraFloat",
+			"previous_value": 12000,
+			"previous_value_present": true,
+			"applied_value": 24000,
+			"value_changed": true,
+			"created_rapid_iteration_constant": false,
+			"written_scripts": [
+				"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.EmitterUpdateScript_1_0",
+				"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemUpdateScript"
+			],
+			"compile_status": "compiled",
+			"saved": true,
+			"package_dirty": false,
+			"unmodified_input_guard_verified": false
+		},
+		"isError": false
+	}
+}

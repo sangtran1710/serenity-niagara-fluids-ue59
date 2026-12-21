@@ -1,0 +1,22 @@
+{
+  "experiment": "curl speed scalar 38 -> 32 cm/s",
+  "analysis_id": "analysis-D839292948240FEAEF03CBAEC005C908",
+  "status": "rejected",
+  "baseline_after_rollback": {
+    "holes": 12,
+    "tearing": true,
+    "overhang": 0.4444444444444444,
+    "heightfield_warning": false,
+    "speed_p50_cms": 50.64598167746927,
+    "speed_p90_cms": 65.03515866806238
+  },
+  "candidate": {
+    "holes": 14,
+    "tearing": true,
+    "overhang": 0.4409937888198758,
+    "heightfield_warning": true,
+    "speed_p50_cms": 45.95245669131391,
+    "speed_p90_cms": 55.43425268642489
+  },
+  "decision": "Rejected. Lower speed increased holes from 12 to 14, kept tearing true, reduced overhang from 0.4444 to 0.4410, and turned on heightfield warning. Candidate was not saved."
+}
