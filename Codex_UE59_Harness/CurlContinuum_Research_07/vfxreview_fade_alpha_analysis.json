@@ -1,0 +1,96 @@
+{
+  "capture_id": "3286A8D74916B3D68FD30988548BA18A",
+  "rows": [
+    {
+      "file": "01_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "02_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "03_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "04_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "05_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "06_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "07_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "08_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "09_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "10_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "11_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "12_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "13_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "14_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    },
+    {
+      "file": "15_Frame.png",
+      "alpha_mean": 255.0,
+      "alpha_nonzero": 1.0,
+      "alpha_gt10": 1.0
+    }
+  ],
+  "conclusion": "UNVERIFIED because capture PNG alpha is opaque 255 for every pixel. This is composited frame alpha, not Niagara particle alpha."
+}
