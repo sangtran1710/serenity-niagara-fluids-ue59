@@ -31,3 +31,5 @@
 ## Remaining gates
 
 Neutral-grey isolated side/front inspection, direct HLSL liveness proof for `User.ColorTexture`, `SpawnUV`, `PhaseLife`, and alpha, SimCache overhang/speed measurement, alpha-duration measurement, texture swap in a lit studio, physics lint, and standalone performance remain outstanding.
+
+- The inspection still shows EmitterSpawn and EmitterUpdate as NCS_Unknown with invalid VM executables even though the aggregate compile_outstanding flag is false. Cold-load/package readiness is therefore **UNPROVEN** and remains a blocking gate.
