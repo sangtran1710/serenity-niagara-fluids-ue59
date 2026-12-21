@@ -1,0 +1,55 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"rollback_attempted\": false,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\"emitter_handle_id\": \"A88D2575-432E-93B1-E43B-DA9EA37750F3\",\r\n\t\"sim_target\": \"GPUComputeSim\",\r\n\t\"calculate_bounds_mode\": \"Fixed\",\r\n\t\"fixed_bounds\":\r\n\t{\r\n\t\t\"min\":\r\n\t\t{\r\n\t\t\t\"x\": -160,\r\n\t\t\t\"y\": -160,\r\n\t\t\t\"z\": -20\r\n\t\t},\r\n\t\t\"max\":\r\n\t\t{\r\n\t\t\t\"x\": 160,\r\n\t\t\t\"y\": 160,\r\n\t\t\t\"z\": 220\r\n\t\t}\r\n\t},\r\n\t\"system_fixed_bounds_written\": true,\r\n\t\"system_fixed_bounds_enabled\": true,\r\n\t\"outstanding_compilation\": false,\r\n\t\"compile_waited_including_gpu_shaders\": true,\r\n\t\"gpu_script\":\r\n\t{\r\n\t\t\"present\": true,\r\n\t\t\"path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.GPUComputeScript_1_0\",\r\n\t\t\"status\": \"NCS_UpToDate\",\r\n\t\t\"can_be_run_on_gpu\": true,\r\n\t\t\"is_ready_to_run\": true\r\n\t},\r\n\t\"system_ready_to_run\": true,\r\n\t\"compile_healthy\": true,\r\n\t\"saved\": false,\r\n\t\"gpu_dispatch\": false\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"rollback_attempted": false,
+			"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"emitter_name": "Serenity_CurlVeils_Clean",
+			"emitter_handle_id": "A88D2575-432E-93B1-E43B-DA9EA37750F3",
+			"sim_target": "GPUComputeSim",
+			"calculate_bounds_mode": "Fixed",
+			"fixed_bounds":
+			{
+				"min":
+				{
+					"x": -160,
+					"y": -160,
+					"z": -20
+				},
+				"max":
+				{
+					"x": 160,
+					"y": 160,
+					"z": 220
+				}
+			},
+			"system_fixed_bounds_written": true,
+			"system_fixed_bounds_enabled": true,
+			"outstanding_compilation": false,
+			"compile_waited_including_gpu_shaders": true,
+			"gpu_script":
+			{
+				"present": true,
+				"path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.GPUComputeScript_1_0",
+				"status": "NCS_UpToDate",
+				"can_be_run_on_gpu": true,
+				"is_ready_to_run": true
+			},
+			"system_ready_to_run": true,
+			"compile_healthy": true,
+			"saved": false,
+			"gpu_dispatch": false
+		},
+		"isError": false
+	}
+}

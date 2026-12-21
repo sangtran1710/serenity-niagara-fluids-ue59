@@ -1,0 +1,19 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"SYSTEM_IDENTITY_UNAVAILABLE\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"error_code": "SYSTEM_IDENTITY_UNAVAILABLE"
+		},
+		"isError": true
+	}
+}

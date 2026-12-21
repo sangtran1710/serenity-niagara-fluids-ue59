@@ -1,0 +1,19 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"label\": \"Research08_CaptureActor\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"label": "Research08_CaptureActor"
+		},
+		"isError": false
+	}
+}

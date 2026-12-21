@@ -1,0 +1,130 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"analysis_id\": \"analysis-10EE5B7F484BFC074B7B51BC86BFD846\",\r\n\t\"status\": \"approved\",\r\n\t\"domain\": \"niagara\",\r\n\t\"request_summary\": \"Test only the Research_08 Clean emitter fixed simulation bounds in memory to recover renderer visibility for evidence capture. Preserve saved 24000 control and do not alter modules, resources, FastTrack, or Research_06.\",\r\n\t\"observations\": [\r\n\t\t\"Active-world capture now has nonzero numerical coverage but the representative PNG shows only studio grid.\",\r\n\t\t\"Research_08 system fixed bounds are disabled and the live Niagara component reports world bounds -1..1 with no measured particles.\",\r\n\t\t\"Saved SimCache and runtime texture contract are already known independently.\"\r\n\t],\r\n\t\"knowledge_refs\": [\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md\",\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md\"\r\n\t],\r\n\t\"visual_structure\":\r\n\t{\r\n\t\t\"silhouette\": \"Existing layered granular folds and calm bed, unchanged.\",\r\n\t\t\"topology\": \"Existing single GPU emitter, unchanged.\",\r\n\t\t\"spatial_organization\": \"Only fixed simulation bounds are tested so world-space particles are not culled.\",\r\n\t\t\"motion_model\": \"Existing saved curl advection, unchanged.\",\r\n\t\t\"value_structure\": \"Neutral-grey studio-lit read for visibility check.\",\r\n\t\t\"color_structure\": \"Existing User.ColorTexture contract unchanged.\",\r\n\t\t\"layer_decomposition\": [\r\n\t\t\t\"calm bed\",\r\n\t\t\t\"hero folds\",\r\n\t\t\t\"meso curls\",\r\n\t\t\t\"micro grain\"\r\n\t\t],\r\n\t\t\"representation_constraints\": [\r\n\t\t\t\"No resource swaps\",\r\n\t\t\t\"No graph mutation\",\r\n\t\t\t\"No renderer changes\",\r\n\t\t\t\"In-memory test only\"\r\n\t\t],\r\n\t\t\"performance_constraints\": [\r\n\t\t\t\"No particle-count change\",\r\n\t\t\t\"No production integration\"\r\n\t\t]\r\n\t},\r\n\t\"rejection_criteria\": [\r\n\t\t\"zero visible particle silhouette after bounds expansion\",\r\n\t\t\"runtime contract regression\",\r\n\t\t\"compile failure\",\r\n\t\t\"any change outside fixed bounds\"\r\n\t],\r\n\t\"hypotheses\": [\r\n\t\t{\r\n\t\t\t\"id\": \"expanded_fixed_bounds\",\r\n\t\t\t\"representation\": \"apply a conservative fixed box around the existing 24000-particle domain\",\r\n\t\t\t\"rationale\": \"The saved system reports disabled fixed bounds and the live component bounds collapse to ±1, consistent with culling or uninitialized bounds.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"set fixed bounds min (-160,-160,-20) max (160,160,220), save_asset=false\",\r\n\t\t\t\t\"restart actor and recapture active world\",\r\n\t\t\t\t\"compare frame coverage, visual silhouette, and optical motion\",\r\n\t\t\t\t\"rollback if no improvement or if any contract regresses\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"isolates culling hypothesis\",\r\n\t\t\t\t\"no graph or resource changes\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"bounds may not be the only cause\",\r\n\t\t\t\t\"capture may still show empty render\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"leave_bounds_control\",\r\n\t\t\t\"representation\": \"retain current disabled-bounds control and treat visual capture as failed\",\r\n\t\t\t\"rationale\": \"Avoids accepting a bounds edit without direct visual improvement.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"do not save the candidate\",\r\n\t\t\t\t\"record before/after metrics\",\r\n\t\t\t\t\"keep current asset checkpoint\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"safe rollback\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"visual evidence remains unresolved\"\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"constraints\": [\r\n\t\t\"UE 5.9.0-61469031\",\r\n\t\t\"Research_08 research-only\",\r\n\t\t\"save_asset=false\",\r\n\t\t\"single-variable bounds test\",\r\n\t\t\"no HLSL, module, material, texture, mesh, renderer or particle-count edits\",\r\n\t\t\"restore or reject if capture does not improve\"\r\n\t],\r\n\t\"target_asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08\",\r\n\t\"organization_audit\":\r\n\t{\r\n\t\t\"mode\": \"warn\",\r\n\t\t\"status\": \"warn\",\r\n\t\t\"blocking\": false,\r\n\t\t\"read_only\": true,\r\n\t\t\"issues\": [\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PROFILE_MISSING_OR_INVALID\",\r\n\t\t\t\t\"message\": \"Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PLAN_MISSING\",\r\n\t\t\t\t\"message\": \"Add organization_plan to the existing visual analysis.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"profile_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json\"\r\n\t},\r\n\t\"approved_hypothesis_id\": \"expanded_fixed_bounds\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"analysis_id": "analysis-10EE5B7F484BFC074B7B51BC86BFD846",
+			"status": "approved",
+			"domain": "niagara",
+			"request_summary": "Test only the Research_08 Clean emitter fixed simulation bounds in memory to recover renderer visibility for evidence capture. Preserve saved 24000 control and do not alter modules, resources, FastTrack, or Research_06.",
+			"observations": [
+				"Active-world capture now has nonzero numerical coverage but the representative PNG shows only studio grid.",
+				"Research_08 system fixed bounds are disabled and the live Niagara component reports world bounds -1..1 with no measured particles.",
+				"Saved SimCache and runtime texture contract are already known independently."
+			],
+			"knowledge_refs": [
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Knowledge/01_NiagaraFluids_Grid3D_FLIP_and_HLSL_Physics.md",
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md"
+			],
+			"visual_structure":
+			{
+				"silhouette": "Existing layered granular folds and calm bed, unchanged.",
+				"topology": "Existing single GPU emitter, unchanged.",
+				"spatial_organization": "Only fixed simulation bounds are tested so world-space particles are not culled.",
+				"motion_model": "Existing saved curl advection, unchanged.",
+				"value_structure": "Neutral-grey studio-lit read for visibility check.",
+				"color_structure": "Existing User.ColorTexture contract unchanged.",
+				"layer_decomposition": [
+					"calm bed",
+					"hero folds",
+					"meso curls",
+					"micro grain"
+				],
+				"representation_constraints": [
+					"No resource swaps",
+					"No graph mutation",
+					"No renderer changes",
+					"In-memory test only"
+				],
+				"performance_constraints": [
+					"No particle-count change",
+					"No production integration"
+				]
+			},
+			"rejection_criteria": [
+				"zero visible particle silhouette after bounds expansion",
+				"runtime contract regression",
+				"compile failure",
+				"any change outside fixed bounds"
+			],
+			"hypotheses": [
+				{
+					"id": "expanded_fixed_bounds",
+					"representation": "apply a conservative fixed box around the existing 24000-particle domain",
+					"rationale": "The saved system reports disabled fixed bounds and the live component bounds collapse to ±1, consistent with culling or uninitialized bounds.",
+					"implementation_steps": [
+						"set fixed bounds min (-160,-160,-20) max (160,160,220), save_asset=false",
+						"restart actor and recapture active world",
+						"compare frame coverage, visual silhouette, and optical motion",
+						"rollback if no improvement or if any contract regresses"
+					],
+					"expected_strengths": [
+						"isolates culling hypothesis",
+						"no graph or resource changes"
+					],
+					"failure_risks": [
+						"bounds may not be the only cause",
+						"capture may still show empty render"
+					]
+				},
+				{
+					"id": "leave_bounds_control",
+					"representation": "retain current disabled-bounds control and treat visual capture as failed",
+					"rationale": "Avoids accepting a bounds edit without direct visual improvement.",
+					"implementation_steps": [
+						"do not save the candidate",
+						"record before/after metrics",
+						"keep current asset checkpoint"
+					],
+					"expected_strengths": [
+						"safe rollback"
+					],
+					"failure_risks": [
+						"visual evidence remains unresolved"
+					]
+				}
+			],
+			"constraints": [
+				"UE 5.9.0-61469031",
+				"Research_08 research-only",
+				"save_asset=false",
+				"single-variable bounds test",
+				"no HLSL, module, material, texture, mesh, renderer or particle-count edits",
+				"restore or reject if capture does not improve"
+			],
+			"target_asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08",
+			"organization_audit":
+			{
+				"mode": "warn",
+				"status": "warn",
+				"blocking": false,
+				"read_only": true,
+				"issues": [
+					{
+						"status": "warn",
+						"code": "PROFILE_MISSING_OR_INVALID",
+						"message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+						"path": ""
+					},
+					{
+						"status": "warn",
+						"code": "PLAN_MISSING",
+						"message": "Add organization_plan to the existing visual analysis.",
+						"path": ""
+					}
+				],
+				"profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+			},
+			"approved_hypothesis_id": "expanded_fixed_bounds"
+		},
+		"isError": false
+	}
+}

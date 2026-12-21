@@ -199,3 +199,10 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - Runtime black/white contract was rerun after actor binding and remains PASS. Continuity ratio `1.0`, trajectory error `0.836 cm`, pure-black zero-lift `true`, HDR black `0`, white response `14.664`.
 - SimCache remains FAIL at saved SpawnRate `24000`: alive `23602`, speed p50/p90 `50.646/65.035 cm/s`, cavitation holes `12`, tearing `true`, overhang `0.4444`, heightfield warning `false`.
 - No goal completion is claimed. Fade, authoritative performance/hitch, neutral-grey target match, color/flow, optical flow, video, and warning-free cold-load gates remain unresolved.
+
+
+## Fixed-bounds visibility A/B (2026-12-21)
+- Approved analysis `analysis-10EE5B7F484BFC074B7B51BC86BFD846` tested only Clean emitter fixed bounds in memory. Candidate box was `(-160,-160,-20)` to `(160,160,220)`, `save_asset=false`, with no graph/resource/renderer/particle edits.
+- Candidate compiled cleanly and reported `system_fixed_bounds_enabled=true`, GPU script `NCS_UpToDate`, `system_ready_to_run=true`. Re-capture metrics were unchanged from the active-world control: mean luma `0.02078`, coverage `0.82695`, optical speed about `0.34 px/s`. The representative PNG remained studio grid only.
+- The bounds hypothesis was rejected. No candidate was saved. Restarting the editor discarded the in-memory bounds change, preserving the saved Research_08 control.
+- After restart, the MCP bridge did not reopen on `127.0.0.1:19090` during the retry window. This is a fresh live-editor tooling blocker. No further mutation or completion claim is made.
