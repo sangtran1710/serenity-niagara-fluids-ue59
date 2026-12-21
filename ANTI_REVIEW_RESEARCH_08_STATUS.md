@@ -52,3 +52,8 @@ After rebuilding DLL at c9c161 and cold-loading UE, the minimal update HLSL sti
 
 Commit 92eac9 guards old HLSL pins with GetOwningNodeUnchecked() and disables UndoLastEdit in the failure path to prevent the known assertion during rollback. Minimal UE 5.9 editor rebuild succeeded 4/4 actions. This patch has not yet passed the required live regression call, so it is not considered a crash-free gate. Remote parity must be rechecked after any further changes.
 
+
+## Live regression after e92eac9
+
+UE cold-load succeeded with MCP port 19090. A new SP_CurlCleanUpdateFresh module was created and minimal HLSL compiled successfully with save_asset=false. UnrealEditor remained alive after the call (PID 56264) and MCP remained reachable. This proves the minimal regression path is crash-free. Full curl payload is still not proven and final art/runtime gates remain incomplete.
+
