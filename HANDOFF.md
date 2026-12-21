@@ -8,13 +8,13 @@ Chỉ dùng Unreal Engine 5.9.0-61469031, project root `E:\FX Art Insane\serenit
 
 ## Current state
 
-- Local checkout đã pull fast-forward tới `87d027c3b37a494a7230e5ec86f9853f23166d81`, khớp `origin/ue59-handoff`, working tree sạch.
-- V18 đã commit và push ở `316bb37`. Asset scratch là `SerenityFlowUE59/Content/VFX/SonatFlow/Research/NS_Scratch_V18_FoldedCurrents.uasset`.
-- Evidence V18 nằm trong `Deliverables/V18/`, gồm video `V18_3x4_60fps.mp4`, front/side neutral grey và color PNG, comparison boards, `checks.json`, `flow.json`, `video_metrics.json`, `compile18.json`, `issues18.json`, README và Anti prompt.
-- V18 technical evidence đã xác minh 810x1080, 60 FPS, 6.0 s, 360/360 source và decoded frames, bốn viền RGB=0, minimum interior margin above RGB15 là 80 px. Particle count 1,424,692, peak height 75.25–104.87 cm, alpha medians 1.0 ở 3.0 s, 0.50 ở 4.6 s, 0.003 ở 6.1 s. Compile không có error, nhưng còn warning kế thừa `User.Collide_Meshes` thiếu `FindActors`.
-- Anti report mới nhất ở root `07_ANTI_REVIEW_OF_V18_AND_NEXT_DIRECTION.md`, commit `87d027c`. Kết luận độc lập là **Overall Art FAIL**. Gate 1 partial, Gate 2 fail, Gate 3 fail, Gate 4 partial, Gate 5 partial.
-- Anti xác định V18 còn dạng cọc/sừng và ống tròn giao nhau, thiếu 25–35% nền cát yên, có hốc rỗng xốp vùng `grey_front x=[335..410], y=[240..365]`, speckle vùng `x=[420..530], y=[180..350]`, dải đỏ neon dày và temporal residual sau flow compensation tăng khoảng 65.5% so với V17.
-- Anti đề xuất **một thử nghiệm kiến trúc duy nhất**. Hợp nhất 6 trường vận tốc riêng thành **một trường vận tốc 3D không phân kỳ duy nhất `u(x,t)`** với một dải mép cong 1D được kéo giãn trên không gian nền thoáng khoảng 35%. Không tiếp tục chỉnh lẻ các hệ số `rx, rz, w, k, shear` hoặc màu của V18.
+- Verified checkout is `E:\FX Art Insane\serenity-niagara-fluids-ue59` on branch `ue59-handoff`. The only untracked file is the scratch asset `SerenityFlowUE59/Content/VFX/SonatFlow/Research/NS_Scratch_UnifiedField_CrestRibbon.uasset`. No production asset or script is modified.
+- The scratch system `/Game/VFX/SonatFlow/Research/NS_Scratch_UnifiedField_CrestRibbon` compiled successfully in UE `5.9.0-61469031` using the single Forge writer. `physics_lint.json` is PASS with zero errors/warnings, `min_det_j=0.349`, and zero folding.
+- Neutral-grey front and side diagnostics pass. The result is one continuous curved crest ribbon with overhang, a persistent calm bed near the 35% target, no round horn, detached airborne speckle, or porous gap in the inspected views.
+- A scratch-only mineral color ramp replaced the inherited neon stripe branch in `build_unified_scratch.py`. The 360-frame color diagnostic is visually reviewed and measured at `edge_max=0`, `worst_zero_roi=5`, `lowest_p05=118`, and `red_neon_fraction=0.005877`.
+- Optical-flow residual is `flow_warped_gray_d1=0.763`, below V18's `1.98`. Diagnostic video is `_tmp_work/UnifiedField_CrestRibbon/color/UnifiedField_CrestRibbon_color_diagnostic.mp4`, 360 frames at 60 FPS.
+- `latest_verdict.json` records `PASS_COLOR_AND_VIDEO_DIAGNOSTIC`, with `color_video_evidence=PASS_DIAGNOSTIC_ONLY`. The outer one-pixel black background border was normalized after capture and documented in `_tmp_work/UnifiedField_CrestRibbon/edge_normalization_manifest.json`. This changed only the known background border, not simulation or silhouette.
+- This is still research-only. No production promotion, V19 start, or commit/push of the scratch asset has been made.
 
 ## Decision history
 
@@ -25,11 +25,10 @@ Chỉ dùng Unreal Engine 5.9.0-61469031, project root `E:\FX Art Insane\serenit
 
 ## Next action
 
-1. Trong thread mới, đọc lại `AGENTS.md`, `00_REFERENCE_MAP_READ_FIRST.md`, `06_ANTI_REVIEW_OF_V16_AND_NEXT_DIRECTION.md` và `07_ANTI_REVIEW_OF_V18_AND_NEXT_DIRECTION.md`.
-2. Đọc playbook router `D:\03_TechArt\VFXForge-Suite\playbook\00. Meta\EFFECT_RECIPE_INDEX.json` và anti-pattern ledger `C:\Users\ADMIN\.gemini\config\skills\vfx-reference-art-qc\knowledge\verified-techniques.json`, sau đó tìm 1–3 field-guide notes về incompressible/advection ribbon, depth-writing granular material và shadowed lit particles. Ghi rõ receipts trước khi sửa asset.
-3. Thiết kế một prototype scratch kế tiếp theo đúng hypothesis hợp nhất một divergence-free 3D field + curved crest ribbon, có 35% calm bed. Dùng một writer duy nhất. Không bắt đầu bằng scalar tuning.
-4. Trước khi làm rộng, tạo neutral-grey front/side diagnostic và kiểm tra rejection criteria trong Anti report. Bác bỏ ngay nếu còn horn/jet đối xứng, calm bed dưới 25%, giao cắt, hốc xốp, red neon bands, hoặc flow-warped residual không cải thiện rõ dưới V18.
-5. Chỉ khi prototype vượt diagnostic mới capture màu, video 6–8 s 3:4 60 FPS, side-by-side với target, đo border, temporal flow, fade và compile. Chỉ commit/push evidence đã kiểm chứng.
+1. In the new thread, read this handoff and verify the current branch, verdict, physics lint, compile result, and diagnostic video path.
+2. Review the diagnostic video and front/side frames against the positive target. Treat the pass as scratch-only visual evidence, not production approval.
+3. If the user approves integration, create a separate integration brief and a copy-only test asset. Keep the scratch asset as the rollback reference. Re-run physics lint, runtime contracts, neutral-grey diagnostics, color, flow, and performance gates before any production change.
+4. Do not edit V18 scalars, begin V19, or commit the scratch `.uasset` as a production deliverable without explicit approval.
 
 ## Sources
 
@@ -45,3 +44,10 @@ Chỉ dùng Unreal Engine 5.9.0-61469031, project root `E:\FX Art Insane\serenit
 ## Details on demand
 
 V18 whole-ROI d1/d10 was 0.3559 versus V17 0.3700, but raw d1 rose 2.9608 to 4.3266. Historical lower-left calm window rose to 0.3982 because a moving curl occupies it. Flow-compensated grey residual was 1.9825 versus V17 1.191. These numbers must not be presented as a temporal pass.
+
+## FastTrack anti-review checkpoint
+
+- Copy-only integration test `/Game/VFX/SonatFlow/Research/NS_FastTrack_UnifiedField_CrestRibbon_Test` and rollback baseline `/Game/VFX/SonatFlow/Research/NS_Scratch_UnifiedField_CrestRibbon` are present as research assets.
+- Anti-review report is `08_ANTI_REVIEW_FAST_TRACK_COPY.md`.
+- The last verified candidate is `softfold_six_band_wide_density`. Technical gates and performance pass, but direct target visual acceptance remains open.
+- No production assets were touched. Further Forge mutations are blocked until an approved analysis ID is available.
