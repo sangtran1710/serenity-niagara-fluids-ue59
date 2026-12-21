@@ -1,0 +1,13 @@
+{
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06",
+  "analysis_id": "analysis-EBB6D6CF48A6C6BE45778FBD2D145744",
+  "engine": "5.9.0-61469031",
+  "branch": "ue59-handoff",
+  "compile_outstanding": false,
+  "continuity_ratio": 0.9993684809538019,
+  "max_simcache_black_rgb": 0.49000000953674316,
+  "max_white_response_rgb": 0.49000000953674316,
+  "black_white_contract": "FAIL",
+  "runtime_tool_aggregate": true,
+  "production_approved": false
+}
