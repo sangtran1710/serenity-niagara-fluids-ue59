@@ -77,3 +77,8 @@ Removed only outdated SP_CurlCleanUpdate at ParticleUpdate index 3 from Serenity
 
 After removing the outdated update module, the remaining clean emitter still reports the same fixed 9-particle baseline and heightfield warning. A follow-up live inspection was saved as work/inspect08_current.out. ParticleSpawn/ParticleUpdate detailed module rows were truncated by the current inspection response, so no additional destructive removal was attempted without exact module index/path. The targeted removal and before/after probe remain committed in ce8a555.
 
+
+## Heightfield correction result
+
+Removed SetVariables_105330E14EE905236B183FB52AB13E6A from Serenity_CurlVeils_Clean ParticleSpawn index 2. Post-remove SimCache changed materially: single_valued_heightfield_collapse_warning=false, overhang ratio increased to ~0.740, thick Z span ~0.808. CurlVeils remains fixed at p50=100 cm/s and cavitation tearing remains true, so overall SimCache still fails. The correction was saved and evidence is in work/probe08_after_spawn_assignment.out.
+
