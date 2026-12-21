@@ -122,3 +122,8 @@ After removing AddVelocity, SP_CurlCleanUpdateFresh was re-added at ParticleUpda
 
 Set Clean emitter SpawnRate.Module.SpawnRate from 3000 to 24000. The module compiled and the SimCache evidence was captured in work/probe08_spawn24000.out. Reported Clean speed p50 was ~48.85 cm/s and p90 ~61.84 cm/s, sprite overlap ~0.638, aperture warning false. This is a density experiment only. Final cavitation, seam, fade and visual gates remain unresolved. Asset was saved after the experiment.
 
+
+## Spawn24000 runtime contract
+
+Research_08 runtime contract verification passed. LiveSwap zero-reset continuity passed with continuity ratio 1 and median trajectory error 0.809 cm. Pure black zero-lift passed with max black RGB 0, HDR rendered black 0, and white contrast response 29.80. This is a runtime contract pass only. SimCache motion, cavitation, seam, fade, visual and performance gates remain incomplete.
+
