@@ -1,0 +1,11 @@
+{
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_06",
+  "curl_noise_strength": 30.0,
+  "simcache_speed_p50_cms": 0.638873728450695,
+  "simcache_speed_p99_cms": 1.0104301731566985,
+  "multi_layer_overhang_ratio": 0.003472222222222222,
+  "max_observed_hollow_gap_cm": 15.154255390167236,
+  "simcache_structural_gate": "FAIL",
+  "physics_lint_pass": false,
+  "production_approved": false
+}
