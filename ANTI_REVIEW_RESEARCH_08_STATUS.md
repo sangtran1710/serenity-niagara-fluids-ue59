@@ -117,3 +117,8 @@ After removing AddVelocity, SP_CurlCleanUpdateFresh was re-added at ParticleUpda
 - Runtime continuity was previously pass at ratio 1.0, but pure-black zero-lift remains unproven/failing. Optical flow and final visual/performance/video gates remain outstanding.
 
 - Spawn300 runtime rerun: live-swap continuity pass 1.0, median trajectory error  .156 cm; pure-black zero-lift remains fail with max black RGB 1.996 and white contrast pass. Goal remains incomplete.
+
+## Spawn density 24000 experiment
+
+Set Clean emitter SpawnRate.Module.SpawnRate from 3000 to 24000. The module compiled and the SimCache evidence was captured in work/probe08_spawn24000.out. Reported Clean speed p50 was ~48.85 cm/s and p90 ~61.84 cm/s, sprite overlap ~0.638, aperture warning false. This is a density experiment only. Final cavitation, seam, fade and visual gates remain unresolved. Asset was saved after the experiment.
+
