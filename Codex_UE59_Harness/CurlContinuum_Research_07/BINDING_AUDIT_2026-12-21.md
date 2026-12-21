@@ -1,0 +1,5 @@
+# Binding audit 2026-12-21
+The stock reference `NS_Grid3D_StockReference` contains `Grid3D_CreateUnitToWorldTransform` in the gas emitter's EmitterUpdate and `Advect_Particles_With_Grid` in its ParticleUpdate. Research_07's separate Lagrangian emitter has three Grid3D reader modules bound to `Emitter.SimGrid`, but no simulation stage and no local `Grid3D_CreateUnitToWorldTransform`. A copy-only in-memory test added that transform module twice, compiled cleanly, and SimCache remained unchanged with Lagrangian speed p50/p90 = 0. The test was not saved. This rules out the transform module alone as the fix.
+
+Current hypothesis
+- The reader DI binding is resolving to the Lagrangian emitter's local `Emitter.SimGrid`, which is absent or empty. The stock pattern advects particles inside the gas emitter that owns the Grid3D collection. The next aligned test is to add `Advect_Particles_With_Grid` to the gas emitter's ParticleUpdate and increase that emitter's particle source in a research-only copy, or explicitly author a cross-emitter reader binding if the live schema exposes one.
