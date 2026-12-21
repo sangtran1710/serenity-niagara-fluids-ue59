@@ -103,3 +103,10 @@ After removing AddVelocity, SP_CurlCleanUpdateFresh was re-added at ParticleUpda
 - Goal remains incomplete. SimCache cavitation still reports true, pure-black texture contract still fails (max black RGB 1.996), optical flow is unmeasured, and full visual/performance/video gates are outstanding.
 - Evidence snapshots are under Codex_UE59_Harness/CurlContinuum_Research_07/.
 
+
+## Deduplication checkpoint (2026-12-21)
+- Removed four disabled duplicate SP_CurlCleanUpdateFresh entries from Serenity_CurlVeils_Clean. ParticleUpdate now contains exactly one active curl module, with compile status NCS_UpToDate across all reported scripts.
+- Latest SimCache after dedup reports Clean speed p50 49.59 cm/s, p90 56.95 cm/s, overhang ratio  .701, and single_valued_heightfield_collapse_warning=false. Cavitation remains true and overall SimCache remains fail.
+- Runtime continuity remains pass at 1.0, trajectory error  .142 cm. Pure-black contract remains fail with max black RGB 1.996. Optical flow and final visual/performance/video gates remain outstanding.
+- Dedup evidence is in Codex_UE59_Harness/CurlContinuum_Research_07/.
+

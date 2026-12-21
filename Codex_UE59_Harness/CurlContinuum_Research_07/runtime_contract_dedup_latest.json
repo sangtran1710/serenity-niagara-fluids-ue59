@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "runtime_contracts_pass": false,
+  "elapsed_seconds": 1.5038360990583897,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+  "live_swap_zero_reset_contract": {
+    "tested": true,
+    "pass": true,
+    "system_age_pre_seconds": 0.5000001788139343,
+    "system_age_post_seconds": 0.516666829586029,
+    "system_age_monotonic_zero_reset": true,
+    "expected_surviving_particles": 3430,
+    "matched_surviving_particles": 3430,
+    "continuity_ratio": 1,
+    "median_trajectory_error_cm": 0.14232770529714908
+  },
+  "pure_black_zero_lift_contract": {
+    "tested": true,
+    "pass": false,
+    "black_zero_lift_verified": false,
+    "max_simcache_black_rgb": 1.9961156845092773,
+    "hardware_hdr_rendered": true,
+    "max_rendered_hdr_black_rgb": 1.37890625,
+    "black_rgb_epsilon": 0.0001,
+    "white_contrast_verified": true,
+    "max_white_response_rgb": 1.9961156845092773
+  },
+  "package_dirty_preserved": true
+}

@@ -1,0 +1,4 @@
+EmitterSpawn []
+EmitterUpdate [('EmitterState', '/Niagara/Modules/Emitter/EmitterState.EmitterState', True), ('SpawnRate', '/Niagara/Modules/Emitter/SpawnRate.SpawnRate', True)]
+ParticleSpawn [('SystemLocation', '/Niagara/Modules/Spawn/Location/SystemLocation.SystemLocation', True), ('SP_CurlCleanSpawn', '/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanSpawn', True)]
+ParticleUpdate [('ParticleState', '/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState', True), ('Color', '/Niagara/Modules/Update/Color/Color.Color', True), ('SolveForcesAndVelocity', '/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity', True), ('SP_CurlCleanUpdateFresh004', '/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanUpdateFresh', True)]
