@@ -1,0 +1,38 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":[{\"world\":{\"refPath\":\"/Temp/Untitled_1.Untitled_1\"},\"worldType\":\"Editor\",\"mapPath\":\"/Temp/Untitled_1\",\"pIEInstance\":-1,\"bCanCapture\":true},{\"world\":{\"refPath\":\"/Temp/UEDPIE_0_Untitled_1.Untitled_1\"},\"worldType\":\"PIE\",\"mapPath\":\"/Temp/UEDPIE_0_Untitled_1\",\"pIEInstance\":0,\"bCanCapture\":true}]}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": [
+				{
+					"world":
+					{
+						"refPath": "/Temp/Untitled_1.Untitled_1"
+					},
+					"worldType": "Editor",
+					"mapPath": "/Temp/Untitled_1",
+					"pIEInstance": -1,
+					"bCanCapture": true
+				},
+				{
+					"world":
+					{
+						"refPath": "/Temp/UEDPIE_0_Untitled_1.Untitled_1"
+					},
+					"worldType": "PIE",
+					"mapPath": "/Temp/UEDPIE_0_Untitled_1",
+					"pIEInstance": 0,
+					"bCanCapture": true
+				}
+			]
+		}
+	}
+}

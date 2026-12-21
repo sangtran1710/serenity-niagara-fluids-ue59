@@ -217,3 +217,11 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 ## UE 8000 tick-enable follow-up (2026-12-21)
 - The standard UE MCP Python toolset was used to test whether the inactive actor could be made to tick without touching the Niagara asset. `set_actor_tick_enabled`, `set_component_tick_enabled`, `activate`, and `NiagaraTickBehavior.FORCE_TICK_LAST` were attempted on a spawned actor. Readback still reported `actor_tick=false`, `component_tick=false`, and `active=false` in `/Temp/Untitled_1`.
 - The attempt was diagnostic only and did not save an actor or asset. It does not change the gate classification. VFXForge 19090 remains unavailable after restart, while standard UE MCP 8000 remains reachable.
+Addendum - PIE bridge capture checkpoint (2026-12-21)
+
+- Standard Unreal MCP `127.0.0.1:8000` remained reachable and reported UE `5.9.0-61469031`. The VFXForge Niagara bridge `127.0.0.1:19090` remained unavailable.
+- PIE was started in `/Temp/UEDPIE_0_Untitled_1.Untitled_1`. `CaptureGameViewport` returned a valid 640x361 PNG with no capture warnings. The image contains only the studio grid and sky.
+- Runtime inspection found both transient Research_08 actors duplicated into PIE with `asset=null`, `active=false`, and component/actor ticking disabled. Direct runtime injection of `/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08` was attempted, but standard MCP reported `does_asset_exist=false` and an empty `/Game` AssetRegistry. This is a project/world-context tooling failure, not a visual pass.
+- A 5.898 s PIE recording at 640x360 and nominal 60 fps was finalized with 349 frames, 0 dropped frames, achieved 59.17 fps, and no encoder warnings. The MP4 is `Codex_UE59_Harness/CurlContinuum_Research_07/pie_grid_only_6s.mp4`. It is retained as blocker evidence and does not satisfy the visual, flow, or performance gates.
+- Evidence JSON is `Codex_UE59_Harness/CurlContinuum_Research_07/pie_bridge_capture_checkpoint.json`, with PNG and raw MCP outputs nearby.
+- Goal remains active and incomplete. Cavitation, fade, neutral-grey match, color/flow, authoritative performance, warning-free cold-load, and valid Niagara video/image gates remain unresolved.

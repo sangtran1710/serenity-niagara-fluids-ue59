@@ -1,0 +1,39 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":{\"recordingId\":\"1883ee9e-4984-1ff6-99d6-92bb695cc9dc\",\"filePath\":\"/Saved/Recordings/Viewport_20261221-204328_1G8Z1Z3YEUE1VCNN2KAPCJ3RW.mp4\",\"filesystemPath\":\"C:/Users/sang.tran/AppData/Local/UnrealEngine/5.9/Saved/Recordings/Viewport_20261221-204328_1G8Z1Z3YEUE1VCNN2KAPCJ3RW.mp4\",\"viewportName\":\"PIE game viewport (UEDPIE_0_Untitled_1)\",\"width\":640,\"height\":360,\"durationSeconds\":5.8980327668289343,\"frameCount\":349,\"droppedFrameCount\":0,\"achievedFrameRate\":59.17227214518158,\"stopReason\":\"Requested\",\"world\":{\"world\":null,\"worldType\":\"PIE\",\"mapPath\":\"/Temp/UEDPIE_0_Untitled_1\",\"pIEInstance\":0,\"bCanCapture\":true},\"warnings\":[]}}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue":
+			{
+				"recordingId": "1883ee9e-4984-1ff6-99d6-92bb695cc9dc",
+				"filePath": "/Saved/Recordings/Viewport_20261221-204328_1G8Z1Z3YEUE1VCNN2KAPCJ3RW.mp4",
+				"filesystemPath": "C:/Users/sang.tran/AppData/Local/UnrealEngine/5.9/Saved/Recordings/Viewport_20261221-204328_1G8Z1Z3YEUE1VCNN2KAPCJ3RW.mp4",
+				"viewportName": "PIE game viewport (UEDPIE_0_Untitled_1)",
+				"width": 640,
+				"height": 360,
+				"durationSeconds": 5.8980327668289343,
+				"frameCount": 349,
+				"droppedFrameCount": 0,
+				"achievedFrameRate": 59.17227214518158,
+				"stopReason": "Requested",
+				"world":
+				{
+					"world": null,
+					"worldType": "PIE",
+					"mapPath": "/Temp/UEDPIE_0_Untitled_1",
+					"pIEInstance": 0,
+					"bCanCapture": true
+				},
+				"warnings": []
+			}
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"world\\\": \\\"/Temp/UEDPIE_0_Untitled_1.Untitled_1\\\"}, {\\\"actor\\\": \\\"Research08_CaptureActor\\\", \\\"path\\\": \\\"/Memory/UEDPIE_0_Untitled_1_BAMPWXQRFWPMYFNQEZVPDLSQZ.OpenWorld:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1898275386\\\", \\\"loc\\\": \\\"<Struct 'Vector' (0x00000228C37F32B8) {x: 0.000000, y: 0.000000, z: 0.000000}>\\\", \\\"active\\\": false, \\\"tick\\\": false, \\\"asset\\\": null}, {\\\"actor\\\": \\\"Research08_PIEActor\\\", \\\"path\\\": \\\"/Memory/UEDPIE_0_Untitled_1_BAMPWXQRFWPMYFNQEZVPDLSQZ.OpenWorld:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_2078607387\\\", \\\"loc\\\": \\\"<Struct 'Vector' (0x00000228C37F32B8) {x: 0.000000, y: 0.000000, z: 0.000000}>\\\", \\\"active\\\": false, \\\"tick\\\": false, \\\"asset\\\": null}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"world\": \"/Temp/UEDPIE_0_Untitled_1.Untitled_1\"}, {\"actor\": \"Research08_CaptureActor\", \"path\": \"/Memory/UEDPIE_0_Untitled_1_BAMPWXQRFWPMYFNQEZVPDLSQZ.OpenWorld:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_1898275386\", \"loc\": \"<Struct 'Vector' (0x00000228C37F32B8) {x: 0.000000, y: 0.000000, z: 0.000000}>\", \"active\": false, \"tick\": false, \"asset\": null}, {\"actor\": \"Research08_PIEActor\", \"path\": \"/Memory/UEDPIE_0_Untitled_1_BAMPWXQRFWPMYFNQEZVPDLSQZ.OpenWorld:PersistentLevel.NiagaraActor_UAID_CC96E5086AE6872003_2078607387\", \"loc\": \"<Struct 'Vector' (0x00000228C37F32B8) {x: 0.000000, y: 0.000000, z: 0.000000}>\", \"active\": false, \"tick\": false, \"asset\": null}]"
+		}
+	}
+}

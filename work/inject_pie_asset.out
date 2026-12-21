@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"label\\\": \\\"Research08_CaptureActor\\\", \\\"asset\\\": null, \\\"active\\\": false, \\\"tick\\\": false, \\\"actor_tick\\\": false}, {\\\"label\\\": \\\"Research08_PIEActor\\\", \\\"asset\\\": null, \\\"active\\\": false, \\\"tick\\\": false, \\\"actor_tick\\\": false}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"label\": \"Research08_CaptureActor\", \"asset\": null, \"active\": false, \"tick\": false, \"actor_tick\": false}, {\"label\": \"Research08_PIEActor\", \"asset\": null, \"active\": false, \"tick\": false, \"actor_tick\": false}]"
+		}
+	}
+}
