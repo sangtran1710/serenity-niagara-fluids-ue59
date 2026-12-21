@@ -1,0 +1,23 @@
+{
+  "experiment": "Research_08 Clean curl spatial phase 0.015 -> 0.012",
+  "analysis_id": "analysis-790DA4364357D5CFA8F2259FAA65C4E3",
+  "status": "rejected",
+  "baseline": {
+    "holes": 12,
+    "tearing": true,
+    "overhang": 0.4444444444444444,
+    "heightfield_warning": false,
+    "speed_p50_cms": 50.64598167746927,
+    "speed_p90_cms": 65.03515866806238
+  },
+  "candidate": {
+    "holes": 11,
+    "tearing": true,
+    "overhang": 0.46105919003115264,
+    "heightfield_warning": true,
+    "speed_p50_cms": 56.61227710087524,
+    "speed_p90_cms": 65.37880604164815,
+    "seam_p90": 0
+  },
+  "decision": "Rejected. Holes and overhang improved, but cavitation tearing remained true and heightfield collapse warning became true. Candidate was never saved. Saved control must be restored by editor restart."
+}

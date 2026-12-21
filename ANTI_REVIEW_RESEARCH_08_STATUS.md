@@ -231,3 +231,10 @@ Addendum - PIE bridge capture checkpoint (2026-12-21)
 - The UnrealEditor process was no longer present when checked. The project log ends with the Research_08 Niagara compile completion at `13:49:45`, without a candidate SimCache result or save confirmation.
 - Candidate disposition is **unresolved and unsaved**. No frequency candidate pass is claimed. The last saved Git checkpoint remains the control at commit `931689c`.
 - This is a live-editor bridge/process blocker. Research_06, FastTrack, and production assets were not touched.
+## Frequency_012 A/B result (2026-12-21)
+
+- Fresh approved analysis `analysis-790DA4364357D5CFA8F2259FAA65C4E3` changed only the Clean curl spatial phase multiplier from `0.015` to `0.012` with SpawnRate held at 24000.
+- Baseline measured holes `12`, cavitation tearing `true`, overhang `0.4444`, heightfield warning `false`, speed p50/p90 `50.646/65.035 cm/s`.
+- Candidate measured holes `11`, cavitation tearing `true`, overhang `0.4611`, heightfield warning `true`, speed p50/p90 `56.612/65.379 cm/s`, seam P90 DeltaE `0`.
+- Candidate was rejected. It improved hole count and overhang, but tearing remained and the heightfield warning became true. It was never saved. The editor was closed to discard the in-memory candidate and restore the saved control.
+- Evidence is `Codex_UE59_Harness/CurlContinuum_Research_07/frequency_012_ab_20261221.json` and `work/probe08_frequency_012_fresh.out`.
