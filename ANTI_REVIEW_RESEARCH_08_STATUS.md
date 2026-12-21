@@ -148,3 +148,8 @@ A single-variable test lowered Clean SpawnRate to 18000. Cavitation holes increa
 - Cold-loaded 24000 baseline after binary restore measured holes `12`, cavitation tearing `true`, overhang `0.4615`, heightfield warning `false`, speed p50/p90 `50.56/65.21 cm/s`. The candidate reduced hole count, but tearing remained and overhang regressed by `0.1171`, so it was rejected and never saved.
 - Evidence is in `Codex_UE59_Harness/CurlContinuum_Research_07/spawn_distribution_ab_summary_20261221.json`, with raw apply, rollback, baseline, candidate, approval and compile outputs alongside it.
 - The Research_08 binary was restored to the exact `4293796` checkpoint hash. Goal remains incomplete. Cavitation, fade, optical flow, visual, performance and video gates are still unresolved.
+
+## Tip-field follow-up blocker (2026-12-21)
+- After the rejected XY candidate, the Research_08 package was restored byte-for-byte to checkpoint `4293796` and the saved 24000 baseline was re-probed successfully. The restored baseline remained `simcache_probe_pass=false`, holes `12`, tearing `true`, overhang `0.4615`, heightfield warning `false`, speed p50/p90 `50.56/65.21 cm/s`.
+- A new approved tip-field analysis was prepared in the editor session, but the editor bridge became unavailable before mutation. UE process `53404` remained present/responding while TCP `127.0.0.1:19090` stayed closed. The latest project log stopped at `2026-12-21-10.45.30` after shader statistics, with no MCP listener recovery. No tip-field edit was applied.
+- This is a tooling/editor-session blocker, not a gate pass. The asset remains at the restored checkpoint and the goal remains incomplete. Resume only after a live MCP bridge and fresh approved analysis are available.
