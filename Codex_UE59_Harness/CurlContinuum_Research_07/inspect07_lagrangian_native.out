@@ -1,0 +1,709 @@
+inspect_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "asset_name": "NS_CurlContinuum_Research_07",
+  "system_fixed_bounds_enabled": true,
+  "system_fixed_bounds": "IsValid=true, Min=(X=-320.000 Y=-320.000 Z=-80.000), Max=(X=320.000 Y=320.000 Z=320.000)",
+  "compile_outstanding": false,
+  "emitter_handle_count": 3,
+  "returned_emitter_count": 3,
+  "max_emitters": 32,
+  "hard_max_emitters": 64,
+  "emitters_truncated": false,
+  "emitters": [
+    {
+      "name": "Serenity_CurlVeils",
+      "handle_id": "6FFE295F4B28DA9587F3CFA8A3AEA4D8",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Serenity_CurlVeils",
+      "instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0",
+      "local_space": false,
+      "emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6",
+      "requires_persistent_ids": true,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "Interpolation",
+      "calculate_bounds_mode": "Fixed",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.EmitterSpawnScript",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.EmitterUpdateScript",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+          "usage": "ParticleSpawnScriptInterpolated",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        }
+      ],
+      "renderers": [
+        {
+          "class": "NiagaraSpriteRendererProperties",
+          "enabled": true,
+          "active": true,
+          "sort_order_hint": 0,
+          "source_mode": "Particles",
+          "resolved_materials": [
+            "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite"
+          ],
+          "material_path": "/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite",
+          "alignment": "Automatic",
+          "facing_mode": "Automatic",
+          "sub_image_size": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      ],
+      "cached_update_event_generators": [],
+      "event_handler_count": 0,
+      "event_handlers": [],
+      "simulation_stage_count": 0,
+      "simulation_stages": [],
+      "stages": [
+        {
+          "stage": "EmitterSpawn",
+          "usage": "EmitterSpawnScript",
+          "module_count": 0,
+          "returned_module_count": 0,
+          "modules": []
+        },
+        {
+          "stage": "EmitterUpdate",
+          "usage": "EmitterUpdateScript",
+          "module_count": 3,
+          "returned_module_count": 3,
+          "modules": [
+            {
+              "function_name": "EmitterState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/EmitterState.EmitterState"
+            },
+            {
+              "function_name": "SpawnRate",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnRate.SpawnRate"
+            },
+            {
+              "function_name": "SpawnBurst_Instantaneous",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Emitter/SpawnBurst_Instantaneous.SpawnBurst_Instantaneous"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleSpawn",
+          "usage": "ParticleSpawnScript",
+          "module_count": 2,
+          "returned_module_count": 2,
+          "modules": [
+            {
+              "function_name": "InitializeParticle",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilSpawn",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilSpawn"
+            }
+          ]
+        },
+        {
+          "stage": "ParticleUpdate",
+          "usage": "ParticleUpdateScript",
+          "module_count": 8,
+          "returned_module_count": 8,
+          "modules": [
+            {
+              "function_name": "Grid3D_Advect_Particle",
+              "enabled": true,
+              "script_path": "/NiagaraFluids/Modules/Grid3D/Grid3D_Advect_Particle.Grid3D_Advect_Particle"
+            },
+            {
+              "function_name": "ParticleState",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilUpdate",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilUpdate"
+            },
+            {
+              "function_name": "SampleTexture",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Textures/SampleTexture.SampleTexture"
+            },
+            {
+              "function_name": "CurlNoiseForce",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Update/Forces/V2/CurlNoiseForce.CurlNoiseForce"
+            },
+            {
+              "function_name": "SolveForcesAndVelocity",
+              "enabled": true,
+              "script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
+            },
+            {
+              "function_name": "SP_P23_CurlVeilApplyColor",
+              "enabled": false,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SP_P23_CurlVeilApplyColor"
+            },
+            {
+              "function_name": "ResearchColorContract",
+              "enabled": true,
+              "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:ResearchColorContract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Serenity_Grid3D_Field",
+      "handle_id": "1F74222B4A44B6DEC9364BA15399EA84",
+      "enabled": true,
+      "emitter_mode": "Standard",
+      "instance_resolved": true,
+      "unique_emitter_name": "Serenity_Grid3D_Field",
+      "instance_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0",
+      "local_space": false,
+      "emitter_version_guid": "6900C595-4CED-6A48-CC3A-AABBFA5E0321",
+      "requires_persistent_ids": false,
+      "determinism": false,
+      "random_seed": 0,
+      "sim_target": "GPUComputeSim",
+      "interpolated_spawn_mode": "NoInterpolation",
+      "calculate_bounds_mode": "Programmable",
+      "parent_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_Source_0",
+      "parent_at_last_merge_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.Serenity_Grid3D_Field_Source_0",
+      "script_compile_statuses": [
+        {
+          "stage": "EmitterSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.EmitterSpawnScript_10_2",
+          "usage": "EmitterSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "EmitterUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.EmitterUpdateScript_10_2",
+          "usage": "EmitterUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_Unknown",
+          "vm_executable_valid": false
+        },
+        {
+          "stage": "ParticleSpawn",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.SpawnScript_10_2",
+          "usage": "ParticleSpawnScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "ParticleUpdate",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.UpdateScript_10_2",
+          "usage": "ParticleUpdateScript",
+          "usage_id": "00000000000000000000000000000000",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Init Scalar Grid]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_25.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "2BA3BFBD409CEFE8E05EB597FD57414E",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Init Sim Grids]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_26.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "BCEE4574421B6A05114BB7AC7E0335B6",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Clear Raster Scalar Grid]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_27.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "68E7F17D465DAAAE24480AA3D875EE1F",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Clear Raster Velocity Grid]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_28.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "4D204B554B811DA9144E66A241B2B135",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Clear Rasterization Scalar Grid]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_29.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "AD48DCCE4E07FB2C165F158EA72083BB",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Clear Rasterization Sim Grids]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_30.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "13DEA1114820AE82A78CBAB13483D201",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Compute Curl]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_31.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "554A8C864A824A179A135BBBF2A3A7FF",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Splat Particle Data into Raster Grids]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_32.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "DBEFD2A747E0C6CB8D4BB391DAD503D7",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "SimulationStage[Splat Data Channel into Raster Grid]",
+          "script_resolved": true,
+          "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.NiagaraSimulationStageGeneric_10_33.SimulationStage_10_1",
+          "usage": "ParticleSimulationStageScript",
+          "usage_id": "FF2D54A14B3948ED7F11E5A5D7BB3890",
+          "last_compile_status": "NCS_UpToDate",
+          "vm_executable_valid": true
+        },
+        {
+          "stage": "Simulat
+get_niagara_stack_issues {
+  "success": true,
+  "read_only": true,
+  "source_unchanged": true,
+  "complete": true,
+  "compiled": false,
+  "saved": false,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "source_revision": "4422E0EA61DBDB4FEC741879D85D9B1169F950CA",
+  "inspection_scope": "Native FStackIssue plus direct Data Interface feedback on an owned transient copy; not compiler diagnostics or art certification.",
+  "visited_entries": 5515,
+  "issues": [
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Zero attributes defined on grid",
+      "long_text": "Zero attributes defined on grid",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceGrid3DCollection",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "ParticleUpdate",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+      "module_name": "Grid3D_Advect_Particle",
+      "input_name": "Module.Grid"
+    },
+    {
+      "issue_id": "5b03c9846e7312b60bd5a3e5f9393467",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "ParticleUpdate",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_CurlVeils",
+      "emitter_handle_id": "6FFE295F-4B28-DA95-87F3-CFA8A3AEA4D8",
+      "module_guid": "FF040824-4B96-46FD-392E-4BA8B6BB4480",
+      "module_name": "Grid3D_Advect_Particle",
+      "input_name": "Module.Grid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "issue_id": "58cf2cdb4dcb3e9a3677cb1bb314b7e0",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Interpolated spawning disabled, particle update will not run on the first frame.",
+      "long_text": "When interpolated spawning is disabled only the spawn script runs on the first frame.",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "",
+      "module_name": "",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackEmitterPropertiesItem",
+      "fix_options": [
+        {
+          "option_index": 0,
+          "description": "Run update script on spawn",
+          "callable": false
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Source emitter 'ParticleSourceEmitter' could not be found",
+      "long_text": "Source emitter was not found.",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceParticleRead",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "",
+      "module_name": "",
+      "input_name": "Module.Particle Reader"
+    },
+    {
+      "issue_id": "451c76874f6c29ba6c297b4bba924cc3",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "",
+      "module_name": "",
+      "input_name": "Module.Particle Reader",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "severity": "warning",
+      "native_severity": "warning",
+      "short_text": "Source emitter 'None' could not be found",
+      "long_text": "Source emitter was not found.",
+      "data_interface_class": "/Script/Niagara.NiagaraDataInterfaceParticleRead",
+      "diagnostic_source": "native_data_interface_feedback",
+      "category": "data_interface_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "stage": "",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "",
+      "module_name": "",
+      "input_name": "Module.ParticleReader"
+    },
+    {
+      "issue_id": "602f2a42fe8061e68a94dde2f2f65519",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "",
+      "module_name": "",
+      "input_name": "Module.ParticleReader",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "issue_id": "8b42fdcf003f37332b044c74e8dc44dc",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "EmitterSpawn",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Version upgrade note",
+      "long_text": "The version of this script was recently upgraded; here is a list of changes:\n1.1: 5.8\n",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "A7210241-489C-4849-BAD8-49B9263429B3",
+      "module_name": "Grid3D_Gas_QualityOverrides",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "53cd1c9b3ded3c991a6267bb22e08989",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "EmitterSpawn",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Version upgrade note",
+      "long_text": "The version of this script was recently upgraded; here is a list of changes:\n6.3: If rendering a debug slice, make sure the render target has enough channels.\n",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "831D605D-4DF3-2512-CF61-69A5159E11D1",
+      "module_name": "Grid3D_Gas_InitializeEmitter",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "51e37340c0dc74f10541832c7e0814ae",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "EmitterSpawn",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Version upgrade note",
+      "long_text": "The version of this script was recently upgraded; here is a list of changes:\n3.0: Allow both source types to be used at the same time.\n",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "45F18002-41AA-F1E0-3EC5-07B9EAA614DE",
+      "module_name": "Grid3D_Gas_InitializeParticleSource",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "a501b7983b27143cd2913487d124f0f1",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "EmitterSpawn",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Module Usage Note",
+      "long_text": "Particle data can be sourced into the gas simulation from a separate emitter. This module initializes the controls and rasterization grids for that process.\r\nThere are two rasterization grid types available: The deterministic Rasterization Grid and the faster Grid 3D Collection. \r\nThis module works with two other modules to perform the reading, rasterization and application of the particle data:\r\nGrid3D_Gas_SplatParticleDataIntoRasterGrid requires it's own stage and fills the rasterization grids from the particle data.\r\nGrid3D_Gas_GetParticleDataFromRasterGrid fetches the data from the relevant structure ready for sourcing into the simulation.\r\nThe above modules get all the information they need from Emitter parameters created by this module. All the controls reside here.",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "45F18002-41AA-F1E0-3EC5-07B9EAA614DE",
+      "module_name": "Grid3D_Gas_InitializeParticleSource",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "467c657319c057d52612cc5bd74052f9",
+      "severity": "warning",
+      "native_severity": "warning",
+      "stage": "EmitterSpawn",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": false,
+      "reviewed_info_dismiss_supported": false,
+      "short_text": "Object has warnings",
+      "long_text": "The displayed object has warnings.  Check the object properties or the message log for details.",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "45F18002-41AA-F1E0-3EC5-07B9EAA614DE",
+      "module_name": "Grid3D_Gas_InitializeParticleSource",
+      "input_name": "Module.Particle Reader",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackObject",
+      "fix_options": []
+    },
+    {
+      "issue_id": "17665b9d3b108081077d725b67228ebc",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "EmitterUpdate",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Version upgrade note",
+      "long_text": "The version of this script was recently upgraded; here is a list of changes:\n3.0: Add temperature color controls\n",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "D2E2FD97-4265-C53C-6218-BD8D70BA4D18",
+      "module_name": "Grid3D_Gas_MaterialControls",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "c9e5a0e1ba2d221d275d14c773969749",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "ParticleSimulationStage",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Version upgrade note",
+      "long_text": "The version of this script was recently upgraded; here is a list of changes:\n7.0: Add options to control gain and frequency per axis\n",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "9612DA93-451F-05F3-11E8-0381863D8B18",
+      "module_name": "Grid3D_Turbulence",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "5aa44c53246733e9aefd28a16b114ff9",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "ParticleSimulationStage",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Version upgrade note",
+      "long_text": "The version of this script was recently upgraded; here is a list of changes:\n2.0: Swap to the reduced fluid attribute list\n",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "F3540AE1-4112-3E4D-ED98-A98B4B832876",
+      "module_name": "Grid3D_SetFluidAttribute011",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "e8a148d10007d1edfd4e2c0acfb74208",
+      "severity": "info",
+      "native_severity": "info",
+      "stage": "ParticleSimulationStage",
+      "diagnostic_source": "native_stack_validation",
+      "category": "stack_validation",
+      "is_compile_diagnostic": false,
+      "can_be_dismissed": true,
+      "reviewed_info_dismiss_supported": true,
+      "short_text": "Version upgrade note",
+      "long_text": "The version of this script was recently upgraded; here is a list of changes:\n4.0: Convert emitter parameters to inputs so this module can be used multiple times\n",
+      "emitter_name": "Serenity_Grid3D_Field",
+      "emitter_handle_id": "1F74222B-4A44-B6DE-C936-4BA15399EA84",
+      "module_guid": "DB8E9FCF-4B86-5925-231C-B1A019DB2012",
+      "module_name": "Grid3D_Gas_SplatParticleDataIntoRasterGrid",
+      "entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+      "fix_options": []
+    },
+    {
+      "issue_id": "97362780e1adcc4d6ff29
+compile_niagara_system {
+  "success": true,
+  "asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07",
+  "compile_requested": true,
+  "outstanding_compilation": false,
+  "compile_healthy": true,
+  "validation_scope": "compile_only; stack warnings and required DI bindings are not validated by this tool",
+  "stack_validation_performed": false,
+  "next_validation_tool": "VFXReview.get_niagara_compile_diagnostics",
+  "scripts": [
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemSpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:SystemUpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.SpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.UpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_CurlVeils_0.GPUComputeScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.SpawnScript_10_2",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.UpdateScript_10_2",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Grid3D_Field_0.GPUComputeScript_10_2",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Lagrangian_Advected_0.SpawnScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Lagrangian_Advected_0.UpdateScript",
+      "status": "NCS_UpToDate"
+    },
+    {
+      "path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_07.NS_CurlContinuum_Research_07:Serenity_Lagrangian_Advected_0.GPUComputeScript",
+      "status": "NCS_UpToDate"
+    }
+  ]
+}
