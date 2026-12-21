@@ -131,3 +131,8 @@ Research_08 runtime contract verification passed. LiveSwap zero-reset continuity
 ## Compile and stack audit
 
 Forced Niagara compile reports compile_healthy=true with SystemSpawn, SystemUpdate, Clean SpawnScript, Clean UpdateScript and GPUComputeScript all NCS_UpToDate. Stack audit reports error_count=0, warning_count=0, one informational SampleTexture usage note, and no deprecated modules or DI/dependency errors. Evidence is work/compile08_stack.out.
+
+## Spawn density comparison 30000
+
+A single-variable test raised Clean SpawnRate from 24000 to 30000. It did not reduce cavitation: holes increased from 8 to 11, heightfield warning changed from false to true, overhang fell to ~0.383, while speed stayed ~48.90 cm/s and overlap rose to ~0.713. The 30000 change was rejected and the asset was restored/saved at 24000. Evidence: work/probe08_spawn30000.out.
+

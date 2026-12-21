@@ -1,0 +1,28 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"note\": \"Script executed via IPythonScriptPlugin::ExecPythonCommandEx (ExecuteFile, private scope).\",\r\n\t\"output\": \"True\\r\\n\\n\",\r\n\t\"output_truncated\": false,\r\n\t\"log_entry_count\": 1,\r\n\t\"info_line_count\": 1,\r\n\t\"warning_line_count\": 0,\r\n\t\"error_line_count\": 0,\r\n\t\"capture_source\": \"command_log_output\",\r\n\t\"script_retained\": false,\r\n\t\"validation_scope\": \"Python execution only; does not prove asset compile, runtime, or visual correctness.\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"note": "Script executed via IPythonScriptPlugin::ExecPythonCommandEx (ExecuteFile, private scope).",
+			"output": "True\r\n\n",
+			"output_truncated": false,
+			"log_entry_count": 1,
+			"info_line_count": 1,
+			"warning_line_count": 0,
+			"error_line_count": 0,
+			"capture_source": "command_log_output",
+			"script_retained": false,
+			"validation_scope": "Python execution only; does not prove asset compile, runtime, or visual correctness."
+		},
+		"isError": false
+	}
+}
