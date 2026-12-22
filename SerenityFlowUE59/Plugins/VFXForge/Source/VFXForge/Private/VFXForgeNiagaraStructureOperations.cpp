@@ -292,6 +292,26 @@ bool UndoLastEdit(UNiagaraSystem& System)
 	return true;
 }
 
+void SafeBreakPinLinks(UEdGraphPin* Pin)
+{
+	if (!Pin || !Pin->GetOwningNodeUnchecked())
+	{
+		return;
+	}
+	const TArray<UEdGraphPin*> Snapshot = Pin->LinkedTo;
+	for (UEdGraphPin* Linked : Snapshot)
+	{
+		if (Linked && Linked->GetOwningNodeUnchecked())
+		{
+			Pin->BreakLinkTo(Linked);
+		}
+		else
+		{
+			Pin->LinkedTo.Remove(Linked);
+		}
+	}
+}
+
 bool CompileAndMaybeSave(
 	UNiagaraSystem& System,
 	const bool bSaveAsset,
@@ -1350,7 +1370,7 @@ bool FVFXForgeNiagaraStructureOperations::AddEmitter(
 		[&HandleId](const FNiagaraEmitterHandle& Candidate) { return Candidate.GetId() == HandleId; });
 	if (!AddedHandle || System->GetEmitterHandles().Num() != PreviousEmitterCount + 1)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(
 			TEXT("VALUE_NOT_PERSISTED"),
 			TEXT("The emitter add did not survive compile; the edit was rolled back."));
@@ -1531,7 +1551,7 @@ bool FVFXForgeNiagaraStructureOperations::CloneEmitterInstance(
 		|| AddedModuleCount != SourceModuleCount
 		|| AddedRendererCount != SourceRendererCount)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(
 			TEXT("VALUE_NOT_PERSISTED"),
 			TEXT("The emitter clone did not preserve the authored module and renderer structure; the edit was rolled back."));
@@ -1894,7 +1914,7 @@ bool FVFXForgeNiagaraStructureOperations::RemoveEmitter(
 	};
 	if (HandleStillExists() || System->GetEmitterHandles().Num() != PreviousEmitterCount - 1)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(
 			TEXT("EMITTER_REMOVE_FAILED"),
 			TEXT("Niagara did not remove exactly one emitter; the edit was rolled back."));
@@ -1908,7 +1928,7 @@ bool FVFXForgeNiagaraStructureOperations::RemoveEmitter(
 	}
 	if (HandleStillExists() || System->GetEmitterHandles().Num() != PreviousEmitterCount - 1)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(
 			TEXT("VALUE_NOT_PERSISTED"),
 			TEXT("The emitter removal did not survive compile; the edit was rolled back."));
@@ -3540,7 +3560,7 @@ bool FVFXForgeNiagaraStructureOperations::AddModule(
 	const int32 AddedIndex = Modules.IndexOfByKey(AddedNode);
 	if (AddedIndex == INDEX_NONE || Modules.Num() != PreviousModuleCount + 1)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(
 			TEXT("VALUE_NOT_PERSISTED"),
 			TEXT("The module add did not survive compile; the edit was rolled back."));
@@ -3750,7 +3770,7 @@ bool FVFXForgeNiagaraStructureOperations::CreateScratchPadModule(
 	}
 	if (!NewScript || !AddedNode || NewScript->GetName() != ModuleName)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		ScratchPad->RefreshScriptViewModels();
 		OutResult = StructureError(TEXT("SCRATCH_PAD_CREATE_FAILED"), TEXT("Niagara could not create and insert the Scratch Pad module."));
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
@@ -3767,7 +3787,7 @@ bool FVFXForgeNiagaraStructureOperations::CreateScratchPadModule(
 		|| !System->ScratchPadScripts.Contains(NewScript)
 		|| NewScript->GetOuter() != System)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		ScratchPad->RefreshScriptViewModels();
 		OutResult = StructureError(TEXT("VALUE_NOT_PERSISTED"), TEXT("The local script or stack node did not survive compile; the edit was rolled back."));
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
@@ -3872,7 +3892,7 @@ bool FVFXForgeNiagaraStructureOperations::ExposeScratchPadAddInputs(
 	}
 	if (!bConnected)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(TEXT("GRAPH_CONNECT_FAILED"), TEXT("Could not connect Module.A/B to Add."));
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
 		return false;
@@ -4134,7 +4154,7 @@ bool FVFXForgeNiagaraStructureOperations::SetScratchPadCustomHlsl(
 		{
 			if (OldPin && OldPin->GetOwningNodeUnchecked() == HlslNode)
 			{
-				OldPin->BreakAllPinLinks();
+				SafeBreakPinLinks(OldPin);
 				HlslNode->RemovePin(OldPin);
 			}
 		}
@@ -4204,11 +4224,7 @@ bool FVFXForgeNiagaraStructureOperations::SetScratchPadCustomHlsl(
 						}
 						if (WritePin)
 						{
-							for (UEdGraphPin* Linked : WritePin->LinkedTo)
-							{
-								if (!Linked || !Linked->GetOwningNodeUnchecked()) continue;
-							}
-							WritePin->BreakAllPinLinks();
+							SafeBreakPinLinks(WritePin);
 						}
 						if (!WritePin || !OutPin || !Schema->TryCreateConnection(OutPin, WritePin))
 						{
@@ -4240,7 +4256,7 @@ bool FVFXForgeNiagaraStructureOperations::SetScratchPadCustomHlsl(
 
 	if (!bAllWired)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(TEXT("CUSTOM_HLSL_WIRE_FAILED"), WireFailureReason.IsEmpty() ? TEXT("Failed to wire Custom HLSL node.") : WireFailureReason);
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
 		return false;
@@ -4924,7 +4940,7 @@ bool FVFXForgeNiagaraStructureOperations::BuildScratchPadExample(
 	}
 	if (!bConnected)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(TEXT("GRAPH_CONNECT_FAILED"), TEXT("A recipe pin could not be connected."));
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack); return false;
 	}
@@ -6162,7 +6178,7 @@ bool FVFXForgeNiagaraStructureOperations::BuildScratchPadGraph(
 
 	if (!bSuccess)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(FailureCode, FailureReason.IsEmpty() ? TEXT("Failed to build Scratch Pad graph.") : FailureReason);
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
 		return false;
@@ -6265,7 +6281,7 @@ bool FVFXForgeNiagaraStructureOperations::RemoveModule(
 	const TArray<UNiagaraNodeFunctionCall*> Remaining = ReadOrderedModuleNodes(*Target.Output);
 	if (Remaining.Num() != PreviousCount - 1 || Remaining.Contains(Module))
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(TEXT("VALUE_NOT_PERSISTED"), TEXT("The module removal did not persist; the edit was rolled back."));
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
 		return false;
@@ -6462,7 +6478,7 @@ bool FVFXForgeNiagaraStructureOperations::ReplaceModule(
 		|| After.Contains(OldModule)
 		|| !NamesEqual(GetModuleScriptPath(*After[ModuleIndex]), NewScriptPath))
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(
 			TEXT("VALUE_NOT_PERSISTED"),
 			TEXT("The module replacement did not persist at the guarded index; the old graph was restored."));
@@ -6629,7 +6645,7 @@ bool FVFXForgeNiagaraStructureOperations::MoveModule(
 	const TArray<UNiagaraNodeFunctionCall*> After = ReadOrderedModuleNodes(*Target.Output);
 	if (After.Num() != Before.Num() || !After.IsValidIndex(TargetIndex) || After[TargetIndex] != Module)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		OutResult = StructureError(TEXT("VALUE_NOT_PERSISTED"), TEXT("The module move did not persist at target_index; the old order was restored."));
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
 		return false;
@@ -6856,7 +6872,7 @@ bool FVFXForgeNiagaraStructureOperations::SetModuleEnabled(
 	TSharedPtr<FJsonObject> GroupError;
 	if (!CollectModuleGroupNodesLocal(*Module, GroupNodesAfter, GroupError))
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		RestoreSnapshotsAndDirty();
 		OutResult = StructureError(TEXT("VALUE_NOT_PERSISTED"), TEXT("The module graph group could not be verified after compile; rolled back."));
 		OutResult->SetBoolField(TEXT("rollback_succeeded"), bRolledBack);
@@ -6900,7 +6916,7 @@ bool FVFXForgeNiagaraStructureOperations::SetModuleEnabled(
 
 	if (!bGroupPersisted || !bRIPreserved)
 	{
-		const bool bRolledBack = false;
+		const bool bRolledBack = UndoLastEdit(*System);
 		RestoreSnapshotsAndDirty();
 		OutResult = StructureError(
 			TEXT("VALUE_NOT_PERSISTED"),
@@ -6916,7 +6932,7 @@ bool FVFXForgeNiagaraStructureOperations::SetModuleEnabled(
 	{
 		if (!UEditorLoadingAndSavingUtils::SavePackages({ System->GetOutermost() }, false))
 		{
-			const bool bRolledBack = false;
+			const bool bRolledBack = UndoLastEdit(*System);
 			RestoreSnapshotsAndDirty();
 			OutResult = StructureError(
 				TEXT("SAVE_FAILED"),
