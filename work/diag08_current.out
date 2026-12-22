@@ -1,0 +1,135 @@
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: Niagara.get_niagara_compile_diagnostics. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"activate_system\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_niagara_emitter\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_niagara_event_handler\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_niagara_module\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_niagara_renderer\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_niagara_simulation_stage\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_niagara_texture_user_parameter\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_niagara_user_parameter\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"add_stateless_emitter\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\t\"tool_name\": \"apply_niagara_batch\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"describe_toolset\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\"tool_name\": \"get_niagara_compile_diagnostics\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: Niagara.get_niagara_compile_diagnostics. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "activate_system"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_niagara_emitter"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_niagara_event_handler"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_niagara_module"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_niagara_renderer"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_niagara_simulation_stage"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_niagara_texture_user_parameter"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_niagara_user_parameter"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "add_stateless_emitter"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara",
+
+					"tool_name": "apply_niagara_batch"
+
+				}
+
+			],
+
+			"suggested_next_tool": "describe_toolset",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "Niagara",
+
+				"tool_name": "get_niagara_compile_diagnostics"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}

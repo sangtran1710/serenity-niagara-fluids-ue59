@@ -1,0 +1,9 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"asset_name\": \"NS_CurlContinuum_Research_08\",\r\n\t\"system_fixed_bounds_enabled\": false,\r\n\t\"system_fixed_bounds\": \"IsValid=true, Min=(X=-100.000 Y=-100.000 Z=-100.000), Max=(X=100.000 Y=100.000 Z=100.000)\",\r\n\t\"compile_outstanding\": false,\r\n\t\"emitter_handle_count\": 1,\r\n\t\"returned_emitter_count\": 1,\r\n\t\"max_emitters\": 10,\r\n\t\"hard_max_emitters\": 64,\r\n\t\"emitters_truncated\": false,\r\n\t\"emitters\": [\r\n\t\t{\r\n\t\t\t\"name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\"handle_id\": \"A88D2575432E93B1E43BDA9EA37750F3\",\r\n\t\t\t\"enabled\": true,\r\n\t\t\t\"emitter_mode\": \"Standard\",\r\n\t\t\t\"instance_resolved\": true,\r\n\t\t\t\"unique_emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\"insta

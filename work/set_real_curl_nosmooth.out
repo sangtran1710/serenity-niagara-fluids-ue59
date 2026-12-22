@@ -1,0 +1,501 @@
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"COMPILE_ERRORS\",\r\n\t\"error_message\": \"Niagara compilation failed after editing Scratch Pad CustomHlsl SP_CurlCleanUpdateFreshHLSL (/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.SpawnScript_1_0); rollback succeeded.\",\r\n\t\"compile_diagnostics\":\r\n\t{\r\n\t\t\"asset_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\t\"outstanding_compilation\": false,\r\n\t\t\"scripts\": [\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemSpawnScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::SystemSpawnScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemUpdateScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::SystemUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Grid3D_Gas_Master_Emitter.SpawnScript_10_2\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleSpawnScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Grid3D_Gas_Master_Emitter\",\r\n\t\t\t\t\"emitter_handle_id\": \"4DC463C9-4011-9F47-DDA8-FA88F64E2C40\",\r\n\t\t\t\t\"emitter_version_guid\": \"6900C595-4CED-6A48-CC3A-AABBFA5E0321\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Grid3D_Gas_Master_Emitter.UpdateScript_10_2\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Grid3D_Gas_Master_Emitter\",\r\n\t\t\t\t\"emitter_handle_id\": \"4DC463C9-4011-9F47-DDA8-FA88F64E2C40\",\r\n\t\t\t\t\"emitter_version_guid\": \"6900C595-4CED-6A48-CC3A-AABBFA5E0321\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Grid3D_Gas_Master_Emitter.GPUComputeScript_10_2\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleGPUComputeScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Grid3D_Gas_Master_Emitter\",\r\n\t\t\t\t\"emitter_handle_id\": \"4DC463C9-4011-9F47-DDA8-FA88F64E2C40\",\r\n\t\t\t\t\"emitter_version_guid\": \"6900C595-4CED-6A48-CC3A-AABBFA5E0321\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Advect_Particles_With_Grid_0.SpawnScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleSpawnScriptInterpolated\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Advect_Particles_With_Grid\",\r\n\t\t\t\t\"emitter_handle_id\": \"B48BE107-4989-522E-3798-D78BD1945D72\",\r\n\t\t\t\t\"emitter_version_guid\": \"77B881A6-E391-2B83-D6F9-6C2A1569A1E6\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Advect_Particles_With_Grid_0.UpdateScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Advect_Particles_With_Grid\",\r\n\t\t\t\t\"emitter_handle_id\": \"B48BE107-4989-522E-3798-D78BD1945D72\",\r\n\t\t\t\t\"emitter_version_guid\": \"77B881A6-E391-2B83-D6F9-6C2A1569A1E6\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Advect_Particles_With_Grid_0.GPUComputeScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleGPUComputeScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Advect_Particles_With_Grid\",\r\n\t\t\t\t\"emitter_handle_id\": \"B48BE107-4989-522E-3798-D78BD1945D72\",\r\n\t\t\t\t\"emitter_version_guid\": \"77B881A6-E391-2B83-D6F9-6C2A1569A1E6\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:NiagaraEmitter_0.SpawnScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleSpawnScriptInterpolated\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"ParticleSourceEmitter\",\r\n\t\t\t\t\"emitter_handle_id\": \"13A09563-40FB-0830-8E4E-0BA4421B5E92\",\r\n\t\t\t\t\"emitter_version_guid\": \"00000000-0000-0000-0000-000000000000\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:NiagaraEmitter_0.UpdateScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"ParticleSourceEmitter\",\r\n\t\t\t\t\"emitter_handle_id\": \"13A09563-40FB-0830-8E4E-0BA4421B5E92\",\r\n\t\t\t\t\"emitter_version_guid\": \"00000000-0000-0000-0000-000000000000\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:NiagaraEmitter_0.GPUComputeScript\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleGPUComputeScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_UpToDate\",\r\n\t\t\t\t\"message_count\": 0,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 0,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"ParticleSourceEmitter\",\r\n\t\t\t\t\"emitter_handle_id\": \"13A09563-40FB-0830-8E4E-0BA4421B5E92\",\r\n\t\t\t\t\"emitter_version_guid\": \"00000000-0000-0000-0000-000000000000\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.SpawnScript_1_0\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleSpawnScriptInterpolated\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_Error\",\r\n\t\t\t\t\"message_count\": 1,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 1,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"severity\": \"error\",\r\n\t\t\t\t\t\t\"message\": \"The Vector VM compile failed.  Errors:\\nShader debug info dumped to: \\\"E:\\\\FX Art Insane\\\\serenity-niagara-fluids-ue59\\\\SerenityFlowUE59\\\\Saved\\\\ShaderDebugInfo\\\\VM\\\\NS_CurlContinuum_Research_08\\\\Serenity_CurlVeils_Clean\\\\ParticleSpawnScriptInterpolated\\\"\\n\\nC:\\\\Users\\\\sang.tran\\\\Epic Games\\\\UE_5.9\\\\Engine\\\\Plugins\\\\FX\\\\Niagara\\\\Shaders\\\\Private\\\\NiagaraEmitterInstanceShader.usf(0): Shader FNiagaraShader, Permutation 0, VF None:\\n\\t/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n\",\r\n\t\t\t\t\t\t\"short_description\": \"\",\r\n\t\t\t\t\t\t\"node_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\t\t\"pin_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\t\t\"callstack_guids\": [],\r\n\t\t\t\t\t\t\"native_source\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\"emitter_handle_id\": \"A88D2575-432E-93B1-E43B-DA9EA37750F3\",\r\n\t\t\t\t\"emitter_version_guid\": \"73B702B1-D0E7-65A5-A6CC-3CD4ED7717E5\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"script_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.UpdateScript_1_0\",\r\n\t\t\t\t\"usage\": \"ENiagaraScriptUsage::ParticleUpdateScript\",\r\n\t\t\t\t\"usage_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\"compile_status\": \"ENiagaraScriptCompileStatus::NCS_Error\",\r\n\t\t\t\t\"message_count\": 1,\r\n\t\t\t\t\"messages_truncated\": false,\r\n\t\t\t\t\"compilation_pending\": false,\r\n\t\t\t\t\"error_message_count\": 1,\r\n\t\t\t\t\"warning_message_count\": 0,\r\n\t\t\t\t\"messages\": [\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t\"severity\": \"error\",\r\n\t\t\t\t\t\t\"message\": \"The Vector VM compile failed.  Errors:\\nShader debug info dumped to: \\\"E:\\\\FX Art Insane\\\\serenity-niagara-fluids-ue59\\\\SerenityFlowUE59\\\\Saved\\\\ShaderDebugInfo\\\\VM\\\\NS_CurlContinuum_Research_08\\\\Serenity_CurlVeils_Clean\\\\ParticleUpdateScript\\\"\\n\\nC:\\\\Users\\\\sang.tran\\\\Epic Games\\\\UE_5.9\\\\Engine\\\\Plugins\\\\FX\\\\Niagara\\\\Shaders\\\\Private\\\\NiagaraEmitterInstanceShader.usf(0): Shader FNiagaraShader, Permutation 0, VF None:\\n\\t/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\\n\",\r\n\t\t\t\t\t\t\"short_description\": \"\",\r\n\t\t\t\t\t\t\"node_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\t\t\"pin_guid\": \"00000000-0000-0000-0000-000000000000\",\r\n\t\t\t\t\t\t\"callstack_guids\": [],\r\n\t\t\t\t\t\t\"native_source\": 0\r\n\t\t\t\t\t}\r\n\t\t\t\t],\r\n\t\t\t\t\"provenance\": \"cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics\",\r\n\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\"emitter_handle_id\": \"A88D2575-432E-93B1-E43B-DA9EA37750F3\",\r\n\t\t\t\t\"emitter_version_guid\": \"73B702B1-D0E7-65A5-A6CC-3CD4ED7717E5\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"capture_phase\": \"failed_candidate_before_rollback\"\r\n\t},\r\n\t\"rollback_succeeded\": true\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "COMPILE_ERRORS",
+
+			"error_message": "Niagara compilation failed after editing Scratch Pad CustomHlsl SP_CurlCleanUpdateFreshHLSL (/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.SpawnScript_1_0); rollback succeeded.",
+
+			"compile_diagnostics":
+
+			{
+
+				"asset_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+
+				"outstanding_compilation": false,
+
+				"scripts": [
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemSpawnScript",
+
+						"usage": "ENiagaraScriptUsage::SystemSpawnScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SystemUpdateScript",
+
+						"usage": "ENiagaraScriptUsage::SystemUpdateScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Grid3D_Gas_Master_Emitter.SpawnScript_10_2",
+
+						"usage": "ENiagaraScriptUsage::ParticleSpawnScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Grid3D_Gas_Master_Emitter",
+
+						"emitter_handle_id": "4DC463C9-4011-9F47-DDA8-FA88F64E2C40",
+
+						"emitter_version_guid": "6900C595-4CED-6A48-CC3A-AABBFA5E0321"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Grid3D_Gas_Master_Emitter.UpdateScript_10_2",
+
+						"usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Grid3D_Gas_Master_Emitter",
+
+						"emitter_handle_id": "4DC463C9-4011-9F47-DDA8-FA88F64E2C40",
+
+						"emitter_version_guid": "6900C595-4CED-6A48-CC3A-AABBFA5E0321"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Grid3D_Gas_Master_Emitter.GPUComputeScript_10_2",
+
+						"usage": "ENiagaraScriptUsage::ParticleGPUComputeScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Grid3D_Gas_Master_Emitter",
+
+						"emitter_handle_id": "4DC463C9-4011-9F47-DDA8-FA88F64E2C40",
+
+						"emitter_version_guid": "6900C595-4CED-6A48-CC3A-AABBFA5E0321"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Advect_Particles_With_Grid_0.SpawnScript",
+
+						"usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Advect_Particles_With_Grid",
+
+						"emitter_handle_id": "B48BE107-4989-522E-3798-D78BD1945D72",
+
+						"emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Advect_Particles_With_Grid_0.UpdateScript",
+
+						"usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Advect_Particles_With_Grid",
+
+						"emitter_handle_id": "B48BE107-4989-522E-3798-D78BD1945D72",
+
+						"emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Advect_Particles_With_Grid_0.GPUComputeScript",
+
+						"usage": "ENiagaraScriptUsage::ParticleGPUComputeScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Advect_Particles_With_Grid",
+
+						"emitter_handle_id": "B48BE107-4989-522E-3798-D78BD1945D72",
+
+						"emitter_version_guid": "77B881A6-E391-2B83-D6F9-6C2A1569A1E6"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:NiagaraEmitter_0.SpawnScript",
+
+						"usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "ParticleSourceEmitter",
+
+						"emitter_handle_id": "13A09563-40FB-0830-8E4E-0BA4421B5E92",
+
+						"emitter_version_guid": "00000000-0000-0000-0000-000000000000"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:NiagaraEmitter_0.UpdateScript",
+
+						"usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "ParticleSourceEmitter",
+
+						"emitter_handle_id": "13A09563-40FB-0830-8E4E-0BA4421B5E92",
+
+						"emitter_version_guid": "00000000-0000-0000-0000-000000000000"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:NiagaraEmitter_0.GPUComputeScript",
+
+						"usage": "ENiagaraScriptUsage::ParticleGPUComputeScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_UpToDate",
+
+						"message_count": 0,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 0,
+
+						"warning_message_count": 0,
+
+						"messages": [],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "ParticleSourceEmitter",
+
+						"emitter_handle_id": "13A09563-40FB-0830-8E4E-0BA4421B5E92",
+
+						"emitter_version_guid": "00000000-0000-0000-0000-000000000000"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.SpawnScript_1_0",
+
+						"usage": "ENiagaraScriptUsage::ParticleSpawnScriptInterpolated",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+
+						"message_count": 1,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 1,
+
+						"warning_message_count": 0,
+
+						"messages": [
+
+							{
+
+								"severity": "error",
+
+								"message": "The Vector VM compile failed.  Errors:\nShader debug info dumped to: \"E:\\FX Art Insane\\serenity-niagara-fluids-ue59\\SerenityFlowUE59\\Saved\\ShaderDebugInfo\\VM\\NS_CurlContinuum_Research_08\\Serenity_CurlVeils_Clean\\ParticleSpawnScriptInterpolated\"\n\nC:\\Users\\sang.tran\\Epic Games\\UE_5.9\\Engine\\Plugins\\FX\\Niagara\\Shaders\\Private\\NiagaraEmitterInstanceShader.usf(0): Shader FNiagaraShader, Permutation 0, VF None:\n\t/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n",
+
+								"short_description": "",
+
+								"node_guid": "00000000-0000-0000-0000-000000000000",
+
+								"pin_guid": "00000000-0000-0000-0000-000000000000",
+
+								"callstack_guids": [],
+
+								"native_source": 0
+
+							}
+
+						],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Serenity_CurlVeils_Clean",
+
+						"emitter_handle_id": "A88D2575-432E-93B1-E43B-DA9EA37750F3",
+
+						"emitter_version_guid": "73B702B1-D0E7-65A5-A6CC-3CD4ED7717E5"
+
+					},
+
+					{
+
+						"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.UpdateScript_1_0",
+
+						"usage": "ENiagaraScriptUsage::ParticleUpdateScript",
+
+						"usage_guid": "00000000-0000-0000-0000-000000000000",
+
+						"compile_status": "ENiagaraScriptCompileStatus::NCS_Error",
+
+						"message_count": 1,
+
+						"messages_truncated": false,
+
+						"compilation_pending": false,
+
+						"error_message_count": 1,
+
+						"warning_message_count": 0,
+
+						"messages": [
+
+							{
+
+								"severity": "error",
+
+								"message": "The Vector VM compile failed.  Errors:\nShader debug info dumped to: \"E:\\FX Art Insane\\serenity-niagara-fluids-ue59\\SerenityFlowUE59\\Saved\\ShaderDebugInfo\\VM\\NS_CurlContinuum_Research_08\\Serenity_CurlVeils_Clean\\ParticleUpdateScript\"\n\nC:\\Users\\sang.tran\\Epic Games\\UE_5.9\\Engine\\Plugins\\FX\\Niagara\\Shaders\\Private\\NiagaraEmitterInstanceShader.usf(0): Shader FNiagaraShader, Permutation 0, VF None:\n\t/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n/Plugin/FX/Niagara/Private/NiagaraEmitterInstanceShader.usf(0): error: VM does not have a valid operation for float smoothstep(float, float, float)\n",
+
+								"short_description": "",
+
+								"node_guid": "00000000-0000-0000-0000-000000000000",
+
+								"pin_guid": "00000000-0000-0000-0000-000000000000",
+
+								"callstack_guids": [],
+
+								"native_source": 0
+
+							}
+
+						],
+
+						"provenance": "cached VMExecutableData.LastCompileEvents; may describe previous compile when source is dirty/pending; not complete GPU shader diagnostics",
+
+						"emitter_name": "Serenity_CurlVeils_Clean",
+
+						"emitter_handle_id": "A88D2575-432E-93B1-E43B-DA9EA37750F3",
+
+						"emitter_version_guid": "73B702B1-D0E7-65A5-A6CC-3CD4ED7717E5"
+
+					}
+
+				],
+
+				"capture_phase": "failed_candidate_before_rollback"
+
+			},
+
+			"rollback_succeeded": true
+
+		},
+
+		"isError": true
+
+	}
+
+}

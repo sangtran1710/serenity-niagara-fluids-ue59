@@ -1,0 +1,124 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"query\": \"Niagara texture user parameter binding Data Interface runtime color texture particle sample\",\r\n\t\"indexed_document_count\": 131,\r\n\t\"results\": [\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md\",\r\n\t\t\t\"title\": \"05_NiagaraParametersAndCollectionsArchitecture\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 26,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"niagara\",\r\n\t\t\t\t\"user\",\r\n\t\t\t\t\"parameter\",\r\n\t\t\t\t\"binding\",\r\n\t\t\t\t\"data\",\r\n\t\t\t\t\"interface\",\r\n\t\t\t\t\"runtime\",\r\n\t\t\t\t\"color\",\r\n\t\t\t\t\"particle\",\r\n\t\t\t\t\"sample\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \"> Distribution note: project identifiers in this record are anonymized examples. Original records are retained outside the distributable plugin. Historical verification is not certification for this engine port.\\r\\n\\r\\n# Kiến Trúc Hệ Thống Tham Số Dùng Chung Trong UE 5.8: Niagara Parameter Definitions (NPD), Parameter Collections (NPC) & User Parameters\\r\\n\\r\\n> **Tài liệu Kỹ thuật Phân tích Kiến trúc Niagara UE 5.8 (Architectural Synthesis)**  \\r\\n> **Dự án kiểm chứng:** `ExampleProject` | **Unreal Engine:** `5.8.3`  \\r\\n> **Đối tượng đối chiếu:** `NPC_NiagaraExamples`, `MPC_NiagaraExamples`, `CoreParameters`, `NS_Explosion`  \\r\\n> **Ranh giới thẩm định:** `runtime_verified = 0`, `visually_reviewed = 0` (Phân tích mã nguồn C++ và cấu hình asset tĩnh)\\r\\n\\r\\n---\\r\\n\\r\\n## 1. Tổng Quan: Phân Định Rạch Ròi Bốn Trụ Cột Tham Số\\r\\n\\r\\nTrong kiến trúc Niagara của Unreal Engine 5.8, hệ thống tham số không phải là một khối đơn lẻ mà được cấu thành từ **bốn trụ cột độc lập** với phạm vi (scope), vòng đời (lifecycle), và ranh giới thực thi hoàn toàn tách biệt:\\r\\n\\r\\n```mermaid\\r\\ngraph TD\\r\\n    subgraph EditorTime[\\\"1. Editor & Design Time (Project-Level Schema)\\\"]\\r\\n        NPD[\\\"Niagara Parameter Definitions (NPD)<br/>UNiagaraParameterDefinitions<br/>(NiagaraEditor Module)<br/>Catalog chuẩn hóa tên, kiểu, default, metadata<br/>Không tồn tại ở Runtime / Cooked\\\"]\\r\\n    end\\r\\n\\r\\n    subgraph SharedRuntime[\\\"2. Shared Global Runtime Bus (World-Level Scope)\\\"]\\r\\n        NPC[\\\"Niagara Parameter Collection (NPC)<br/>UNiagaraParameterCollection<br/>Asset định nghĩa namespace & kiểu biến\\\"]\\r\\n        MPC[\\\"Material Parameter Collectio\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md\",\r\n\t\t\t\"title\": \"NiagaraProductionPlaybook\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 25,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"niagara\",\r\n\t\t\t\t\"texture\",\r\n\t\t\t\t\"user\",\r\n\t\t\t\t\"parameter\",\r\n\t\t\t\t\"binding\",\r\n\t\t\t\t\"data\",\r\n\t\t\t\t\"interface\",\r\n\t\t\t\t\"runtime\",\r\n\t\t\t\t\"color\",\r\n\t\t\t\t\"particle\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \"# Niagara Production Playbook\\r\\n\\r\\nThis document is a project-neutral evidence and decision guide for AI-assisted\\r\\nNiagara work. It does not prescribe one effect style. Its purpose is to prevent\\r\\nan agent from mutating a Niagara asset before it understands the active module\\r\\nbranches, visual roles, scale, timing, renderer contract, and rejection criteria.\\r\\n\\r\\nThe Unreal Editor, the active project brief, and inspected reference assets are\\r\\nthe sources of truth. Example content teaches construction conventions; it is\\r\\nnot permission to copy its literal counts, sizes, colours, lifetimes, materials,\\r\\ncamera effects, or performance costs.\\r\\n\\r\\nThis document describes what a correct effect looks like. `TechArtFailureModes.md`\\r\\ndescribes why an agent that has read this document still produces a wrong effect:\\r\\nthe missing art oracle, regression between passes, preset recall in place of\\r\\nphysical reasoning, blindness to absent modules, and the calibration gap between a\\r\\nnumber and a perceived magnitude. Read both before planning a mutation.\\r\\n\\r\\n## Required order of work\\r\\n\\r\\n1. Read the task brief and identify the gameplay event, camera, scale, palette,\\r\\n   duration, performance limits, and prohibited visual language.\\r\\n2. Inspect at least one relevant proven Niagara example with structured tools.\\r\\n3. Decompose the target into visual roles and define one primary read.\\r\\n4. Record two or three implementation hypotheses and observable rejection\\r\\n   criteria through the Knowledge Gateway.\\r\\n5. Inspect the exact target system, emitter stacks, active static-switch branches,\\r\\n   input source trees, \"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraBaselineHandoff.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraBaselineHandoff.md\",\r\n\t\t\t\"title\": \"NiagaraBaselineHandoff\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 25,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"niagara\",\r\n\t\t\t\t\"texture\",\r\n\t\t\t\t\"user\",\r\n\t\t\t\t\"parameter\",\r\n\t\t\t\t\"binding\",\r\n\t\t\t\t\"data\",\r\n\t\t\t\t\"interface\",\r\n\t\t\t\t\"runtime\",\r\n\t\t\t\t\"particle\",\r\n\t\t\t\t\"sample\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \"> Distribution note: project identifiers in this record are anonymized examples. Original records are retained outside the distributable plugin. Historical verification is not certification for this engine port.\\r\\n\\r\\n# Niagara baseline handoff\\r\\n\\r\\nDate: 2026-10-06. Project: `D:/01_Work_Projects/ExampleProject` (UE 5.8 migration copy).\\r\\n\\r\\n**READY FOR USER EXERCISE.**\\r\\n\\r\\n## Accepted supplement — 2026-10-07\\r\\n\\r\\nCodex accepts the bounded additional evidence in `NiagaraLocalSpaceVerification.md`, `NiagaraLocalSpaceResponseVerification.md`, `NiagaraLocalSpaceHttpVerification.md`, `NiagaraEmitterRandomnessVerification.md`, `NiagaraEmitterRandomnessCpuResponseVerification.md`, and `NiagaraHttpPersistenceVerification.md`.\\r\\n\\r\\n- Category 4 now includes local-space authoring and the tested CPU coordinate-frame response, plus emitter determinism/seed authoring and a four-phase CPU Lifetime response keyed by full persistent particle IDs. Same-seed repeat/restoration matched within 1e-4; a distinct seed changed Lifetime for all 20 particles in this fixture.\\r\\n- Category 8 now includes one physical local-space save/reopen over two independently identified HTTP processes. Accepted raw record: `Saved/Automation/ForgeHttpWorkflow_20261007_213940_9de18b06_record.json`. The saved bool was read before explicit compilation in process 2, the disk hash remained unchanged, and the owned fixture was archived with the same hash. This is not proof for every property or serialized VM bytecode.\\r\\n- The historical category matrix and deferred list below describe the 2026-10-06 baseline. Their statements that th\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Performance/01_PerformanceOptimizationAndScalability.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Performance/01_PerformanceOptimizationAndScalability.md\",\r\n\t\t\t\"title\": \"01_PerformanceOptimizationAndScalability\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 24,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"niagara\",\r\n\t\t\t\t\"texture\",\r\n\t\t\t\t\"user\",\r\n\t\t\t\t\"parameter\",\r\n\t\t\t\t\"binding\",\r\n\t\t\t\t\"data\",\r\n\t\t\t\t\"interface\",\r\n\t\t\t\t\"runtime\",\r\n\t\t\t\t\"color\",\r\n\t\t\t\t\"particle\",\r\n\t\t\t\t\"sample\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \"# Tối Ưu Hóa Hiệu Năng & Khả Năng Mở Rộng Hệ Thống Niagara (Performance & Scalability)\\r\\n\\r\\n> **Phiên bản engine đối chiếu:** Unreal Engine `5.8.3`  \\r\\n> **Source code C++ đối chiếu:**  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Classes/NiagaraEffectType.h` (L23-L392, L403-L576)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraEffectType.cpp` (L20-L125, L295-L365)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Public/NiagaraScalabilityManager.h` (L15-L111)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraScalabilityManager.cpp` (L10-L77, L208-L373, L377-L481, L560-L650)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Public/NiagaraWorldManager.h` (L73-L92, L96-L250)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraWorldManager.cpp` (L2100-L2250)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Classes/NiagaraSystem.h` (L814-L855)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraSystem.cpp` (L4235-L4334, L4341-L4372)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Classes/NiagaraEmitter.h` (L300-L352, L994-L995)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraEmitter.cpp` (L3743-L3780)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Internal/Stateless/NiagaraStatelessEmitter.h`  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/Stateless/NiagaraStatelessEmitter.cpp` (L420-L452, L587-L598)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/Stateless/NiagaraStatelessEmitterInstance.cpp` (L580-L605)  \\r\\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Public/NiagaraLightRendererProperties\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"source_id\": \"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md\",\r\n\t\t\t\"path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md\",\r\n\t\t\t\"title\": \"EvidenceSummary\",\r\n\t\t\t\"scope\": \"plugin\",\r\n\t\t\t\"score\": 24,\r\n\t\t\t\"matched_terms\": [\r\n\t\t\t\t\"niagara\",\r\n\t\t\t\t\"texture\",\r\n\t\t\t\t\"user\",\r\n\t\t\t\t\"parameter\",\r\n\t\t\t\t\"binding\",\r\n\t\t\t\t\"data\",\r\n\t\t\t\t\"interface\",\r\n\t\t\t\t\"runtime\",\r\n\t\t\t\t\"color\",\r\n\t\t\t\t\"particle\",\r\n\t\t\t\t\"sample\"\r\n\t\t\t],\r\n\t\t\t\"excerpt\": \"ce Summary)\\r\\n\\r\\n> **Phiên bản engine đối chiếu:** Unreal Engine `5.8.3-58210709+++UE5+Release-5.8`  \\r\\n> **Dự án thực tế:** `D:\\\\01_Work_Projects\\\\ExampleProject`  \\r\\n> **Thư mục tài liệu:** `D:\\\\01_Work_Projects\\\\ExampleProject\\\\Plugins\\\\VFXForge\\\\Docs\\\\NiagaraResearch58\\\\`  \\r\\n> **Phương pháp kiểm chứng:** Kiểm định đa chiều giữa Quét mã nguồn C++/HLSL bản địa của UE 5.8 và Kiểm tra trực tiếp (Live Inspection) qua máy chủ MCP VFX Forge.\\r\\n\\r\\n---\\r\\n\\r\\n## 1. Dấu Vết Môi Trường & Phiên Bản Engine (Live Environment Fingerprint)\\r\\n\\r\\n| Thông số | Giá trị thực nghiệm ghi nhận | Nguồn kiểm chứng |\\r\\n| :--- | :--- | :--- |\\r\\n| **Engine Version** | `5.8.3-58210709+++UE5+Release-5.8` | Cây thư mục nguồn `C:\\\\Program Files\\\\Epic Games\\\\UE_5.8` / UProject Association |\\r\\n| **Session MCP** | `active_connected` (PID 46968, Port 19090) | `ExampleProject:46968:http://127.0.0.1:19090/mcp` |\\r\\n| **VFX Forge Toolset** | `Niagara` (Live session verified) | `vfxforge:describe_toolset` |\\r\\n| **Đường dẫn cài đặt Engine** | `C:\\\\Program Files\\\\Epic Games\\\\UE_5.8\\\\Engine\\\\` | `Test-Path = True` đối chiếu trực tiếp |\\r\\n| **Plugin Niagara Path** | `Engine/Plugins/FX/Niagara/` | `Test-Path = True` đối chiếu trực tiếp |\\r\\n\\r\\n---\\r\\n\\r\\n## 2. Bảng Đối Chiếu Khẳng Định Kiến Trúc Với Mã Nguồn C++ (C++ Source Cross-Reference)\\r\\n\\r\\nMọi khẳng định về cơ chế vận hành trong bộ tài liệu này đều được đối chiếu với mã nguồn C++ gốc của Epic Games với vị trí file, class/struct và dòng cụ thể:\\r\\n\\r\\n| Khẳng định kỹ thuật trong tài liệu | File C++ đối chiếu | Lớp / Struct / Hàm mấu chốt & Số dòng |\\r\\n| :--- | :--- | :--- |\\r\\n| **Hệ thống tọa độ thế giới lớn (\"\r\n\t\t}\r\n\t]\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"query": "Niagara texture user parameter binding Data Interface runtime color texture particle sample",
+			"indexed_document_count": 131,
+			"results": [
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md",
+					"title": "05_NiagaraParametersAndCollectionsArchitecture",
+					"scope": "plugin",
+					"score": 26,
+					"matched_terms": [
+						"niagara",
+						"user",
+						"parameter",
+						"binding",
+						"data",
+						"interface",
+						"runtime",
+						"color",
+						"particle",
+						"sample"
+					],
+					"excerpt": "> Distribution note: project identifiers in this record are anonymized examples. Original records are retained outside the distributable plugin. Historical verification is not certification for this engine port.\r\n\r\n# Kiến Trúc Hệ Thống Tham Số Dùng Chung Trong UE 5.8: Niagara Parameter Definitions (NPD), Parameter Collections (NPC) & User Parameters\r\n\r\n> **Tài liệu Kỹ thuật Phân tích Kiến trúc Niagara UE 5.8 (Architectural Synthesis)**  \r\n> **Dự án kiểm chứng:** `ExampleProject` | **Unreal Engine:** `5.8.3`  \r\n> **Đối tượng đối chiếu:** `NPC_NiagaraExamples`, `MPC_NiagaraExamples`, `CoreParameters`, `NS_Explosion`  \r\n> **Ranh giới thẩm định:** `runtime_verified = 0`, `visually_reviewed = 0` (Phân tích mã nguồn C++ và cấu hình asset tĩnh)\r\n\r\n---\r\n\r\n## 1. Tổng Quan: Phân Định Rạch Ròi Bốn Trụ Cột Tham Số\r\n\r\nTrong kiến trúc Niagara của Unreal Engine 5.8, hệ thống tham số không phải là một khối đơn lẻ mà được cấu thành từ **bốn trụ cột độc lập** với phạm vi (scope), vòng đời (lifecycle), và ranh giới thực thi hoàn toàn tách biệt:\r\n\r\n```mermaid\r\ngraph TD\r\n    subgraph EditorTime[\"1. Editor & Design Time (Project-Level Schema)\"]\r\n        NPD[\"Niagara Parameter Definitions (NPD)<br/>UNiagaraParameterDefinitions<br/>(NiagaraEditor Module)<br/>Catalog chuẩn hóa tên, kiểu, default, metadata<br/>Không tồn tại ở Runtime / Cooked\"]\r\n    end\r\n\r\n    subgraph SharedRuntime[\"2. Shared Global Runtime Bus (World-Level Scope)\"]\r\n        NPC[\"Niagara Parameter Collection (NPC)<br/>UNiagaraParameterCollection<br/>Asset định nghĩa namespace & kiểu biến\"]\r\n        MPC[\"Material Parameter Collectio"
+				},
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md",
+					"title": "NiagaraProductionPlaybook",
+					"scope": "plugin",
+					"score": 25,
+					"matched_terms": [
+						"niagara",
+						"texture",
+						"user",
+						"parameter",
+						"binding",
+						"data",
+						"interface",
+						"runtime",
+						"color",
+						"particle"
+					],
+					"excerpt": "# Niagara Production Playbook\r\n\r\nThis document is a project-neutral evidence and decision guide for AI-assisted\r\nNiagara work. It does not prescribe one effect style. Its purpose is to prevent\r\nan agent from mutating a Niagara asset before it understands the active module\r\nbranches, visual roles, scale, timing, renderer contract, and rejection criteria.\r\n\r\nThe Unreal Editor, the active project brief, and inspected reference assets are\r\nthe sources of truth. Example content teaches construction conventions; it is\r\nnot permission to copy its literal counts, sizes, colours, lifetimes, materials,\r\ncamera effects, or performance costs.\r\n\r\nThis document describes what a correct effect looks like. `TechArtFailureModes.md`\r\ndescribes why an agent that has read this document still produces a wrong effect:\r\nthe missing art oracle, regression between passes, preset recall in place of\r\nphysical reasoning, blindness to absent modules, and the calibration gap between a\r\nnumber and a perceived magnitude. Read both before planning a mutation.\r\n\r\n## Required order of work\r\n\r\n1. Read the task brief and identify the gameplay event, camera, scale, palette,\r\n   duration, performance limits, and prohibited visual language.\r\n2. Inspect at least one relevant proven Niagara example with structured tools.\r\n3. Decompose the target into visual roles and define one primary read.\r\n4. Record two or three implementation hypotheses and observable rejection\r\n   criteria through the Knowledge Gateway.\r\n5. Inspect the exact target system, emitter stacks, active static-switch branches,\r\n   input source trees, "
+				},
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraBaselineHandoff.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraBaselineHandoff.md",
+					"title": "NiagaraBaselineHandoff",
+					"scope": "plugin",
+					"score": 25,
+					"matched_terms": [
+						"niagara",
+						"texture",
+						"user",
+						"parameter",
+						"binding",
+						"data",
+						"interface",
+						"runtime",
+						"particle",
+						"sample"
+					],
+					"excerpt": "> Distribution note: project identifiers in this record are anonymized examples. Original records are retained outside the distributable plugin. Historical verification is not certification for this engine port.\r\n\r\n# Niagara baseline handoff\r\n\r\nDate: 2026-10-06. Project: `D:/01_Work_Projects/ExampleProject` (UE 5.8 migration copy).\r\n\r\n**READY FOR USER EXERCISE.**\r\n\r\n## Accepted supplement — 2026-10-07\r\n\r\nCodex accepts the bounded additional evidence in `NiagaraLocalSpaceVerification.md`, `NiagaraLocalSpaceResponseVerification.md`, `NiagaraLocalSpaceHttpVerification.md`, `NiagaraEmitterRandomnessVerification.md`, `NiagaraEmitterRandomnessCpuResponseVerification.md`, and `NiagaraHttpPersistenceVerification.md`.\r\n\r\n- Category 4 now includes local-space authoring and the tested CPU coordinate-frame response, plus emitter determinism/seed authoring and a four-phase CPU Lifetime response keyed by full persistent particle IDs. Same-seed repeat/restoration matched within 1e-4; a distinct seed changed Lifetime for all 20 particles in this fixture.\r\n- Category 8 now includes one physical local-space save/reopen over two independently identified HTTP processes. Accepted raw record: `Saved/Automation/ForgeHttpWorkflow_20261007_213940_9de18b06_record.json`. The saved bool was read before explicit compilation in process 2, the disk hash remained unchanged, and the owned fixture was archived with the same hash. This is not proof for every property or serialized VM bytecode.\r\n- The historical category matrix and deferred list below describe the 2026-10-06 baseline. Their statements that th"
+				},
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Performance/01_PerformanceOptimizationAndScalability.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Performance/01_PerformanceOptimizationAndScalability.md",
+					"title": "01_PerformanceOptimizationAndScalability",
+					"scope": "plugin",
+					"score": 24,
+					"matched_terms": [
+						"niagara",
+						"texture",
+						"user",
+						"parameter",
+						"binding",
+						"data",
+						"interface",
+						"runtime",
+						"color",
+						"particle",
+						"sample"
+					],
+					"excerpt": "# Tối Ưu Hóa Hiệu Năng & Khả Năng Mở Rộng Hệ Thống Niagara (Performance & Scalability)\r\n\r\n> **Phiên bản engine đối chiếu:** Unreal Engine `5.8.3`  \r\n> **Source code C++ đối chiếu:**  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Classes/NiagaraEffectType.h` (L23-L392, L403-L576)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraEffectType.cpp` (L20-L125, L295-L365)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Public/NiagaraScalabilityManager.h` (L15-L111)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraScalabilityManager.cpp` (L10-L77, L208-L373, L377-L481, L560-L650)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Public/NiagaraWorldManager.h` (L73-L92, L96-L250)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraWorldManager.cpp` (L2100-L2250)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Classes/NiagaraSystem.h` (L814-L855)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraSystem.cpp` (L4235-L4334, L4341-L4372)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Classes/NiagaraEmitter.h` (L300-L352, L994-L995)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/NiagaraEmitter.cpp` (L3743-L3780)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Internal/Stateless/NiagaraStatelessEmitter.h`  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/Stateless/NiagaraStatelessEmitter.cpp` (L420-L452, L587-L598)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Private/Stateless/NiagaraStatelessEmitterInstance.cpp` (L580-L605)  \r\n> - `Engine/Plugins/FX/Niagara/Source/Niagara/Public/NiagaraLightRendererProperties"
+				},
+				{
+					"source_id": "knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md",
+					"path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Evidence/EvidenceSummary.md",
+					"title": "EvidenceSummary",
+					"scope": "plugin",
+					"score": 24,
+					"matched_terms": [
+						"niagara",
+						"texture",
+						"user",
+						"parameter",
+						"binding",
+						"data",
+						"interface",
+						"runtime",
+						"color",
+						"particle",
+						"sample"
+					],
+					"excerpt": "ce Summary)\r\n\r\n> **Phiên bản engine đối chiếu:** Unreal Engine `5.8.3-58210709+++UE5+Release-5.8`  \r\n> **Dự án thực tế:** `D:\\01_Work_Projects\\ExampleProject`  \r\n> **Thư mục tài liệu:** `D:\\01_Work_Projects\\ExampleProject\\Plugins\\VFXForge\\Docs\\NiagaraResearch58\\`  \r\n> **Phương pháp kiểm chứng:** Kiểm định đa chiều giữa Quét mã nguồn C++/HLSL bản địa của UE 5.8 và Kiểm tra trực tiếp (Live Inspection) qua máy chủ MCP VFX Forge.\r\n\r\n---\r\n\r\n## 1. Dấu Vết Môi Trường & Phiên Bản Engine (Live Environment Fingerprint)\r\n\r\n| Thông số | Giá trị thực nghiệm ghi nhận | Nguồn kiểm chứng |\r\n| :--- | :--- | :--- |\r\n| **Engine Version** | `5.8.3-58210709+++UE5+Release-5.8` | Cây thư mục nguồn `C:\\Program Files\\Epic Games\\UE_5.8` / UProject Association |\r\n| **Session MCP** | `active_connected` (PID 46968, Port 19090) | `ExampleProject:46968:http://127.0.0.1:19090/mcp` |\r\n| **VFX Forge Toolset** | `Niagara` (Live session verified) | `vfxforge:describe_toolset` |\r\n| **Đường dẫn cài đặt Engine** | `C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\` | `Test-Path = True` đối chiếu trực tiếp |\r\n| **Plugin Niagara Path** | `Engine/Plugins/FX/Niagara/` | `Test-Path = True` đối chiếu trực tiếp |\r\n\r\n---\r\n\r\n## 2. Bảng Đối Chiếu Khẳng Định Kiến Trúc Với Mã Nguồn C++ (C++ Source Cross-Reference)\r\n\r\nMọi khẳng định về cơ chế vận hành trong bộ tài liệu này đều được đối chiếu với mã nguồn C++ gốc của Epic Games với vị trí file, class/struct và dòng cụ thể:\r\n\r\n| Khẳng định kỹ thuật trong tài liệu | File C++ đối chiếu | Lớp / Struct / Hàm mấu chốt & Số dòng |\r\n| :--- | :--- | :--- |\r\n| **Hệ thống tọa độ thế giới lớn ("
+				}
+			]
+		},
+		"isError": false
+	}
+}

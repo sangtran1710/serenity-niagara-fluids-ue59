@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"{\\\"actor\\\": \\\"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0\\\", \\\"component\\\": \\\"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0.NiagaraComponent0\\\", \\\"auto_activate\\\": true, \\\"active\\\": true}\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "{\"actor\": \"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0\", \"component\": \"/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0.NiagaraComponent0\", \"auto_activate\": true, \"active\": true}"
+		}
+	}
+}

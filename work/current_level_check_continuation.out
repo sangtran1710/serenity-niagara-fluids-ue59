@@ -1,0 +1,31 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"<Object '/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel' (0x000002F1CABB5400) Class 'Level'>\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "<Object '/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel' (0x000002F1CABB5400) Class 'Level'>"
+		}
+	}
+}
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"objectPath\\\": \\\"/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V17.T_SonatFlow_SerenityMasterPalette_V17\\\", \\\"packageName\\\": \\\"/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V17\\\", \\\"packagePath\\\": \\\"/Game/VFX/SonatFlow/Research\\\", \\\"assetName\\\": \\\"T_SonatFlow_SerenityMasterPalette_V17\\\", \\\"assetClass\\\": \\\"None\\\", \\\"assetClassPath\\\": \\\"/Script/Engine.Texture2D\\\"}, {\\\"objectPath\\\": \\\"/Game/VFX/SonatFlow/Materials/M_SonatFlow_GalleryGraphiteFloor.M_SonatFlow_GalleryGraphiteFloor\\\", \\\"packageName\\\": \\\"/Game/VFX/SonatFlow/Materials/M_SonatFlow_GalleryGraphiteFloor\\\", \\\"packagePath\\\": \\\"/Game/VFX/SonatFlow/Materials\\\", \\\"assetName\\\": \\\"M_SonatFlow_GalleryGraphiteFloor\\\", \\\"assetClass\\\": \\\"None\\\", \\\"assetClassPath\\\": \\\"/Script/Engine.Material\\\"}, {\\\"objectPath\\\": \\\"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite\\\", \\\"packageName\\\": \\\"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite\\\", \\\"packagePath\\\": \\\"/Game/VFX/SonatFlow/Materials\\\", \\\"assetName\\\": \\\"M_SonatFlow_LitGrainSprite\\\", \\\"assetClass\\\": \\\"None\\\", \\\"assetClassPath\\\": \\\"/Script/Engine.Material\\\"}, {\\\"objectPath\\\": \\\"/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite\\\", \\\"packageName\\\": \\\"/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite\\\", \\\"packagePath\\\": \\\"/Game/VFX/SonatFlow/Materials\\\", \\\"assetName\\\": \\\"MI_SonatFlow_LitGrainSprite\\\", \\\"assetClass\\\": \\\"None\\\", \\\"assetClassPath\\\": \\\"/Script/Engine.MaterialInstanceConstant\\\"}, {\\\"objectPath\\\": \\\"/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster\\\", \\\"packageName\\\": \\\"/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster\\\", \\\"packagePath\\\": \\\"/Game/VFX/SonatFlow/Research\\\", \\\"assetName\\\": \\\"NS_Research_P25_IntegratedSerenityMaster\\\", \\\"assetClass\\\": \\\"None\\\", \\\"assetClassPath\\\": \\\"/Script/Niagara.NiagaraSystem\\\"}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"objectPath\": \"/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V17.T_SonatFlow_SerenityMasterPalette_V17\", \"packageName\": \"/Game/VFX/SonatFlow/Research/T_SonatFlow_SerenityMasterPalette_V17\", \"packagePath\": \"/Game/VFX/SonatFlow/Research\", \"assetName\": \"T_SonatFlow_SerenityMasterPalette_V17\", \"assetClass\": \"None\", \"assetClassPath\": \"/Script/Engine.Texture2D\"}, {\"objectPath\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_GalleryGraphiteFloor.M_SonatFlow_GalleryGraphiteFloor\", \"packageName\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_GalleryGraphiteFloor\", \"packagePath\": \"/Game/VFX/SonatFlow/Materials\", \"assetName\": \"M_SonatFlow_GalleryGraphiteFloor\", \"assetClass\": \"None\", \"assetClassPath\": \"/Script/Engine.Material\"}, {\"objectPath\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite.M_SonatFlow_LitGrainSprite\", \"packageName\": \"/Game/VFX/SonatFlow/Materials/M_SonatFlow_LitGrainSprite\", \"packagePath\": \"/Game/VFX/SonatFlow/Materials\", \"assetName\": \"M_SonatFlow_LitGrainSprite\", \"assetClass\": \"None\", \"assetClassPath\": \"/Script/Engine.Material\"}, {\"objectPath\": \"/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite.MI_SonatFlow_LitGrainSprite\", \"packageName\": \"/Game/VFX/SonatFlow/Materials/MI_SonatFlow_LitGrainSprite\", \"packagePath\": \"/Game/VFX/SonatFlow/Materials\", \"assetName\": \"MI_SonatFlow_LitGrainSprite\", \"assetClass\": \"None\", \"assetClassPath\": \"/Script/Engine.MaterialInstanceConstant\"}, {\"objectPath\": \"/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Resea

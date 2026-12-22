@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"world\\\": \\\"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25\\\"}, {\\\"actor\\\": \\\"NS_SonatFlow_SerenityFinalMaster_Hero\\\", \\\"path\\\": \\\"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_1\\\", \\\"loc\\\": \\\"<Struct 'Vector' (0x000002F0DDB575D8) {x: 0.000000, y: 0.000000, z: 0.000000}>\\\", \\\"active\\\": true, \\\"tick\\\": false, \\\"asset\\\": \\\"/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster\\\"}, {\\\"actor\\\": \\\"Research08_PIEActor\\\", \\\"path\\\": \\\"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0\\\", \\\"loc\\\": \\\"<Struct 'Vector' (0x000002F0DDB575D8) {x: 0.000000, y: 0.000000, z: 0.000000}>\\\", \\\"active\\\": true, \\\"tick\\\": false, \\\"asset\\\": \\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\\\"}, {\\\"actor\\\": \\\"Research08_CaptureActor\\\", \\\"path\\\": \\\"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_2\\\", \\\"loc\\\": \\\"<Struct 'Vector' (0x000002F0DDB575D8) {x: 0.000000, y: 0.000000, z: 0.000000}>\\\", \\\"active\\\": true, \\\"tick\\\": false, \\\"asset\\\": \\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\\\"}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"world\": \"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25\"}, {\"actor\": \"NS_SonatFlow_SerenityFinalMaster_Hero\", \"path\": \"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_1\", \"loc\": \"<Struct 'Vector' (0x000002F0DDB575D8) {x: 0.000000, y: 0.000000, z: 0.000000}>\", \"active\": true, \"tick\": false, \"asset\": \"/Game/VFX/SonatFlow/Research/NS_Research_P25_IntegratedSerenityMaster.NS_Research_P25_IntegratedSerenityMaster\"}, {\"actor\": \"Research08_PIEActor\", \"path\": \"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_0\", \"loc\": \"<Struct 'Vector' (0x000002F0DDB575D8) {x: 0.000000, y: 0.000000, z: 0.000000}>\", \"active\": true, \"tick\": false, \"asset\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\"}, {\"actor\": \"Research08_CaptureActor\", \"path\": \"/Game/VFX/SonatFlow/Research/UEDPIE_0_L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel.NiagaraActor_2\", \"loc\": \"<Struct 'Vector' (0x000002F0DDB575D8) {x: 0.000000, y: 0.000000, z: 0.000000}>\", \"active\": true, \"tick\": false, \"asset\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\"}]"
+		}
+	}
+}

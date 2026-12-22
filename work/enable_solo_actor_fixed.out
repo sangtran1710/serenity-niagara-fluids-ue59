@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"force_solo_error\\\": \\\"NiagaraComponent: Failed to find property 'force_solo' for attribute 'force_solo' on 'NiagaraComponent'\\\"}, {\\\"actor_tick\\\": false, \\\"component_tick\\\": false, \\\"active\\\": true, \\\"asset\\\": \\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\\\"}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"force_solo_error\": \"NiagaraComponent: Failed to find property 'force_solo' for attribute 'force_solo' on 'NiagaraComponent'\"}, {\"actor_tick\": false, \"component_tick\": false, \"active\": true, \"asset\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\"}]"
+		}
+	}
+}

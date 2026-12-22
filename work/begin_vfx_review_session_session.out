@@ -1,0 +1,30 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"review_session_id\": \"B9135BB14AB906D63F0E499B439BE966\",\r\n\t\"system_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"placement_mode\": \"world\",\r\n\t\"started_at_utc\": \"2026-12-21T15:22:46.706Z\",\r\n\t\"transient_actor\": true,\r\n\t\"blueprint_created\": false,\r\n\t\"compilation_was_outstanding\": false,\r\n\t\"compilation_ready\": true,\r\n\t\"success\": true,\r\n\t\"actor_path\": \"/Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.VFXForgeReview_B9135BB1_0\",\r\n\t\"component_path\": \"/Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.VFXForgeReview_B9135BB1_0.NiagaraComponent_0\",\r\n\t\"review_directory\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/VFXForge/Reviews/B9135BB14AB906D63F0E499B439BE966\",\r\n\t\"viewport_state_captured\": true\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"review_session_id": "B9135BB14AB906D63F0E499B439BE966",
+			"system_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"placement_mode": "world",
+			"started_at_utc": "2026-12-21T15:22:46.706Z",
+			"transient_actor": true,
+			"blueprint_created": false,
+			"compilation_was_outstanding": false,
+			"compilation_ready": true,
+			"success": true,
+			"actor_path": "/Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.VFXForgeReview_B9135BB1_0",
+			"component_path": "/Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.VFXForgeReview_B9135BB1_0.NiagaraComponent_0",
+			"review_directory": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/VFXForge/Reviews/B9135BB14AB906D63F0E499B439BE966",
+			"viewport_state_captured": true
+		},
+		"isError": false
+	}
+}

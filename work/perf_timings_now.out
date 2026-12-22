@@ -1,0 +1,1150 @@
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"TOOL_NOT_FOUND\",\r\n\t\"error_message\": \"Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.\",\r\n\t\"valid_candidates\": [\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"AssetRegistry\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Blueprint\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Knowledge\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Material\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialAnalysis\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialInstance\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"MaterialRuntime\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Niagara\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Python\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"toolset_name\": \"Scene\"\r\n\t\t}\r\n\t],\r\n\t\"suggested_next_tool\": \"list_toolsets\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"PerfToolset.StatsToolset\",\r\n\t\t\"tool_name\": \"GetFrameTimings\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "TOOL_NOT_FOUND",
+
+			"error_message": "Tool not found: PerfToolset.StatsToolset.GetFrameTimings. Select an identifier from the registered candidates.",
+
+			"valid_candidates": [
+
+				{
+
+					"toolset_name": "AssetRegistry"
+
+				},
+
+				{
+
+					"toolset_name": "Blueprint"
+
+				},
+
+				{
+
+					"toolset_name": "Knowledge"
+
+				},
+
+				{
+
+					"toolset_name": "Material"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialAnalysis"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialInstance"
+
+				},
+
+				{
+
+					"toolset_name": "MaterialRuntime"
+
+				},
+
+				{
+
+					"toolset_name": "Niagara"
+
+				},
+
+				{
+
+					"toolset_name": "Python"
+
+				},
+
+				{
+
+					"toolset_name": "Scene"
+
+				}
+
+			],
+
+			"suggested_next_tool": "list_toolsets",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "PerfToolset.StatsToolset",
+
+				"tool_name": "GetFrameTimings"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}

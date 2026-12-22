@@ -1,0 +1,14 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "Cannot load /Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio: level does not exist."
+			}
+		],
+		"isError": true
+	}
+}

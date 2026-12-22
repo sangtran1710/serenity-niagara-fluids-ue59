@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"{\\\"project\\\": \\\"\\\", \\\"dir\\\": \\\"../../../../../AppData/Local/UnrealEngine/5.9/\\\", \\\"content\\\": \\\"../../../../../AppData/Local/UnrealEngine/5.9/Content/\\\"}\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "{\"project\": \"\", \"dir\": \"../../../../../AppData/Local/UnrealEngine/5.9/\", \"content\": \"../../../../../AppData/Local/UnrealEngine/5.9/Content/\"}"
+		}
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"toolsets\":{\"CheatsToolset.CheatsToolset\":{\"name\":\"CheatsToolset.CheatsToolset\",\"version\":\"1.0\",\"description\":\"Provides tools for listing and running cheat commands on the local player, the same commands you\\nwould type into the console.\",\"tools\":[{\"description\":\"Lists the cheat commands available on the local player.\",\"name\":\"CheatsToolset.CheatsToolset.ListCheats\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"nameFilter\":{\"type\":\"string\",\"description\":\"Case-insensitive substring matched against cheat names. Empty lists everything.\",\"default\":\"\"}},\"additionalProperties\":false},\"outputSchema\":{\"type\":\"object\",\"properties\":{\"returnValue\":{\"type\":\"array\",\"items\":{\"title\":\"CheatInfo\",\"type\":\"object\",\"properties\":{\"cheatName\":{\"type\":\"string\",\"description\":\"The cheat command name, e.g. \\\"God\\\".\",\"default\":\"\"},\"args\":{\"type\":\"string\",\"description\":\"The cheat's parameters as a console-style hint, each shown as \\\"<type name>\\\" (e.g. \\\"<float F>\\\");\\nempty when the cheat takes no arguments.\",\"default\":\"\"},\"description\":{\"type\":\"string\",\"description\":\"The cheat's tooltip/help text, when authored (empty otherwise).\",\"default\":\"\"},\"sourceClass\":{\"type\":\"object\",\"title\":\"Class@/Script/CoreUObject.Object\",\"properties\":{\"refPath\":{\"type\":\"string\",\"description\":\"The reference stored as a soft path string.\"}},\"description\":\"The class that declares the cheat (a cheat manager or one of its cheat extensions).\",\"default\":null}}},\"description\":\"The matching cheats, or an empty array when none match the filter.\"}},\"required\":[\"returnValue\"]},\"annotations\":{\"accessMode\":\"read\"}},{\"description\":\"Runs a cheat on the local player, exactly as if it were typed into the console.\",\"name\":\"CheatsToolset.CheatsToolset.CallCheat\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"cheatName\":{\"type\":\"string\",\"description\":\"The cheat command name (case-insensitive), as returned by ListCheats.\"},\"args\":{\"type\":\"string\",\"description\":\"The arguments as a single space-separated string matching the cheat's Args hint from ListCheats. Empty for a cheat that takes no arguments.\"}},\"required\":[\"cheatName\",\"args\"],\"additionalProperties\":false},\"annotations\":{\"accessMode\":\"write\"}}]}},\"errors\":{}}"
+			}
+		]
+	}
+}

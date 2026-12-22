@@ -1,0 +1,147 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"analysis_id\": \"analysis-8E3D260A4088ECAE6984A49F3DC6AC5E\",\r\n\t\"status\": \"approved\",\r\n\t\"domain\": \"niagara\",\r\n\t\"request_summary\": \"Bind the already-audited Research_08 palette texture to one transient research actor component to test whether the existing User.ColorTexture path becomes visibly readable, without changing the saved system or any production asset.\",\r\n\t\"observations\": [\r\n\t\t\"Research_08 contains a User.ColorTexture NiagaraDataInterfaceTexture and SampleTexture module, while the active level actor override is null or undecodable.\",\r\n\t\t\"The existing palette is a 2048x2048 sRGB Texture2D with default compression and mip generation.\",\r\n\t\t\"The current renderer is Niagara DefaultSpriteMaterial, additive and unlit, with no explicit cutout or atlas override.\",\r\n\t\t\"Prior VFXReview captures had real GPU counts but only studio/grid pixels and no readable granular silhouette.\"\r\n\t],\r\n\t\"knowledge_refs\": [\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md\",\r\n\t\t\"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md\"\r\n\t],\r\n\t\"visual_structure\":\r\n\t{\r\n\t\t\"silhouette\": \"Layered granular bed with readable hero folds and camera-ward tips, evaluated only from a neutral studio view.\",\r\n\t\t\"topology\": \"One existing GPU particle continuum with the current sprite renderer and no topology changes.\",\r\n\t\t\"spatial_organization\": \"Calm bed below layered hero and meso curls, with micro grains filling fold interiors.\",\r\n\t\t\"motion_model\": \"Existing saved curl-advection trajectory, unchanged during this actor-only test.\",\r\n\t\t\"value_structure\": \"Neutral studio-lit midtones with visible grain silhouette and no grid-only frame.\",\r\n\t\t\"color_structure\": \"Spawn-locked User.ColorTexture palette, with black/white contract remaining the authoritative runtime check.\",\r\n\t\t\"layer_decomposition\": [\r\n\t\t\t\"calm bed\",\r\n\t\t\t\"hero folds\",\r\n\t\t\t\"meso curls\",\r\n\t\t\t\"micro grain\"\r\n\t\t],\r\n\t\t\"representation_constraints\": [\r\n\t\t\t\"No resource swaps\",\r\n\t\t\t\"No material or renderer edits\",\r\n\t\t\t\"No system save\",\r\n\t\t\t\"No simulation reset claim from a still\"\r\n\t\t],\r\n\t\t\"performance_constraints\": [\r\n\t\t\t\"Keep SpawnRate 24000\",\r\n\t\t\t\"No extra emitter\",\r\n\t\t\t\"No added draw cost\"\r\n\t\t]\r\n\t},\r\n\t\"rejection_criteria\": [\r\n\t\t\"Any saved Research_08 asset mutation\",\r\n\t\t\"Any FastTrack or Research_06 change\",\r\n\t\t\"Compile or runtime contract regression\",\r\n\t\t\"No measurable silhouette improvement over the current grid-only capture\",\r\n\t\t\"Non-audited texture or renderer assignment\"\r\n\t],\r\n\t\"hypotheses\": [\r\n\t\t{\r\n\t\t\t\"id\": \"bind_existing_palette_transient\",\r\n\t\t\t\"representation\": \"Transient component User.ColorTexture override using the existing audited palette texture.\",\r\n\t\t\t\"rationale\": \"The user parameter and SampleTexture module already exist. The level override is null, so an instance binding is the cheapest discriminating test for whether the prior grid-only capture was caused by an unbound texture.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Create or reuse a transient research actor only.\",\r\n\t\t\t\t\"Bind the existing palette texture to User.ColorTexture with save_asset=false.\",\r\n\t\t\t\t\"Capture front and side frames in the active studio world.\",\r\n\t\t\t\t\"Inspect PNG coverage, silhouette, and component state.\",\r\n\t\t\t\t\"Destroy transient actor or restore prior override if no improvement.\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Tests the suspected missing instance binding without changing the asset.\",\r\n\t\t\t\t\"Keeps the saved 24000 control and runtime contract intact.\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"DefaultSpriteMaterial may remain visually unsuitable.\",\r\n\t\t\t\t\"World bounds or tick state may still hide the particle silhouette.\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"leave_binding_unchanged\",\r\n\t\t\t\"representation\": \"No actor binding, retain the current null override as control.\",\r\n\t\t\t\"rationale\": \"Avoids any temporary change if the binding tool cannot prove exact readback or if capture coverage remains zero.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Capture current actor state.\",\r\n\t\t\t\t\"Retain null override.\",\r\n\t\t\t\t\"Record the visual gate as unresolved.\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Zero mutation risk.\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"Does not discriminate the missing-binding hypothesis.\"\r\n\t\t\t]\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"id\": \"actor_tick_only_control\",\r\n\t\t\t\"representation\": \"Transient actor with ticking enabled but no texture binding.\",\r\n\t\t\t\"rationale\": \"Separates visibility caused by simulation ticking from visibility caused by the texture override.\",\r\n\t\t\t\"implementation_steps\": [\r\n\t\t\t\t\"Enable actor/component ticking on transient actor only.\",\r\n\t\t\t\t\"Capture the same view and times.\",\r\n\t\t\t\t\"Compare against the texture-binding candidate.\"\r\n\t\t\t],\r\n\t\t\t\"expected_strengths\": [\r\n\t\t\t\t\"Discriminates world/tick setup from color binding.\"\r\n\t\t\t],\r\n\t\t\t\"failure_risks\": [\r\n\t\t\t\t\"Still may render only grid if renderer/material path is the primary issue.\"\r\n\t\t\t]\r\n\t\t}\r\n\t],\r\n\t\"constraints\": [\r\n\t\t\"Research_08 only. save_asset=false for actor-level test.\",\r\n\t\t\"Do not change material, texture, mesh, renderer, emitter topology, FastTrack, or Research_06.\",\r\n\t\t\"Use only the existing audited palette texture. Roll back or destroy the transient actor if visibility does not improve.\",\r\n\t\t\"Preserve the saved 24000 control, compile status, heightfield result, and runtime black/white contract.\"\r\n\t],\r\n\t\"organization_audit\":\r\n\t{\r\n\t\t\"mode\": \"warn\",\r\n\t\t\"status\": \"warn\",\r\n\t\t\"blocking\": false,\r\n\t\t\"read_only\": true,\r\n\t\t\"issues\": [\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PROFILE_MISSING_OR_INVALID\",\r\n\t\t\t\t\"message\": \"Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"status\": \"warn\",\r\n\t\t\t\t\"code\": \"PLAN_MISSING\",\r\n\t\t\t\t\"message\": \"Add organization_plan to the existing visual analysis.\",\r\n\t\t\t\t\"path\": \"\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"profile_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json\"\r\n\t},\r\n\t\"approved_hypothesis_id\": \"bind_existing_palette_transient\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"analysis_id": "analysis-8E3D260A4088ECAE6984A49F3DC6AC5E",
+			"status": "approved",
+			"domain": "niagara",
+			"request_summary": "Bind the already-audited Research_08 palette texture to one transient research actor component to test whether the existing User.ColorTexture path becomes visibly readable, without changing the saved system or any production asset.",
+			"observations": [
+				"Research_08 contains a User.ColorTexture NiagaraDataInterfaceTexture and SampleTexture module, while the active level actor override is null or undecodable.",
+				"The existing palette is a 2048x2048 sRGB Texture2D with default compression and mip generation.",
+				"The current renderer is Niagara DefaultSpriteMaterial, additive and unlit, with no explicit cutout or atlas override.",
+				"Prior VFXReview captures had real GPU counts but only studio/grid pixels and no readable granular silhouette."
+			],
+			"knowledge_refs": [
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraResearch58/Architecture/05_NiagaraParametersAndCollectionsArchitecture.md",
+				"knowledge://E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Plugins/VFXForge/Docs/NiagaraProductionPlaybook.md"
+			],
+			"visual_structure":
+			{
+				"silhouette": "Layered granular bed with readable hero folds and camera-ward tips, evaluated only from a neutral studio view.",
+				"topology": "One existing GPU particle continuum with the current sprite renderer and no topology changes.",
+				"spatial_organization": "Calm bed below layered hero and meso curls, with micro grains filling fold interiors.",
+				"motion_model": "Existing saved curl-advection trajectory, unchanged during this actor-only test.",
+				"value_structure": "Neutral studio-lit midtones with visible grain silhouette and no grid-only frame.",
+				"color_structure": "Spawn-locked User.ColorTexture palette, with black/white contract remaining the authoritative runtime check.",
+				"layer_decomposition": [
+					"calm bed",
+					"hero folds",
+					"meso curls",
+					"micro grain"
+				],
+				"representation_constraints": [
+					"No resource swaps",
+					"No material or renderer edits",
+					"No system save",
+					"No simulation reset claim from a still"
+				],
+				"performance_constraints": [
+					"Keep SpawnRate 24000",
+					"No extra emitter",
+					"No added draw cost"
+				]
+			},
+			"rejection_criteria": [
+				"Any saved Research_08 asset mutation",
+				"Any FastTrack or Research_06 change",
+				"Compile or runtime contract regression",
+				"No measurable silhouette improvement over the current grid-only capture",
+				"Non-audited texture or renderer assignment"
+			],
+			"hypotheses": [
+				{
+					"id": "bind_existing_palette_transient",
+					"representation": "Transient component User.ColorTexture override using the existing audited palette texture.",
+					"rationale": "The user parameter and SampleTexture module already exist. The level override is null, so an instance binding is the cheapest discriminating test for whether the prior grid-only capture was caused by an unbound texture.",
+					"implementation_steps": [
+						"Create or reuse a transient research actor only.",
+						"Bind the existing palette texture to User.ColorTexture with save_asset=false.",
+						"Capture front and side frames in the active studio world.",
+						"Inspect PNG coverage, silhouette, and component state.",
+						"Destroy transient actor or restore prior override if no improvement."
+					],
+					"expected_strengths": [
+						"Tests the suspected missing instance binding without changing the asset.",
+						"Keeps the saved 24000 control and runtime contract intact."
+					],
+					"failure_risks": [
+						"DefaultSpriteMaterial may remain visually unsuitable.",
+						"World bounds or tick state may still hide the particle silhouette."
+					]
+				},
+				{
+					"id": "leave_binding_unchanged",
+					"representation": "No actor binding, retain the current null override as control.",
+					"rationale": "Avoids any temporary change if the binding tool cannot prove exact readback or if capture coverage remains zero.",
+					"implementation_steps": [
+						"Capture current actor state.",
+						"Retain null override.",
+						"Record the visual gate as unresolved."
+					],
+					"expected_strengths": [
+						"Zero mutation risk."
+					],
+					"failure_risks": [
+						"Does not discriminate the missing-binding hypothesis."
+					]
+				},
+				{
+					"id": "actor_tick_only_control",
+					"representation": "Transient actor with ticking enabled but no texture binding.",
+					"rationale": "Separates visibility caused by simulation ticking from visibility caused by the texture override.",
+					"implementation_steps": [
+						"Enable actor/component ticking on transient actor only.",
+						"Capture the same view and times.",
+						"Compare against the texture-binding candidate."
+					],
+					"expected_strengths": [
+						"Discriminates world/tick setup from color binding."
+					],
+					"failure_risks": [
+						"Still may render only grid if renderer/material path is the primary issue."
+					]
+				}
+			],
+			"constraints": [
+				"Research_08 only. save_asset=false for actor-level test.",
+				"Do not change material, texture, mesh, renderer, emitter topology, FastTrack, or Research_06.",
+				"Use only the existing audited palette texture. Roll back or destroy the transient actor if visibility does not improve.",
+				"Preserve the saved 24000 control, compile status, heightfield result, and runtime black/white contract."
+			],
+			"organization_audit":
+			{
+				"mode": "warn",
+				"status": "warn",
+				"blocking": false,
+				"read_only": true,
+				"issues": [
+					{
+						"status": "warn",
+						"code": "PROFILE_MISSING_OR_INVALID",
+						"message": "Owner profile absent/invalid; no enforcement or inferred project naming. Forge never writes the profile.",
+						"path": ""
+					},
+					{
+						"status": "warn",
+						"code": "PLAN_MISSING",
+						"message": "Add organization_plan to the existing visual analysis.",
+						"path": ""
+					}
+				],
+				"profile_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Config/ForgeOrganization.json"
+			},
+			"approved_hypothesis_id": "bind_existing_palette_transient"
+		},
+		"isError": false
+	}
+}

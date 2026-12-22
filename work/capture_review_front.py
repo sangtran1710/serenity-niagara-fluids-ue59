@@ -1,0 +1,5 @@
+import requests,json
+u='http://127.0.0.1:19090/mcp';s=requests.Session();r=s.post(u,json={'jsonrpc':'2.0','id':1,'method':'initialize','params':{'protocolVersion':'2025-03-26','capabilities':{},'clientInfo':{'name':'codex','version':'1'}}});s.headers['Mcp-Session-Id']=r.headers.get('Mcp-Session-Id');s.post(u,json={'jsonrpc':'2.0','method':'notifications/initialized'})
+def c(tool,args):
+ r=s.post(u,json={'jsonrpc':'2.0','id':2,'method':'tools/call','params':{'name':'call_tool','arguments':{'toolset_name':'VFXReview','tool_name':tool,'arguments':args}}}); print(r.text); open('work/'+tool+'_review_capture.out','w').write(r.text)
+c('capture_vfx_review_sequence',{'review_session_id':'6E899F104AF40DD8161B29A86646738C','start_seconds':0.05,'end_seconds':0.60,'frame_count':12,'camera_view':'front','horizontal_fov_degrees':55,'framing_scale':1.0,'continuous_simulation':True,'sample_cpu_particles':True,'effect_name':'CurlContinuum_Research_08','capture_name':'TransientFrontControl','manual_exposure_ev100':0,'simulation_step_seconds':0.0166667,'analysis_id':'analysis-30F4E3414035F233AC6E48A05649DAA2'})

@@ -1,0 +1,28 @@
+{
+  "stage": "ParticleUpdate",
+  "usage": "ParticleUpdateScript",
+  "module_count": 4,
+  "returned_module_count": 4,
+  "modules": [
+    {
+      "function_name": "ParticleState",
+      "enabled": true,
+      "script_path": "/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState"
+    },
+    {
+      "function_name": "Color",
+      "enabled": true,
+      "script_path": "/Niagara/Modules/Update/Color/Color.Color"
+    },
+    {
+      "function_name": "SolveForcesAndVelocity",
+      "enabled": true,
+      "script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
+    },
+    {
+      "function_name": "SP_CurlCleanUpdateFresh",
+      "enabled": true,
+      "script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanUpdateFresh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"review_session_id\": \"CB410583428C7B54D9AC1E8F1B0D215B\",\r\n\t\"destroyed_actor_path\": \"/Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.VFXForgeReview_CB410583_0\",\r\n\t\"camera_restored\": true,\r\n\t\"temporary_state_cleaned\": true,\r\n\t\"ended_at_utc\": \"2026-12-21T17:03:59.707Z\",\r\n\t\"report_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/VFXForge/Reviews/CB410583428C7B54D9AC1E8F1B0D215B/session_end.json\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"review_session_id": "CB410583428C7B54D9AC1E8F1B0D215B",
+			"destroyed_actor_path": "/Game/VFX/SonatFlow/Maps/L_SonatFlow_Studio.L_SonatFlow_Studio:PersistentLevel.VFXForgeReview_CB410583_0",
+			"camera_restored": true,
+			"temporary_state_cleaned": true,
+			"ended_at_utc": "2026-12-21T17:03:59.707Z",
+			"report_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/VFXForge/Reviews/CB410583428C7B54D9AC1E8F1B0D215B/session_end.json"
+		},
+		"isError": false
+	}
+}

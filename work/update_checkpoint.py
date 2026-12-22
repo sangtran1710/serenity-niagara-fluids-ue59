@@ -1,0 +1,3 @@
+import json,pathlib
+p=pathlib.Path('Codex_UE59_Harness/CurlContinuum_Research_07/gpu_clean_sampletexture_checkpoint.json')
+j=json.loads(p.read_text()); j['change']['additional_sampletexture_emitters']=['Advect_Particles_With_Grid','ParticleSourceEmitter','Grid3D_Gas_Master_Emitter']; j['verification']['latest_probe']={'simcache_probe_pass':False,'cavitation_tearing_detected':True,'worst_seam_p90_cie_de2000':51.3787281089,'multi_layer_overhang_ratio':0.7054054054}; j['decision']='Texture modules now exist on all eligible emitters and GPU Clean path, but pure black contract still fails and SimCache remains incomplete.'; p.write_text(json.dumps(j,indent=2),encoding='utf8')

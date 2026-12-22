@@ -1,0 +1,11 @@
+import json,shutil,os
+root='Codex_UE59_Harness/CurlContinuum_Research_07'
+os.makedirs(root,exist_ok=True)
+for src,dst in [('work/probe08_spawn_distribution_ab.out','spawn_distribution_ab_20261221.json'),('work/probe08_spawn24000_restored.out','spawn_distribution_baseline_after_reload_20261221.json'),('work/approve_spawn_distribution_fresh.out','spawn_distribution_analysis_approval_20261221.json'),('work/compile_after_reload.out','compile_after_reload_20261221.txt'),('work/set_spawn_distribution_ab.out','spawn_distribution_apply_20261221.json'),('work/rollback_spawn_distribution.out','spawn_distribution_rollback_20261221.json')]:
+ shutil.copyfile(src,os.path.join(root,dst))
+
+def sc(path):
+ j=json.load(open(path)); return j['result']['structuredContent']
+ab=sc('work/probe08_spawn_distribution_ab.out'); base=sc('work/probe08_spawn24000_restored.out')
+summary={'experiment':'deterministic XY spawn redistribution A/B','analysis_id':'analysis-0C9B502A40B0F1613BA253B8C9E31025','status':'rejected','baseline':{'holes':base['occupancy_audit']['interior_cavitation_hole_bins'],'tearing':base['occupancy_audit']['cavitation_tearing_detected'],'overhang':base['camera_hierarchy_and_overhang_audit']['multi_layer_overhang_ratio'],'heightfield_warning':base['camera_hierarchy_and_overhang_audit']['single_valued_heightfield_collapse_warning'],'speed_p50_cms':base['emitters'][0]['speed_p50_cms'],'speed_p90_cms':base['emitters'][0]['speed_p90_cms']},'candidate':{'holes':ab['occupancy_audit']['interior_cavitation_hole_bins'],'tearing':ab['occupancy_audit']['cavitation_tearing_detected'],'overhang':ab['camera_hierarchy_and_overhang_audit']['multi_layer_overhang_ratio'],'heightfield_warning':ab['camera_hierarchy_and_overhang_audit']['single_valued_heightfield_collapse_warning'],'speed_p50_cms':ab['emitters'][0]['speed_p50_cms'],'speed_p90_cms':ab['emitters'][0]['speed_p90_cms'],'seam_p90_cie_de2000':ab['worst_seam_p90_cie_de2000'],'aperture_warning':ab['aperture_trap_audit']['aperture_trap_warning']},'decision':'Rejected because cavitation tearing stayed true and overhang fell from 0.4615 to 0.3444. Candidate was never saved. Binary asset was restored to commit 4293796 after the in-memory test.'}
+json.dump(summary,open(os.path.join(root,'spawn_distribution_ab_summary_20261221.json'),'w'),indent=2)

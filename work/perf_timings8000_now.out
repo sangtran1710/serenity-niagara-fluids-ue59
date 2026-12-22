@@ -1,0 +1,470 @@
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33370971679688,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.2841999530792236,\"rhiThreadMs\":1.138200044631958,\"gpuMs\":0.29289999604225159}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33370971679688,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.2841999530792236,
+
+				"rhiThreadMs": 1.138200044631958,
+
+				"gpuMs": 0.29289999604225159
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33370971679688,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.4428999423980713,\"rhiThreadMs\":1.1606999635696411,\"gpuMs\":0.29289999604225159}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33370971679688,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.4428999423980713,
+
+				"rhiThreadMs": 1.1606999635696411,
+
+				"gpuMs": 0.29289999604225159
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33380126953125,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.2839999198913574,\"rhiThreadMs\":1.1862000226974487,\"gpuMs\":0.3091999888420105}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33380126953125,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.2839999198913574,
+
+				"rhiThreadMs": 1.1862000226974487,
+
+				"gpuMs": 0.3091999888420105
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33370971679688,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.1700999736785889,\"rhiThreadMs\":1.2453000545501709,\"gpuMs\":0.31949999928474426}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33370971679688,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.1700999736785889,
+
+				"rhiThreadMs": 1.2453000545501709,
+
+				"gpuMs": 0.31949999928474426
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33349609375,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.0373001098632812,\"rhiThreadMs\":1.4280999898910522,\"gpuMs\":0.31330001354217529}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33349609375,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.0373001098632812,
+
+				"rhiThreadMs": 1.4280999898910522,
+
+				"gpuMs": 0.31330001354217529
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33349609375,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":1.8722000122070312,\"rhiThreadMs\":1.2173000574111938,\"gpuMs\":0.32570001482963562}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33349609375,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 1.8722000122070312,
+
+				"rhiThreadMs": 1.2173000574111938,
+
+				"gpuMs": 0.32570001482963562
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33349609375,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.3276998996734619,\"rhiThreadMs\":1.1793999671936035,\"gpuMs\":0.32870000600814819}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33349609375,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.3276998996734619,
+
+				"rhiThreadMs": 1.1793999671936035,
+
+				"gpuMs": 0.32870000600814819
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33340454101562,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.2708001136779785,\"rhiThreadMs\":1.3495999574661255,\"gpuMs\":0.33289998769760132}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33340454101562,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.2708001136779785,
+
+				"rhiThreadMs": 1.3495999574661255,
+
+				"gpuMs": 0.33289998769760132
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33358764648438,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":2.2583000659942627,\"rhiThreadMs\":1.1862000226974487,\"gpuMs\":0.36460000276565552}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33358764648438,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 2.2583000659942627,
+
+				"rhiThreadMs": 1.1862000226974487,
+
+				"gpuMs": 0.36460000276565552
+
+			}
+
+		}
+
+	}
+
+}
+{
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\"returnValue\":{\"frameMs\":333.33358764648438,\"gameThreadMs\":1490.0517578125,\"renderThreadMs\":1.9753999710083008,\"rhiThreadMs\":1.337399959564209,\"gpuMs\":0.32659998536109924}}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"returnValue":
+
+			{
+
+				"frameMs": 333.33358764648438,
+
+				"gameThreadMs": 1490.0517578125,
+
+				"renderThreadMs": 1.9753999710083008,
+
+				"rhiThreadMs": 1.337399959564209,
+
+				"gpuMs": 0.32659998536109924
+
+			}
+
+		}
+
+	}
+
+}

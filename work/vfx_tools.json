@@ -1,0 +1,13 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"error":
+	{
+		"code": -32602,
+		"message": "Unsupported Forge meta-tool: list_tools. Discover the owning toolset with list_toolsets and describe_toolset, then use call_tool with toolset_name, tool_name, and nested arguments. Child tools cannot be called directly at the root.",
+		"data":
+		{
+			"code": "UNSUPPORTED_META_TOOL"
+		}
+	}
+}

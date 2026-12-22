@@ -1,0 +1,21 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": false,\r\n\t\"file_written\": false,\r\n\t\"error_code\": \"NO_MATCHING_VISIBLE_NIAGARA_PREVIEW\",\r\n\t\"error_message\": \"No visible viewport is bound to the target's native preview world; no fallback was selected.\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": false,
+			"file_written": false,
+			"error_code": "NO_MATCHING_VISIBLE_NIAGARA_PREVIEW",
+			"error_message": "No visible viewport is bound to the target's native preview world; no fallback was selected."
+		},
+		"isError": true
+	}
+}

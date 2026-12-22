@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"actor_tick\\\": false, \\\"component_tick\\\": true, \\\"active\\\": true, \\\"behavior\\\": \\\"<NiagaraTickBehavior.FORCE_TICK_LAST: 3>\\\"}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"actor_tick\": false, \"component_tick\": true, \"active\": true, \"behavior\": \"<NiagaraTickBehavior.FORCE_TICK_LAST: 3>\"}]"
+		}
+	}
+}

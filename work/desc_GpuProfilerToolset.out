@@ -1,0 +1,13 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"toolsets\":{\"PerfToolset.GpuProfilerToolset\":{\"name\":\"PerfToolset.GpuProfilerToolset\",\"version\":\"1.0\",\"description\":\"Per-pass GPU profiler. Captures the GPU work executed in a rendered frame\\nas a nested tree of render passes, so callers can locate which pass or\\nmaterial is gating GPU cost.\",\"tools\":[{\"description\":\"Captures the next rendered frame's GPU work as a nested tree (2-3 frame\\nlatency). Top-level entries are GPU queues (Graphics, Async Compute);\\neach contains its passes as a recursive subtree.\",\"name\":\"PerfToolset.GpuProfilerToolset.TriggerGPUProfile\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"minInclusiveMs\":{\"type\":\"number\",\"description\":\"Drop passes (and subtrees) below this. 0 = full tree.\"}},\"required\":[\"minInclusiveMs\"],\"additionalProperties\":false},\"outputSchema\":{\"type\":\"object\",\"properties\":{\"returnValue\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"Name\":{\"type\":\"string\"},\"InclusiveMs\":{\"type\":\"number\"},\"Children\":{\"type\":\"array\",\"description\":\"Nested passes, each with the same fields as this one.\",\"items\":{\"type\":\"object\"}}},\"required\":[\"Name\",\"InclusiveMs\"]},\"description\":\"Async result that completes with the captured tree, or an empty array if GPU profiling isn't compiled in.\"}},\"required\":[\"returnValue\"]},\"annotations\":{\"accessMode\":\"read\"}}]}},\"errors\":{}}"
+			}
+		]
+	}
+}

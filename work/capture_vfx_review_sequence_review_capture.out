@@ -1,0 +1,710 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"review_session_id\": \"6E899F104AF40DD8161B29A86646738C\",\r\n\t\"capture_id\": \"4387ADF64AC822929735CB82C20C85CC\",\r\n\t\"system_path\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\",\r\n\t\"project_dir\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/\",\r\n\t\"engine_version\": \"5.9.0-61469031+++UE5+Release-5.9\",\r\n\t\"captured_at_utc\": \"2026-12-21T15:10:49.101Z\",\r\n\t\"source_revision\": \"4EFBF487FAC5390DAAB833581B74D855AC297514\",\r\n\t\"continuous_simulation\": true,\r\n\t\"simulation_progress_verified\": true,\r\n\t\"recorded_segment_reinitializations\": 1,\r\n\t\"art_review_status\": \"not_reviewed\",\r\n\t\"handoff_ready\": false,\r\n\t\"temporal_scope\": \"Sparse DesiredAge samples; continuous mode shares one simulation in the recorded segment. Warmup/framing happen before that segment. Not full-rate playback or verified persistent particle identity.\",\r\n\t\"source_revision_unchanged\": true,\r\n\t\"source_package_dirty\": true,\r\n\t\"start_seconds\": 0.050000000000000003,\r\n\t\"exposure_lock_requested\": true,\r\n\t\"exposure_fixed\": true,\r\n\t\"exposure_ev100\": 0,\r\n\t\"random_seed_offset_locked\": false,\r\n\t\"random_seed_offset\": 0,\r\n\t\"seed_emitter_evidence\": [],\r\n\t\"repeatability_verified\": false,\r\n\t\"randomness_scope\": \"Authored emitter determinism and component seed offset only. External data/time and pixel repeatability not audited by this capture.\",\r\n\t\"deterministic_seek_scope\": \"DesiredAge integration sampling, not a certification of random or visual repeatability.\",\r\n\t\"simulation_step_seconds\": 0.0166667,\r\n\t\"simulation_step_scope\": \"DesiredAge seek integration step, not measured display FPS\",\r\n\t\"end_seconds\": 0.59999999999999998,\r\n\t\"frame_count\": 12,\r\n\t\"sample_timing_mode\": \"uniform_range\",\r\n\t\"sample_age_scope\": \"Requested double ages recorded; native Niagara DesiredAge uses float and integration steps. Not measured render/display timestamps.\",\r\n\t\"framing_scale\": 0.20000000000000001,\r\n\t\"camera_view\": \"front\",\r\n\t\"camera_yaw_offset_degrees\": 0,\r\n\t\"camera_mode\": \"bounds\",\r\n\t\"horizontal_fov_degrees\": 55,\r\n\t\"solo_emitter\": \"\",\r\n\t\"camera_fixed\": true,\r\n\t\"deterministic_seek\": true,\r\n\t\"render_warmup_frames\": 12,\r\n\t\"prepass_sample_count\": 12,\r\n\t\"art_review_eligible\": true,\r\n\t\"frame_rate_scope\": \"Frames are DesiredAge samples at the listed simulation_age values. Any playback rate is chosen by the external assembler; none is implied here.\",\r\n\t\"game_view_capture\": false,\r\n\t\"editor_overlays_hidden\": true,\r\n\t\"viewport_type\": \"perspective\",\r\n\t\"sequence_focus_bounds\":\r\n\t{\r\n\t\t\"valid\": true,\r\n\t\t\"min\":\r\n\t\t{\r\n\t\t\t\"x\": -500,\r\n\t\t\t\"y\": -500,\r\n\t\t\t\"z\": -100\r\n\t\t},\r\n\t\t\"max\":\r\n\t\t{\r\n\t\t\t\"x\": 500,\r\n\t\t\t\"y\": 500,\r\n\t\t\t\"z\": 500\r\n\t\t},\r\n\t\t\"extent\":\r\n\t\t{\r\n\t\t\t\"x\": 500,\r\n\t\t\t\"y\": 500,\r\n\t\t\t\"z\": 300\r\n\t\t}\r\n\t},\r\n\t\"camera_location\":\r\n\t{\r\n\t\t\"x\": 0,\r\n\t\t\"y\": -398.39425659179688,\r\n\t\t\"z\": 200\r\n\t},\r\n\t\"look_at_location\":\r\n\t{\r\n\t\t\"x\": 0,\r\n\t\t\"y\": 0,\r\n\t\t\"z\": 200\r\n\t},\r\n\t\"sample_bounds_sources\": [\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\",\r\n\t\t\"emitter_runtime_union\"\r\n\t],\r\n\t\"frames\": [\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"92ccf0114329a513f94118d86f073f73113519e8b8d1ce550d6b28211485c982\",\r\n\t\t\t\"frame_index\": 0,\r\n\t\t\t\"simulation_age\": 0.050000000000000003,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.033333398401737213,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/01_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 402,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 402,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"66129af2cbd7c18470290c24572bdadf1e699d562863879fc2bfc9d11152ccbf\",\r\n\t\t\t\"frame_index\": 1,\r\n\t\t\t\"simulation_age\": 0.10000000000000001,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.083333492279052734,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/02_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 1602,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 1602,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"4f2329dbf2a43e52814fd20b29588cf9466551cb1df9d2dde45fbba077ce3db5\",\r\n\t\t\t\"frame_index\": 2,\r\n\t\t\t\"simulation_age\": 0.14999999999999999,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.13333357870578766,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/03_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 2802,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 2802,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"3a859a0eba05f7687e380266495220805e10b35e49075f4d5350ec18399a9339\",\r\n\t\t\t\"frame_index\": 3,\r\n\t\t\t\"simulation_age\": 0.19999999999999996,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.18333366513252258,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/04_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 4002,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 4002,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"0edbec3c0da243efcb108a1fd501e8b0f70141afbf1230d3a9967a9fc86c630a\",\r\n\t\t\t\"frame_index\": 4,\r\n\t\t\t\"simulation_age\": 0.25,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.23333375155925751,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/05_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 5202,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 5202,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"0b781b625d95617a404be7090ddf78f76bb14523a5f8cdceccc284e1f809dcc4\",\r\n\t\t\t\"frame_index\": 5,\r\n\t\t\t\"simulation_age\": 0.29999999999999999,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.28333386778831482,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/06_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 6402,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 6402,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"d572f0e2c2f5e69bd6f997b3bf8ec0b4f8a149889858b46138305fbe2c364070\",\r\n\t\t\t\"frame_index\": 6,\r\n\t\t\t\"simulation_age\": 0.34999999999999992,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.33333399891853333,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/07_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 7602,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 7602,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"b7843089f11fa211fba9716fc434a7b4aa8b4557e8f8a23b6eb0cb3ca3ca8faf\",\r\n\t\t\t\"frame_index\": 7,\r\n\t\t\t\"simulation_age\": 0.39999999999999997,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.38333413004875183,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/08_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 8802,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 8802,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"ab88600649dd9e567fa2139508c88a4726523ca2b879bde77223e0febac75bf5\",\r\n\t\t\t\"frame_index\": 8,\r\n\t\t\t\"simulation_age\": 0.44999999999999996,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.43333426117897034,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/09_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 10002,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 10002,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"bd6ae9a9a8c648e98d0c6f0bba222bcad90f233cac3f07d7c6378ab5ff368d16\",\r\n\t\t\t\"frame_index\": 9,\r\n\t\t\t\"simulation_age\": 0.49999999999999994,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.48333439230918884,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/10_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 11202,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 11202,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"71d68996402643022b9f2e2d31f89b5ff04996a95573c7687808643e51e60cfb\",\r\n\t\t\t\"frame_index\": 10,\r\n\t\t\t\"simulation_age\": 0.54999999999999993,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.53333449363708496,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/11_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 12402,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 12402,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t},\r\n\t\t{\r\n\t\t\t\"png_sha256\": \"6acb51018edb255ecbcc43d948f67c4775eae2973af1ac5137f5b8b75a9fb7dd\",\r\n\t\t\t\"frame_index\": 11,\r\n\t\t\t\"simulation_age\": 0.59999999999999998,\r\n\t\t\t\"simulation_age_measured\": true,\r\n\t\t\t\"observed_system_age\": 0.58333462476730347,\r\n\t\t\t\"seek_age_within_step\": true,\r\n\t\t\t\"system_completed_before_sample\": false,\r\n\t\t\t\"file_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/12_Frame.png\",\r\n\t\t\t\"runtime_bounds\":\r\n\t\t\t{\r\n\t\t\t\t\"valid\": true,\r\n\t\t\t\t\"min\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": -500,\r\n\t\t\t\t\t\"y\": -500,\r\n\t\t\t\t\t\"z\": -100\r\n\t\t\t\t},\r\n\t\t\t\t\"max\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 500\r\n\t\t\t\t},\r\n\t\t\t\t\"extent\":\r\n\t\t\t\t{\r\n\t\t\t\t\t\"x\": 500,\r\n\t\t\t\t\t\"y\": 500,\r\n\t\t\t\t\t\"z\": 300\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t\t\"runtime_bounds_source\": \"emitter_runtime_union\",\r\n\t\t\t\"particle_counts_measured\": true,\r\n\t\t\t\"total_particle_count\": 13602,\r\n\t\t\t\"per_emitter_particle_counts\": [\r\n\t\t\t\t{\r\n\t\t\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\t\t\"sim_target\": \"gpu\",\r\n\t\t\t\t\t\"particle_count\": 13602,\r\n\t\t\t\t\t\"count_source\": \"gpu_readback_may_lag\",\r\n\t\t\t\t\t\"execution_state\": \"active\",\r\n\t\t\t\t\t\"enabled\": true\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\t\"cpu_particle_samples\": [],\r\n\t\t\t\"particle_sample_scope\": \"Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback\"\r\n\t\t}\r\n\t],\r\n\t\"stack_gate_mode\": \"warn\",\r\n\t\"stack_errors\": 0,\r\n\t\"stack_warnings\": 0,\r\n\t\"stack_issues\": [\r\n\t\t{\r\n\t\t\t\"issue_id\": \"b15a2c1cf36a042753c54165ed149796\",\r\n\t\t\t\"severity\": \"info\",\r\n\t\t\t\"native_severity\": \"info\",\r\n\t\t\t\"stage\": \"ParticleUpdate\",\r\n\t\t\t\"diagnostic_source\": \"native_stack_validation\",\r\n\t\t\t\"category\": \"stack_validation\",\r\n\t\t\t\"is_compile_diagnostic\": false,\r\n\t\t\t\"can_be_dismissed\": true,\r\n\t\t\t\"reviewed_info_dismiss_supported\": true,\r\n\t\t\t\"short_text\": \"Module Usage Note\",\r\n\t\t\t\"long_text\": \"When enabling Importance Sampling mode, the Importance Sample texture must have mips, and is highly sensitive to precision issues with compression.\\r\\n\\r\\n Increasing quality by changing compression settings may be required to achieve high quality results, otherwise dim texels may be missed during the mip generation process and result in blockyness in the importance sampled result, or stray particles that don't have a valid goal texel due to missing information.\\r\\n\\r\\nIf stray particles are a problem but compression fidelity cannot be increased, There is an option to detect these errors and kill the particle if an error is found. If the kill option is unchecked, the error will still be logged to a boolean particle attribute if different action is desired.\\r\\n\",\r\n\t\t\t\"emitter_name\": \"Serenity_CurlVeils_Clean\",\r\n\t\t\t\"emitter_handle_id\": \"A88D2575-432E-93B1-E43B-DA9EA37750F3\",\r\n\t\t\t\"module_guid\": \"7BCAFC12-4F45-4581-4BA5-B4AFDD96712E\",\r\n\t\t\t\"module_name\": \"SampleTexture\",\r\n\t\t\t\"entry_class\": \"/Script/NiagaraEditor.NiagaraStackModuleItem\",\r\n\t\t\t\"fix_options\": []\r\n\t\t}\r\n\t],\r\n\t\"stack_inspection_complete\": true,\r\n\t\"stack_gate_blocking\": false,\r\n\t\"stack_gate_status\": \"pass\",\r\n\t\"stack_gate_message\": \"Complete native stack inspection; no errors/warnings. Art and runtime remain separate.\",\r\n\t\"view_coverage\": \"single_view\",\r\n\t\"review_lab_push_registered\": true,\r\n\t\"review_lab_push_registration_reason\": \"Session-owned snapshot expires after ten minutes. Not a durable asset checkpoint.\",\r\n\t\"report_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/sequence_manifest.json\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"review_session_id": "6E899F104AF40DD8161B29A86646738C",
+			"capture_id": "4387ADF64AC822929735CB82C20C85CC",
+			"system_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08",
+			"project_dir": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/",
+			"engine_version": "5.9.0-61469031+++UE5+Release-5.9",
+			"captured_at_utc": "2026-12-21T15:10:49.101Z",
+			"source_revision": "4EFBF487FAC5390DAAB833581B74D855AC297514",
+			"continuous_simulation": true,
+			"simulation_progress_verified": true,
+			"recorded_segment_reinitializations": 1,
+			"art_review_status": "not_reviewed",
+			"handoff_ready": false,
+			"temporal_scope": "Sparse DesiredAge samples; continuous mode shares one simulation in the recorded segment. Warmup/framing happen before that segment. Not full-rate playback or verified persistent particle identity.",
+			"source_revision_unchanged": true,
+			"source_package_dirty": true,
+			"start_seconds": 0.050000000000000003,
+			"exposure_lock_requested": true,
+			"exposure_fixed": true,
+			"exposure_ev100": 0,
+			"random_seed_offset_locked": false,
+			"random_seed_offset": 0,
+			"seed_emitter_evidence": [],
+			"repeatability_verified": false,
+			"randomness_scope": "Authored emitter determinism and component seed offset only. External data/time and pixel repeatability not audited by this capture.",
+			"deterministic_seek_scope": "DesiredAge integration sampling, not a certification of random or visual repeatability.",
+			"simulation_step_seconds": 0.0166667,
+			"simulation_step_scope": "DesiredAge seek integration step, not measured display FPS",
+			"end_seconds": 0.59999999999999998,
+			"frame_count": 12,
+			"sample_timing_mode": "uniform_range",
+			"sample_age_scope": "Requested double ages recorded; native Niagara DesiredAge uses float and integration steps. Not measured render/display timestamps.",
+			"framing_scale": 0.20000000000000001,
+			"camera_view": "front",
+			"camera_yaw_offset_degrees": 0,
+			"camera_mode": "bounds",
+			"horizontal_fov_degrees": 55,
+			"solo_emitter": "",
+			"camera_fixed": true,
+			"deterministic_seek": true,
+			"render_warmup_frames": 12,
+			"prepass_sample_count": 12,
+			"art_review_eligible": true,
+			"frame_rate_scope": "Frames are DesiredAge samples at the listed simulation_age values. Any playback rate is chosen by the external assembler; none is implied here.",
+			"game_view_capture": false,
+			"editor_overlays_hidden": true,
+			"viewport_type": "perspective",
+			"sequence_focus_bounds":
+			{
+				"valid": true,
+				"min":
+				{
+					"x": -500,
+					"y": -500,
+					"z": -100
+				},
+				"max":
+				{
+					"x": 500,
+					"y": 500,
+					"z": 500
+				},
+				"extent":
+				{
+					"x": 500,
+					"y": 500,
+					"z": 300
+				}
+			},
+			"camera_location":
+			{
+				"x": 0,
+				"y": -398.39425659179688,
+				"z": 200
+			},
+			"look_at_location":
+			{
+				"x": 0,
+				"y": 0,
+				"z": 200
+			},
+			"sample_bounds_sources": [
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union",
+				"emitter_runtime_union"
+			],
+			"frames": [
+				{
+					"png_sha256": "92ccf0114329a513f94118d86f073f73113519e8b8d1ce550d6b28211485c982",
+					"frame_index": 0,
+					"simulation_age": 0.050000000000000003,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.033333398401737213,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/01_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 402,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 402,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "66129af2cbd7c18470290c24572bdadf1e699d562863879fc2bfc9d11152ccbf",
+					"frame_index": 1,
+					"simulation_age": 0.10000000000000001,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.083333492279052734,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/02_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 1602,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 1602,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "4f2329dbf2a43e52814fd20b29588cf9466551cb1df9d2dde45fbba077ce3db5",
+					"frame_index": 2,
+					"simulation_age": 0.14999999999999999,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.13333357870578766,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/03_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 2802,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 2802,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "3a859a0eba05f7687e380266495220805e10b35e49075f4d5350ec18399a9339",
+					"frame_index": 3,
+					"simulation_age": 0.19999999999999996,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.18333366513252258,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/04_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 4002,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 4002,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "0edbec3c0da243efcb108a1fd501e8b0f70141afbf1230d3a9967a9fc86c630a",
+					"frame_index": 4,
+					"simulation_age": 0.25,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.23333375155925751,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/05_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 5202,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 5202,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "0b781b625d95617a404be7090ddf78f76bb14523a5f8cdceccc284e1f809dcc4",
+					"frame_index": 5,
+					"simulation_age": 0.29999999999999999,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.28333386778831482,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/06_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 6402,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 6402,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "d572f0e2c2f5e69bd6f997b3bf8ec0b4f8a149889858b46138305fbe2c364070",
+					"frame_index": 6,
+					"simulation_age": 0.34999999999999992,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.33333399891853333,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/07_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 7602,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 7602,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "b7843089f11fa211fba9716fc434a7b4aa8b4557e8f8a23b6eb0cb3ca3ca8faf",
+					"frame_index": 7,
+					"simulation_age": 0.39999999999999997,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.38333413004875183,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/08_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 8802,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 8802,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "ab88600649dd9e567fa2139508c88a4726523ca2b879bde77223e0febac75bf5",
+					"frame_index": 8,
+					"simulation_age": 0.44999999999999996,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.43333426117897034,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/09_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 10002,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 10002,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "bd6ae9a9a8c648e98d0c6f0bba222bcad90f233cac3f07d7c6378ab5ff368d16",
+					"frame_index": 9,
+					"simulation_age": 0.49999999999999994,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.48333439230918884,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/10_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 11202,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 11202,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "71d68996402643022b9f2e2d31f89b5ff04996a95573c7687808643e51e60cfb",
+					"frame_index": 10,
+					"simulation_age": 0.54999999999999993,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.53333449363708496,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/11_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 12402,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 12402,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				},
+				{
+					"png_sha256": "6acb51018edb255ecbcc43d948f67c4775eae2973af1ac5137f5b8b75a9fb7dd",
+					"frame_index": 11,
+					"simulation_age": 0.59999999999999998,
+					"simulation_age_measured": true,
+					"observed_system_age": 0.58333462476730347,
+					"seek_age_within_step": true,
+					"system_completed_before_sample": false,
+					"file_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/12_Frame.png",
+					"runtime_bounds":
+					{
+						"valid": true,
+						"min":
+						{
+							"x": -500,
+							"y": -500,
+							"z": -100
+						},
+						"max":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 500
+						},
+						"extent":
+						{
+							"x": 500,
+							"y": 500,
+							"z": 300
+						}
+					},
+					"runtime_bounds_source": "emitter_runtime_union",
+					"particle_counts_measured": true,
+					"total_particle_count": 13602,
+					"per_emitter_particle_counts": [
+						{
+							"emitter_name": "Serenity_CurlVeils_Clean",
+							"sim_target": "gpu",
+							"particle_count": 13602,
+							"count_source": "gpu_readback_may_lag",
+							"execution_state": "active",
+							"enabled": true
+						}
+					],
+					"cpu_particle_samples": [],
+					"particle_sample_scope": "Simulation-space CPU buffer; indices are not persistent IDs; at most 16 per emitter; no GPU readback"
+				}
+			],
+			"stack_gate_mode": "warn",
+			"stack_errors": 0,
+			"stack_warnings": 0,
+			"stack_issues": [
+				{
+					"issue_id": "b15a2c1cf36a042753c54165ed149796",
+					"severity": "info",
+					"native_severity": "info",
+					"stage": "ParticleUpdate",
+					"diagnostic_source": "native_stack_validation",
+					"category": "stack_validation",
+					"is_compile_diagnostic": false,
+					"can_be_dismissed": true,
+					"reviewed_info_dismiss_supported": true,
+					"short_text": "Module Usage Note",
+					"long_text": "When enabling Importance Sampling mode, the Importance Sample texture must have mips, and is highly sensitive to precision issues with compression.\r\n\r\n Increasing quality by changing compression settings may be required to achieve high quality results, otherwise dim texels may be missed during the mip generation process and result in blockyness in the importance sampled result, or stray particles that don't have a valid goal texel due to missing information.\r\n\r\nIf stray particles are a problem but compression fidelity cannot be increased, There is an option to detect these errors and kill the particle if an error is found. If the kill option is unchecked, the error will still be logged to a boolean particle attribute if different action is desired.\r\n",
+					"emitter_name": "Serenity_CurlVeils_Clean",
+					"emitter_handle_id": "A88D2575-432E-93B1-E43B-DA9EA37750F3",
+					"module_guid": "7BCAFC12-4F45-4581-4BA5-B4AFDD96712E",
+					"module_name": "SampleTexture",
+					"entry_class": "/Script/NiagaraEditor.NiagaraStackModuleItem",
+					"fix_options": []
+				}
+			],
+			"stack_inspection_complete": true,
+			"stack_gate_blocking": false,
+			"stack_gate_status": "pass",
+			"stack_gate_message": "Complete native stack inspection; no errors/warnings. Art and runtime remain separate.",
+			"view_coverage": "single_view",
+			"review_lab_push_registered": true,
+			"review_lab_push_registration_reason": "Session-owned snapshot expires after ten minutes. Not a durable asset checkpoint.",
+			"report_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/Forge/Effects/CurlContinuum_Research_08/Captures/02_TransientFrontTight/sequence_manifest.json"
+		},
+		"isError": false
+	}
+}

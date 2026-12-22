@@ -1,0 +1,212 @@
+SpawnRate {
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"INVALID_ARGUMENT\",\r\n\t\"error_message\": \"Argument is not declared by this tool schema.\",\r\n\t\"argument_path\": \"arguments.stage\",\r\n\t\"suggested_next_tool\": \"describe_toolset\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\"tool_name\": \"get_niagara_module_inputs\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "INVALID_ARGUMENT",
+
+			"error_message": "Argument is not declared by this tool schema.",
+
+			"argument_path": "arguments.stage",
+
+			"suggested_next_tool": "describe_toolset",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "Niagara",
+
+				"tool_name": "get_niagara_module_inputs"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+SpawnBurstInstantaneous {
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"INVALID_ARGUMENT\",\r\n\t\"error_message\": \"Argument is not declared by this tool schema.\",\r\n\t\"argument_path\": \"arguments.stage\",\r\n\t\"suggested_next_tool\": \"describe_toolset\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\"tool_name\": \"get_niagara_module_inputs\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "INVALID_ARGUMENT",
+
+			"error_message": "Argument is not declared by this tool schema.",
+
+			"argument_path": "arguments.stage",
+
+			"suggested_next_tool": "describe_toolset",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "Niagara",
+
+				"tool_name": "get_niagara_module_inputs"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+ParticleState {
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"INVALID_ARGUMENT\",\r\n\t\"error_message\": \"Argument is not declared by this tool schema.\",\r\n\t\"argument_path\": \"arguments.stage\",\r\n\t\"suggested_next_tool\": \"describe_toolset\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\"tool_name\": \"get_niagara_module_inputs\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "INVALID_ARGUMENT",
+
+			"error_message": "Argument is not declared by this tool schema.",
+
+			"argument_path": "arguments.stage",
+
+			"suggested_next_tool": "describe_toolset",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "Niagara",
+
+				"tool_name": "get_niagara_module_inputs"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}
+SP_CurlCleanUpdateFresh {
+
+	"jsonrpc": "2.0",
+
+	"id": 2,
+
+	"result":
+
+	{
+
+		"content": [
+
+			{
+
+				"type": "text",
+
+				"text": "{\r\n\t\"success\": false,\r\n\t\"error_code\": \"INVALID_ARGUMENT\",\r\n\t\"error_message\": \"Argument is not declared by this tool schema.\",\r\n\t\"argument_path\": \"arguments.stage\",\r\n\t\"suggested_next_tool\": \"describe_toolset\",\r\n\t\"object_context\":\r\n\t{\r\n\t\t\"toolset_name\": \"Niagara\",\r\n\t\t\"tool_name\": \"get_niagara_module_inputs\"\r\n\t}\r\n}"
+
+			}
+
+		],
+
+		"structuredContent":
+
+		{
+
+			"success": false,
+
+			"error_code": "INVALID_ARGUMENT",
+
+			"error_message": "Argument is not declared by this tool schema.",
+
+			"argument_path": "arguments.stage",
+
+			"suggested_next_tool": "describe_toolset",
+
+			"object_context":
+
+			{
+
+				"toolset_name": "Niagara",
+
+				"tool_name": "get_niagara_module_inputs"
+
+			}
+
+		},
+
+		"isError": true
+
+	}
+
+}

@@ -9839,7 +9839,6 @@
 			"sim_target": "CPUSim",
 			"interpolated_spawn_mode": "Interpolation",
 			"calculate_bounds_mode": "Dynamic",
-			"parent_path": "/Game/VFX/SonatFlow/Research/NE_CurlVeils_Research_08.NE_CurlVeils_Research_08",
 			"parent_at_last_merge_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Clean_0.NE_CurlVeils_Research_08",
 			"script_compile_statuses": [
 				{
@@ -9980,9 +9979,9 @@
 							"script_path": "/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity"
 						},
 						{
-							"function_name": "SP_CurlCleanUpdate",
+							"function_name": "SP_CurlCleanUpdateFresh",
 							"enabled": true,
-							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanUpdate"
+							"script_path": "/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:SP_CurlCleanUpdateFresh"
 						}
 					]
 				}
@@ -10181,15 +10180,8 @@
 	"overview_system_nodes": 1,
 	"overview_emitter_nodes": 4,
 	"overview_nodes_without_handle": [],
-	"owned_emitter_object_count": 12,
+	"owned_emitter_object_count": 6,
 	"handle_instance_emitter_count": 4,
 	"merge_snapshot_emitter_count": 2,
-	"unattributed_emitter_paths": [
-		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Source_0",
-		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_0",
-		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_Source_3",
-		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1",
-		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_1.Serenity_CurlVeils_Source_3",
-		"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08:Serenity_CurlVeils_0.Serenity_CurlVeils_Source_0"
-	]
+	"unattributed_emitter_paths": []
 }

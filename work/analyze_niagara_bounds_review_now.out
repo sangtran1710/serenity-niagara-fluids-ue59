@@ -1,0 +1,68 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"review_session_id\": \"6E899F104AF40DD8161B29A86646738C\",\r\n\t\"duration_seconds\": 0.5,\r\n\t\"sample_count\": 12,\r\n\t\"padding\": 0.20000000000000001,\r\n\t\"sampled_local_bounds\":\r\n\t{\r\n\t\t\"valid\": true,\r\n\t\t\"min\":\r\n\t\t{\r\n\t\t\t\"x\": -500,\r\n\t\t\t\"y\": -500,\r\n\t\t\t\"z\": -100\r\n\t\t},\r\n\t\t\"max\":\r\n\t\t{\r\n\t\t\t\"x\": 500,\r\n\t\t\t\"y\": 500,\r\n\t\t\t\"z\": 500\r\n\t\t},\r\n\t\t\"extent\":\r\n\t\t{\r\n\t\t\t\"x\": 500,\r\n\t\t\t\"y\": 500,\r\n\t\t\t\"z\": 300\r\n\t\t}\r\n\t},\r\n\t\"recommended_local_bounds\":\r\n\t{\r\n\t\t\"valid\": true,\r\n\t\t\"min\":\r\n\t\t{\r\n\t\t\t\"x\": -600,\r\n\t\t\t\"y\": -600,\r\n\t\t\t\"z\": -160\r\n\t\t},\r\n\t\t\"max\":\r\n\t\t{\r\n\t\t\t\"x\": 600,\r\n\t\t\t\"y\": 600,\r\n\t\t\t\"z\": 560\r\n\t\t},\r\n\t\t\"extent\":\r\n\t\t{\r\n\t\t\t\"x\": 600,\r\n\t\t\t\"y\": 600,\r\n\t\t\t\"z\": 360\r\n\t\t}\r\n\t},\r\n\t\"asset_written\": false,\r\n\t\"report_path\": \"E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/VFXForge/Reviews/6E899F104AF40DD8161B29A86646738C/bounds_analysis.json\"\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"review_session_id": "6E899F104AF40DD8161B29A86646738C",
+			"duration_seconds": 0.5,
+			"sample_count": 12,
+			"padding": 0.20000000000000001,
+			"sampled_local_bounds":
+			{
+				"valid": true,
+				"min":
+				{
+					"x": -500,
+					"y": -500,
+					"z": -100
+				},
+				"max":
+				{
+					"x": 500,
+					"y": 500,
+					"z": 500
+				},
+				"extent":
+				{
+					"x": 500,
+					"y": 500,
+					"z": 300
+				}
+			},
+			"recommended_local_bounds":
+			{
+				"valid": true,
+				"min":
+				{
+					"x": -600,
+					"y": -600,
+					"z": -160
+				},
+				"max":
+				{
+					"x": 600,
+					"y": 600,
+					"z": 560
+				},
+				"extent":
+				{
+					"x": 600,
+					"y": 600,
+					"z": 360
+				}
+			},
+			"asset_written": false,
+			"report_path": "E:/FX Art Insane/serenity-niagara-fluids-ue59/SerenityFlowUE59/Saved/VFXForge/Reviews/6E899F104AF40DD8161B29A86646738C/bounds_analysis.json"
+		},
+		"isError": false
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\r\n\t\"success\": true,\r\n\t\"query\": \"vorticity\",\r\n\t\"indexed_document_count\": 131,\r\n\t\"results\": []\r\n}"
+			}
+		],
+		"structuredContent":
+		{
+			"success": true,
+			"query": "vorticity",
+			"indexed_document_count": 131,
+			"results": []
+		},
+		"isError": false
+	}
+}

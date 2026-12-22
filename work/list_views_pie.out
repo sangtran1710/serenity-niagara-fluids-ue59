@@ -1,0 +1,53 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":[{\"world\":{\"refPath\":\"/Temp/UEDPIE_0_Untitled_1.Untitled_1\"},\"name\":\"PlayerCamera(PlayerController_0)\",\"camera\":{\"location\":{\"x\":-200,\"y\":0,\"z\":92.000099999997474},\"rotation\":{\"pitch\":0,\"yaw\":180,\"roll\":0},\"projectionMode\":\"Perspective\",\"fOV\":90,\"orthoWidth\":512},\"source\":\"PlayerCamera\",\"sourceActor\":{\"refPath\":\"/Temp/UEDPIE_0_Untitled_1.Untitled_1:PersistentLevel.PlayerController_0\"},\"sourceDimensions\":{\"x\":0,\"y\":0}}]}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": [
+				{
+					"world":
+					{
+						"refPath": "/Temp/UEDPIE_0_Untitled_1.Untitled_1"
+					},
+					"name": "PlayerCamera(PlayerController_0)",
+					"camera":
+					{
+						"location":
+						{
+							"x": -200,
+							"y": 0,
+							"z": 92.000099999997474
+						},
+						"rotation":
+						{
+							"pitch": 0,
+							"yaw": 180,
+							"roll": 0
+						},
+						"projectionMode": "Perspective",
+						"fOV": 90,
+						"orthoWidth": 512
+					},
+					"source": "PlayerCamera",
+					"sourceActor":
+					{
+						"refPath": "/Temp/UEDPIE_0_Untitled_1.Untitled_1:PersistentLevel.PlayerController_0"
+					},
+					"sourceDimensions":
+					{
+						"x": 0,
+						"y": 0
+					}
+				}
+			]
+		}
+	}
+}

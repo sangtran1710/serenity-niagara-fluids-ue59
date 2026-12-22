@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"{\\\"level\\\": \\\"<Object '/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel' (0x000002F1CABB5400) Class 'Level'>\\\", \\\"asset_matches\\\": [\\\"<Struct 'AssetData' (0x000002F22674AB80) {package_name: \\\\\\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08\\\\\\\", package_path: \\\\\\\"/Game/VFX/SonatFlow/Research\\\\\\\", asset_name: \\\\\\\"NS_CurlContinuum_Research_08\\\\\\\", asset_class_path: {package_name: \\\\\\\"/Script/Niagara\\\\\\\", asset_name: \\\\\\\"NiagaraSystem\\\\\\\"}}>\\\"], \\\"asset_count\\\": 66, \\\"actors\\\": [{\\\"label\\\": \\\"Research08_PIEActor\\\", \\\"error\\\": \\\"'NiagaraActor' object has no attribute 'get_actor_tick_enabled'\\\"}]}\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "{\"level\": \"<Object '/Game/VFX/SonatFlow/Research/L_SonatFlow_ResearchStudio_P25.L_SonatFlow_ResearchStudio_P25:PersistentLevel' (0x000002F1CABB5400) Class 'Level'>\", \"asset_matches\": [\"<Struct 'AssetData' (0x000002F22674AB80) {package_name: \\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08\\\", package_path: \\\"/Game/VFX/SonatFlow/Research\\\", asset_name: \\\"NS_CurlContinuum_Research_08\\\", asset_class_path: {package_name: \\\"/Script/Niagara\\\", asset_name: \\\"NiagaraSystem\\\"}}>\"], \"asset_count\": 66, \"actors\": [{\"label\": \"Research08_PIEActor\", \"error\": \"'NiagaraActor' object has no attribute 'get_actor_tick_enabled'\"}]}"
+		}
+	}
+}

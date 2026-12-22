@@ -1,0 +1,2 @@
+import json,pathlib
+pathlib.Path('Codex_UE59_Harness/CurlContinuum_Research_07/black_contract_candidate_rollback.json').write_text(json.dumps({'candidate':'add SampleTexture to Serenity_CurlVeils_Clean ParticleUpdate','analysis_id':'analysis-7A605CDA4EFB76C9291F5AB526D94F1C','result':'rollback_succeeded','reason':'SampleTexture2D does not work on CPU sims','asset_mutated':False,'next_step':'Contract requires GPU-compatible color path or isolated GPU emitter validation'},indent=2),encoding='utf8')

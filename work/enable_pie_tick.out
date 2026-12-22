@@ -1,0 +1,17 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"result":
+	{
+		"content": [
+			{
+				"type": "text",
+				"text": "{\"returnValue\":\"[{\\\"label\\\": \\\"Research08_PIEActor\\\", \\\"actor_tick\\\": false, \\\"component_tick\\\": false, \\\"active\\\": true, \\\"asset\\\": \\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\\\"}, {\\\"label\\\": \\\"Research08_CaptureActor\\\", \\\"actor_tick\\\": false, \\\"component_tick\\\": false, \\\"active\\\": true, \\\"asset\\\": \\\"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\\\"}]\"}"
+			}
+		],
+		"structuredContent":
+		{
+			"returnValue": "[{\"label\": \"Research08_PIEActor\", \"actor_tick\": false, \"component_tick\": false, \"active\": true, \"asset\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\"}, {\"label\": \"Research08_CaptureActor\", \"actor_tick\": false, \"component_tick\": false, \"active\": true, \"asset\": \"/Game/VFX/SonatFlow/Research/NS_CurlContinuum_Research_08.NS_CurlContinuum_Research_08\"}]"
+		}
+	}
+}
